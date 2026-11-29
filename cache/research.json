@@ -69,7 +69,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-11-28T22:08:51.889Z",
+    "seen": "2026-11-29T03:27:59.883Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
@@ -127,116 +127,108 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-11-28T22:08:51.889Z",
+    "seen": "2026-11-29T03:27:59.883Z",
     "donationSearched": "2026-11-28T03:08:26.060Z",
     "directSearched": "2026-11-28T03:08:26.060Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-11-26T23:24:59.071Z",
+    "at": "2026-11-29T03:27:59.883Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought linked to El Niño has affected Central America since spring 2026, with crop failures and food insecurity reported across the region. Guatemala's agriculture ministry reported 708,469 families affected in 13 departments on 24 November. Honduras declared a drought emergency on 19 August, and El Salvador has been on nationwide red alert since 25 August. Impacts are continuing, and El Niño is still intensifying.",
+    "searches": 4,
+    "summary": "Drought has affected Central America since March 2026, linked to El Niño. Honduras declared a national drought emergency on 19 August 2026, and El Salvador issued a nationwide red alert for drought on 25 August. On 28 November 2026, WFP said food-insecure people in the region could rise from 5 million to 9.2 million by late 2027. SICA regional bodies said on 27 November that drought would worsen until mid-2027.",
     "ongoing": true,
     "places": [
       {
+        "name": "Tegucigalpa",
+        "country": "HN",
+        "kind": "city",
+        "impact": "Water rationing"
+      },
+      {
+        "name": "Nueva Concepción",
+        "country": "HN",
+        "kind": "town",
+        "impact": "Government declared emergency"
+      },
+      {
+        "name": "Morazán",
+        "country": "SV",
+        "kind": "region",
+        "impact": "IFRC-DREF target department"
+      },
+      {
+        "name": "La Unión",
+        "country": "SV",
+        "kind": "region",
+        "impact": "IFRC-DREF target department"
+      },
+      {
         "name": "Chiquimula",
         "country": "GT",
-        "kind": "region",
-        "impact": "Crops failed"
+        "kind": "district",
+        "impact": "Dry Corridor target municipality"
+      },
+      {
+        "name": "Jalapa",
+        "country": "GT",
+        "kind": "district",
+        "impact": "Dry Corridor target municipality"
+      },
+      {
+        "name": "Quetzaltenango",
+        "country": "GT",
+        "kind": "district",
+        "impact": "Dry Corridor target municipality"
       },
       {
         "name": "Camotán",
         "admin": "Chiquimula",
         "country": "GT",
-        "kind": "district",
-        "impact": "Crops failed"
-      },
-      {
-        "name": "Jocotán",
-        "admin": "Chiquimula",
-        "country": "GT",
-        "kind": "district",
-        "impact": "Crops failed"
-      },
-      {
-        "name": "Chimaltenango",
-        "country": "GT",
-        "kind": "region",
-        "impact": "Hard-hit by drought"
-      },
-      {
-        "name": "El Triunfo",
-        "country": "HN",
-        "kind": "district",
-        "impact": "Municipality on red drought alert"
-      },
-      {
-        "name": "Choluteca",
-        "country": "HN",
-        "kind": "region",
-        "impact": "Drought-affected"
+        "kind": "town",
+        "impact": "Described by WFP as affected"
       }
     ],
     "figures": [
       {
-        "label": "Families affected",
-        "value": "708,469 families",
-        "sourceName": "contracorriente.red",
-        "sourceUrl": "https://contracorriente.red/2026/11/24/la-sequia-del-corredor-seco-impacta-la-seguridad-alimentaria-en-honduras-y-guatemala"
+        "label": "Food-insecure people projected by late…",
+        "value": "9.2 million people",
+        "sourceName": "noticiassin.com",
+        "sourceUrl": "https://noticiassin.com/mundo/america/2026/11/28/sequia-por-el-nino-eleva-a-92-millones-el-hambre-en-centroamerica-2178627"
       },
       {
-        "label": "People receiving food and cash aid",
-        "value": "more than 470,000 people",
-        "sourceName": "guyanachronicle.com",
-        "sourceUrl": "https://guyanachronicle.com/2026/11/16/when-the-rains-fail-preparing-for-drought-in-central-america/"
+        "label": "People supported by WFP with cash or…",
+        "value": "about 450,000 people",
+        "sourceName": "diariolibre.com",
+        "sourceUrl": "https://www.diariolibre.com/mundo/america-latina/2026/11/28/sequia-amenaza-con-agravar-el-hambre-en-centroamerica/3734208"
       },
       {
-        "label": "People receiving aid from Oxfam and…",
-        "value": "more than 8,300 people",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/america/agencias/2026/11/18/la-sequia-deja-a-miles-de-centroamericanos-en-inseguridad-alimentaria-en-el-corredor-seco/"
-      },
-      {
-        "label": "Maize producers reporting losses",
+        "label": "Maize producers who lost harvests",
         "value": "97.7%",
-        "sourceName": "contracorriente.red",
-        "sourceUrl": "https://contracorriente.red/2026/11/24/la-sequia-del-corredor-seco-impacta-la-seguridad-alimentaria-en-honduras-y-guatemala"
-      },
-      {
-        "label": "Maize lost in first 2026 harvest (El…",
-        "value": "about 2.39 million quintals",
-        "sourceName": "todanoticia.com",
-        "sourceUrl": "https://todanoticia.com/2026/11/25/cuatro-paises-centroamericanos-preparan-respuesta-ante-sequia-por-el-fenomeno-de-el-nino/"
+        "sourceName": "kchcomunicacion.com",
+        "sourceUrl": "https://kchcomunicacion.com/2026/11/27/el-nino-critico-5-meses-de-calor-record-marino-amenazan-centroamerica/"
       }
     ],
     "donation": [
       {
-        "url": "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026",
-        "org": "UN OCHA",
+        "url": "https://honduras.un.org/es",
+        "org": "UN in Honduras (Naciones Unidas en Honduras)",
         "kind": "un",
-        "note": "Event-specific report on the Honduras drought flash appeal; not a donation form.",
-        "specific": true
-      },
-      {
-        "url": "https://fts.unocha.org/plans/overview/2026/plans",
-        "org": "UN OCHA Financial Tracking Service",
-        "kind": "un",
-        "note": "Funding tracker listing the Honduras Drought Flash Appeal 2026, about 2.4% funded.",
+        "note": "Country page announcing a US$60 million Flash Appeal for the El Niño drought.",
         "specific": true
       },
       {
         "url": "https://go.ifrc.org/countries/81",
-        "org": "IFRC",
+        "org": "IFRC (IFRC GO)",
         "kind": "society",
-        "note": "IFRC GO Honduras page listing the DREF operation for this drought; not a donation form.",
+        "note": "Operations listing for the Honduras drought DREF, fully funded; not a donation form.",
         "specific": true
       },
       {
-        "url": "https://www.cruzroja.gt/en/donate/",
-        "org": "Cruz Roja Guatemalteca",
+        "url": "https://www.ifrc.org/es/national-societies-directory/cruz-roja-hondurena",
+        "org": "Honduran Red Cross (Cruz Roja Hondureña)",
         "kind": "society",
-        "note": "General Guatemalan Red Cross donation page, tied to a yellow alert for rains and dengue.",
+        "note": "General Honduran Red Cross fund with a Donar button, not specific to this drought.",
         "specific": false
       }
     ],
@@ -247,38 +239,33 @@
         "title": "Severe drought is affecting Central and South America since March 2026"
       },
       {
-        "name": "publications.jrc.ec.europa.eu",
-        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
-        "title": "Drought in the Intertropical Americas October 2026"
-      },
-      {
-        "name": "contracorriente.red",
-        "url": "https://contracorriente.red/2026/11/24/la-sequia-del-corredor-seco-impacta-la-seguridad-alimentaria-en-honduras-y-guatemala",
-        "title": "La sequía del Corredor Seco impacta la seguridad alimentaria en Honduras y Guatemala - Contra Corriente"
+        "name": "kchcomunicacion.com",
+        "url": "https://kchcomunicacion.com/2026/11/27/el-nino-critico-5-meses-de-calor-record-marino-amenazan-centroamerica/",
+        "title": "El Niño crítico: 5 meses de calor récord marino amenazan Centroamérica - KCH FM"
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-11-28T22:08:51.889Z",
-    "donationSearched": "2026-11-26T23:24:59.071Z",
-    "directSearched": "2026-11-28T03:08:26.060Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
-        "org": "Paso Pacifico (via GlobalGiving)",
+        "org": "Paso Pacifico",
         "kind": "globalgiving",
-        "note": "Water-supply stations, wildlife and rural-community recovery in Nicaragua and El Salvador.",
+        "note": "Forest wildlife and rural communities in Nicaragua and El Salvador recovering from El Niño drought",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       },
       {
         "url": "https://www.missionsdoor.org/project/honduras-relief-fund/",
         "org": "Missions Door",
         "kind": "local",
-        "note": "Food assistance for families in drought-hit Honduran departments including Intibucá, Lempira, Choluteca.",
+        "note": "Food assistance for families in Honduran departments affected by the 2026 El Niño drought",
         "title": "Honduras Relief Fund - Missions Door",
-        "published": "2026-09-15T03:08:26.060Z"
+        "published": "2026-09-15T03:27:59.883Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-11-29T03:27:59.883Z",
+    "directSearched": "2026-11-29T03:27:59.883Z",
+    "directSearchVersion": 2,
+    "seen": "2026-11-29T03:27:59.883Z"
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-11-28T13:35:02.302Z",
@@ -375,7 +362,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "seen": "2026-11-28T22:08:51.889Z",
+    "seen": "2026-11-29T03:27:59.883Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
@@ -544,7 +531,7 @@
       }
     ],
     "membersHash": "ifrc|CO#46a7ee3f",
-    "seen": "2026-11-28T22:08:51.889Z",
+    "seen": "2026-11-29T03:27:59.883Z",
     "donationSearched": "2026-11-27T09:08:28.864Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2,
@@ -553,107 +540,81 @@
     ]
   },
   "ifrc-earthquake-8060": {
-    "at": "2026-11-25T22:10:28.555Z",
+    "at": "2026-11-29T03:27:59.883Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 7.7 earthquake struck off Nagekeo Regency, East Nusa Tenggara, Indonesia, on 15 August 2026 at 04:58 WIB. Damage was reported to buildings in Nagekeo and Bima. Reports cite 100 deaths and more than 5,000 people in evacuation shelters. The research tool failed, so these figures come from source headlines, and no later status was found.",
+    "summary": "",
     "ongoing": true,
-    "places": [
-      {
-        "name": "Nagekeo",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Epicentre area; buildings damaged"
-      },
-      {
-        "name": "Bima",
-        "country": "ID",
-        "kind": "town",
-        "impact": "Buildings damaged"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "100",
-        "sourceName": "tempo.co",
-        "sourceUrl": "https://www.tempo.co/politik/korban-tewas-gempa-ntt-mencapai-100-orang-2283640"
-      },
-      {
-        "label": "Displaced",
-        "value": "more than 5,000 people",
-        "sourceName": "bnpb.go.id",
-        "sourceUrl": "https://www.bnpb.go.id/berita/update-pascagempa-ntt-lebih-5000-warga-bertahan-di-pengungsian"
-      }
-    ],
+    "places": [],
+    "figures": [],
     "donation": [
       {
         "url": "https://ayodonor.pmi.or.id/",
-        "org": "Palang Merah Indonesia (PMI)",
+        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
         "kind": "society",
-        "note": "PMI campaign appeal for the NTT earthquake via Ayodonor; check page before donating.",
-        "specific": true
-      },
-      {
-        "url": "https://go.ifrc.org/countries/85",
-        "org": "IFRC GO",
-        "kind": "society",
-        "note": "IFRC DREF appeal listing (MDRID029) for the earthquake; not a donation form.",
-        "specific": true
-      },
-      {
-        "url": "https://ayodonor.pmi.or.id/?page=index",
-        "org": "UDD PMI Kota Bekasi",
-        "kind": "society",
-        "note": "News item on donations for NTT earthquake victims; links to no donation form.",
-        "specific": true
+        "note": "Ayodonor PMI platform home; Bekasi branch campaign for NTT earthquake victims.",
+        "specific": false
       }
     ],
     "sources": [],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-11-28T22:08:51.889Z",
-    "donationSearched": "2026-11-25T22:10:28.555Z",
-    "directSearched": "2026-11-26T23:24:59.071Z",
-    "directSearchVersion": 2,
     "direct": [
       {
-        "url": "https://www.globalgiving.org/projects/nttemergencyrelief/donate/",
-        "org": "GlobalGiving (East Nusa Tenggara Earthquake Relief Fund, project #78873)",
+        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
+        "org": "IDEP Selaras Alam",
         "kind": "globalgiving",
-        "note": "Relief for families whose homes and public facilities were damaged by the quake.",
+        "note": "Food, water, shelter and medicine via local partners in Manggarai and East Manggarai.",
+        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/nttemergencyrelief/donate/",
+        "org": "GlobalGiving",
+        "kind": "globalgiving",
+        "note": "Emergency response and early recovery for earthquake-affected communities.",
         "title": "Donate to East Nusa Tenggara Earthquake Relief Fund - GlobalGiving"
       },
       {
         "url": "https://human-initiative.jp/campaign/nttearthquake/",
-        "org": "Human Initiative",
+        "org": "Human Initiative Japan",
         "kind": "local",
-        "note": "Emergency appeal for affected communities' safety, recovery and rebuilding.",
+        "note": "Emergency appeal for displaced families: bedding, food and a community kitchen in Sikka and Nagekeo.",
         "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
-        "published": "2026-08-23T23:24:59.071Z"
+        "published": "2026-08-24T03:27:59.883Z"
       },
       {
-        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
-        "org": "IDEP Selaras Alam (via GlobalGiving)",
-        "kind": "globalgiving",
-        "note": "Support for families affected by the Flores earthquake.",
-        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/indonesia-disaster/donate/",
-        "org": "GlobalGiving (NTT Earthquake and Indonesia - Send Emergency Aid, project #68013)",
-        "kind": "globalgiving",
-        "note": "Emergency aid for people hurt or displaced by the Flores Island quake.",
-        "title": "Donate to NTT Earthquake and Indonesia - Send Emergency Aid - GlobalGiving"
-      },
-      {
-        "url": "https://support.savethechildren.or.id/donasi-gempa-ntt",
-        "org": "Save the Children Indonesia",
+        "url": "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita",
+        "org": "Wahdah Inspirasi Zakat",
         "kind": "local",
-        "note": "Donations for children and families affected in Nagekeo, Sikka and nearby areas.",
-        "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT"
+        "note": "Relief for Nagekeo, including a Mbay Islamic boarding school.",
+        "title": "Campaign - Peduli Gempa NTT: Ulurkan Tangan untuk Saudara Kita"
+      },
+      {
+        "url": "https://ddjabar.org/campaign/gempantt",
+        "org": "Dompet Dhuafa West Java",
+        "kind": "local",
+        "note": "Evacuation, rubble clearing, medical care and logistics for the Nagekeo quake.",
+        "title": "Campaign - [URGENT] Pray for NTT, Bantu NTT Bangkit"
+      },
+      {
+        "url": "https://solusipeduli.org/campaign/bantunttsekarang/",
+        "org": "SolusiPeduli",
+        "kind": "local",
+        "note": "Recovery support for affected NTT communities.",
+        "title": "Bantu Terdampak Gempa NTT Bangkit Lagi - SolusiPeduli.org",
+        "published": "2026-08-19T03:27:59.883Z"
+      },
+      {
+        "url": "https://www.barnabasaid.org/us/latest-needs/please-support-christians-after-devastating-earthquake-hits-indonesia/",
+        "org": "Barnabas Aid",
+        "kind": "local",
+        "note": "Aid for Christian families on Flores, including blankets and food.",
+        "title": "Please Support Christians After Devastating Earthquake Hits Indonesia"
       }
-    ]
+    ],
+    "donationSearched": "2026-11-29T03:27:59.883Z",
+    "directSearched": "2026-11-29T03:27:59.883Z",
+    "directSearchVersion": 2,
+    "seen": "2026-11-29T03:27:59.883Z"
   },
   "ifrc-flood-8025": {
     "at": "2026-11-16T07:04:53.455Z",
@@ -835,7 +796,7 @@
       }
     ],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-11-28T22:08:51.889Z",
+    "seen": "2026-11-29T03:27:59.883Z",
     "donationSearched": "2026-11-28T03:08:26.060Z",
     "directSearched": "2026-11-28T03:08:26.060Z",
     "directSearchVersion": 2,
@@ -973,7 +934,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-11-28T22:08:51.889Z",
+    "seen": "2026-11-29T03:27:59.883Z",
     "donationSearched": "2026-11-27T09:08:28.864Z",
     "directSearched": "2026-11-27T09:08:28.864Z",
     "directSearchVersion": 2,

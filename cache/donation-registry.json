@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-28T22:08:51.889Z",
+  "updated": "2026-11-29T03:27:59.883Z",
   "fetched": {
-    "societies": "2026-11-28T22:08:51.889Z",
-    "uncr": "2026-11-28T22:08:51.889Z"
+    "societies": "2026-11-29T03:27:59.883Z",
+    "uncr": "2026-11-29T03:27:59.883Z"
   },
   "societies": {
     "AF": {
@@ -2642,47 +2642,6 @@
       "name": "Children of Adam",
       "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
     },
-    "local4:gdacs-drought-dr-1027449:missionsdoor.org/project/honduras-relief-fund": {
-      "ok": false,
-      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://www.missionsdoor.org/project/honduras-relief-fund/"
-      ]
-    },
-    "fts.unocha.org/plans/overview/2026/plans": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://fts.unocha.org/plans/overview/2026/plans"
-      ]
-    },
-    "go.ifrc.org/countries/81": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://go.ifrc.org/countries/81"
-      ]
-    },
-    "go.ifrc.org/countries/85": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://go.ifrc.org/countries/85"
-      ]
-    },
-    "ayodonor.pmi.or.id?page=index": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/?page=index"
-      ],
-      "blocked": true
-    },
     "local4:ifrc-flood-8050:worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Myanmar\"",
@@ -2716,37 +2675,89 @@
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-11-28T22:08:51.889Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-11-28T22:08:51.889Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-28T22:08:51.889Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-11-28T22:08:51.889Z"
+      "blocked": true
     },
     "ayodonor.pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-28T22:08:51.889Z",
       "chain": [
         "https://ayodonor.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-11-28T22:08:51.889Z"
+      "blocked": true
     },
     "ifrc.org/emergency/colombia-earthquake-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-28T22:08:51.889Z",
       "chain": [
         "https://www.ifrc.org/emergency/colombia-earthquake-2026"
       ],
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1027449:missionsdoor.org/project/honduras-relief-fund": {
+      "ok": false,
+      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "chain": [
+        "https://www.missionsdoor.org/project/honduras-relief-fund/"
+      ],
+      "checked": "2026-11-29T03:27:59.883Z"
+    },
+    "honduras.un.org/es": {
+      "ok": true,
+      "reason": "donation word \"donac*\"",
+      "chain": [
+        "https://honduras.un.org/es"
+      ],
+      "checked": "2026-11-29T03:27:59.883Z"
+    },
+    "go.ifrc.org/countries/81": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/81"
+      ],
+      "checked": "2026-11-29T03:27:59.883Z"
+    },
+    "ifrc.org/es/national-societies-directory/cruz-roja-hondurena": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/es/national-societies-directory/cruz-roja-hondurena"
+      ],
       "blocked": true,
-      "checked": "2026-11-28T22:08:51.889Z"
+      "checked": "2026-11-29T03:27:59.883Z"
+    },
+    "local4:ifrc-earthquake-8060:ddjabar.org/campaign/gempantt": {
+      "ok": false,
+      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "chain": [
+        "https://ddjabar.org/campaign/gempantt"
+      ],
+      "checked": "2026-11-29T03:27:59.883Z"
+    },
+    "local4:ifrc-earthquake-8060:solusipeduli.org/campaign/bantunttsekarang": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://solusipeduli.org/campaign/bantunttsekarang/"
+      ],
+      "place": "Indonesia",
+      "name": "SolusiPeduli.org",
+      "title": "Bantu Terdampak Gempa NTT Bangkit Lagi - SolusiPeduli.org",
+      "checked": "2026-11-29T03:27:59.883Z"
     }
   }
 }
