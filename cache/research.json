@@ -69,7 +69,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-11-29T03:27:59.883Z",
+    "seen": "2026-11-29T13:54:03.620Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
@@ -127,7 +127,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-11-29T03:27:59.883Z",
+    "seen": "2026-11-29T13:54:03.620Z",
     "donationSearched": "2026-11-28T03:08:26.060Z",
     "directSearched": "2026-11-28T03:08:26.060Z",
     "directSearchVersion": 2
@@ -245,6 +245,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
+    "seen": "2026-11-29T13:54:03.620Z",
+    "donationSearched": "2026-11-29T03:27:59.883Z",
+    "directSearched": "2026-11-29T03:27:59.883Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
@@ -261,11 +265,7 @@
         "title": "Honduras Relief Fund - Missions Door",
         "published": "2026-09-15T03:27:59.883Z"
       }
-    ],
-    "donationSearched": "2026-11-29T03:27:59.883Z",
-    "directSearched": "2026-11-29T03:27:59.883Z",
-    "directSearchVersion": 2,
-    "seen": "2026-11-29T03:27:59.883Z"
+    ]
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-11-28T13:35:02.302Z",
@@ -362,7 +362,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "seen": "2026-11-29T03:27:59.883Z",
+    "seen": "2026-11-29T13:54:03.620Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
@@ -387,10 +387,10 @@
     "membersHash": "gdacs,usgs|CN#a49711a3"
   },
   "ifrc-earthquake-8055": {
-    "at": "2026-11-27T09:08:28.864Z",
+    "at": "2026-11-29T13:54:03.620Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 7.4 earthquake struck near San José del Palmar, Chocó, Colombia, on 10 August 2026. The latest official UNGRD figures, dated 10 October 2026, report 335 deaths, 4,516 injured and 103 missing. Recovery work was still under way in October. The notes do not say whether the emergency is still active on 27 November 2026.",
+    "summary": "A magnitude 7.4 earthquake struck Chocó, Colombia, on 10 August 2026 at 07:34 local time, with its epicentre near San José del Palmar. Aftershocks followed, including a 4.2 event on 13 August. The latest UNGRD update found, dated 18 August, reports 312 deaths (provisional), 4,611 injured and 290 missing. The response was ongoing in the latest reports found.",
     "ongoing": true,
     "places": [
       {
@@ -398,74 +398,110 @@
         "admin": "Chocó",
         "country": "CO",
         "kind": "district",
-        "impact": "Epicentre of the earthquake"
+        "impact": "epicentre area; among most affected municipalities"
+      },
+      {
+        "name": "Sipí",
+        "admin": "Chocó",
+        "country": "CO",
+        "kind": "district",
+        "impact": "among most affected municipalities"
       },
       {
         "name": "Quibdó",
         "admin": "Chocó",
         "country": "CO",
         "kind": "city",
-        "impact": "Health facilities affected"
-      },
-      {
-        "name": "Condoto",
-        "admin": "Chocó",
-        "country": "CO",
-        "kind": "town",
-        "impact": "Named as an affected community"
-      },
-      {
-        "name": "Cali",
-        "admin": "Valle del Cauca",
-        "country": "CO",
-        "kind": "city",
-        "impact": "Strongly felt"
+        "impact": "injuries and serious building damage"
       },
       {
         "name": "Pereira",
         "admin": "Risaralda",
         "country": "CO",
         "kind": "city",
-        "impact": "Strongly felt"
+        "impact": "rescue operations reported"
+      },
+      {
+        "name": "Cali",
+        "admin": "Valle del Cauca",
+        "country": "CO",
+        "kind": "city",
+        "impact": "building collapses reported"
       },
       {
         "name": "Manizales",
         "admin": "Caldas",
         "country": "CO",
         "kind": "city",
-        "impact": "Strongly felt"
+        "impact": "building collapses reported"
+      },
+      {
+        "name": "Chocó",
+        "country": "CO",
+        "kind": "region",
+        "impact": "epicentre region; aftershocks recorded"
+      },
+      {
+        "name": "Risaralda",
+        "country": "CO",
+        "kind": "region",
+        "impact": "dozens of deaths reported"
+      },
+      {
+        "name": "Valle del Cauca",
+        "country": "CO",
+        "kind": "region",
+        "impact": "deaths, injuries, structural damage"
+      },
+      {
+        "name": "Caldas",
+        "country": "CO",
+        "kind": "region",
+        "impact": "deaths, injuries, structural damage"
+      },
+      {
+        "name": "Quindío",
+        "country": "CO",
+        "kind": "region",
+        "impact": "named as affected by UNGRD"
+      },
+      {
+        "name": "Antioquia",
+        "country": "CO",
+        "kind": "region",
+        "impact": "deaths, injuries, structural damage"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "335",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/colombia/2026/10/10/dos-meses-del-terremoto-en-colombia-defensoria-pidio-reabrir-el-registro-de-damnificados-y-ungrd-entrego-nuevo-balance-de-la-emergencia/"
+        "value": "312 (provisional)",
+        "sourceName": "en-colombie.com",
+        "sourceUrl": "https://www.en-colombie.com/en/seisme-2026/bilan-national-312-morts-18-aout-19h/"
       },
       {
         "label": "Injured",
-        "value": "4,516",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/colombia/2026/10/10/dos-meses-del-terremoto-en-colombia-defensoria-pidio-reabrir-el-registro-de-damnificados-y-ungrd-entrego-nuevo-balance-de-la-emergencia/"
+        "value": "4,611",
+        "sourceName": "en-colombie.com",
+        "sourceUrl": "https://www.en-colombie.com/en/seisme-2026/bilan-national-312-morts-18-aout-19h/"
       },
       {
         "label": "Missing",
-        "value": "103",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/colombia/2026/10/10/dos-meses-del-terremoto-en-colombia-defensoria-pidio-reabrir-el-registro-de-damnificados-y-ungrd-entrego-nuevo-balance-de-la-emergencia/"
+        "value": "290",
+        "sourceName": "en-colombie.com",
+        "sourceUrl": "https://www.en-colombie.com/en/seisme-2026/bilan-national-312-morts-18-aout-19h/"
       },
       {
         "label": "People affected",
-        "value": "more than 486,000 people",
-        "sourceName": "larepublica.co",
-        "sourceUrl": "https://www.larepublica.co/economia/tras-dos-meses-de-terremoto-243-409-viviendas-afectadas-y-mas-de-486-000-damnificados-4500998"
+        "value": "185,016 people",
+        "sourceName": "x.com",
+        "sourceUrl": "https://x.com/UNGRD/status/2088993182537154722"
       },
       {
-        "label": "Homes affected",
-        "value": "243,409",
-        "sourceName": "larepublica.co",
-        "sourceUrl": "https://www.larepublica.co/economia/tras-dos-meses-de-terremoto-243-409-viviendas-afectadas-y-mas-de-486-000-damnificados-4500998"
+        "label": "Homes destroyed",
+        "value": "26,945 homes",
+        "sourceName": "x.com",
+        "sourceUrl": "https://x.com/UNGRD/status/2088993182537154722"
       }
     ],
     "donation": [
@@ -473,71 +509,85 @@
         "url": "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/",
         "org": "IFRC",
         "kind": "society",
-        "note": "IFRC donation platform for the MDRCO036 earthquake appeal; funds Colombian Red Cross.",
-        "specific": true
-      },
-      {
-        "url": "https://ayuda.cruzrojacolombiana.org/",
-        "org": "Colombian Red Cross",
-        "kind": "society",
-        "note": "Colombian Red Cross national campaign 'Emergencia Colombia Sismo' for direct donations.",
+        "note": "IFRC donation platform page funding Colombian Red Cross response to the August quake.",
         "specific": true
       },
       {
         "url": "https://www.ifrc.org/emergency/colombia-earthquake-2026",
         "org": "IFRC",
         "kind": "society",
-        "note": "IFRC emergency page for the MDRCO036 appeal, with appeal document and updates.",
+        "note": "IFRC emergency page for the 2026 Colombia earthquake, linking to its appeal.",
         "specific": true
       },
       {
-        "url": "https://www.cruzrojacolombiana.org/cruz-roja-colombiana-despliega-capacidades-para-dar-respuesta-tras-las-afectaciones-por-sismo-en-colombia/",
-        "org": "Colombian Red Cross",
+        "url": "https://ayuda.cruzrojacolombiana.org/",
+        "org": "Cruz Roja Colombiana",
         "kind": "society",
-        "note": "August 2026 announcement of national donation campaign with bank and app channels.",
+        "note": "Cruz Roja Colombiana donation page for the Colombia earthquake emergency.",
         "specific": true
+      },
+      {
+        "url": "https://www.iom.int/colombia-earthquake-response",
+        "org": "IOM",
+        "kind": "un",
+        "note": "IOM response page for the earthquake, with a donate link.",
+        "specific": true
+      },
+      {
+        "url": "https://crisisrelief.un.org/en/donate-colombia-crisis",
+        "org": "UN Regional Humanitarian Fund for Latin America and the Caribbean",
+        "kind": "un",
+        "note": "Pooled UN fund for Colombia's wider needs, framed around the earthquake.",
+        "specific": false
+      },
+      {
+        "url": "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~mi-donativo?_cv=1",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC appeal for Colombia Earthquake 2026, CHF 25 million"
       }
     ],
-    "sources": [
-      {
-        "name": "larepublica.co",
-        "url": "https://www.larepublica.co/economia/tras-dos-meses-de-terremoto-243-409-viviendas-afectadas-y-mas-de-486-000-damnificados-4500998",
-        "title": "Tras dos meses del terremoto: 243.409 viviendas afectadas y más de 486.000 damnificados"
-      },
-      {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/colombia/2026/10/10/dos-meses-del-terremoto-en-colombia-defensoria-pidio-reabrir-el-registro-de-damnificados-y-ungrd-entrego-nuevo-balance-de-la-emergencia/",
-        "title": "Dos meses del terremoto en Colombia: Defensoría pidió reabrir el registro de damnificados y Ungrd entregó nuevo balance de la emergencia - Infobae"
-      },
-      {
-        "name": "www2.sgc.gov.co",
-        "url": "https://www2.sgc.gov.co/Noticias/Paginas/SGC-actualiza-la-informacion-sobre-el-sismo-ocurrido-en-San-Jose-del-Palmar-Choco.aspx",
-        "title": "Servicio Geológico Colombiano actualiza la información sobre el sismo ocurrido en San José del Palmar, Chocó"
-      },
-      {
-        "name": "earthquaketrack.com",
-        "url": "https://earthquaketrack.com/quakes/2026-08-10-12-34-28-utc-7-4-110",
-        "title": "7.4 Magnitude Earthquake Near San José del Palmar, Chocó, Colombia - Earthquake Track"
-      },
-      {
-        "name": "en.wikipedia.org",
-        "url": "https://en.wikipedia.org/wiki/List_of_earthquakes_in_2026",
-        "title": "List of earthquakes in 2026"
-      },
-      {
-        "name": "paho.org",
-        "url": "https://www.paho.org/sites/default/files/2026/08/sitrep3-terremoto-colombia-2026.pdf",
-        "title": "Sismo San José del Palmar, Colombia. Mw 7,4"
-      }
-    ],
+    "sources": [],
     "membersHash": "ifrc|CO#46a7ee3f",
-    "seen": "2026-11-29T03:27:59.883Z",
-    "donationSearched": "2026-11-27T09:08:28.864Z",
-    "directSearched": "2026-11-28T13:35:02.302Z",
-    "directSearchVersion": 2,
     "hubs": [
       "https://www.gofundme.com/c/act/colombia-earthquake-relief"
-    ]
+    ],
+    "donationSearched": "2026-11-29T13:54:03.620Z",
+    "directSearched": "2026-11-29T13:54:03.620Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/colombia-earthquake-relief/",
+        "org": "ActionAid USA (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Hygiene kits, food, blankets and shelter for displaced families.",
+        "title": "Colombia Earthquake Relief - GlobalGiving"
+      },
+      {
+        "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake/",
+        "org": "Oxfam GB",
+        "kind": "local",
+        "note": "Emergency appeal for quake-hit communities in Chocó, focusing on Buenaventura and rural areas.",
+        "title": "Donate to Colombia Earthquake Appeal",
+        "published": "2026-08-13T13:54:03.620Z"
+      },
+      {
+        "url": "https://www.directrelief.org/emergency/colombia-earthquake-2026/",
+        "org": "Direct Relief",
+        "kind": "local",
+        "note": "Medical teams and air transport of medics and supplies into Eje Cafetero and Chocó.",
+        "title": "Colombia Earthquake 2026",
+        "published": "2026-10-29T13:54:03.620Z"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/earthquake-relief-cali-buenaventura-choco/",
+        "org": "Fundación Ser para Ser (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Food, hygiene kits, shelter supplies and home rebuilding in Cali, Buenaventura and Chocó.",
+        "title": "Earthquake Relief: Cali, Buenaventura, Choco - GlobalGiving"
+      }
+    ],
+    "seen": "2026-11-29T13:54:03.620Z"
   },
   "ifrc-earthquake-8060": {
     "at": "2026-11-29T03:27:59.883Z",
@@ -558,6 +608,10 @@
     ],
     "sources": [],
     "membersHash": "ifrc|ID#d3af87fb",
+    "seen": "2026-11-29T13:54:03.620Z",
+    "donationSearched": "2026-11-29T03:27:59.883Z",
+    "directSearched": "2026-11-29T03:27:59.883Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
@@ -610,11 +664,7 @@
         "note": "Aid for Christian families on Flores, including blankets and food.",
         "title": "Please Support Christians After Devastating Earthquake Hits Indonesia"
       }
-    ],
-    "donationSearched": "2026-11-29T03:27:59.883Z",
-    "directSearched": "2026-11-29T03:27:59.883Z",
-    "directSearchVersion": 2,
-    "seen": "2026-11-29T03:27:59.883Z"
+    ]
   },
   "ifrc-flood-8025": {
     "at": "2026-11-16T07:04:53.455Z",
@@ -796,7 +846,7 @@
       }
     ],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-11-29T03:27:59.883Z",
+    "seen": "2026-11-29T13:54:03.620Z",
     "donationSearched": "2026-11-28T03:08:26.060Z",
     "directSearched": "2026-11-28T03:08:26.060Z",
     "directSearchVersion": 2,
@@ -819,184 +869,228 @@
     ]
   },
   "ifrc-flood-8073": {
-    "at": "2026-11-27T09:08:28.864Z",
+    "at": "2026-11-29T13:54:03.620Z",
     "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "Severe flash floods struck parts of central Nepal on 26 August 2026, affecting communities along the Bhote Koshi and Trishuli river corridors in Rasuwa and nearby districts. Reported death tolls differ between sources. The latest dated report found is an IFRC operations update of 12 October 2026, which describes ongoing rehabilitation and assessment work.",
+    "searches": 4,
+    "summary": "A flash flood and debris flow struck Rasuwa district in Nepal's Bagmati province on 26 August 2026, with Gandaki districts also affected. Officials reported 1,410 deaths and 6,145 people missing as of 20 November. The response has moved to relief and early recovery while search and rescue continues. Syabrubesi remained cut off from the national road network as of 29 November.",
     "ongoing": true,
     "places": [
       {
-        "name": "Rasuwa",
-        "admin": "Bagmati Province",
+        "name": "Timure",
+        "admin": "Bagmati",
         "country": "NP",
-        "kind": "district",
-        "impact": "Flood entered via Bhote Koshi corridor; most affected"
+        "kind": "town",
+        "impact": "Severe damage to market and customs office"
+      },
+      {
+        "name": "Syabrubesi",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "town",
+        "impact": "Severely damaged, cut off from road network"
       },
       {
         "name": "Rasuwagadhi",
+        "admin": "Bagmati",
         "country": "NP",
         "kind": "site",
-        "impact": "Border post swept away"
+        "impact": "Severe damage"
+      },
+      {
+        "name": "Rasuwa",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "district",
+        "impact": "Severe damage, isolated rural municipalities"
       },
       {
         "name": "Nuwakot",
-        "admin": "Bagmati Province",
+        "admin": "Bagmati",
         "country": "NP",
         "kind": "district",
-        "impact": "Hit hardest, with Rasuwa"
+        "impact": "Severely affected"
       },
       {
         "name": "Dhading",
-        "admin": "Bagmati Province",
+        "admin": "Bagmati",
         "country": "NP",
         "kind": "district",
-        "impact": "Badly affected"
+        "impact": "Affected"
       },
       {
         "name": "Chitwan",
-        "admin": "Bagmati Province",
+        "admin": "Bagmati",
         "country": "NP",
         "kind": "district",
-        "impact": "Bodies recovered"
+        "impact": "Affected"
       },
       {
         "name": "Gorkha",
-        "admin": "Gandaki Province",
+        "admin": "Gandaki",
         "country": "NP",
         "kind": "district",
         "impact": "Affected"
       },
       {
         "name": "Tanahun",
-        "admin": "Gandaki Province",
+        "admin": "Gandaki",
         "country": "NP",
         "kind": "district",
         "impact": "Affected"
-      },
-      {
-        "name": "Nawalparasi",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Bodies recovered"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "1,355",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Nepal%E2%80%93Tibet_floods"
+        "value": "1,410 people",
+        "sourceName": "nrcs.org",
+        "sourceUrl": "https://nrcs.org/highlight/8/"
+      },
+      {
+        "label": "Missing",
+        "value": "6,145 people",
+        "sourceName": "nrcs.org",
+        "sourceUrl": "https://nrcs.org/highlight/8/"
+      },
+      {
+        "label": "Households affected",
+        "value": "8,317 households",
+        "sourceName": "nrcs.org",
+        "sourceUrl": "https://nrcs.org/highlight/8/"
+      },
+      {
+        "label": "Sheltering in holding centres",
+        "value": "1,743 people",
+        "sourceName": "ndrrma.gov.np",
+        "sourceUrl": "https://ndrrma.gov.np/mediafiles/rasuwa/Rasuwa_Flood_Situation_Report_ENG_16_17092026_AsGEcO1.pdf"
       },
       {
         "label": "People affected",
-        "value": "84,270 people in 17 municipalities",
-        "sourceName": "undp.org",
-        "sourceUrl": "https://www.undp.org/asia-pacific/nepal-floods-2026"
-      },
-      {
-        "label": "Displaced",
-        "value": "about 3,761 people",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods"
+        "value": "approximately 1.6 million people",
+        "sourceName": "ndrrma.gov.np",
+        "sourceUrl": "https://ndrrma.gov.np/mediafiles/rasuwa/Rasuwa_Flood_SitRep_Temp_ENG_01_01092026.pdf"
       }
     ],
     "donation": [
       {
-        "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
-        "org": "Nepal Red Cross Society",
+        "url": "https://www.ifrc.org/emergency/nepal-flash-floods-2026",
+        "org": "IFRC",
         "kind": "society",
-        "note": "Flood appeal page asking donors to help Rasuwa flash flood families with relief and water.",
+        "note": "IFRC emergency page asking donations for Nepal Red Cross flash flood response.",
         "specific": true
       },
       {
         "url": "https://donate.redcrossredcrescent.org/?cid=1186&lang=en_EN",
-        "org": "IFRC",
+        "org": "Red Cross Red Crescent donation platform",
         "kind": "society",
-        "note": "IFRC Emergency Appeal MDRNP022 donation page for Rasuwa flash flood response.",
+        "note": "Donation page for Nepal Flash Floods 2026, supporting IFRC appeal for Nepal Red Cross.",
+        "specific": true
+      },
+      {
+        "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
+        "org": "Red Cross Red Crescent donation platform",
+        "kind": "society",
+        "note": "Nepal Flood Emergency page for Nepal Red Cross relief, also covering wider monsoon floods.",
         "specific": true
       }
     ],
     "sources": [
       {
+        "name": "nrcs.org",
+        "url": "https://nrcs.org/resources/news-and-events/",
+        "title": "Nepal Red Cross Society"
+      },
+      {
+        "name": "thestar.com.my",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-from-road-network",
+        "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off from road network"
+      },
+      {
+        "name": "nrcs.org",
+        "url": "https://nrcs.org/highlight/8/",
+        "title": "Nepal Red Cross Society"
+      },
+      {
+        "name": "ndrrma.gov.np",
+        "url": "https://ndrrma.gov.np/mediafiles/rasuwa/Rasuwa_Flood_SitRep_Temp_ENG_01_01092026.pdf",
+        "title": "Rasuwa-Bhotekoshi Flood: Search, Rescue and Relief Response Situation Report #"
+      },
+      {
+        "name": "nset.org.np",
+        "url": "https://nset.org.np/program/response-to-rasuwa-bhotekoshi-debris-flash-flood-2026/",
+        "title": "Response to Rasuwa Bhotekoshi Debris Flash Flood 2026"
+      },
+      {
         "name": "who.int",
         "url": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods",
         "title": "2026 Rasuwa flash floods"
-      },
-      {
-        "name": "adpc.net",
-        "url": "https://www.adpc.net/igo/category/ID2395/doc/2026-rWNy51-ADPC-BhoteKoshiFlood_FieldAssessmentReport_Finals.pdf",
-        "title": "Bhote Koshi Flash Flood, Nepal A Preliminary Field Assessment Report of the"
-      },
-      {
-        "name": "ifrc.org",
-        "url": "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding",
-        "title": "Nepal flash floods 2026: How the Red Cross is responding"
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-11-29T03:27:59.883Z",
-    "donationSearched": "2026-11-27T09:08:28.864Z",
-    "directSearched": "2026-11-27T09:08:28.864Z",
-    "directSearchVersion": 2,
     "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/nepal-flood-relief-fund/",
+        "org": "GlobalGiving",
+        "kind": "globalgiving",
+        "note": "Grants to local groups for rescue, medical care, shelter, food, water, recovery.",
+        "title": "Nepal Flood Relief Fund - GlobalGiving",
+        "published": "2026-10-29T13:54:03.620Z"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/emergency-flood-relief-for-families-in-nepal/donate/",
+        "org": "United Foundation-Nepal",
+        "kind": "globalgiving",
+        "note": "Emergency food, shelter and healthcare for flood-hit families in Rasuwa and Nuwakot.",
+        "title": "Donate to Nepal Flood Relief for Rasuwa and Nuwakot Families - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/nepal-flood-relief-1/",
+        "org": "Aktion Deutschland Hilft",
+        "kind": "globalgiving",
+        "note": "Food, water, shelter, medicines and psychosocial support.",
+        "title": "Nepal Flood Relief - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/bhotekoshi-flood-relief-and-early-recovery/",
+        "org": "Civic Forum for Sustainable Development",
+        "kind": "globalgiving",
+        "note": "Emergency aid and early livelihood recovery for up to 200 households.",
+        "title": "Bhotekoshi Flood Relief & Early Recovery - GlobalGiving"
+      },
       {
         "url": "https://www.globalgiving.org/projects/nepal-flash-flood-emergency-relief-2026/",
         "org": "OBHIZATRIK Foundation",
         "kind": "globalgiving",
-        "note": "Funds vetted NGOs in Rasuwa, Nuwakot and Dhading, plus relief supplies.",
+        "note": "Relief goods and funding for vetted local NGOs.",
         "title": "Nepal Flash Flood Emergency Relief 2026 - GlobalGiving"
       },
       {
-        "url": "https://www.globalgiving.org/projects/urgent-flash-flood-response-in-nepal/",
-        "org": "ActionAid USA",
-        "kind": "globalgiving",
-        "note": "Food and water for affected families, with ActionAid Nepal and local partners.",
-        "title": "Urgent Flash Flood Response in Nepal - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/nepal-flash-floods-relief-fund/",
-        "org": "The Nepal Trust",
-        "kind": "globalgiving",
-        "note": "Emergency aid through local delivery partners.",
-        "title": "Nepal Flash Floods Emergency Aid Fund 2026 - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/emergency-support-for-flood-affected-families/",
-        "org": "PHASE Nepal",
-        "kind": "globalgiving",
-        "note": "Clean water, hygiene, food and shelter for flood-hit families.",
-        "title": "Nepal Flood Emergency: Help vulnerable people - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/fuel-for-nepal-flood-relief/",
-        "org": "Fuel Relief Fund",
-        "kind": "globalgiving",
-        "note": "Free fuel for generators, clinics and vehicles.",
-        "title": "Fuel for Nepal Flood Relief - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/nepal-floods-helping-families-recover-and-rebuild/",
-        "org": "Child Rescue Nepal",
-        "kind": "globalgiving",
-        "note": "Food, medical supplies, clothing and care for children who lost family.",
-        "title": "Nepal Floods: Helping Families Recover and Rebuild - GlobalGiving"
-      },
-      {
-        "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/",
-        "org": "Oxfam",
+        "url": "https://chay-ya.org/en/projects/humanitarian-aid/district-rasuwa-flash-flood-2026",
+        "org": "Chay Ya",
         "kind": "local",
-        "note": "Nepal Floods Appeal for Rasuwa, Nuwakot and Dhading.",
-        "title": "Donate to Nepal Floods Appeal",
-        "published": "2026-09-25T09:08:28.864Z"
+        "note": "Food packs, hygiene sets and support for nursing mothers.",
+        "title": "District Rasuwa"
       },
       {
         "url": "https://childrenofadam.org/all-appeals/nepal-emergency/",
         "org": "Children of Adam",
         "kind": "local",
-        "note": "Food, clean water, medical supplies and shelter.",
+        "note": "Emergency food, clean water, medical supplies and shelter.",
         "title": "Nepal Flood Appeal 2026",
-        "published": "2026-08-28T09:08:28.864Z"
+        "published": "2026-08-28T13:54:03.620Z"
+      },
+      {
+        "url": "https://www.universallove.world/nepal-flood-relief/",
+        "org": "Universal Love",
+        "kind": "local",
+        "note": "Housing, food and clothing for displaced families.",
+        "title": "Nepal Flood Relief — Universal Love",
+        "published": "2026-08-30T13:54:03.620Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-11-29T13:54:03.620Z",
+    "directSearched": "2026-11-29T13:54:03.620Z",
+    "directSearchVersion": 2,
+    "seen": "2026-11-29T13:54:03.620Z"
   }
 }
