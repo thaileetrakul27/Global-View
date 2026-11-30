@@ -69,68 +69,80 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-11-29T22:11:09.490Z",
+    "seen": "2026-11-30T03:52:43.636Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
-    "at": "2026-11-28T03:08:26.060Z",
+    "at": "2026-11-30T03:52:43.636Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Drought affecting parts of northern South America and the Panama Isthmus, according to GDACS, with a reported start in late February 2026. In Colombia, extreme drought has hit parts of Cundinamarca, where November rainfall fell 96%. Panama's government declared a national state of emergency on 25 August. The drought is ongoing as of late November 2026, and no end date is reported.",
+    "summary": "Drought has affected northern South America, Central America and the Panama Isthmus since March 2026, according to a Copernicus analysis dated 19-20 November 2026. A NOAA summary for 26 November-2 December 2026 says abnormal dryness and heat continue across most of northern South America. Panama Canal authorities have cut daily transits. The drought is ongoing.",
     "ongoing": true,
     "places": [
       {
-        "name": "Cundinamarca",
+        "name": "Eastern Colombia",
         "country": "CO",
         "kind": "region",
-        "impact": "extreme drought; November rainfall down 96%"
+        "impact": "abnormal to severe dryness (NOAA, week to 23 November)"
       },
       {
-        "name": "Puerto Salgar",
-        "admin": "Cundinamarca",
-        "country": "CO",
-        "kind": "district",
-        "impact": "red-alert municipality for drought"
+        "name": "Guayana",
+        "admin": "Bolívar",
+        "country": "VE",
+        "kind": "region",
+        "impact": "moderate drought (February 2026 report, not confirmed current)"
       },
       {
-        "name": "Caparrapí",
-        "admin": "Cundinamarca",
+        "name": "Atlántico",
         "country": "CO",
-        "kind": "district",
-        "impact": "red-alert municipality for drought"
+        "kind": "region",
+        "impact": "drought, especially southern zone (February 2026 report)"
       },
       {
-        "name": "Villeta",
-        "admin": "Cundinamarca",
-        "country": "CO",
-        "kind": "district",
-        "impact": "red-alert municipality for drought"
-      },
-      {
-        "name": "Anolaima",
-        "admin": "Cundinamarca",
-        "country": "CO",
-        "kind": "district",
-        "impact": "red-alert municipality for drought"
+        "name": "Panama Canal",
+        "country": "PA",
+        "kind": "site",
+        "impact": "daily transits cut"
       }
     ],
     "figures": [
       {
-        "label": "People susceptible to water-supply…",
-        "value": "about 4.3 million people",
+        "label": "People susceptible to water supply…",
+        "value": "about 4.3 million people in Colombia",
         "sourceName": "infobae.com",
         "sourceUrl": "https://www.infobae.com/america/medio-ambiente/2026/11/20/el-otro-extremo-de-el-nino-dos-paises-declaran-la-emergencia-por-sequias-y-corren-riesgo-las-cosechas/"
       }
     ],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "cpc.ncep.noaa.gov",
+        "url": "https://www.cpc.ncep.noaa.gov/products/international/globalweatherhazard/Current.pdf",
+        "title": "flooding in parts of central and northern Africa, eastern Central ..."
+      },
+      {
+        "name": "ciifen.org",
+        "url": "https://ciifen.org/wp-content/uploads/2026/04/Boletin_sequias_Feb2026.pdf",
+        "title": "Boletín de Sequía en el Oeste de Sudamérica No. 02"
+      },
+      {
+        "name": "latintimes.com",
+        "url": "https://www.latintimes.com/el-nino-just-hit-record-threshold-heres-every-country-latin-america-already-paying-it-599037",
+        "title": "El Niño Just Hit a Record Threshold — Here's Every Country in Latin America Already Paying for It"
+      },
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/medio-ambiente/2026/11/20/el-otro-extremo-de-el-nino-dos-paises-declaran-la-emergencia-por-sequias-y-corren-riesgo-las-cosechas/",
+        "title": "El otro extremo de El Niño: dos países declaran la emergencia por sequías y racionan el agua - Infobae"
+      }
+    ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-11-29T22:11:09.490Z",
-    "donationSearched": "2026-11-28T03:08:26.060Z",
-    "directSearched": "2026-11-28T03:08:26.060Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-11-30T03:52:43.636Z",
+    "directSearched": "2026-11-30T03:52:43.636Z",
+    "directSearchVersion": 2,
+    "seen": "2026-11-30T03:52:43.636Z"
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-11-29T03:27:59.883Z",
@@ -245,7 +257,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-11-29T22:11:09.490Z",
+    "seen": "2026-11-30T03:52:43.636Z",
     "donationSearched": "2026-11-29T03:27:59.883Z",
     "directSearched": "2026-11-29T03:27:59.883Z",
     "directSearchVersion": 2,
@@ -362,28 +374,37 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "seen": "2026-11-29T22:11:09.490Z",
+    "seen": "2026-11-30T03:52:43.636Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1578540": {
-    "at": "2026-11-28T03:08:26.060Z",
+    "at": "2026-11-30T03:52:43.636Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A magnitude 5.9 earthquake struck on 21 November 2026 at 10:45 UTC, about 238 km southwest of Yanglong, China, near Qinghai Province. The USGS and GDACS alerts were reviewed. No deaths, injuries, displacement or damage were reported in the sources found, and the event is not ongoing.",
+    "summary": "A M5.9 earthquake struck on 21 November 2026 at 10:45 UTC, 238 km southwest of Yanglong, China. USGS places the epicentre at 37.196°N, 96.640°E, at a depth of 10 km. An automated aggregator places it near Delingha City, Qinghai. No official report of casualties or damage was found. The last alert update is dated 22 November 2026.",
     "ongoing": false,
-    "places": [
-      {
-        "name": "Qinghai",
-        "country": "CN",
-        "kind": "region",
-        "impact": "epicentre area, no damage reported"
-      }
-    ],
+    "places": [],
     "figures": [],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "quakemap24.com",
+        "url": "https://quakemap24.com/en/event/5ce787c79f37c0a36255fc8335ff2238403658cb/earthquake-m5-9-delingha-city-qinghai-2026-11-21",
+        "title": "M5.9 Earthquake near Delingha City, Qinghai (China)"
+      },
+      {
+        "name": "defconlevel.com",
+        "url": "https://www.defconlevel.com/alert/2026-11-21-usgs-earthquakes-m-5-9-238-km-sw-of-yanglong-china",
+        "title": "M 5.9 - 238 km SW of Yanglong, China"
+      },
+      {
+        "name": "earthquake.usgs.gov",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly/executive",
+        "title": "M 5.9 - 238 km SW of Yanglong, China"
+      }
+    ],
     "membersHash": "gdacs,usgs|CN#a49711a3"
   },
   "ifrc-earthquake-8055": {
@@ -549,7 +570,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|CO#46a7ee3f",
-    "seen": "2026-11-29T22:11:09.490Z",
+    "seen": "2026-11-30T03:52:43.636Z",
     "donationSearched": "2026-11-29T13:54:03.620Z",
     "directSearched": "2026-11-29T13:54:03.620Z",
     "directSearchVersion": 2,
@@ -608,7 +629,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-11-29T22:11:09.490Z",
+    "seen": "2026-11-30T03:52:43.636Z",
     "donationSearched": "2026-11-29T03:27:59.883Z",
     "directSearched": "2026-11-29T03:27:59.883Z",
     "directSearchVersion": 2,
@@ -768,10 +789,10 @@
     ]
   },
   "ifrc-flood-8050": {
-    "at": "2026-11-28T03:08:26.060Z",
+    "at": "2026-11-30T03:52:43.636Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Monsoon flooding in Myanmar from July 2026 affected Sagaing, Rakhine, Ayeyarwady, and Kachin states. Ministry figures reported more than 11,400 people in relief centres in Sagaing by 11 August. A UNICEF brief using end-August figures reported about 600,000 people affected. An IFRC DREF operation started 12 August 2026. No source confirms the flood status as of 28 November 2026.",
+    "searches": 2,
+    "summary": "Monsoon flooding in Myanmar began in early July 2026, before the alert's 12 August start. By end-August, UNICEF reported about 600,000 people affected, rivers at or above danger levels, and more townships expected to flood. Affected areas include Sagaing, Ayeyarwady, Rakhine and Kachin. NUG reported at least 25 deaths as of 10 August.",
     "ongoing": true,
     "places": [
       {
@@ -779,77 +800,76 @@
         "admin": "Sagaing Region",
         "country": "MM",
         "kind": "town",
-        "impact": "flooded villages and paddy fields"
+        "impact": "severe flooding, residents wading through floodwater"
       },
       {
         "name": "Lemyethna",
         "admin": "Ayeyarwady Region",
         "country": "MM",
-        "kind": "district",
-        "impact": "severe inundation"
+        "kind": "town",
+        "impact": "farmland inundated"
+      },
+      {
+        "name": "Kyonpyaw",
+        "admin": "Ayeyarwady Region",
+        "country": "MM",
+        "kind": "town",
+        "impact": "farmland inundated"
       },
       {
         "name": "Sagaing Region",
         "country": "MM",
         "kind": "region",
-        "impact": "at least 12 townships hit by floods"
+        "impact": "severe flooding, people forced to relief centres"
       },
       {
         "name": "Ayeyarwady Region",
         "country": "MM",
         "kind": "region",
-        "impact": "14 townships severely inundated"
+        "impact": "14 townships severely inundated in late July"
       },
       {
         "name": "Rakhine State",
         "country": "MM",
         "kind": "region",
-        "impact": "named by UN as affected"
+        "impact": "flood-affected communities, health services disrupted"
       },
       {
         "name": "Kachin State",
         "country": "MM",
         "kind": "region",
-        "impact": "named by UN as affected"
+        "impact": "flood-affected communities"
       }
     ],
     "figures": [
       {
-        "label": "Displaced",
-        "value": "11,400+ people from 3,220 households",
-        "sourceName": "thestar.com.my",
-        "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/15/monsoon-rains-submerge-villages-fields-in-myanmar-thousands-of-people-affected"
-      },
-      {
-        "label": "People affected",
+        "label": "Affected",
         "value": "about 600,000 people",
         "sourceName": "unicef.org",
-        "sourceUrl": "https://www.unicef.org/myanmar/media/14256/file/Myanmar%202026%20Monsoon%20Emergency%20Response.pdf"
+        "sourceUrl": "https://www.unicef.org/myanmar/documents/myanmar-2026-monsoon-emergency-response"
+      },
+      {
+        "label": "Deaths",
+        "value": "at least 25",
+        "sourceName": "apterr.org",
+        "sourceUrl": "https://www.apterr.org/images/PDFFoodRice/Food/2026F/No._479_5-11_August_2026.pdf"
+      },
+      {
+        "label": "Missing",
+        "value": "2",
+        "sourceName": "apterr.org",
+        "sourceUrl": "https://www.apterr.org/images/PDFFoodRice/Food/2026F/No._479_5-11_August_2026.pdf"
+      },
+      {
+        "label": "Farmland inundated",
+        "value": "over 44,000 acres",
+        "sourceName": "apterr.org",
+        "sourceUrl": "https://www.apterr.org/images/PDFFoodRice/Food/2026F/No._479_5-11_August_2026.pdf"
       }
     ],
     "donation": [],
-    "sources": [
-      {
-        "name": "unicef.org",
-        "url": "https://www.unicef.org/myanmar/media/14256/file/Myanmar%202026%20Monsoon%20Emergency%20Response.pdf",
-        "title": "Myanmar 2026 Monsoon Emergency Response Supporting Children and Families"
-      },
-      {
-        "name": "thestar.com.my",
-        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/15/monsoon-rains-submerge-villages-fields-in-myanmar-thousands-of-people-affected",
-        "title": "Monsoon rains submerge villages, fields in Myanmar; thousands of people affected"
-      },
-      {
-        "name": "ispmyanmar.com",
-        "url": "https://ispmyanmar.com/community/wp-content/uploads/2026/08/SB2026_02_English.pdf",
-        "title": "ISP Situation Brief 2026 SB2026-02"
-      }
-    ],
+    "sources": [],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-11-29T22:11:09.490Z",
-    "donationSearched": "2026-11-28T03:08:26.060Z",
-    "directSearched": "2026-11-28T03:08:26.060Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar/",
@@ -866,7 +886,9 @@
         "title": "Donate to Support Children Affected by Flooding in Myanmar - WORLDCHEFS",
         "published": "2026-08-12T03:08:26.060Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-11-30T03:52:43.636Z",
+    "seen": "2026-11-30T03:52:43.636Z"
   },
   "ifrc-flood-8073": {
     "at": "2026-11-29T13:54:03.620Z",
@@ -1027,7 +1049,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-11-29T22:11:09.490Z",
+    "seen": "2026-11-30T03:52:43.636Z",
     "donationSearched": "2026-11-29T13:54:03.620Z",
     "directSearched": "2026-11-29T13:54:03.620Z",
     "directSearchVersion": 2,

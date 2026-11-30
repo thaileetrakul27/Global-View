@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T22:11:09.490Z",
+  "updated": "2026-11-30T03:52:43.636Z",
   "fetched": {
-    "societies": "2026-11-29T22:11:09.490Z",
-    "uncr": "2026-11-29T22:11:09.490Z"
+    "societies": "2026-11-30T03:52:43.636Z",
+    "uncr": "2026-11-30T03:52:43.636Z"
   },
   "societies": {
     "AF": {
@@ -2655,45 +2655,12 @@
         "https://member.redcrosseth.org/en/donate"
       ]
     },
-    "local4:gdacs-drought-dr-1027449:missionsdoor.org/project/honduras-relief-fund": {
-      "ok": false,
-      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
-      "checked": "2026-11-29T03:27:59.883Z",
-      "chain": [
-        "https://www.missionsdoor.org/project/honduras-relief-fund/"
-      ]
-    },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
       "checked": "2026-11-29T03:27:59.883Z",
       "chain": [
         "https://honduras.un.org/es"
-      ]
-    },
-    "go.ifrc.org/countries/81": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-11-29T03:27:59.883Z",
-      "chain": [
-        "https://go.ifrc.org/countries/81"
-      ]
-    },
-    "ifrc.org/es/national-societies-directory/cruz-roja-hondurena": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-11-29T03:27:59.883Z",
-      "chain": [
-        "https://www.ifrc.org/es/national-societies-directory/cruz-roja-hondurena"
-      ],
-      "blocked": true
-    },
-    "local4:ifrc-earthquake-8060:ddjabar.org/campaign/gempantt": {
-      "ok": false,
-      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
-      "checked": "2026-11-29T03:27:59.883Z",
-      "chain": [
-        "https://ddjabar.org/campaign/gempantt"
       ]
     },
     "local4:ifrc-earthquake-8060:solusipeduli.org/campaign/bantunttsekarang": {
@@ -2774,54 +2741,87 @@
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-11-29T22:11:09.490Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-11-29T22:11:09.490Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-29T22:11:09.490Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-11-29T22:11:09.490Z"
+      "blocked": true
     },
     "ayodonor.pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-29T22:11:09.490Z",
       "chain": [
         "https://ayodonor.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-11-29T22:11:09.490Z"
+      "blocked": true
     },
     "donate.redcrossredcrescent.org/ifrc/colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-11-29T22:11:09.490Z",
       "chain": [
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/",
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
-      ],
-      "checked": "2026-11-29T22:11:09.490Z"
+      ]
     },
     "ifrc.org/emergency/colombia-earthquake-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-29T22:11:09.490Z",
       "chain": [
         "https://www.ifrc.org/emergency/colombia-earthquake-2026"
       ],
-      "blocked": true,
-      "checked": "2026-11-29T22:11:09.490Z"
+      "blocked": true
     },
     "donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~mi-donativo": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-11-29T22:11:09.490Z",
       "chain": [
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~mi-donativo?_cv=1"
+      ]
+    },
+    "local4:gdacs-drought-dr-1027449:missionsdoor.org/project/honduras-relief-fund": {
+      "ok": false,
+      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "chain": [
+        "https://www.missionsdoor.org/project/honduras-relief-fund/"
       ],
-      "checked": "2026-11-29T22:11:09.490Z"
+      "checked": "2026-11-30T03:52:43.636Z"
+    },
+    "go.ifrc.org/countries/81": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/81"
+      ],
+      "checked": "2026-11-30T03:52:43.636Z"
+    },
+    "ifrc.org/es/national-societies-directory/cruz-roja-hondurena": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/es/national-societies-directory/cruz-roja-hondurena"
+      ],
+      "blocked": true,
+      "checked": "2026-11-30T03:52:43.636Z"
+    },
+    "local4:ifrc-earthquake-8060:ddjabar.org/campaign/gempantt": {
+      "ok": false,
+      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "chain": [
+        "https://ddjabar.org/campaign/gempantt"
+      ],
+      "checked": "2026-11-30T03:52:43.636Z"
     }
   }
 }
