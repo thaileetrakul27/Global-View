@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30T03:52:43.636Z",
+  "updated": "2026-11-30T16:04:11.807Z",
   "fetched": {
-    "societies": "2026-11-30T03:52:43.636Z",
-    "uncr": "2026-11-30T03:52:43.636Z"
+    "societies": "2026-11-30T16:04:11.807Z",
+    "uncr": "2026-11-30T16:04:11.807Z"
   },
   "societies": {
     "AF": {
@@ -2459,25 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "cruzroja.gt/en/donate": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-11-23T15:14:55.038Z",
-      "chain": [
-        "https://www.cruzroja.gt/en/donate/"
-      ]
-    },
-    "local4:ifrc-earthquake-8060:donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Indonesia\"",
-      "checked": "2026-11-23T15:14:55.038Z",
-      "chain": [
-        "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita"
-      ],
-      "place": "Indonesia",
-      "name": "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara…",
-      "title": "Peduli Gempa NTT: Ulurkan Tangan untuk Saudara Kita"
-    },
     "redcross.or.ke/drought-emergency-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2694,15 +2675,6 @@
       "place": "Nepal",
       "title": "Nepal Flood Relief — Universal Love"
     },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
-    },
     "local4:ifrc-earthquake-8055:oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Colombia\"",
@@ -2713,14 +2685,6 @@
       "place": "Colombia",
       "name": "Oxfam GB",
       "title": "Oxfam GB | Colombia Earthquake Appeal"
-    },
-    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "asks for crypto, as scams do",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
-      ]
     },
     "iom.int/colombia-earthquake-response": {
       "ok": true,
@@ -2793,35 +2757,63 @@
     "local4:gdacs-drought-dr-1027449:missionsdoor.org/project/honduras-relief-fund": {
       "ok": false,
       "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "checked": "2026-11-30T03:52:43.636Z",
       "chain": [
         "https://www.missionsdoor.org/project/honduras-relief-fund/"
-      ],
-      "checked": "2026-11-30T03:52:43.636Z"
+      ]
     },
     "go.ifrc.org/countries/81": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-11-30T03:52:43.636Z",
       "chain": [
         "https://go.ifrc.org/countries/81"
-      ],
-      "checked": "2026-11-30T03:52:43.636Z"
+      ]
     },
     "ifrc.org/es/national-societies-directory/cruz-roja-hondurena": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-11-30T03:52:43.636Z",
       "chain": [
         "https://www.ifrc.org/es/national-societies-directory/cruz-roja-hondurena"
       ],
-      "blocked": true,
-      "checked": "2026-11-30T03:52:43.636Z"
+      "blocked": true
     },
     "local4:ifrc-earthquake-8060:ddjabar.org/campaign/gempantt": {
       "ok": false,
       "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "checked": "2026-11-30T03:52:43.636Z",
       "chain": [
         "https://ddjabar.org/campaign/gempantt"
+      ]
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
       ],
-      "checked": "2026-11-30T03:52:43.636Z"
+      "blocked": true,
+      "checked": "2026-11-30T16:04:11.807Z"
+    },
+    "local4:ifrc-earthquake-8060:donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita"
+      ],
+      "place": "Indonesia",
+      "name": "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara…",
+      "title": "Peduli Gempa NTT: Ulurkan Tangan untuk Saudara Kita",
+      "checked": "2026-11-30T16:04:11.807Z"
+    },
+    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
+      "ok": false,
+      "reason": "asks for crypto, as scams do",
+      "chain": [
+        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
+      ],
+      "checked": "2026-11-30T16:04:11.807Z"
     }
   }
 }
