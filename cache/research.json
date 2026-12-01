@@ -70,10 +70,10 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-30T16:04:11.807Z",
     "directSearched": "2026-11-30T16:04:11.807Z",
-    "directSearchVersion": 2,
-    "seen": "2026-11-30T16:04:11.807Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -140,7 +140,7 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-11-30T16:04:11.807Z",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-30T03:52:43.636Z",
     "directSearched": "2026-11-30T03:52:43.636Z",
     "directSearchVersion": 2
@@ -258,7 +258,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-11-30T16:04:11.807Z",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-29T03:27:59.883Z",
     "directSearched": "2026-11-29T03:27:59.883Z",
     "directSearchVersion": 2,
@@ -375,7 +375,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "seen": "2026-11-30T16:04:11.807Z",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-28T13:35:02.302Z",
     "directSearched": "2026-11-28T13:35:02.302Z",
     "directSearchVersion": 2
@@ -571,7 +571,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|CO#46a7ee3f",
-    "seen": "2026-11-30T16:04:11.807Z",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-29T13:54:03.620Z",
     "directSearched": "2026-11-29T13:54:03.620Z",
     "directSearchVersion": 2,
@@ -612,182 +612,228 @@
     ]
   },
   "ifrc-earthquake-8060": {
-    "at": "2026-11-29T03:27:59.883Z",
+    "at": "2026-12-01T07:22:18.310Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "",
-    "ongoing": true,
-    "places": [],
-    "figures": [],
-    "donation": [
-      {
-        "url": "https://ayodonor.pmi.or.id/",
-        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
-        "kind": "society",
-        "note": "Ayodonor PMI platform home; Bekasi branch campaign for NTT earthquake victims.",
-        "specific": false
-      }
-    ],
-    "sources": [],
-    "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-11-30T16:04:11.807Z",
-    "donationSearched": "2026-11-29T03:27:59.883Z",
-    "directSearched": "2026-11-29T03:27:59.883Z",
-    "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
-        "org": "IDEP Selaras Alam",
-        "kind": "globalgiving",
-        "note": "Food, water, shelter and medicine via local partners in Manggarai and East Manggarai.",
-        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/nttemergencyrelief/donate/",
-        "org": "GlobalGiving",
-        "kind": "globalgiving",
-        "note": "Emergency response and early recovery for earthquake-affected communities.",
-        "title": "Donate to East Nusa Tenggara Earthquake Relief Fund - GlobalGiving"
-      },
-      {
-        "url": "https://human-initiative.jp/campaign/nttearthquake/",
-        "org": "Human Initiative Japan",
-        "kind": "local",
-        "note": "Emergency appeal for displaced families: bedding, food and a community kitchen in Sikka and Nagekeo.",
-        "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
-        "published": "2026-08-24T03:27:59.883Z"
-      },
-      {
-        "url": "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita",
-        "org": "Wahdah Inspirasi Zakat",
-        "kind": "local",
-        "note": "Relief for Nagekeo, including a Mbay Islamic boarding school.",
-        "title": "Campaign - Peduli Gempa NTT: Ulurkan Tangan untuk Saudara Kita"
-      },
-      {
-        "url": "https://ddjabar.org/campaign/gempantt",
-        "org": "Dompet Dhuafa West Java",
-        "kind": "local",
-        "note": "Evacuation, rubble clearing, medical care and logistics for the Nagekeo quake.",
-        "title": "Campaign - [URGENT] Pray for NTT, Bantu NTT Bangkit"
-      },
-      {
-        "url": "https://solusipeduli.org/campaign/bantunttsekarang/",
-        "org": "SolusiPeduli",
-        "kind": "local",
-        "note": "Recovery support for affected NTT communities.",
-        "title": "Bantu Terdampak Gempa NTT Bangkit Lagi - SolusiPeduli.org",
-        "published": "2026-08-19T03:27:59.883Z"
-      },
-      {
-        "url": "https://www.barnabasaid.org/us/latest-needs/please-support-christians-after-devastating-earthquake-hits-indonesia/",
-        "org": "Barnabas Aid",
-        "kind": "local",
-        "note": "Aid for Christian families on Flores, including blankets and food.",
-        "title": "Please Support Christians After Devastating Earthquake Hits Indonesia"
-      }
-    ]
-  },
-  "ifrc-flood-8025": {
-    "at": "2026-11-16T07:04:53.455Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A flash flood hit Nuristan Province in eastern Afghanistan on 20 July 2026, with Parun, the provincial capital, among the worst affected. UN News reported at least 26 deaths across eastern Afghanistan, including 23 in Nuristan, and an initial report gave over 100 people missing in Parun. The latest dated report found is from late July 2026, and the current status is not reported.",
+    "summary": "A magnitude 7.7 earthquake struck offshore of Nagekeo Regency in East Nusa Tenggara, Indonesia, on 15 August 2026. Authorities reported deaths, injuries and displaced residents in several regencies, along with damage to homes, buildings, ports and roads. The tsunami warning was lifted the same day. By 18 August, aftershock activity had begun to decrease. A September report describes aid distribution to residents still recovering.",
     "ongoing": true,
     "places": [
       {
-        "name": "Parun",
-        "admin": "Nuristan",
-        "country": "AF",
-        "kind": "city",
-        "impact": "Flash flood swept homes, markets and roads; people missing"
+        "name": "Nagekeo",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Epicentre area; about 2,000 evacuated; buildings damaged"
       },
       {
-        "name": "Mandol",
-        "admin": "Nuristan",
-        "country": "AF",
+        "name": "Maumere",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Two killed, five injured; passenger terminal collapsed"
+      },
+      {
+        "name": "Mbay",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Rated VII MMI"
+      },
+      {
+        "name": "Aesesa",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Rated VII MMI"
+      },
+      {
+        "name": "Ende",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
         "kind": "district",
-        "impact": "Six houses, roads, farmland and watermill damaged"
+        "impact": "One death; main road cut off"
+      },
+      {
+        "name": "West Manggarai",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "One death"
+      },
+      {
+        "name": "Riung",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Rated VII MMI"
+      },
+      {
+        "name": "Bajawa",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Rated VI MMI"
+      },
+      {
+        "name": "Borong",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Buildings damaged"
+      },
+      {
+        "name": "Ruteng",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "University campus building damaged"
+      },
+      {
+        "name": "Bima",
+        "admin": "West Nusa Tenggara",
+        "country": "ID",
+        "kind": "city",
+        "impact": "House moderately damaged; wall cracks"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "at least 26",
-        "sourceName": "news.un.org",
-        "sourceUrl": "https://news.un.org/en/story/2026/07/1167996"
+        "value": "47",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/field-reports/18533"
       },
       {
-        "label": "Injured",
-        "value": "125",
-        "sourceName": "global-flood.emergency.copernicus.eu",
-        "sourceUrl": "https://global-flood.emergency.copernicus.eu/news/257-floods-in-nuristan-province-afghanistan-july-2026"
+        "label": "Injuries",
+        "value": "101",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/field-reports/18533"
       },
       {
-        "label": "Missing",
-        "value": "more than 100",
-        "sourceName": "global-flood.emergency.copernicus.eu",
-        "sourceUrl": "https://global-flood.emergency.copernicus.eu/news/257-floods-in-nuristan-province-afghanistan-july-2026"
+        "label": "Displaced",
+        "value": "more than 5,000 people",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/field-reports/18533"
       },
       {
-        "label": "Houses destroyed",
-        "value": "at least 22",
-        "sourceName": "global-flood.emergency.copernicus.eu",
-        "sourceUrl": "https://global-flood.emergency.copernicus.eu/news/257-floods-in-nuristan-province-afghanistan-july-2026"
-      },
-      {
-        "label": "Houses severely damaged",
-        "value": "about 45",
-        "sourceName": "global-flood.emergency.copernicus.eu",
-        "sourceUrl": "https://global-flood.emergency.copernicus.eu/news/257-floods-in-nuristan-province-afghanistan-july-2026"
+        "label": "Damaged houses",
+        "value": "373 (159 severely, 47 moderately, 167 lightly)",
+        "sourceName": "human-initiative.org",
+        "sourceUrl": "https://human-initiative.org/situation-report-2-nagekeo-earthquake-east-nusa-tenggara/?lang=en"
       }
     ],
-    "donation": [],
-    "sources": [],
-    "membersHash": "ifrc|AF#46b93760",
-    "seen": "2026-11-16T19:00:06.803Z",
-    "donationSearched": "2026-11-16T07:04:53.455Z",
-    "directSearched": "2026-11-16T07:04:53.455Z",
-    "directSearchVersion": 2,
+    "donation": [
+      {
+        "url": "https://ayodonor.pmi.or.id/index.php",
+        "org": "PMI Kota Bekasi (Ayodonor platform)",
+        "kind": "society",
+        "note": "Campaign by a PMI city branch raising funds for East Nusa Tenggara earthquake victims.",
+        "specific": true
+      },
+      {
+        "url": "https://go.ifrc.org/countries/85",
+        "org": "IFRC GO",
+        "kind": "society",
+        "note": "IFRC GO appeal listing for DREF MDRID029 earthquake operation, not a donation form.",
+        "specific": true
+      },
+      {
+        "url": "https://www.ifrc.org/national-societies-directory/indonesian-red-cross-society",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "Indonesian Red Cross page listing DREF MDRID029 earthquake operation document.",
+        "specific": true
+      },
+      {
+        "url": "https://www.pmi.or.id/donation/monetary/donate-now",
+        "org": "Indonesian Red Cross (PMI)",
+        "kind": "society",
+        "note": "PMI general monetary donation page, not specific to this earthquake.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "human-initiative.org",
+        "url": "https://human-initiative.org/situation-report-2-nagekeo-earthquake-east-nusa-tenggara/?lang=en",
+        "title": "Situation Report #2 Nagekeo Earthquake, East Nusa Tenggara - Human Initiative"
+      },
+      {
+        "name": "go.ifrc.org",
+        "url": "https://go.ifrc.org/field-reports/18533",
+        "title": "IFRC GO - Field Report Details"
+      },
+      {
+        "name": "seputarperistiwanews.com",
+        "url": "https://www.seputarperistiwanews.com/2026/09/pmi-kabupaten-nagekeo-salurkan-bantuan_01974674593.html",
+        "title": "PMI Kabupaten Nagekeo Salurkan Bantuan dari Omni School Cibinong"
+      },
+      {
+        "name": "actalliance.org",
+        "url": "https://actalliance.org/wp-content/uploads/2026/08/ACT-Alert-Indonesia-Earthquake-August-2026.pdf",
+        "title": "1 Alert note"
+      },
+      {
+        "name": "tribune.com.pk",
+        "url": "https://tribune.com.pk/story/2624155/47-dead-as-77-magnitude-quake-rattles-indonesia",
+        "title": "47 dead as 7.7-magnitude quake rattles Indonesia"
+      },
+      {
+        "name": "wikiwand.com",
+        "url": "https://www.wikiwand.com/en/2026_East_Nusa_Tenggara_earthquake",
+        "title": "2026 East Nusa Tenggara earthquake - Wikiwand"
+      }
+    ],
+    "membersHash": "ifrc|ID#d3af87fb",
     "direct": [
       {
-        "url": "https://www.pennyappealusa.org/campaigns/emergency-alert-flash-floods-hit-nuristan-afghanistan/",
-        "org": "Penny Appeal USA",
-        "kind": "local",
-        "note": "Emergency flood relief appeal for Nuristan, tied to Parun flash floods.",
-        "title": "Emergency Alert: Flash Floods Hit Nuristan, Afghanistan - Penny Appeal USA",
-        "published": "2026-07-25T07:04:53.455Z"
+        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
+        "org": "IDEP Selaras Alam",
+        "kind": "globalgiving",
+        "note": "Food, clean water, shelter, medicine and supplies via local partners in Manggarai.",
+        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
       },
       {
-        "url": "https://hayratyardim.org/en/donation/afghanistan-emergency-appeal",
-        "org": "Hayrat Aid",
-        "kind": "local",
-        "note": "Shelter, food, clean water and basic supplies for flood-affected families in Nuristan.",
-        "title": "Afghanistan Earthquake Relief - Emergency Aid Donation"
+        "url": "https://www.globalgiving.org/projects/indonesia-disaster/donate/",
+        "org": "GlobalGiving",
+        "kind": "globalgiving",
+        "note": "Open fund for emergency aid for the NTT earthquake.",
+        "title": "Donate to NTT Earthquake and Indonesia - Send Emergency Aid - GlobalGiving"
       },
       {
-        "url": "https://hadirelief.org/appeals/afghanistan-nuristan-flood-emergency/",
-        "org": "HADI Relief",
+        "url": "https://human-initiative.jp/campaign/nttearthquake/",
+        "org": "Human Initiative Japan",
         "kind": "local",
-        "note": "Medical kits, food packs, tents and medical aid for Nuristan flood victims.",
-        "title": "Afghanistan Nuristan Flood Emergency"
+        "note": "Shelter, food, hygiene and community-kitchen work in Sikka and Nagekeo.",
+        "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
+        "published": "2026-08-24T07:22:18.310Z"
       },
       {
-        "url": "https://famidi.com/nuristan-flood-emergency/",
-        "org": "Famidi",
+        "url": "https://support.savethechildren.or.id/donasi-gempa-ntt",
+        "org": "Save the Children Indonesia with local partner CIS Timor",
         "kind": "local",
-        "note": "Water, food, shelter and medical support for families hit by July 2026 Nuristan floods.",
-        "title": "Nuristan Flood Emergency",
-        "published": "2026-09-23T07:04:53.455Z"
+        "note": "Support for children and families affected by the quake.",
+        "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT"
       },
       {
-        "url": "https://www.rushd.ngo/index.php/donation",
-        "org": "Rushd Charity Foundation",
+        "url": "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita",
+        "org": "Wahdah Inspirasi Zakat",
         "kind": "local",
-        "note": "Bank transfers to Nuristan Flood Livelihood Recovery Campaign, reference NUR-FLOOD-2026.",
-        "title": "Rushd"
+        "note": "Relief in Nagekeo, including aid to a Mbay boarding school.",
+        "title": "Campaign - Peduli Gempa NTT: Ulurkan Tangan untuk Saudara Kita"
+      },
+      {
+        "url": "https://www.barnabasaid.org/us/latest-needs/please-support-christians-after-devastating-earthquake-hits-indonesia/",
+        "org": "Barnabas Aid",
+        "kind": "local",
+        "note": "Blankets and hygiene kits for Christian families on Flores.",
+        "title": "Please Support Christians After Devastating Earthquake Hits Indonesia"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-01T07:22:18.310Z",
+    "directSearched": "2026-12-01T07:22:18.310Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-01T07:22:18.310Z"
   },
   "ifrc-flood-8050": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -871,25 +917,19 @@
     "donation": [],
     "sources": [],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-11-30T16:04:11.807Z",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-30T03:52:43.636Z",
     "direct": [
       {
         "url": "https://www.worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar/",
-        "org": "Worldchefs Without Borders",
+        "org": "Worldchefs (sharing appeal led by Aktion Myanmar – Hilfe für Entwicklungsländer e.V.)",
         "kind": "local",
-        "note": "School supplies for children in flood-hit Sagaing and Ayeyarwady, via Aktion Myanmar appeal",
+        "note": "Essential school supplies for children in flood-affected areas of Myanmar.",
         "title": "Donate to Support Children Affected by Flooding in Myanmar"
-      },
-      {
-        "url": "https://worldchefs.org/donate-to-support-children-affected-by-flooding-in-myanmar/",
-        "org": "Worldchefs",
-        "kind": "local",
-        "note": "School supplies for children in flood-hit Sagaing and Ayeyarwady, via Aktion Myanmar appeal",
-        "title": "Donate to Support Children Affected by Flooding in Myanmar - WORLDCHEFS",
-        "published": "2026-08-12T03:08:26.060Z"
       }
-    ]
+    ],
+    "directSearched": "2026-12-01T07:22:18.310Z",
+    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-11-29T13:54:03.620Z",
@@ -1050,7 +1090,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-11-30T16:04:11.807Z",
+    "seen": "2026-12-01T07:22:18.310Z",
     "donationSearched": "2026-11-29T13:54:03.620Z",
     "directSearched": "2026-11-29T13:54:03.620Z",
     "directSearchVersion": 2,
