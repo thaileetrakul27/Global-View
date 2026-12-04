@@ -49,7 +49,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-04T07:13:35.284Z",
+    "seen": "2026-12-04T17:28:37.856Z",
     "donationSearched": "2026-12-03T08:07:57.158Z",
     "directSearched": "2026-12-03T08:07:57.158Z",
     "directSearchVersion": 2
@@ -121,7 +121,7 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-04T07:13:35.284Z",
+    "seen": "2026-12-04T17:28:37.856Z",
     "donationSearched": "2026-12-02T06:15:17.207Z",
     "directSearched": "2026-12-02T06:15:17.207Z",
     "directSearchVersion": 2
@@ -240,7 +240,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#816b6171",
-    "seen": "2026-12-04T07:13:35.284Z",
+    "seen": "2026-12-04T17:28:37.856Z",
     "donationSearched": "2026-12-03T08:07:57.158Z",
     "directSearched": "2026-12-03T08:07:57.158Z",
     "directSearchVersion": 2,
@@ -255,98 +255,89 @@
     ]
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-04T07:13:35.284Z",
+    "at": "2026-12-04T17:28:37.856Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "El Niño-linked drought and heat reduced crops and pasture in East Africa between June and September 2026, according to a JRC overview of 7 October 2026. A UN statement of 2–3 December 2026 said famine warning signs were flashing red in Somalia, South Sudan and Sudan. No source reports an end date.",
+    "searches": 3,
+    "summary": "A drought affecting East Africa and the Central Sahel began on 21 May 2026. As of 2 December 2026, FEWS NET reports dry conditions persisting across East and Southern Africa, and a Climate Prediction Center outlook expects dry conditions in East Africa to continue. The named impacts are mostly in South Sudan, where Warrap State has drought-like conditions and over 736,000 people face acute food insecurity.",
     "ongoing": true,
     "places": [
       {
-        "name": "Northern Eastern and Southeastern Ethiopia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Kiremt rains onset delayed up to 4 weeks"
-      },
-      {
-        "name": "Jonglei",
+        "name": "Warrap",
         "country": "SS",
         "kind": "region",
-        "impact": "Credible famine risk"
+        "impact": "Dry waterways; people digging for water manually"
       },
       {
         "name": "Upper Nile",
         "country": "SS",
         "kind": "region",
-        "impact": "Credible famine risk"
+        "impact": "Credible famine risk in four counties"
+      },
+      {
+        "name": "Jonglei",
+        "country": "SS",
+        "kind": "region",
+        "impact": "Credible famine risk in four counties"
+      },
+      {
+        "name": "Eastern South Sudan",
+        "country": "SS",
+        "kind": "region",
+        "impact": "30-day rainfall 25–100 mm below average"
       }
     ],
     "figures": [
       {
-        "label": "People affected",
-        "value": "over 3.5 million people",
-        "sourceName": "go.ifrc.org",
-        "sourceUrl": "https://go.ifrc.org/emergencies/8079/overview"
+        "label": "People facing acute food insecurity in…",
+        "value": "more than 736,000 people",
+        "sourceName": "unmiss.unmissions.org",
+        "sourceUrl": "https://unmiss.unmissions.org/en/news/severe-drought-conditions-driving-conflict-between-humans-into-a-battle-with-animals-for-survival"
       },
       {
-        "label": "People facing acute food insecurity",
-        "value": "more than 19 million people",
-        "sourceName": "news.un.org",
-        "sourceUrl": "https://news.un.org/en/story/2026/12/1168919"
-      },
-      {
-        "label": "People facing high acute food insecurity",
-        "value": "more than 2.12 million people",
-        "sourceName": "donations.redcross.or.ke",
-        "sourceUrl": "https://donations.redcross.or.ke/home"
+        "label": "People struggling to find food each…",
+        "value": "7.8 million people",
+        "sourceName": "allafrica.com",
+        "sourceUrl": "https://allafrica.com/stories/202609160001.html"
       }
     ],
-    "donation": [
-      {
-        "url": "https://go.ifrc.org/emergencies/8079/overview",
-        "org": "IFRC with Ethiopian Red Cross Society",
-        "kind": "society",
-        "note": "IFRC GO operation page for Ethiopia drought DREF MDRET042 response.",
-        "specific": true
-      },
-      {
-        "url": "https://donations.redcross.or.ke/home",
-        "org": "Kenya Red Cross",
-        "kind": "society",
-        "note": "Drought Crisis in Kenya emergency appeal, labelled El-Nino 2026."
-      }
-    ],
+    "donation": [],
     "sources": [
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/el-nino-weather-extremes-worsen-food-security-east-africa-and-central-america-and-threaten-next-2026-10-07_en",
-        "title": "El Niño weather extremes worsen food security in East Africa and Central America and threaten next season crops in Southern Africa and South America - Joint…"
+        "name": "reliefweb.int",
+        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-03-2026-december-09-2026",
+        "title": "Global Weather Hazards Summary, December 03, 2026"
+      },
+      {
+        "name": "cpc.ncep.noaa.gov",
+        "url": "https://www.cpc.ncep.noaa.gov/products/international/africa/africa_hazard.pdf",
+        "title": "Climate Prediction Center's Africa Hazards Outlook For DOS ..."
+      },
+      {
+        "name": "unmiss.unmissions.org",
+        "url": "https://unmiss.unmissions.org/en/news/severe-drought-conditions-driving-conflict-between-humans-into-a-battle-with-animals-for-survival",
+        "title": "Severe drought conditions driving conflict between humans into a battle with animals for survival"
       },
       {
         "name": "news.un.org",
-        "url": "https://news.un.org/en/story/2026/12/1168919",
-        "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action"
+        "url": "https://news.un.org/en/story/2026/04/1167402",
+        "title": "Over half of South Sudan’s population faces acute hunger crisis"
       },
       {
-        "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/emergencies/8079/overview",
-        "title": "IFRC GO - Emergency - ETH: Drought - 08-2026 - Ethiopia 2026 Drought"
+        "name": "welthungerhilfe.org",
+        "url": "https://www.welthungerhilfe.org/fileadmin/pictures/publications/en/fact-sheets/topics/2026-october-el-nino-potential-implications-briefing-whh.pdf",
+        "title": "Strengthening 2026 El Niño - Welthungerhilfe"
       },
       {
-        "name": "donations.redcross.or.ke",
-        "url": "https://donations.redcross.or.ke/home",
-        "title": "Kenya Red Cross"
-      },
-      {
-        "name": "particle.news",
-        "url": "https://particle.news/story/un-says-famine-signs-are-flashing-red-in-sudan-south-sudan-and-somalia",
-        "title": "Particle: UN Says Famine Signs Are 'Flashing Red' in Sudan, South Sudan and Somalia"
+        "name": "media.un.org",
+        "url": "https://media.un.org/unifeed/en/asset/d362/d3627114",
+        "title": "GENEVA / SOUTH SUDAN HUNGER CRISIS"
       }
     ],
-    "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "donationSearched": "2026-12-04T07:13:35.284Z",
-    "directSearched": "2026-12-04T07:13:35.284Z",
+    "membersHash": "gdacs,ifrc,news|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#13a1083e",
+    "donationSearched": "2026-12-04T17:28:37.856Z",
+    "directSearched": "2026-12-04T17:28:37.856Z",
     "directSearchVersion": 2,
-    "seen": "2026-12-04T07:13:35.284Z"
+    "seen": "2026-12-04T17:28:37.856Z"
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -456,6 +447,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "ifrc|CO#46a7ee3f",
+    "seen": "2026-12-04T17:28:37.856Z",
     "earlierSearch": [
       {
         "url": "https://ayuda.cruzrojacolombiana.org/",
@@ -520,8 +512,7 @@
     ],
     "hubs": [
       "https://www.gofundme.com/c/act/colombia-earthquake-relief"
-    ],
-    "seen": "2026-12-04T07:13:35.284Z"
+    ]
   },
   "ifrc-earthquake-8060": {
     "at": "2026-12-03T08:07:57.158Z",
@@ -550,7 +541,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-04T07:13:35.284Z",
+    "seen": "2026-12-04T17:28:37.856Z",
     "donationSearched": "2026-12-03T08:07:57.158Z",
     "directSearched": "2026-12-03T08:07:57.158Z",
     "directSearchVersion": 2,
@@ -724,8 +715,8 @@
       }
     ],
     "membersHash": "ifrc|MM#41a7e660",
-    "donationSearched": "2026-12-04T07:13:35.284Z",
-    "seen": "2026-12-04T07:13:35.284Z"
+    "seen": "2026-12-04T17:28:37.856Z",
+    "donationSearched": "2026-12-04T07:13:35.284Z"
   },
   "ifrc-flood-8073": {
     "at": "2026-12-04T07:13:35.284Z",
@@ -853,6 +844,10 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
+    "seen": "2026-12-04T17:28:37.856Z",
+    "donationSearched": "2026-12-04T07:13:35.284Z",
+    "directSearched": "2026-12-04T07:13:35.284Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/bhotekoshi-flood-relief-and-early-recovery/",
@@ -889,11 +884,7 @@
         "note": "Rasuwa flood relief; every donation passed in full to the Prime Minister Disaster Relief Fund.",
         "title": "Rasuwa Flood Relief — 100% to the PM Relief Fund, Nepal"
       }
-    ],
-    "donationSearched": "2026-12-04T07:13:35.284Z",
-    "directSearched": "2026-12-04T07:13:35.284Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-04T07:13:35.284Z"
+    ]
   },
   "usgs-earthquake-us6000ucly": {
     "at": "2026-12-02T06:15:17.207Z",
