@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T01:26:28.990Z",
+  "updated": "2026-12-05T11:13:23.702Z",
   "fetched": {
-    "societies": "2026-12-05T01:26:28.990Z",
-    "uncr": "2026-12-05T01:26:28.990Z"
+    "societies": "2026-12-05T11:13:23.702Z",
+    "uncr": "2026-12-05T11:13:23.702Z"
   },
   "societies": {
     "AF": {
@@ -2459,27 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "local4:ifrc-flood-8050:worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Myanmar\"",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://www.worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar/"
-      ],
-      "place": "Myanmar",
-      "title": "Donate to Support Children Affected by Flooding in Myanmar – WORLDCHEFS WITHOUT BORDERS"
-    },
-    "local4:ifrc-flood-8050:worldchefs.org/donate-to-support-children-affected-by-flooding-in-myanmar": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Myanmar\"",
-      "checked": "2026-11-28T03:08:26.060Z",
-      "chain": [
-        "https://worldchefs.org/donate-to-support-children-affected-by-flooding-in-myanmar/"
-      ],
-      "place": "Myanmar",
-      "name": "WORLDCHEFS",
-      "title": "Donate to Support Children Affected by Flooding in Myanmar"
-    },
     "member.redcrosseth.org/donate": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2653,14 +2632,6 @@
         "https://donations.redcross.or.ke/home"
       ]
     },
-    "local4:ifrc-flood-8073:globalnewah.org/donate/pm-relief-fund": {
-      "ok": false,
-      "reason": "its own name, title or heading claims an official body or a platform (relief fund)",
-      "checked": "2026-12-04T07:13:35.284Z",
-      "chain": [
-        "https://globalnewah.org/donate/pm-relief-fund"
-      ]
-    },
     "unicef.org/myanmar/documents/myanmar-2026-monsoon-emergency-response": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2749,18 +2720,61 @@
     "kksh.org.al": {
       "ok": true,
       "reason": "donation word \"dhuro*\"",
+      "checked": "2026-12-05T01:26:28.990Z",
       "chain": [
         "https://www.kksh.org.al/"
-      ],
-      "checked": "2026-12-05T01:26:28.990Z"
+      ]
     },
     "colombia.un.org/sites/default/files/2026-08/Colombia_Addendum_HNRP%202026_18082026%20ES.pdf": {
       "ok": false,
       "reason": "not an HTML page (application/pdf)",
+      "checked": "2026-12-05T01:26:28.990Z",
       "chain": [
         "https://colombia.un.org/sites/default/files/2026-08/Colombia_Addendum_HNRP%202026_18082026%20ES.pdf"
+      ]
+    },
+    "cruzroja.or.cr/en/info/donaciones": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://cruzroja.or.cr/en/info/donaciones/"
       ],
-      "checked": "2026-12-05T01:26:28.990Z"
+      "checked": "2026-12-05T11:13:23.702Z"
+    },
+    "local4:ifrc-flood-8073:globalnewah.org/donate/pm-relief-fund": {
+      "ok": false,
+      "reason": "its own name, title or heading claims an official body or a platform (relief fund)",
+      "chain": [
+        "https://globalnewah.org/donate/pm-relief-fund"
+      ],
+      "checked": "2026-12-05T11:13:23.702Z"
+    },
+    "local4:ifrc-earthquake-8060:support.savethechildren.or.id/donasi-gempa-ntt": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://support.savethechildren.or.id/donasi-gempa-ntt"
+      ],
+      "place": "Indonesia",
+      "name": "Save the Children",
+      "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT",
+      "checked": "2026-12-05T11:13:23.702Z"
+    },
+    "go.ifrc.org/countries/85": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/85"
+      ],
+      "checked": "2026-12-05T11:13:23.702Z"
+    },
+    "ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto-SAJU": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto-SAJU"
+      ],
+      "checked": "2026-12-05T11:13:23.702Z"
     }
   }
 }
