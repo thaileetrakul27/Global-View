@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T11:13:23.702Z",
+  "updated": "2026-12-05T21:01:16.437Z",
   "fetched": {
-    "societies": "2026-12-05T11:13:23.702Z",
-    "uncr": "2026-12-05T11:13:23.702Z"
+    "societies": "2026-12-05T21:01:16.437Z",
+    "uncr": "2026-12-05T21:01:16.437Z"
   },
   "societies": {
     "AF": {
@@ -2459,15 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "member.redcrosseth.org/donate": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-11-28T13:35:02.302Z",
-      "chain": [
-        "https://member.redcrosseth.org/donate",
-        "https://member.redcrosseth.org/en/donate"
-      ]
-    },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
@@ -2640,55 +2631,12 @@
         "https://www.unicef.org/myanmar/documents/myanmar-2026-monsoon-emergency-response"
       ]
     },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-04T17:28:37.856Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
-    "cruzroja.org.pa/donar": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-04T17:28:37.856Z",
-      "chain": [
-        "https://cruzroja.org.pa/donar/"
-      ],
-      "blocked": true
-    },
     "unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
       "checked": "2026-12-04T17:28:37.856Z",
       "chain": [
         "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-04T17:28:37.856Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "ayodonor.pmi.or.id/index.php": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-04T17:28:37.856Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/index.php"
-      ],
-      "blocked": true
-    },
-    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "asks for crypto, as scams do",
-      "checked": "2026-12-04T17:28:37.856Z",
-      "chain": [
-        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
       ]
     },
     "ayuda.cruzrojacolombiana.org": {
@@ -2699,15 +2647,6 @@
         "https://ayuda.cruzrojacolombiana.org/",
         "https://ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto"
       ]
-    },
-    "ifrc.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-04T17:28:37.856Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/colombia-earthquake-2026"
-      ],
-      "blocked": true
     },
     "cruzrojacolombiana.org/cruz-roja-colombiana-despliega-capacidades-para-dar-respuesta-tras-las-afectaciones-por-sismo-en-colombia": {
       "ok": true,
@@ -2736,45 +2675,88 @@
     "cruzroja.or.cr/en/info/donaciones": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-05T11:13:23.702Z",
       "chain": [
         "https://cruzroja.or.cr/en/info/donaciones/"
-      ],
-      "checked": "2026-12-05T11:13:23.702Z"
+      ]
     },
     "local4:ifrc-flood-8073:globalnewah.org/donate/pm-relief-fund": {
       "ok": false,
       "reason": "its own name, title or heading claims an official body or a platform (relief fund)",
+      "checked": "2026-12-05T11:13:23.702Z",
       "chain": [
         "https://globalnewah.org/donate/pm-relief-fund"
-      ],
-      "checked": "2026-12-05T11:13:23.702Z"
+      ]
     },
     "local4:ifrc-earthquake-8060:support.savethechildren.or.id/donasi-gempa-ntt": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "checked": "2026-12-05T11:13:23.702Z",
       "chain": [
         "https://support.savethechildren.or.id/donasi-gempa-ntt"
       ],
       "place": "Indonesia",
       "name": "Save the Children",
-      "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT",
-      "checked": "2026-12-05T11:13:23.702Z"
+      "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT"
     },
     "go.ifrc.org/countries/85": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-05T11:13:23.702Z",
       "chain": [
         "https://go.ifrc.org/countries/85"
-      ],
-      "checked": "2026-12-05T11:13:23.702Z"
+      ]
     },
     "ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto-SAJU": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-05T11:13:23.702Z",
       "chain": [
         "https://ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto-SAJU"
+      ]
+    },
+    "cruzroja.org.pa/donar": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzroja.org.pa/donar/"
       ],
-      "checked": "2026-12-05T11:13:23.702Z"
+      "blocked": true,
+      "checked": "2026-12-05T21:01:16.437Z"
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-05T21:01:16.437Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-05T21:01:16.437Z"
+    },
+    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
+      "ok": false,
+      "reason": "asks for crypto, as scams do",
+      "chain": [
+        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
+      ],
+      "checked": "2026-12-05T21:01:16.437Z"
+    },
+    "ifrc.org/emergency/colombia-earthquake-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/colombia-earthquake-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-05T21:01:16.437Z"
     }
   }
 }
