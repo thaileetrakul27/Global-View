@@ -2,50 +2,253 @@
   "code": "AT",
   "name": "Austria",
   "kind": "local",
-  "updated": "2026-12-04T17:28:37.856Z",
+  "updated": "2026-12-05T01:26:28.990Z",
   "source": {
-    "name": "Google News",
+    "name": "Google News and Bing News",
     "edition": "AT:de",
     "url": "https://news.google.com/rss?hl=de&gl=AT&ceid=AT%3Ade"
   },
   "articles": [
+    {
+      "title": "Neue russische Angriffe auf Kiew",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01MW9WMVE2eEhCM2YtaW1xN19Zck9BYWEya1V6TjJtV2hKUnhYdU1rbi1xakplQ1dpQTdteGtTd2xVbmhESUE?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-05T00:51:29.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "New Russian attacks on Kyiv",
+      "about": [
+        "UA",
+        "RU"
+      ]
+    },
+    {
+      "title": "Supreme Court gibt grünes Licht für Hinrichtung von Fort-Hood-Attentäter",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHhZeTA2MUhTS0xnUzFYbUF3WFpXS1FCenppR2NOTHFVbW56U3E1VGdXMGFSeXhYUHoxMy1USEE2a1JFNzhIQ25weHJ5V1lkLVZ6ZDZoMUVudHBUcDdNMUJQbkxCTy1jV2IxOVVKSjg1cHNIbDZmckxLUU5mUzQzOHFzLVk5Mmp1V2FkVHFwbF9VSDQ?oc=5",
+      "outlet": "Kurier",
+      "outletUrl": "https://kurier.at",
+      "published": "2026-12-04T19:57:00.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Supreme Court gives green light for execution of Fort Hood attacker",
+      "about": [
+        "US"
+      ]
+    },
+    {
+      "title": "Ski alpin: Odermatt gewinnt erste Abfahrt des Winters – Sarrazin gibt Comeback",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUlfZE5TckY4WDlrVlNuUkh6MUYwejRSQTg4V09NdmxZVVZLWVNsSkNwRFZWWm1vVXgybUV4TjByTm8yQVNycFF3aW9MNVVJZDlNZFU4b2lyWURMTnZnMEhHak1KWnhzOElkbnQyZC1HV3VJS0lOMkpwaDFFM2xSMnpadm83a3dCUWtCb3QyVlg0aTE0SXRwRFVtaEtlUGNTSWJodlJ4T05nX3h1WGJ2UzBjSUkzNlVZbUxHQ01FV2pfOFZ3dWZDOFNSYzh6b2xXQ3c?oc=5",
+      "outlet": "FAZ",
+      "outletUrl": "https://www.faz.net",
+      "published": "2026-12-04T20:21:26.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Alpine skiing: Odermatt wins first downhill of the winter – Sarrazin makes comeback",
+      "about": []
+    },
+    {
+      "title": "3 Am Runden Tisch: Sozialhilfe",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ieUk2X3dBUzVteXRQTFFmTVhnQTlQZW9iTmNlSTlWNTAwM2pOLWJzcFF1bWo2ODdqMlAwMHpmUVFOVjVNQTloQkFoNjFWUW5heVhEbWlqczBabjA?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-04T21:38:01.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "3 At the Round Table: Social assistance",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Highlights | SCR Altach 1",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3BSUmo0enRoZkw0ZnRkdFpCVjVxb3NXZGd4U25KR2wyNmFON2ZsV2ljYkVTUlAyTVZ3RktjcGNRRmlxemVtZTdMZFZlNGpHN3BXTzlIWjZpeUFQT3RIMmFQcXc0aS1JSEc5M0ZxYkZrY2h5M0tOTlpIbkdmc3J5VFpRbkZmdXZkdFVlNlFFYw?oc=5",
+      "outlet": "FC Red Bull Salzburg",
+      "outletUrl": "https://www.redbullsalzburg.at",
+      "published": "2026-12-05T00:02:43.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Highlights | SCR Altach 1",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Lueger trifft gegen Schottland: ÖFB-Girls holen Gruppensieg - NÖN.at - Niederösterreichische Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEF1SGFkalpkemdTUVF5VWpuVkZHZlZUWF9xcG1pcnJueVgydERMTVpoVUJWN2JaTnQzUzNDeVIxemQzeUpLUGVYT3B2U1lMX0VGTURsRnpMVGpjU0ZQRnp4UkdscTZHV2tJUkROZ3VtOFkwOXNsZ3Z4Ym50cTdyZUlWRndWR0JrNWJ0OVYzeC0xX3NaZGhDN2NzSHdjc3F6SkxZZE9CWkxqSnJTcGs1V2tFbTV4R3hiSjRjTDI0R2VrZ1VIZWc?oc=5",
+      "outlet": "NÖN.at - Niederösterreichische Nachrichten",
+      "outletUrl": "https://www.noen.at",
+      "published": "2026-12-04T22:18:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Lueger scores against Scotland: ÖFB girls take group win - NÖN.at - Niederösterreichische Nachrichten",
+      "about": [
+        "AT",
+        "GB"
+      ]
+    },
+    {
+      "title": "Sorge um Verschlüsselung: Bitcoin fällt auf Zweijahrestief",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DLUo2UzVCcVRjdk5KUVdZRHJNbkxtS1FWMHFaRnloYWxTQ1ZiZGZRVzhUZm9zQVJ4VmdSSHV5Wm9JWVR5SUE?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-04T20:41:25.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Concern over encryption: Bitcoin falls to two-year low",
+      "about": []
+    },
+    {
+      "title": "Marterbauer dürfte am 3. April nicht Parteichef werden",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSm9XazJwbkstUnJGamRYTGpJLWtUQUlITy1HNDlkNG5ZOTBfS2FJRkFjWWk0WklVSjRTRVJaSkRnU09nSGpOS04xZG0yUW1WSzJoRUI1RlVqTFZkQmhsRkRzVHl5TGgzOEprcFVxT2FDVGQtbFRvMW5PS1E1cTdwLXNqcld0LU1sR19saV9zcEoxcG8?oc=5",
+      "outlet": "DiePresse.com",
+      "outletUrl": "https://www.diepresse.com",
+      "published": "2026-12-04T09:28:06.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Marterbauer unlikely to become party leader on 3 April",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Restauriertes Rupertuskreuz kehrt nach zwei Jahren Pause in Salzburger Domquartier zurück",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZHRZVmRJcldFS3M0TUM5OEd4VVVwdENZMWxyXzk1NkxHaFFaRDJ0TnpPUTNQWnhua3VmVk9OaU9iOU5QQ3pvTGw5QzN1R1JmZVBoXzJmZ0FwNG9kVHdKbnBHU1ktWlFGYWRVa1lmdHV2a1R1Mzc3X3lhaFpfYzMtZU5rYWFzWUFCdW5XRWMwdFQ1YjlaczdET2NTNWJhTlVYNFV4WFRFQXowcXJ5ZV9hU1VFc1U2YkNuUVB4aURlb3hXRVhvTWJIcE1lYlYySHVwUFR0VWFVRU5YLXRKVC1reA?oc=5",
+      "outlet": "salzburg24",
+      "outletUrl": "https://www.salzburg24.at",
+      "published": "2026-12-04T13:52:06.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Restored Rupert's Cross returns to Salzburg Domquartier after two years' break",
+      "about": [
+        "AT"
+      ]
+    },
     {
       "title": "Grüne machen Weg für Wehrdienstreform frei, Tanner sieht „Wermutstropfen“",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSF8tMGd6cklVVTVRUFZLUnJoV1JmNEpuQ2RYTUxBc01YeVFXMUVXLVVUb2U2bFBnaTdnRFpoTjhQaktKQUxXSVBTQ25qSF9RS2NuSUpNdU0zZXBsYkpMWkNkRnJEcW9SQTVuMWNsVmtLbTAtemZmdkRaelg1MTlqNWV4QWlHY1dIaThMZDBNdEFwWDNTWjZRYTFhNkVqTFdES2NEbW5mdUtONXgtaFVnWnBsTXI?oc=5",
       "outlet": "Der Standard",
       "outletUrl": "https://www.derstandard.at",
       "published": "2026-12-04T12:37:00.000Z",
-      "outlets": 5,
-      "trending": true,
+      "outlets": 4,
+      "trending": false,
       "en": "Greens clear the way for military service reform, Tanner sees a \"catch\"",
       "about": [
         "AT"
       ]
     },
     {
-      "title": "Fünf Tote: Österreichischer Experte beurteilt Unfall in russischem Atomzentrum Sarow",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1FSLTZYcVlfN0lRRGhNV2ZUcUNVTHZFUXhYZlNwbV9TalIzNUhfZGpLOF9MZ25aZGhoSGhMVFVmMWZGNWJlMmk5TF9oWFhWX0p5aUxtYlo1Mk4wQWtVa1h2LTlEV3RUR3l3QVdjMmtQTDlWUEF6UVdLbmxiTXotTjlyZ3BXZXhZOFJiZ3E4Z2xNTjlrM2hxVjBlZnFIRTR3elNDQ044THNINzlVdFFnekRkNVpjSjRuNjhV?oc=5",
-      "outlet": "MeinBezirk.at",
-      "outletUrl": "https://www.meinbezirk.at",
-      "published": "2026-12-04T13:41:01.000Z",
+      "title": "Niedriger Vitamin-D-Spiegel im Winter",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTU1rX3dPaVFnSU4zc2hnd2JjRnhNQk9jU05aU0xGSmFkeUh2c0pUYS04NUt1cG14UXFTXzZpOS1CdGVWZ0U5RXkya3hTa0N0dDR6aHl3eGJvaEpCRlZDS3B2WlJ0WDhxbWszbGVabXpyOVdDMll0MV9UMmo5ZklnX2RsQ2VDNlkyU2dHdDRHZW1NNVBiSHYwVk1tQ3RGbGV0ZEV3?oc=5",
+      "outlet": "Oberösterreichische Nachrichten",
+      "outletUrl": "https://www.nachrichten.at",
+      "published": "2026-12-04T20:07:00.000Z",
       "outlets": 5,
-      "trending": true,
-      "en": "Five dead: Austrian expert assesses accident at Russian nuclear center Sarov",
+      "trending": false,
+      "en": "Low vitamin D levels in winter",
+      "about": []
+    },
+    {
+      "title": "Inklusion bringt Betrieben Fachkräfte und neue Chancen - NÖN.at - Niederösterreichische Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRUgyZjAtNTlfNlg5ZEFFU1RETi1tSU9ja3ptY2hXNy14dXFyQ1JRTkNLZWxrdzlERW84UzdTaUlkMlBSaElVdXd6b2lBTkRyMy1UcjBrNFpXaVExZFpZRkJRck9jMEM0Qy0yUFRfc2x1WVFEUWpFVGV3NTBtSVRrRXBoVGFta1JNdjBjNklsRDVCak9vRjB3bFI4MW5Yb2xST19LZ2h1VDY5cnBweC1YcjJmLWZQdlhRM2t4UHpqX2liNzFzcC1SRk16OVpPakcybDFTXw?oc=5",
+      "outlet": "NÖN.at - Niederösterreichische Nachrichten",
+      "outletUrl": "https://www.noen.at",
+      "published": "2026-12-04T16:00:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Inclusion brings companies skilled workers and new opportunities - NÖN.at - Niederösterreichische Nachrichten",
       "about": [
-        "RU",
         "AT"
       ]
     },
     {
-      "title": "Lkw gegen Straßenbahn: 21 Verletzte",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GNlNmaU9OaTRqa3lsNnlKMVNEemZGQmI1bFBsRXlxb0VtM1JaUDI2cWZwdDlFTGxTNnFfZ0plVlhJWmYzdlFaNWxCZDU?oc=5",
-      "outlet": "wien.ORF.at",
-      "outletUrl": "https://wien.orf.at",
-      "published": "2026-12-04T17:01:48.000Z",
-      "outlets": 1,
+      "title": "Russland: Rätseln über „Zwischenfall“ in Atominstitut",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85OFAzejVsZVZNUng0SkdBckFUc09oa2Q4QVM2cUMwT1NnVGFzYW5aeWtrNXhfYlJqUElEREc3cE01OTdKd3c?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-04T17:26:53.000Z",
+      "outlets": 4,
       "trending": false,
-      "en": "Truck versus tram: 21 injured",
+      "en": "Russia: Puzzling over \"incident\" at nuclear institute",
+      "about": [
+        "RU"
+      ]
+    },
+    {
+      "title": "Handels-KV - GPA mit erster Welle der Warnstreiks zufrieden",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdpOGI3cmliUlRyZUhpWHZhYU5uSjJ3N3BsaWphYTMyZDR6dC1ONXhkRVZWQVVFX1ByRmNUbHpaSnNYRUJRUFFybUx0dDl0ZkZmbWYwa3psOWg2V0x1SF8xNkt6RE01T1ROZzY3aVEyVktfeWJWSU1GTlhoRmVVVjJ2VW16Q0Q1a0VNX0cwYVppNkJkekpJVUZTSUtLTWpqSVlLMlh5MThTMkl5Qmc?oc=5",
+      "outlet": "Salzburger Nachrichten",
+      "outletUrl": "https://www.sn.at",
+      "published": "2026-12-04T13:42:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Trade collective agreement - GPA satisfied with first wave of warning strikes",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Ab 2028 oder 2029 - Österreich bietet Übernahme von OSZE-Vorsitz an",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yS3ZpekZWbWFJbFVlUHdmREJ5VEhjT2ZNeVhkZTNYYmdOU0F5OEQ3QUVtZjExajVtQW9kVmFoLTlUdw?oc=5",
+      "outlet": "Kronen Zeitung",
+      "outletUrl": "https://www.krone.at",
+      "published": "2026-12-04T21:45:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "From 2028 or 2029 - Austria offers to take over OSCE chairmanship",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Schwache Performance in Wien: ATX Prime zum Handelsende schwächer",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWjhIVHg3QVd6RUlrVEpMZHZRaGlJNk1fb3NxYUk4UnVQM1hrNzVjakpHM0FRdEJSZlh2OUFSd2FGX0VwM2R3RkQ2ejhmSjZOZUN0QnJ4Z1hLaUl6XzZNcHlxZkRNc1Y0Y1BCQkQ2NnVHMm9weGFJN0hwZFZrYURTV2lmS1JDSUNKNG05dWF1dVF3SjhURUROV0JqLXdMOUV2c0pxWEFUdFg2MmktdXVHUGQxSS0zLUE?oc=5",
+      "outlet": "Finanzen.net",
+      "outletUrl": "https://www.finanzen.net",
+      "published": "2026-12-04T16:57:42.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Weak performance in Vienna: ATX Prime weaker at close of trading",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Eisenkot will neue Regierung in Israel kommende Woche präsentieren",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQTktX2owcW9GUks2VFNrZkpaeW1ObFlvdWk0QW9BZl9rcnN5Z29jQVJ6b1MzaUxCQmVnOVZxM0gyQjN1ajNXSGRSWFB5Q0ZEMmQ5SmdlaVJScEttUm9XbWc2d01HU1FPaXZyZkJJVFV5YjV0aWRNcHE5WjFqRjNFNmRxdHcwZC1fR2JabUp6U1kwM0xqeFY2ejhtU1N0aFBQaEZWY3hqSVBwd2J0NFVrVE54cw?oc=5",
+      "outlet": "Der Standard",
+      "outletUrl": "https://www.derstandard.at",
+      "published": "2026-12-04T16:41:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Eisenkot wants to present new government in Israel next week",
+      "about": [
+        "IL"
+      ]
+    },
+    {
+      "title": "Österreichs Handballerinnen verlieren nach der Schlusssirene gegen Kroatien",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzdBUDdDZnZQRU4zZExfajRYcTlYSXgtSFdSUk5kWGZxVWhhcGVvb0xsR0dLSW5PWFNnSjhSWE5CaTZNLVNLRmZHOEtyOWFSU0UydWhjdDVKTWd6X1ZUbUtOMFAzR2ZKYlFKYjI4d2NjbWJ0dkhvRG5vaEtLdTNHbEJNSGEyVnNJUWktOXpDR2pMb19NcHZ3YWtBb1psU0VHVXJTekxrLUFDek1XbnFIV295RVdwR2QtUHJOczA0Q0k?oc=5",
+      "outlet": "Der Standard",
+      "outletUrl": "https://www.derstandard.at",
+      "published": "2026-12-04T19:21:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Austria's women's handball team lose to Croatia after final whistle",
       "about": []
+    },
+    {
+      "title": "Grüne stimmen mit Dreierkoalition für Zivildienstverlängerung",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jbnl3UUFjckI3eWV5N1R2SU9GcVd5dVJMay1uYVpKR2FWUTZDV2VTeVNoUUZhSGtEOExhREhVVy05WEFkUDJTQVB0NDRpQmRHNzEzTmMzNFJqTms?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-04T21:30:16.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Greens vote with three-party coalition for extension of civilian service",
+      "about": [
+        "AT"
+      ]
     },
     {
       "title": "Jensen Huang vor dem US-Senat: Nvidia-Chef ohne Glaubwürdigkeit",
@@ -61,80 +264,103 @@
       ]
     },
     {
-      "title": "Restauriertes Rupertuskreuz kehrt nach zwei Jahren Pause in Salzburger Domquartier zurück",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZHRZVmRJcldFS3M0TUM5OEd4VVVwdENZMWxyXzk1NkxHaFFaRDJ0TnpPUTNQWnhua3VmVk9OaU9iOU5QQ3pvTGw5QzN1R1JmZVBoXzJmZ0FwNG9kVHdKbnBHU1ktWlFGYWRVa1lmdHV2a1R1Mzc3X3lhaFpfYzMtZU5rYWFzWUFCdW5XRWMwdFQ1YjlaczdET2NTNWJhTlVYNFV4WFRFQXowcXJ5ZV9hU1VFc1U2YkNuUVB4aURlb3hXRVhvTWJIcE1lYlYySHVwUFR0VWFVRU5YLXRKVC1reA?oc=5",
-      "outlet": "salzburg24",
-      "outletUrl": "https://www.salzburg24.at",
-      "published": "2026-12-04T13:52:06.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Restored Rupert's Cross returns to Salzburg Domquartier after two years' break",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "Österreichs Wirtschaft verliert an Dynamik",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lcF85NWs1S0hYX0xNWWtRNEFSeG9RNUV1S3hFSnllZkh4cVVXSzlZcGtJVWwyS1VhQ0hwV2tTUWxVM19sU3lDZXF6ZFlCYjI3TXNMcUpnLVV2NTQ?oc=5",
-      "outlet": "ORF",
-      "outletUrl": "https://orf.at",
-      "published": "2026-12-04T12:36:35.000Z",
+      "title": "Javier Milei setzt auf Sanktionen gegen Ölförderung vor den Falklandinseln",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdWhkNmpPLTVOV0JwUVVWWUVzQzZYQURra3NOdjVLejg0RzRDaVpObGNkQ3JKUHE3VnNfb2NQVzJBSENOLTgxNXNYTUx3U0JSMkVFemdhQWtoaXh0dDRXM0l0RHpLdGJNSmFtUkxORWRWV2puTnU3TkRIVVNMX1RrREY4bnl1eno5R1lxUjk0UnN4ajloYUZ2MFlIRVpuMGtlX3BwNDU1c2M2Ulc3MS1IUS13YW9Xc1EwYkJ3aUo0WXhTTlE4b0p0bjkycVlOcEdPcmlUQmFMVXZKQmREWEZR?oc=5",
+      "outlet": "FAZ",
+      "outletUrl": "https://www.faz.net",
+      "published": "2026-12-04T20:12:03.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Austria's economy loses momentum",
+      "en": "Javier Milei relies on sanctions against oil exploration near the Falkland Islands",
       "about": [
-        "AT"
+        "AR",
+        "GB"
       ]
     },
     {
-      "title": "Mit Eisenkot, ohne Netanjahu: Neue Regierung in Israel dürfte fix sein",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hcVBqMXp6V0d1aTFaQUdtWUlMdG5DZU1MWDYxRDFLbzVlOTBkdEVtWkRtaTRTQlVGM2E0UzJtakdrOXJaMHBQMXFYdk9UQlZBd20tMUdyRmlpSUhkaFJ6ak1ORUlwU0Rzc3JYcmJodGNueF9FaG95YQ?oc=5",
-      "outlet": "Kurier",
-      "outletUrl": "https://kurier.at",
-      "published": "2026-12-04T14:23:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "With Eisenkot, without Netanyahu: new government in Israel likely to be certain",
-      "about": [
-        "IL"
-      ]
-    },
-    {
-      "title": "Wechsel in St. Pölten: Lorenz Mayr ist neuer Präsident der NÖ Landwirtschaftskammer",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY2pwNGNpTjc5d25KMmV5SlNILUVIU09oX2diUzNWWTY1MkUtRm5VeE16REhCaGR3MUFxcXJNMUhGdkhheWRCc2ZVMV9ZVS1WVFhmRzI4WllJTTFsY01BRjBqQ3NMN1EzQ19KSHR3VDZ1VlB3MWozUklQZDlnQ1pCVmtmOEpFdnZzTmE3dVZTOHYwS2M5LUE0YXB1bmJTTUdyd0NZc0hOZ2Y4R0xmMHFtT3Q4TTloSHlmT0tOMUtEMjg2dFE?oc=5",
-      "outlet": "MeinBezirk.at",
-      "outletUrl": "https://www.meinbezirk.at",
-      "published": "2026-12-04T13:34:40.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Change in St. Pölten: Lorenz Mayr is new president of the Lower Austrian Chamber of Agriculture",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "G20-Gipfel in Florida: Trump rechnet nicht mit Putins Teilnahme an G20-Gipfel",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEY4RkRTYk5FTXBDRTlDbHpmSlpTYXhDS0toQ3NlNkt5d0dKTURYZDdaeVJJR0ZyRWtQQWVtdVQzaW5kRVByY0FxQTlQZDhVenFEQnBpaXVTdHI5ODFad3MtNUVKNTVDcFZOZDBVb0NSRmk1YjhTOGJWV0Rwc2F5aXRTMUg2RE1vQUJINGVNRjNvUmZrWUJ2eVFOeXRadWpadUVaRzZR?oc=5",
-      "outlet": "DIE ZEIT",
-      "outletUrl": "https://www.zeit.de",
-      "published": "2026-12-04T17:14:55.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "G20 summit in Florida: Trump does not expect Putin to attend G20 summit",
-      "about": [
-        "US",
-        "RU"
-      ]
-    },
-    {
-      "title": "Parlament: TOP im Nationalrat am 11. Dezember 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWTFyS0ppTlFWejg5U3ZxU3M4UTc4LWlmdlRYWXlvbUZ1QWprX0p1Q25qUHE3YmZyVkNTZThhUDlIMHFfVjFBYjNJTC02ekVQcnNjTmhXNXV0dEpfRjFHT1J4SFRha3dXbC1WTUtqZWx0TlZmb0dSaVFoNjhZVTZxUmVfRUNKSWZEanJMeWV1TVBLQ3hycUQ4dTRJSFFJMG9vR3FzdU01SVA?oc=5",
-      "outlet": "OTS.at",
-      "outletUrl": "https://www.ots.at",
-      "published": "2026-12-04T12:54:02.000Z",
+      "title": "Parlament: TOP im Nationalrat am 11. Dezember 2026 (PK1202/04.12.2026)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16UXpsdjFkQ1hqLTR5Um5TQXAyaW1PVmN5RWZCZEtJZnY2aXBDY2QzVTRvdFYweF9RMTdidzhDWlBXaDMzaGx1VXYzb0ZGNkxmX1BjN0VNLWtjVXpsaGxFbE5MVE5SRW12?oc=5",
+      "outlet": "Parlament Österreich",
+      "outletUrl": "https://www.parlament.gv.at",
+      "published": "2026-12-04T12:51:06.000Z",
       "outlets": 3,
       "trending": false,
-      "en": "Parliament: agenda items in the National Council on 11 December 2026",
+      "en": "Parliament: Agenda items in the National Council on 11 December 2026 (PK1202/04.12.2026)",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Stärkster „El Nino“ noch bis mindestens März",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZzJTal9aYzV3ZjhBVzA1eGF6Zl9zY0cyMjdlZnlSYkxfTVlETWwyUmVpUWdPUFV2dG5WdlF4cW9seFkwY3Q3VjJmeWpBMnlhbkZqQlk0X0Vnd00?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-04T12:36:33.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "El Nino brings extreme weather conditions",
+      "about": []
+    },
+    {
+      "title": "Feuerwehr-Großeinsatz: Brand in Grazer Kult-Café",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlTldvZVBoZkh1Q0lrODNhYlh1LVhBeFpub3I1WFlNdVRkMDNkRTZzd2tsUUNUcEFJWUkwczZDU2lQWkpnOGF2eXk5cnZDUzhManE4WEdsaTMtZ2p5MERQUFJxRDFKUG55aE1KNi1PQm5OMXRXTVE?oc=5",
+      "outlet": "Kurier",
+      "outletUrl": "https://kurier.at",
+      "published": "2026-12-04T18:28:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Major fire brigade operation: Fire at Graz cult café",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "In Peking: - Edl bei Kurzbahn-WM über 100 m Delfin auf Rang 19",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE83MER3REU0UnBoMW1oWDdWRzJCZGRwV3E3RWVsZE9KVEpjMV9yeUw3dFJKOW1fM1FySlpGdEdoTWJoQQ?oc=5",
+      "outlet": "Kronen Zeitung",
+      "outletUrl": "https://www.krone.at",
+      "published": "2026-12-04T13:44:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "In Beijing: - Edl at short course World Championships over 100 m butterfly in 19th place",
+      "about": []
+    },
+    {
+      "title": "Diskussion in Tirol - Pensionssystem auf Kippe: „Rechtzeitig anpassen!“",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BOEhNQmpaZk5kYnBlWHU0dnZ6LXF6OXJYN0t3WklnRDZmdG80VV83R0hPSFBpQ3ZaQ0dsUVliblVBUQ?oc=5",
+      "outlet": "Kronen Zeitung",
+      "outletUrl": "https://www.krone.at",
+      "published": "2026-12-03T17:00:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Discussion in Tyrol - Pension system on the brink: \"Adjust in time!\"",
+      "about": [
+        "AT"
+      ]
+    },
+    {
+      "title": "Kreml: Putin nimmt nicht an G-20-Gipfel in den USA teil",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54NWhEcHF4UVAwQmE2Y1RTZjY5dm84dXVlZnpIazBFa205YWpjcG9MTWxTZk1ZRVVEdXBScTliek5WbExWOEE?oc=5",
+      "outlet": "ORF",
+      "outletUrl": "https://orf.at",
+      "published": "2026-12-04T17:26:53.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Kremlin: Putin not attending G20 summit in the USA",
+      "about": [
+        "RU",
+        "US"
+      ]
+    },
+    {
+      "title": "DSCHUNGEL WIEN muss wegen Kürzungen über 100 Vorstellungen streichen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGROc0JMM2FfaklTcmdDU1VSY2RvWGVOUnhoc01EZTRCZGx0djdNQjl0TU5DS2lsVnVXZWRDVUxxVXJzYV9IRUZKblB3V1U1cnBiZ3dZOXJfSGJMWUFYZDh3bjllS0RfdXVFWUJMOFZ6UzNreFVMS2VUTVZiMXhVdVQwN2syVGdnOGJSOHZXcUNnbUJ1SnBITmFteXRQeWdENmNV?oc=5",
+      "outlet": "Vienna.at",
+      "outletUrl": "https://www.vienna.at",
+      "published": "2026-12-04T17:16:47.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "DSCHUNGEL VIENNA has to cancel over 100 performances due to cuts",
       "about": [
         "AT"
       ]
@@ -153,239 +379,14 @@
       ]
     },
     {
-      "title": "Cannabiskonsum als „wahrscheinlich krebserregend“ eingestuft",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRng2VzB0dTdoYVFFQnhZX0thVFlxaXJvQ19kTGNaZGo1U2tuT2lvSDlFaHpTQkZNZHdRa1RpdklfOWlNODFlX3pZaU92bEh6WnJrb0Q4akNFaFRYRkxaanJVT3FMeG9xRXZKd1VPTThZdEpRQXhqOVNHSDJBclF1dVBSQkRmbVJfVXZWRkZ0YUh1WEhhXzYxS2VxVTU?oc=5",
-      "outlet": "Kurier",
-      "outletUrl": "https://kurier.at",
-      "published": "2026-12-04T15:04:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Cannabis consumption classified as \"probably carcinogenic\"",
-      "about": []
-    },
-    {
-      "title": "Hochschule Heiligenkreuz bekommt neuen Rektor",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tdVZXa0RVeHJtVDloWGVLMUNpWHFQay03VzhyTi1faGdvdXMzMDVEQXhUSVNaMlk1emJfdnV5dTZjZ0s0Y1FGWFFFMA?oc=5",
-      "outlet": "noe.ORF.at",
-      "outletUrl": "https://noe.orf.at",
-      "published": "2026-12-04T16:30:51.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Heiligenkreuz University gets new rector",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "Neue App soll helfen Stromkosten zu sparen",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KZmpaTFN3Z2ZTRnc2SjBycjZsYW1FMHdGSnMyUHFSZ2RXZ2RlWEZtTHJvaF9rYWQ5TWVtdnc0R0pIYll3MzVmOExUMA?oc=5",
-      "outlet": "noe.ORF.at",
-      "outletUrl": "https://noe.orf.at",
-      "published": "2026-12-04T13:39:03.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "New app aims to help save electricity costs",
-      "about": []
-    },
-    {
       "title": "Wien steigt bei Theater im Prater ein",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jWHB5bmgzS1E0Vjd0aFZqSHA1cTk0aE5QUGtRQjVCM1p1Nkh6OHlYRkdhZDNtXzhidVZWYllJVFBfYTR0RVVXbFdpOG0?oc=5",
       "outlet": "wien.ORF.at",
       "outletUrl": "https://wien.orf.at",
-      "published": "2026-12-04T16:30:00.000Z",
+      "published": "2026-12-04T16:35:32.000Z",
       "outlets": 5,
       "trending": false,
       "en": "Vienna joins Theater im Prater",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "Gemüseernte fiel 2026 geringer aus als üblich",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1SUhnVUdTeWpxU0RnLUhFWVgwV0djNHl5bFI0Vkc0amFvWlBUNmM3eWMtRHdTcmVlVFh1bnhMU2xmZGxWVjBkbng1WEllaXRqMFB1Nm9pblFwa0k?oc=5",
-      "outlet": "ORF",
-      "outletUrl": "https://orf.at",
-      "published": "2026-12-04T16:22:20.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Vegetable harvest in 2026 was lower than usual",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "China schickt die Militärroboter los",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdm90eGpPZ1d1QWppcFdRN3JqR1JOaWJjbHF5ZG1ya2RVaXFqSDV3Q1VIa3dLMUlmdEtwUWhSdTJ4WTZsczRzTkZkMlJ3N0xRdGdhZllwMExfQ2ktcWQzMmt2Y1MtU21jSHpxNnBaMVVJWXk3OWRzb2ZfWVpGdUNody1iYjVfRjFkd2swQ2xqd1BqbXdlcWFzdHFONmNZOE50MklOWFp3?oc=5",
-      "outlet": "FAZ",
-      "outletUrl": "https://www.faz.net",
-      "published": "2026-12-04T15:45:40.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "China sends out military robots",
-      "about": [
-        "CN"
-      ]
-    },
-    {
-      "title": "Einigung bei Zivildienstreform: WeltWegWeiser begrüßt Erhalt der internationalen Freiwilligendienste als Zivilersatzdienst",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRUtDcnVMcVBlaEVOVjEzX1RRNEdsODRhWjJ6bEZldWpLdjJndUlzNEx6SnAxUHR5SHFuSGJJc1o1c1dkQlh4MlRCbnN1aVBNcmNrRS1COGRWU2RXbzRtWEJuMVNmNldwTzlnT3JoaTBvd0trbHlDSmlFa1FpZzlXYzcyQTJ0MGt1THdXRmNqcVhsTEpGUkJDZndiYi0yZUppNkFibUxMOW83QThJek9pVlItTXRBdlRid1J0OU9udDFLVFU0VmQ4VjctZFpRMk91bXFRcVd0amFxTV96cGViX3pGS2NObUxOTGRUT1hSMUFxVWFFeXhRRExOUlU3b2c0QjJDM1M1NzI0STRN?oc=5",
-      "outlet": "OTS.at",
-      "outletUrl": "https://www.ots.at",
-      "published": "2026-12-04T15:41:02.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Agreement on civilian service reform: WeltWegWeiser welcomes retention of international volunteer services as alternative civilian service",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "El Nino bringt extreme Wetterbedingungen",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZzJTal9aYzV3ZjhBVzA1eGF6Zl9zY0cyMjdlZnlSYkxfTVlETWwyUmVpUWdPUFV2dG5WdlF4cW9seFkwY3Q3VjJmeWpBMnlhbkZqQlk0X0Vnd00?oc=5",
-      "outlet": "ORF",
-      "outletUrl": "https://orf.at",
-      "published": "2026-12-04T12:36:33.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "El Nino brings extreme weather conditions",
-      "about": []
-    },
-    {
-      "title": "Italien erwägt Beteiligung an Rückkehrzentrum in Ruanda",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNTBtUDg0eFJnVEV6ZEt2SWZ1QUNnODF2d2tHcWpnMkhkbnJzdTJVM3lReGk5djM1cU41azRlamtPajVkaG5peU94bUNBUFB5eEpzc1huaUZHcE5NclRuenl0YS0zeGpTS0ktUVZIcjNlM29WZnRBVUZPcXh4dXhjYS1TaFNzQk5EWGhsTERmOXdiVEJjZHEwTTlzUVpvbm0tSGRjWV9xaw?oc=5",
-      "outlet": "Der Standard",
-      "outletUrl": "https://www.derstandard.at",
-      "published": "2026-12-04T11:11:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Italy considers participating in return center in Rwanda",
-      "about": [
-        "IT",
-        "RW"
-      ]
-    },
-    {
-      "title": "„Auszeit-WGs“: Jetzt eskaliert der Streit zwischen Wien und Bund",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWGh2RlU3RlFjWkRiSGdrUTRERUw2MmxOUjJLaTFoMVVORUtLQzR3ZVlyTmxVczdmNXVLWGRKcE5pOXF0bXVLZlJzLVBQZkwzMzhaT0JPZUgzR05EMWczdTJRSGU4SnlsRWc3Q3pieHI3NHEyMzdid05tcGdRMW1Ia0hNVUtuNkhuUmVlYTZqMEZkZFZhVDE0?oc=5",
-      "outlet": "Vienna.at",
-      "outletUrl": "https://www.vienna.at",
-      "published": "2026-12-04T15:37:25.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "\"Time-out shared flats\": dispute between Vienna and the federal government escalates",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "Bauhaus-Jubiläum: Festung der Moderne im AfD-Kernland",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RRDMwc2FZM20wSlpFTWxrNlh4ajViQWIyU2xyUkFXYkdOYUZ4QlFjV2E0ek9yaGpmS1NVc2NRMC1UbUdrMWc?oc=5",
-      "outlet": "ORF",
-      "outletUrl": "https://orf.at",
-      "published": "2026-12-04T15:17:29.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Bauhaus anniversary: fortress of modernism in AfD heartland",
-      "about": [
-        "DE"
-      ]
-    },
-    {
-      "title": "Hizbullah unter Druck: Libanon droht eine Zerreißprobe",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXYwWTVKMkIyN0ZZc2loTUI4TXNkcVY5SzBrVDgxaWJRVlJLc0ZsbEFCaVFPRnI1cUNNbXBMaGFuSVJwbU5VSjBLRm1fbWV2NUlaUS1HUFVrZTNZYWZWSkJZSU9YcGd1eldMYmptcDRtbHppQXJjTnlsMlo0Ni1hY1pKRjAzdkF6anZSZWJIbF9za2stN2RfdFVGZGNqZDFTaE9nVVByalh6SEkzY0lVazQtYw?oc=5",
-      "outlet": "FAZ",
-      "outletUrl": "https://www.faz.net",
-      "published": "2026-12-04T15:11:57.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Hezbollah under pressure: Lebanon faces a crisis",
-      "about": [
-        "LB"
-      ]
-    },
-    {
-      "title": "Wiener Börse (Mittag) - ATX verliert 1,2 Prozent",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWtLX1ZyUFRydmg0SVBWbHNFOUpTajFGbHZDaHFWVlN0Sk1vQmpCY0lIaDVDeWRFLXpYOEtaVlRhR1hTSmFCT0dPazNTd3doYk5pQUZGNTB6NFFkZi1RbUdfaUdydDhWMkhfYnB3UlRKX19mVW1RRFNDOTNWdTlHYzhoQnVVQVlVc01kSWFxUkNLYTU1MWJ4RVgyWDByQjBLQW1MQw?oc=5",
-      "outlet": "Wiener Börse",
-      "outletUrl": "https://www.wienerborse.at",
-      "published": "2026-12-04T11:03:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Vienna Stock Exchange (midday) - ATX loses 1.2 percent",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "Corona-Zahlen steigen in Österreich rasant",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcm12UFF2eG5lOEV4c2lIbVhNb3c1ZF9hSEFCdk5NZkR5dmh1czJLNEpZLXBtR3c2Z0xVZHNObklWd1VJb1FEUGYtT2F2dk9GV01jZFdhaXI4UnZZTEoyeG5JRVg2cUJESngzbHhySVNOOTA0cXUxb3VEQTVENFZSQQ?oc=5",
-      "outlet": "oe24",
-      "outletUrl": "https://www.oe24.at",
-      "published": "2026-12-04T14:46:23.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Corona figures rising rapidly in Austria",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "Postakute Infektionssyndrome sind unabhängig vom Erreger",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODdITEtJaGF1RU1CbWsyVGtPeVoyQVFhbldPTEhPWkFHT1FjMEd0N3hCRWppNWsyYVlpcFh2R21TSGV2TW1nTlQ1U25fOXdnNzdmTHJKbnZiMDNYMzNFalZjRExDUEFUUmd4RmJLc18zMVM1ZFh1OVdjM1VDd3lzZWxXcnB3ZEIwd0Q4UFVhQVZlbmEyTUtkeW13WTB0SUl4NERoWG93?oc=5",
-      "outlet": "medonline",
-      "outletUrl": "https://medonline.at",
-      "published": "2026-12-04T17:03:00.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "Post-acute infection syndromes are independent of the pathogen",
-      "about": []
-    },
-    {
-      "title": "Beitragsjahre statt starrem Pensionsalter",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOempXMGJxcWhjVFowYWU0eE9ManlkUTZZXzN3OGd1QnhnUDZjVl85U3UzM3ExOEpZdUJLUXlKVGZfMjhxa0JSTktSMzVHMnNvT0xCTk9UU25GZ0Rod3cwUjdDOU9EeFNsbWVQaldiUVJIZFBmdXp5SFlzM3pzT3JtNXRlcTF1bUtLX3ZKSGgxVnBqcDNHZEhEUExXZmh3TW8?oc=5",
-      "outlet": "Salzburger Nachrichten",
-      "outletUrl": "https://www.sn.at",
-      "published": "2026-12-04T14:35:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Contribution years instead of rigid retirement age",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "NÖAAB an Justizministerin Sporrer: „Schaffung von Planstellen ist wichtig – aber die Justizwache bleibt wieder auf der Strecke!“",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRHRxM1c3Mmc3MnNPSG16WlVsX1d5cF92ZEc4VjRtNVlibTVoa3ZGZzNXMGo0a0FzYm5RTTRLRTJJLVdCRF9QVUxSYWRkSHJZWnhKeVpYcVNfakpmQnlvNGNwZGJYOGlwaDU3OTNqQjJnZEdHYzNxbVZka05vMjZ1Z1p0LTlEV1Z0NXhfam8tZ0pKLUdiMnd6ZkpMT2Nta21nMEFoeXZZWEh1QmxFWmlyLUxvUDhtS29aNnQxR0d6Vm1XNjNWMHRxNE1NZXptN2hheHBGRURidU0wX2RpMVJiSjBHOV81QXdoZkpGQ3c5eFBxQ1hZWWpZclF6TmVzalpoRHprcTd1V0JId2U2?oc=5",
-      "outlet": "OTS.at",
-      "outletUrl": "https://www.ots.at",
-      "published": "2026-12-04T07:59:32.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "NÖAAB to Justice Minister Sporrer: \"Creating posts is important – but the prison guard service is again being left behind!\"",
-      "about": [
-        "AT"
-      ]
-    },
-    {
-      "title": "In gerauchter Form - Expertenbericht: Cannabis ist wohl krebserregend",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBCZFhUdEZOLXhJeUlXcExIQ3hDUk9Ib1ZvYnp2Wnc3Z1JnQVp5R0g4bjlkWExpNVdjUjlCc2FQSU94dw?oc=5",
-      "outlet": "Kronen Zeitung",
-      "outletUrl": "https://www.krone.at",
-      "published": "2026-12-04T14:07:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "In smoked form – expert report: cannabis is probably carcinogenic",
-      "about": []
-    },
-    {
-      "title": "Weihnachten: Ausgaben sinken",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwTVJIcWpITHlHdy1ObDZ4emNBQlk3cDg1aGd6bUEyOXFJSzVJVGdKX3hnU1lFUnZQNnlKbWZ1M3VDR1hNLUZPbVJSTQ?oc=5",
-      "outlet": "ooe.ORF.at",
-      "outletUrl": "https://ooe.orf.at",
-      "published": "2026-12-04T13:57:21.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Christmas: spending falls",
       "about": [
         "AT"
       ]
