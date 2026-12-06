@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T14:00:59.862Z",
+  "updated": "2026-12-06T22:17:44.288Z",
   "fetched": {
-    "societies": "2026-12-06T14:00:59.862Z",
-    "uncr": "2026-12-06T14:00:59.862Z"
+    "societies": "2026-12-06T22:17:44.288Z",
+    "uncr": "2026-12-06T22:17:44.288Z"
   },
   "societies": {
     "AF": {
@@ -2459,23 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "donate.redcrossredcrescent.org/ifrc/colombia-earthquake": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-11-29T22:11:09.490Z",
-      "chain": [
-        "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/",
-        "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
-      ]
-    },
-    "donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~mi-donativo": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-11-29T22:11:09.490Z",
-      "chain": [
-        "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~mi-donativo?_cv=1"
-      ]
-    },
     "local4:ifrc-earthquake-8060:donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Indonesia\"",
@@ -2625,154 +2608,182 @@
         "https://ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto-SAJU"
       ]
     },
-    "cruzroja.org.pa/donar": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-05T21:01:16.437Z",
-      "chain": [
-        "https://cruzroja.org.pa/donar/"
-      ],
-      "blocked": true
-    },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-05T21:01:16.437Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-05T21:01:16.437Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "asks for crypto, as scams do",
-      "checked": "2026-12-05T21:01:16.437Z",
-      "chain": [
-        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
-      ]
-    },
-    "ifrc.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-05T21:01:16.437Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/colombia-earthquake-2026"
-      ],
-      "blocked": true
-    },
     "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/"
       ],
       "place": "Nepal",
       "name": "Oxfam GB",
-      "title": "Oxfam GB | Nepal Floods Appeal",
-      "checked": "2026-12-06T14:00:59.862Z"
+      "title": "Oxfam GB | Nepal Floods Appeal"
     },
     "local4:ifrc-flood-8073:childrenofadam.org/all-appeals/nepal-emergency": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://childrenofadam.org/all-appeals/nepal-emergency/"
       ],
       "place": "Nepal",
       "name": "Children of Adam",
-      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam",
-      "checked": "2026-12-06T14:00:59.862Z"
+      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
     },
     "local4:ifrc-flood-8073:embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal"
       ],
       "place": "Nepal",
       "name": "Embrace Relief",
-      "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief",
-      "checked": "2026-12-06T14:00:59.862Z"
+      "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief"
     },
     "ifrc.org/emergency/nepal-flash-floods-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
       ],
-      "blocked": true,
-      "checked": "2026-12-06T14:00:59.862Z"
+      "blocked": true
     },
     "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      ],
-      "checked": "2026-12-06T14:00:59.862Z"
+      ]
     },
     "go.ifrc.org/countries/85": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://go.ifrc.org/countries/85"
-      ],
-      "checked": "2026-12-06T14:00:59.862Z"
+      ]
     },
     "local4:ifrc-flood-8050:worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Myanmar\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://www.worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar/"
       ],
       "place": "Myanmar",
-      "title": "Donate to Support Children Affected by Flooding in Myanmar – WORLDCHEFS WITHOUT BORDERS",
-      "checked": "2026-12-06T14:00:59.862Z"
+      "title": "Donate to Support Children Affected by Flooding in Myanmar – WORLDCHEFS WITHOUT BORDERS"
     },
     "redcross.org.mm/donate/donate-now": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://www.redcross.org.mm/donate/donate-now/"
-      ],
-      "checked": "2026-12-06T14:00:59.862Z"
+      ]
     },
     "local4:ifrc-earthquake-8055:oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Colombia\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake/"
       ],
       "place": "Colombia",
       "name": "Oxfam GB",
-      "title": "Oxfam GB | Colombia Earthquake Appeal",
-      "checked": "2026-12-06T14:00:59.862Z"
+      "title": "Oxfam GB | Colombia Earthquake Appeal"
     },
     "local4:ifrc-earthquake-8055:rescue.org/help-survivors-of-Colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Colombia\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://www.rescue.org/help-survivors-of-Colombia-earthquake"
       ],
       "place": "Colombia",
       "name": "International Rescue Committee",
-      "title": "Colombia earthquake: Donate to help survivors | International Rescue Committee",
-      "checked": "2026-12-06T14:00:59.862Z"
+      "title": "Colombia earthquake: Donate to help survivors | International Rescue Committee"
     },
     "donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-06T14:00:59.862Z",
       "chain": [
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
+      ]
+    },
+    "cruzroja.org.pa/donar": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzroja.org.pa/donar/"
       ],
-      "checked": "2026-12-06T14:00:59.862Z"
+      "blocked": true,
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "redcross.or.ke/drought-emergency-2026": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://redcross.or.ke/drought-emergency-2026/"
+      ],
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "local4:ifrc-flood-8073:charity.friscobasecamp.com/programs/rasuwa-flash-flood": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Nepal\"",
+      "chain": [
+        "https://charity.friscobasecamp.com/programs/rasuwa-flash-flood"
+      ],
+      "place": "Nepal",
+      "name": "Basecamp Charity",
+      "title": "Rasuwa Flash Flood Emergency Relief | Basecamp Charity",
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
+      "ok": false,
+      "reason": "asks for crypto, as scams do",
+      "chain": [
+        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
+      ],
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "donate.redcrossredcrescent.org/ifrc/colombia-earthquake": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/",
+        "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
+      ],
+      "checked": "2026-12-06T22:17:44.288Z"
+    },
+    "ifrc.org/emergency/colombia-earthquake-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/colombia-earthquake-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-06T22:17:44.288Z"
     }
   }
 }

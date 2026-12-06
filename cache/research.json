@@ -28,7 +28,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-06T14:00:59.862Z",
+    "seen": "2026-12-06T22:17:44.288Z",
     "donationSearched": "2026-12-05T11:13:23.702Z",
     "directSearched": "2026-12-05T11:13:23.702Z",
     "directSearchVersion": 2
@@ -117,7 +117,7 @@
       }
     ],
     "membersHash": "gdacs,news|BR,CO,CR,GY,PA,SR,VE#1ad5a994",
-    "seen": "2026-12-06T14:00:59.862Z",
+    "seen": "2026-12-06T22:17:44.288Z",
     "donationSearched": "2026-12-06T03:39:57.853Z",
     "directSearched": "2026-12-06T03:39:57.853Z",
     "directSearchVersion": 2
@@ -148,95 +148,41 @@
     ],
     "sources": [],
     "membersHash": "gdacs|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#816b6171",
+    "seen": "2026-12-06T22:17:44.288Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-06T14:00:59.862Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-04T17:28:37.856Z",
+    "at": "2026-12-06T22:17:44.288Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought affecting East Africa and the Central Sahel began on 21 May 2026. As of 2 December 2026, FEWS NET reports dry conditions persisting across East and Southern Africa, and a Climate Prediction Center outlook expects dry conditions in East Africa to continue. The named impacts are mostly in South Sudan, where Warrap State has drought-like conditions and over 736,000 people face acute food insecurity.",
+    "searches": 4,
+    "summary": "",
     "ongoing": true,
-    "places": [
+    "places": [],
+    "figures": [],
+    "donation": [
       {
-        "name": "Warrap",
-        "country": "SS",
-        "kind": "region",
-        "impact": "Dry waterways; people digging for water manually"
+        "url": "https://redcross.or.ke/drought-emergency-2026/",
+        "org": "Kenya Red Cross Society",
+        "kind": "society",
+        "note": "National Kenya drought appeal page with a donate button, not regional.",
+        "specific": false
       },
       {
-        "name": "Upper Nile",
-        "country": "SS",
-        "kind": "region",
-        "impact": "Credible famine risk in four counties"
-      },
-      {
-        "name": "Jonglei",
-        "country": "SS",
-        "kind": "region",
-        "impact": "Credible famine risk in four counties"
-      },
-      {
-        "name": "Eastern South Sudan",
-        "country": "SS",
-        "kind": "region",
-        "impact": "30-day rainfall 25–100 mm below average"
+        "url": "https://www.ifrc.org/appeals?ac=MDRSY003",
+        "org": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+        "kind": "society",
+        "note": "Appeal listing for an Ethiopia-only drought DREF, not a donation page.",
+        "specific": false
       }
     ],
-    "figures": [
-      {
-        "label": "People facing acute food insecurity in…",
-        "value": "more than 736,000 people",
-        "sourceName": "unmiss.unmissions.org",
-        "sourceUrl": "https://unmiss.unmissions.org/en/news/severe-drought-conditions-driving-conflict-between-humans-into-a-battle-with-animals-for-survival"
-      },
-      {
-        "label": "People struggling to find food each…",
-        "value": "7.8 million people",
-        "sourceName": "allafrica.com",
-        "sourceUrl": "https://allafrica.com/stories/202609160001.html"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-03-2026-december-09-2026",
-        "title": "Global Weather Hazards Summary, December 03, 2026"
-      },
-      {
-        "name": "cpc.ncep.noaa.gov",
-        "url": "https://www.cpc.ncep.noaa.gov/products/international/africa/africa_hazard.pdf",
-        "title": "Climate Prediction Center's Africa Hazards Outlook For DOS ..."
-      },
-      {
-        "name": "unmiss.unmissions.org",
-        "url": "https://unmiss.unmissions.org/en/news/severe-drought-conditions-driving-conflict-between-humans-into-a-battle-with-animals-for-survival",
-        "title": "Severe drought conditions driving conflict between humans into a battle with animals for survival"
-      },
-      {
-        "name": "news.un.org",
-        "url": "https://news.un.org/en/story/2026/04/1167402",
-        "title": "Over half of South Sudan’s population faces acute hunger crisis"
-      },
-      {
-        "name": "welthungerhilfe.org",
-        "url": "https://www.welthungerhilfe.org/fileadmin/pictures/publications/en/fact-sheets/topics/2026-october-el-nino-potential-implications-briefing-whh.pdf",
-        "title": "Strengthening 2026 El Niño - Welthungerhilfe"
-      },
-      {
-        "name": "media.un.org",
-        "url": "https://media.un.org/unifeed/en/asset/d362/d3627114",
-        "title": "GENEVA / SOUTH SUDAN HUNGER CRISIS"
-      }
-    ],
-    "membersHash": "gdacs,ifrc,news|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#13a1083e",
-    "seen": "2026-12-06T14:00:59.862Z",
-    "donationSearched": "2026-12-04T17:28:37.856Z",
-    "directSearched": "2026-12-04T17:28:37.856Z",
-    "directSearchVersion": 2
+    "sources": [],
+    "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
+    "donationSearched": "2026-12-06T22:17:44.288Z",
+    "directSearched": "2026-12-06T22:17:44.288Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-06T22:17:44.288Z"
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -265,6 +211,76 @@
       }
     ],
     "membersHash": "gdacs,usgs|CN#a49711a3"
+  },
+  "gdacs-flood-fl-1104239": {
+    "at": "2026-12-06T22:17:44.288Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Flooding in Kuala Langat district, Selangor, Malaysia, with evacuations in late November and early December. The 15 October 2026 start date is not confirmed; the earliest Kuala Langat flooding found was 8 November. On 6 December the last two relief centres closed and all 129 remaining evacuees returned home. Clean-up of about 50 affected homes continues.",
+    "ongoing": false,
+    "places": [
+      {
+        "name": "Kuala Langat",
+        "admin": "Selangor",
+        "country": "MY",
+        "kind": "district",
+        "impact": "Main affected area; flooding and evacuations"
+      },
+      {
+        "name": "Shah Alam",
+        "admin": "Selangor",
+        "country": "MY",
+        "kind": "city",
+        "impact": "Evacuees sheltered there in early December"
+      },
+      {
+        "name": "Klang",
+        "admin": "Selangor",
+        "country": "MY",
+        "kind": "city",
+        "impact": "Evacuees sheltered there in early December"
+      },
+      {
+        "name": "Bukit Tadom",
+        "country": "MY",
+        "kind": "town",
+        "impact": "Relief centres; homes cleared of flood debris"
+      },
+      {
+        "name": "Labohan Dagang",
+        "country": "MY",
+        "kind": "town",
+        "impact": "Relief centre; homes cleared of flood debris"
+      },
+      {
+        "name": "Kampung Paya Rumput",
+        "country": "MY",
+        "kind": "town",
+        "impact": "Affected homes cleared by volunteers"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Evacuees",
+        "value": "129 people from 33 families",
+        "sourceName": "malaymail.com",
+        "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/06/selangors-last-two-flood-relief-centres-close-all-129-remaining-evacuees-return-home/246211"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "malaymail.com",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/06/selangors-last-two-flood-relief-centres-close-all-129-remaining-evacuees-return-home/246211",
+        "title": "Selangor’s last two flood relief centres close, all 129 remaining evacuees return home"
+      },
+      {
+        "name": "mediaselangor.com",
+        "url": "https://mediaselangor.com/en/2026/11/405895",
+        "title": "Intense rainfall, high tides caused flooding in Kuala Langat — JPS"
+      }
+    ],
+    "membersHash": "gdacs,news|MY#75b6f8db"
   },
   "ifrc-earthquake-8055": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -414,6 +430,10 @@
       }
     ],
     "membersHash": "ifrc|CO#46a7ee3f",
+    "seen": "2026-12-06T22:17:44.288Z",
+    "donationSearched": "2026-12-06T14:00:59.862Z",
+    "directSearched": "2026-12-06T14:00:59.862Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake/",
@@ -457,11 +477,7 @@
     ],
     "hubs": [
       "https://www.gofundme.com/c/act/colombia-earthquake-relief"
-    ],
-    "donationSearched": "2026-12-06T14:00:59.862Z",
-    "directSearched": "2026-12-06T14:00:59.862Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-06T14:00:59.862Z"
+    ]
   },
   "ifrc-earthquake-8060": {
     "at": "2026-12-05T11:13:23.702Z",
@@ -582,7 +598,7 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-06T14:00:59.862Z",
+    "seen": "2026-12-06T22:17:44.288Z",
     "donationSearched": "2026-12-05T11:13:23.702Z",
     "directSearched": "2026-12-05T11:13:23.702Z",
     "directSearchVersion": 2,
@@ -700,6 +716,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|MM#41a7e660",
+    "seen": "2026-12-06T22:17:44.288Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
     "directSearchVersion": 2,
@@ -711,8 +728,7 @@
         "note": "School supply sets for children in flood-hit areas, aiming for 5,000 to 10,000.",
         "title": "Donate to Support Children Affected by Flooding in Myanmar"
       }
-    ],
-    "seen": "2026-12-06T14:00:59.862Z"
+    ]
   },
   "ifrc-flood-8073": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -873,6 +889,10 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
+    "seen": "2026-12-06T22:17:44.288Z",
+    "donationSearched": "2026-12-06T14:00:59.862Z",
+    "directSearched": "2026-12-06T14:00:59.862Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/nepal-flood-relief-fund/",
@@ -933,11 +953,7 @@
         "note": "Shelter, food and medical aid for Rasuwa flood survivors.",
         "title": "Rasuwa Flash Flood Emergency Relief"
       }
-    ],
-    "donationSearched": "2026-12-06T14:00:59.862Z",
-    "directSearched": "2026-12-06T14:00:59.862Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-06T14:00:59.862Z"
+    ]
   },
   "usgs-earthquake-us6000ucly": {
     "at": "2026-12-05T11:13:23.702Z",
