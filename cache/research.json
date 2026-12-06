@@ -28,39 +28,99 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-05T11:13:23.702Z",
     "directSearched": "2026-12-05T11:13:23.702Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
-    "at": "2026-12-05T11:13:23.702Z",
+    "at": "2026-12-06T03:39:57.853Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "",
+    "searches": 3,
+    "summary": "As of 2 December 2026, drought continues in the Panama Canal watershed. The Panama Canal Authority (ACP) reported November 2026 as the driest month in the canal's hydrological record. Gatún Lake is near its five-year average level, and the ACP began drawing on reserves on 11 November. Daily transits are capped at 34 ships. The Neopanamax draft limit falls from 50 ft to 49 ft on 27 December 2026.",
     "ongoing": true,
-    "places": [],
-    "figures": [],
+    "places": [
+      {
+        "name": "Gatún Lake",
+        "country": "PA",
+        "kind": "site",
+        "impact": "Low water; ACP drawing on reserves"
+      },
+      {
+        "name": "Alhajuela Lake",
+        "country": "PA",
+        "kind": "site",
+        "impact": "Low water levels"
+      },
+      {
+        "name": "Panama Canal",
+        "country": "PA",
+        "kind": "site",
+        "impact": "Daily transits cut to 34 ships"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Rainfall in canal basin, to 27 November",
+        "value": "84.2 mm against historical average of 375.5 mm",
+        "sourceName": "larepublica.pe",
+        "sourceUrl": "https://larepublica.pe/mundo/2026/12/03/el-fenomeno-de-el-nino-provoca-nuevas-restricciones-en-el-canal-de-panama-tras-el-noviembre-mas-seco-de-su-historia-233625"
+      },
+      {
+        "label": "Gatún Lake level, 2 Dec 2026",
+        "value": "86.29 ft",
+        "sourceName": "prensa.com",
+        "sourceUrl": "https://www.prensa.com/economia/canal-de-panama-reducira-a-49-pies-el-calado-de-los-buques-neopanamax-ante-la-falta-de-lluvias/"
+      },
+      {
+        "label": "Alhajuela Lake level, 2 Dec 2026",
+        "value": "251.27 ft",
+        "sourceName": "pancanal.com",
+        "sourceUrl": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
+      },
+      {
+        "label": "Daily transit cap",
+        "value": "34 vessels a day",
+        "sourceName": "maritime-executive.com",
+        "sourceUrl": "https://maritime-executive.com/article/panama-canal-cuts-neopanamax-draft-after-driest-november-on-record"
+      }
+    ],
     "donation": [
       {
         "url": "https://cruzroja.org.pa/donar/",
         "org": "Cruz Roja Panameña",
         "kind": "society",
-        "note": "General donation fund, not for this drought; currency unverified.",
-        "specific": false
-      },
-      {
-        "url": "https://cruzroja.or.cr/en/info/donaciones/",
-        "org": "Costa Rica Red Cross",
-        "kind": "society",
-        "note": "General donation page, not for this drought.",
+        "note": "General donation page of Cruz Roja Panameña, not specific to this drought.",
         "specific": false
       }
     ],
-    "sources": [],
-    "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-05T21:01:16.437Z",
-    "donationSearched": "2026-12-05T11:13:23.702Z"
+    "sources": [
+      {
+        "name": "pancanal.com",
+        "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+        "title": "The Panama Canal Announces Draft Adjustment as Part of Its Operational Water Strategy - Autoridad del Canal de Panamá"
+      },
+      {
+        "name": "maritime-executive.com",
+        "url": "https://maritime-executive.com/article/panama-canal-cuts-neopanamax-draft-after-driest-november-on-record",
+        "title": "Panama Canal Cuts Neopanamax Draft After Driest November on Record"
+      },
+      {
+        "name": "splash247.com",
+        "url": "https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
+        "title": "Driest November on record forces Panama Canal to backtrack - Splash247"
+      },
+      {
+        "name": "telesurenglish.net",
+        "url": "https://www.telesurenglish.net/panama-canal-1st-transit-restriction/",
+        "title": "Panama Canal Implements First Transit Restriction of 2026 Due to Drought"
+      }
+    ],
+    "membersHash": "gdacs,news|BR,CO,CR,GY,PA,SR,VE#1ad5a994",
+    "donationSearched": "2026-12-06T03:39:57.853Z",
+    "directSearched": "2026-12-06T03:39:57.853Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-06T03:39:57.853Z"
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-03T08:07:57.158Z",
@@ -176,7 +236,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#816b6171",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-03T08:07:57.158Z",
     "directSearched": "2026-12-03T08:07:57.158Z",
     "directSearchVersion": 2,
@@ -270,7 +330,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#13a1083e",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-04T17:28:37.856Z",
     "directSearched": "2026-12-04T17:28:37.856Z",
     "directSearchVersion": 2
@@ -412,7 +472,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|CO#46a7ee3f",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-05T11:13:23.702Z",
     "direct": [
       {
@@ -569,7 +629,7 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-05T11:13:23.702Z",
     "directSearched": "2026-12-05T11:13:23.702Z",
     "directSearchVersion": 2,
@@ -743,7 +803,7 @@
       }
     ],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-04T07:13:35.284Z"
   },
   "ifrc-flood-8073": {
@@ -872,7 +932,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-05T21:01:16.437Z",
+    "seen": "2026-12-06T03:39:57.853Z",
     "donationSearched": "2026-12-04T07:13:35.284Z",
     "directSearched": "2026-12-04T07:13:35.284Z",
     "directSearchVersion": 2,
