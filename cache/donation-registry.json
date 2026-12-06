@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T03:39:57.853Z",
+  "updated": "2026-12-06T14:00:59.862Z",
   "fetched": {
-    "societies": "2026-12-06T03:39:57.853Z",
-    "uncr": "2026-12-06T03:39:57.853Z"
+    "societies": "2026-12-06T14:00:59.862Z",
+    "uncr": "2026-12-06T14:00:59.862Z"
   },
   "societies": {
     "AF": {
@@ -2459,53 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "local4:ifrc-flood-8073:chay-ya.org/en/projects/humanitarian-aid/district-rasuwa-flash-flood-2026": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://chay-ya.org/en/projects/humanitarian-aid/district-rasuwa-flash-flood-2026"
-      ],
-      "place": "Nepal",
-      "title": "District Rasuwa – Flash flood 2026 – Chay Ya"
-    },
-    "local4:ifrc-flood-8073:universallove.world/nepal-flood-relief": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://www.universallove.world/nepal-flood-relief/"
-      ],
-      "place": "Nepal",
-      "title": "Nepal Flood Relief — Universal Love"
-    },
-    "local4:ifrc-earthquake-8055:oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Colombia\"",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake/"
-      ],
-      "place": "Colombia",
-      "name": "Oxfam GB",
-      "title": "Oxfam GB | Colombia Earthquake Appeal"
-    },
-    "iom.int/colombia-earthquake-response": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://www.iom.int/colombia-earthquake-response"
-      ]
-    },
-    "crisisrelief.un.org/donate-colombia-crisis": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-11-29T13:54:03.620Z",
-      "chain": [
-        "https://crisisrelief.un.org/en/donate-colombia-crisis"
-      ]
-    },
     "donate.redcrossredcrescent.org/ifrc/colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2653,14 +2606,6 @@
         "https://cruzroja.or.cr/en/info/donaciones/"
       ]
     },
-    "local4:ifrc-flood-8073:globalnewah.org/donate/pm-relief-fund": {
-      "ok": false,
-      "reason": "its own name, title or heading claims an official body or a platform (relief fund)",
-      "checked": "2026-12-05T11:13:23.702Z",
-      "chain": [
-        "https://globalnewah.org/donate/pm-relief-fund"
-      ]
-    },
     "local4:ifrc-earthquake-8060:support.savethechildren.or.id/donasi-gempa-ntt": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Indonesia\"",
@@ -2671,14 +2616,6 @@
       "place": "Indonesia",
       "name": "Save the Children",
       "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT"
-    },
-    "go.ifrc.org/countries/85": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-05T11:13:23.702Z",
-      "chain": [
-        "https://go.ifrc.org/countries/85"
-      ]
     },
     "ayuda.cruzrojacolombiana.org/emergencia-colombia-terremoto-SAJU": {
       "ok": true,
@@ -2730,6 +2667,112 @@
         "https://www.ifrc.org/emergency/colombia-earthquake-2026"
       ],
       "blocked": true
+    },
+    "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Nepal\"",
+      "chain": [
+        "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/"
+      ],
+      "place": "Nepal",
+      "name": "Oxfam GB",
+      "title": "Oxfam GB | Nepal Floods Appeal",
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "local4:ifrc-flood-8073:childrenofadam.org/all-appeals/nepal-emergency": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Nepal\"",
+      "chain": [
+        "https://childrenofadam.org/all-appeals/nepal-emergency/"
+      ],
+      "place": "Nepal",
+      "name": "Children of Adam",
+      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam",
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "local4:ifrc-flood-8073:embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Nepal\"",
+      "chain": [
+        "https://embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal"
+      ],
+      "place": "Nepal",
+      "name": "Embrace Relief",
+      "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief",
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "go.ifrc.org/countries/85": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/85"
+      ],
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "local4:ifrc-flood-8050:worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Myanmar\"",
+      "chain": [
+        "https://www.worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar/"
+      ],
+      "place": "Myanmar",
+      "title": "Donate to Support Children Affected by Flooding in Myanmar – WORLDCHEFS WITHOUT BORDERS",
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "redcross.org.mm/donate/donate-now": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.redcross.org.mm/donate/donate-now/"
+      ],
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "local4:ifrc-earthquake-8055:oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Colombia\"",
+      "chain": [
+        "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/colombia-earthquake/"
+      ],
+      "place": "Colombia",
+      "name": "Oxfam GB",
+      "title": "Oxfam GB | Colombia Earthquake Appeal",
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "local4:ifrc-earthquake-8055:rescue.org/help-survivors-of-Colombia-earthquake": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Colombia\"",
+      "chain": [
+        "https://www.rescue.org/help-survivors-of-Colombia-earthquake"
+      ],
+      "place": "Colombia",
+      "name": "International Rescue Committee",
+      "title": "Colombia earthquake: Donate to help survivors | International Rescue Committee",
+      "checked": "2026-12-06T14:00:59.862Z"
+    },
+    "donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
+      ],
+      "checked": "2026-12-06T14:00:59.862Z"
     }
   }
 }
