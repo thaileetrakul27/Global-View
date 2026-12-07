@@ -1,19 +1,25 @@
 {
   "gdacs-drought-dr-1018332": {
-    "at": "2026-12-05T11:13:23.702Z",
+    "at": "2026-12-07T16:02:35.365Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Drought in Europe, which started on 21 December 2025, is ongoing as of 5 December 2026. Early November 2026 JRC data showed drought conditions remained critical in most of Europe and worsened in the Iberian Peninsula. Mid-November rain eased some areas, but drought remains in western Europe. No source reports the drought ending.",
+    "searches": 3,
+    "summary": "A drought affecting much of Europe started on 21 December 2025. In early November 2026, the Joint Research Centre reported that conditions remained critical in most of Europe and had worsened in the Iberian Peninsula. No later report confirming easing was found. Earlier reports cover water restrictions in France and Belgium, and record low river levels in August.",
     "ongoing": true,
-    "places": [],
-    "figures": [
+    "places": [
       {
-        "label": "Share of territory",
-        "value": "50% of the EU and UK in drought at watch, warning or alert…",
-        "sourceName": "edo.jrc.ec.europa.eu",
-        "sourceUrl": "https://edo.jrc.ec.europa.eu/europe"
+        "name": "Wallonia",
+        "country": "BE",
+        "kind": "region",
+        "impact": "drought-related water restrictions introduced"
+      },
+      {
+        "name": "Brussels-Capital Region",
+        "country": "BE",
+        "kind": "region",
+        "impact": "code yellow drought alert extended"
       }
     ],
+    "figures": [],
     "donation": [],
     "sources": [
       {
@@ -22,16 +28,36 @@
         "title": "Current drought situation in Europe - Joint Research Centre"
       },
       {
-        "name": "bakingbusiness.com",
-        "url": "https://www.bakingbusiness.com/articles/67297-brazil-weather-holds-market-attention-as-droughts-break",
-        "title": "Brazil weather holds market attention as droughts break"
+        "name": "drought.emergency.copernicus.eu",
+        "url": "https://drought.emergency.copernicus.eu/europe",
+        "title": "EDO map"
+      },
+      {
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2026_European_drought",
+        "title": "2026 European drought"
+      },
+      {
+        "name": "joint-research-centre.ec.europa.eu",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/worsening-drought-and-record-heat-grip-europe-fuelling-extraordinary-wildfires-and-extremely-low-2026-08-12_en",
+        "title": "Worsening drought and record heat grip Europe, fuelling extraordinary wildfires and extremely low river flows - Joint Research Centre"
+      },
+      {
+        "name": "note.com",
+        "url": "https://note.com/hirokimiyano/n/n1dc09886fc49?hl=en",
+        "title": "European Fields Drying Up: The Record Heatwave of Summer 2026 and the Limits of the EU Food System｜宮野宏樹"
+      },
+      {
+        "name": "farmweeknow.com",
+        "url": "https://www.farmweeknow.com/general/persistent-heat-and-drought-slash-eu-corn-production-in-2026/article_77f95ea0-5f92-46c9-a167-78718944806f.html",
+        "title": "Persistent heat and drought slash EU corn production in 2026"
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-07T03:56:46.400Z",
-    "donationSearched": "2026-12-05T11:13:23.702Z",
-    "directSearched": "2026-12-05T11:13:23.702Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-07T16:02:35.365Z",
+    "directSearched": "2026-12-07T16:02:35.365Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-07T16:02:35.365Z"
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-06T03:39:57.853Z",
@@ -117,7 +143,7 @@
       }
     ],
     "membersHash": "gdacs,news|BR,CO,CR,GY,PA,SR,VE#1ad5a994",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-06T03:39:57.853Z",
     "directSearched": "2026-12-06T03:39:57.853Z",
     "directSearchVersion": 2
@@ -148,7 +174,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#816b6171",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
     "directSearchVersion": 2
@@ -179,7 +205,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-06T22:17:44.288Z",
     "directSearched": "2026-12-06T22:17:44.288Z",
     "directSearchVersion": 2
@@ -430,7 +456,7 @@
       }
     ],
     "membersHash": "ifrc|CO#46a7ee3f",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
     "directSearchVersion": 2,
@@ -598,7 +624,7 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-05T11:13:23.702Z",
     "directSearched": "2026-12-05T11:13:23.702Z",
     "directSearchVersion": 2,
@@ -716,7 +742,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
     "directSearchVersion": 2,
@@ -889,7 +915,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-07T03:56:46.400Z",
+    "seen": "2026-12-07T16:02:35.365Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
     "directSearchVersion": 2,
@@ -956,36 +982,73 @@
     ]
   },
   "usgs-earthquake-us6000ucly": {
-    "at": "2026-12-05T11:13:23.702Z",
+    "at": "2026-12-07T16:02:35.365Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A magnitude 5.9 earthquake struck near Delingha, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province, China, at 18:45 local time on 21 November 2026, according to USGS. Other sources give magnitudes of 5.6 to 5.7. Local authorities reported no casualties, house collapses or ground cracks in the townships near the epicentre. Strong shaking was felt in Dulan County. No continuing effects were reported as of 22 November 2026.",
-    "ongoing": false,
+    "searches": 4,
+    "summary": "A magnitude 5.9 earthquake struck on 21 November 2026 about 238 km southwest of Yanglong, China, near Delingha City in Qinghai Province. Local authorities reported no casualties and no collapsed buildings as of 22 November. Emergency inspections and checks in surrounding areas continued. Reports after 22 November were not found.",
+    "ongoing": true,
     "places": [
       {
         "name": "Delingha",
         "admin": "Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai",
         "country": "CN",
         "kind": "city",
-        "impact": "Nearest area to epicentre; no casualties or collapses reported"
+        "impact": "Epicentre area; no casualties or collapses reported"
       },
       {
         "name": "Dulan County",
-        "admin": "Haixi Prefecture, Qinghai",
+        "admin": "Haixi, Qinghai",
         "country": "CN",
         "kind": "district",
-        "impact": "Strong shaking felt"
+        "impact": "Strong shaking felt; no damage reported"
       }
     ],
-    "figures": [],
+    "figures": [
+      {
+        "label": "Casualties",
+        "value": "no casualties reported",
+        "sourceName": "myanmaritv.com",
+        "sourceUrl": "https://www.myanmaritv.com/news/56-magnitude-quake-hits-qinghai-northwest-china"
+      },
+      {
+        "label": "Houses collapsed",
+        "value": "no house collapses reported",
+        "sourceName": "webull.com",
+        "sourceUrl": "https://www.webull.com/news/15962098962711552"
+      }
+    ],
     "donation": [],
     "sources": [
+      {
+        "name": "myanmaritv.com",
+        "url": "https://www.myanmaritv.com/news/56-magnitude-quake-hits-qinghai-northwest-china",
+        "title": "5.6-magnitude quake hits Qinghai in northwest China"
+      },
       {
         "name": "webull.com",
         "url": "https://www.webull.com/news/15962098962711552",
         "title": "At 18:45 on the 21st, a 5.6 magnitude earthquake occurred in Delingha, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province. The depth of the…"
+      },
+      {
+        "name": "thepeninsulaqatar.com",
+        "url": "https://thepeninsulaqatar.com/article/21/11/2026/56-magnitude-quake-hits-qinghai-in-nw-china",
+        "title": "5.6-magnitude quake hits Qinghai in NW China"
+      },
+      {
+        "name": "aninews.in",
+        "url": "https://aninews.in/news/world/asia/57-magnitude-earthquake-strikes-china20261121171450/",
+        "title": "5.7-magnitude earthquake strikes China"
+      },
+      {
+        "name": "quakemap24.com",
+        "url": "https://quakemap24.com/en/event/5ce787c79f37c0a36255fc8335ff2238403658cb/earthquake-m5-9-delingha-city-qinghai-2026-11-21",
+        "title": "M5.9 Earthquake near Delingha City, Qinghai (China)"
       }
     ],
-    "membersHash": "usgs|CN#f680cf42"
+    "membersHash": "usgs|CN#f680cf42",
+    "donationSearched": "2026-12-07T16:02:35.365Z",
+    "directSearched": "2026-12-07T16:02:35.365Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-07T16:02:35.365Z"
   }
 }

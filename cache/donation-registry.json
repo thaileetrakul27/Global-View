@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T03:56:46.400Z",
+  "updated": "2026-12-07T16:02:35.365Z",
   "fetched": {
-    "societies": "2026-12-07T03:56:46.400Z",
-    "uncr": "2026-12-07T03:56:46.400Z"
+    "societies": "2026-12-07T16:02:35.365Z",
+    "uncr": "2026-12-07T16:02:35.365Z"
   },
   "societies": {
     "AF": {
@@ -2641,31 +2641,6 @@
       "name": "Embrace Relief",
       "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief"
     },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-06T14:00:59.862Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
-    },
-    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-06T14:00:59.862Z",
-      "chain": [
-        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      ]
-    },
-    "go.ifrc.org/countries/85": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-06T14:00:59.862Z",
-      "chain": [
-        "https://go.ifrc.org/countries/85"
-      ]
-    },
     "local4:ifrc-flood-8050:worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Myanmar\"",
@@ -2784,6 +2759,41 @@
         "https://www.ifrc.org/emergency/colombia-earthquake-2026"
       ],
       "blocked": true
+    },
+    "redcross.org.cn": {
+      "ok": true,
+      "reason": "donation word \"捐\"",
+      "chain": [
+        "https://www.redcross.org.cn/",
+        "https://www.redcross.org.cn/login",
+        "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
+      ],
+      "checked": "2026-12-07T16:02:35.365Z"
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-07T16:02:35.365Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-07T16:02:35.365Z"
+    },
+    "go.ifrc.org/countries/85": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/85"
+      ],
+      "checked": "2026-12-07T16:02:35.365Z"
     }
   }
 }
