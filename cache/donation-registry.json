@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T22:17:44.288Z",
+  "updated": "2026-12-07T03:56:46.400Z",
   "fetched": {
-    "societies": "2026-12-06T22:17:44.288Z",
-    "uncr": "2026-12-06T22:17:44.288Z"
+    "societies": "2026-12-07T03:56:46.400Z",
+    "uncr": "2026-12-07T03:56:46.400Z"
   },
   "societies": {
     "AF": {
@@ -2717,73 +2717,73 @@
     "cruzroja.org.pa/donar": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://cruzroja.org.pa/donar/"
       ],
-      "blocked": true,
-      "checked": "2026-12-06T22:17:44.288Z"
+      "blocked": true
     },
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-12-06T22:17:44.288Z"
+      ]
     },
     "redcross.or.ke/drought-emergency-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://redcross.or.ke/drought-emergency-2026/"
-      ],
-      "checked": "2026-12-06T22:17:44.288Z"
+      ]
     },
     "local4:ifrc-flood-8073:charity.friscobasecamp.com/programs/rasuwa-flash-flood": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://charity.friscobasecamp.com/programs/rasuwa-flash-flood"
       ],
       "place": "Nepal",
       "name": "Basecamp Charity",
-      "title": "Rasuwa Flash Flood Emergency Relief | Basecamp Charity",
-      "checked": "2026-12-06T22:17:44.288Z"
+      "title": "Rasuwa Flash Flood Emergency Relief | Basecamp Charity"
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-06T22:17:44.288Z"
+      "blocked": true
     },
     "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
       "ok": false,
       "reason": "asks for crypto, as scams do",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
-      ],
-      "checked": "2026-12-06T22:17:44.288Z"
+      ]
     },
     "donate.redcrossredcrescent.org/ifrc/colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/",
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
-      ],
-      "checked": "2026-12-06T22:17:44.288Z"
+      ]
     },
     "ifrc.org/emergency/colombia-earthquake-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-06T22:17:44.288Z",
       "chain": [
         "https://www.ifrc.org/emergency/colombia-earthquake-2026"
       ],
-      "blocked": true,
-      "checked": "2026-12-06T22:17:44.288Z"
+      "blocked": true
     }
   }
 }
