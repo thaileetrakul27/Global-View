@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T16:02:35.365Z",
+  "updated": "2026-12-08T05:31:50.883Z",
   "fetched": {
-    "societies": "2026-12-07T16:02:35.365Z",
-    "uncr": "2026-12-07T16:02:35.365Z"
+    "societies": "2026-12-08T05:31:50.883Z",
+    "uncr": "2026-12-08T05:31:50.883Z"
   },
   "societies": {
     "AF": {
@@ -2459,17 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "local4:ifrc-earthquake-8060:donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Indonesia\"",
-      "checked": "2026-11-30T16:04:11.807Z",
-      "chain": [
-        "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara-kita"
-      ],
-      "place": "Indonesia",
-      "name": "https://donasi.wiz.or.id/campaign/peduli-gempa-ntt-ulurkan-tangan-untuk-saudara…",
-      "title": "Peduli Gempa NTT: Ulurkan Tangan untuk Saudara Kita"
-    },
     "nepal.un.org/en/322156-nepal-floods-un-and-partners-launch-496-million-emergency-appeal": {
       "ok": true,
       "reason": "donation word \"emergency appeal\"",
@@ -2689,23 +2678,6 @@
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
       ]
     },
-    "cruzroja.org.pa/donar": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-06T22:17:44.288Z",
-      "chain": [
-        "https://cruzroja.org.pa/donar/"
-      ],
-      "blocked": true
-    },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-06T22:17:44.288Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
     "redcross.or.ke/drought-emergency-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2725,23 +2697,6 @@
       "name": "Basecamp Charity",
       "title": "Rasuwa Flash Flood Emergency Relief | Basecamp Charity"
     },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-06T22:17:44.288Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "local4:ifrc-earthquake-8055:directrelief.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "asks for crypto, as scams do",
-      "checked": "2026-12-06T22:17:44.288Z",
-      "chain": [
-        "https://www.directrelief.org/emergency/colombia-earthquake-2026/"
-      ]
-    },
     "donate.redcrossredcrescent.org/ifrc/colombia-earthquake": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2751,49 +2706,57 @@
         "https://donate.redcrossredcrescent.org/ifrc/colombia-earthquake/~my-donation?_cv=1"
       ]
     },
-    "ifrc.org/emergency/colombia-earthquake-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-06T22:17:44.288Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/colombia-earthquake-2026"
-      ],
-      "blocked": true
-    },
     "redcross.org.cn": {
       "ok": true,
       "reason": "donation word \"捐\"",
+      "checked": "2026-12-07T16:02:35.365Z",
       "chain": [
         "https://www.redcross.org.cn/",
         "https://www.redcross.org.cn/login",
         "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
-      ],
-      "checked": "2026-12-07T16:02:35.365Z"
+      ]
     },
     "ifrc.org/emergency/nepal-flash-floods-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-07T16:02:35.365Z",
       "chain": [
         "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
       ],
-      "blocked": true,
-      "checked": "2026-12-07T16:02:35.365Z"
+      "blocked": true
     },
     "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-07T16:02:35.365Z",
       "chain": [
         "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      ],
-      "checked": "2026-12-07T16:02:35.365Z"
+      ]
     },
     "go.ifrc.org/countries/85": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-07T16:02:35.365Z",
       "chain": [
         "https://go.ifrc.org/countries/85"
+      ]
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
       ],
-      "checked": "2026-12-07T16:02:35.365Z"
+      "checked": "2026-12-08T05:31:50.883Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-08T05:31:50.883Z"
     }
   }
 }
