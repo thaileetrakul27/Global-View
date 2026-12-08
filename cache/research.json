@@ -54,7 +54,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-08T05:31:50.883Z",
+    "seen": "2026-12-08T19:06:00.786Z",
     "donationSearched": "2026-12-07T16:02:35.365Z",
     "directSearched": "2026-12-07T16:02:35.365Z",
     "directSearchVersion": 2
@@ -141,41 +141,105 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
+    "seen": "2026-12-08T19:06:00.786Z",
     "donationSearched": "2026-12-08T05:31:50.883Z",
     "directSearched": "2026-12-08T05:31:50.883Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-08T05:31:50.883Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-06T14:00:59.862Z",
+    "at": "2026-12-08T19:06:00.786Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A drought that started on 2026-04-21 is listed in the GDACS feed as an agricultural drought over 728,311 km² with medium impact, across countries including Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador and the United States. The feed was last updated 2026-11-27. Current status could not be verified.",
+    "searches": 3,
+    "summary": "A drought in Central America began on 21 April 2026 and continues as of 8 December 2026. Reports dated 7 to 8 December describe it as ongoing, and specialists expect its intensity to hold until January 2027. Oxfam and partners assessed 58 municipalities in 15 Dry Corridor departments in Guatemala, Honduras and El Salvador. More than 91,000 households reported crop, income and water losses. WFP reports about 5 million people in Central America are currently food insecure.",
     "ongoing": true,
     "places": [],
-    "figures": [],
-    "donation": [
+    "figures": [
       {
-        "url": "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026",
-        "org": "UN OCHA",
-        "kind": "un",
-        "note": "UN flash appeal report for the Honduras drought, US$60 million, supporting the government-led response.",
-        "specific": true
+        "label": "Households losing crops",
+        "value": "more than 91,000 households",
+        "sourceName": "lac.oxfam.org",
+        "sourceUrl": "https://lac.oxfam.org/wp-content/uploads/2026/08/Informe-CA-Fenomeno-de-El-Nino.pdf"
       },
       {
-        "url": "https://ifrc.org/appeals?amp=&amp=&amp=&amp=&appeal_code=&date_from=&date_to=&page=7&text=",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC appeals listing including the Honduras drought DREF appeal MDRHN029; a listing, not a donation form.",
-        "specific": true
+        "label": "Households losing corn crops in El…",
+        "value": "more than 13,000 households",
+        "sourceName": "news.mongabay.com",
+        "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
+      },
+      {
+        "label": "Honduras crop loss",
+        "value": "8,772 hectares of maize and 3,080 hectares of red beans",
+        "sourceName": "kchcomunicacion.com",
+        "sourceUrl": "https://kchcomunicacion.com/2026/12/07/centroamerica-sufre-la-peor-sequia-en-56-anos-y-el-nino-agrava-la-crisis-alimentaria/"
+      },
+      {
+        "label": "Food insecure people in Central America",
+        "value": "about 5 million people",
+        "sourceName": "latinpost.com",
+        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
+      },
+      {
+        "label": "People affected by crop losses…",
+        "value": "more than 8,300 people",
+        "sourceName": "lavozdemichoacan.com.mx",
+        "sourceUrl": "https://www.lavozdemichoacan.com.mx/mundo/medio-oriente/sequia-corredor-seco-centroamerica-inseguridad-alimentaria/"
       }
     ],
-    "sources": [],
-    "membersHash": "gdacs|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#816b6171",
-    "seen": "2026-12-08T05:31:50.883Z",
-    "donationSearched": "2026-12-06T14:00:59.862Z",
-    "directSearched": "2026-12-06T14:00:59.862Z",
-    "directSearchVersion": 2
+    "donation": [
+      {
+        "url": "https://honduras.un.org/es",
+        "org": "Naciones Unidas en Honduras",
+        "kind": "un",
+        "note": "UN Honduras homepage carrying a drought Flash Appeal release for Honduras only.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/el-salvador/2026/12/07/el-nino-en-su-maxima-intensidad-lagunas-al-borde-de-secarse-y-un-indice-global-que-coloca-a-centroamerica-entre-las-zonas-mas-vulnerables-del-planeta/",
+        "title": "El Niño en su máxima intensidad, lagunas al borde de secarse y un índice global que coloca a Centroamérica entre las zonas más vulnerables del planeta - Infobae"
+      },
+      {
+        "name": "publications.jrc.ec.europa.eu",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
+        "title": "Drought in the Intertropical Americas October 2026"
+      },
+      {
+        "name": "lac.oxfam.org",
+        "url": "https://lac.oxfam.org/wp-content/uploads/2026/08/Informe-CA-Fenomeno-de-El-Nino.pdf",
+        "title": "Oxfam Centroamérica · Evaluación Rápida El Niño 2026 Página 1 de 40"
+      },
+      {
+        "name": "ifrc.org",
+        "url": "https://www.ifrc.org/taxonomy/term/384",
+        "title": "Guatemala"
+      },
+      {
+        "name": "global-agriculture.com",
+        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
+        "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
+      },
+      {
+        "name": "unocha.org",
+        "url": "https://www.unocha.org/publications/report/el-salvador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-4-de-septiembre-2026",
+        "title": "Latinoamérica y El Caribe Resumen de Situación Semanal al 4 de septiembre 2026"
+      }
+    ],
+    "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
+    "donationSearched": "2026-12-08T19:06:00.786Z",
+    "directSearched": "2026-12-08T19:06:00.786Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
+        "org": "Paso Pacifico",
+        "kind": "globalgiving",
+        "note": "Forest wildlife and rural communities in Nicaragua and El Salvador recovering from drought.",
+        "title": "Emergency appeal - effects of El Nino - GlobalGiving"
+      }
+    ],
+    "seen": "2026-12-08T19:06:00.786Z"
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-06T22:17:44.288Z",
@@ -203,7 +267,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#d3aabe2f",
-    "seen": "2026-12-08T05:31:50.883Z",
+    "seen": "2026-12-08T19:06:00.786Z",
     "donationSearched": "2026-12-06T22:17:44.288Z",
     "directSearched": "2026-12-06T22:17:44.288Z",
     "directSearchVersion": 2
@@ -504,10 +568,10 @@
     ]
   },
   "ifrc-earthquake-8060": {
-    "at": "2026-12-05T11:13:23.702Z",
+    "at": "2026-12-08T19:06:00.786Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 7.7 earthquake struck offshore near Nagekeo, East Nusa Tenggara, Indonesia, on 15 August 2026 local time. Reports give at least 100 deaths and damage to homes and buildings in several districts. The tsunami warning was lifted. Aftershocks have begun to decrease, and monitoring of secondary hazards continues. The latest source is dated 28 August 2026; no later status is reported.",
+    "summary": "A magnitude 7.7 earthquake struck near Flores and Nagekeo, East Nusa Tenggara, Indonesia, on 15 August 2026. The main shock and tsunami warning have ended. BNPB reported 127 dead, 1,668 injured and 181,354 people in evacuation as of 1 September 2026; BNPB says these figures are provisional. BNPB cut the emergency status to 30 days. The latest source found is dated 4 September 2026.",
     "ongoing": true,
     "places": [
       {
@@ -515,105 +579,162 @@
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Epicentre offshore; about 2,000 evacuated; homes and buildings damaged"
+        "impact": "Epicentre offshore; deaths; roads cut by landslides"
       },
       {
         "name": "Sikka",
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Two deaths in Maumere Port area; hospital damaged"
-      },
-      {
-        "name": "Manggarai",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Deaths and injuries reported"
-      },
-      {
-        "name": "East Manggarai",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "23 houses heavily damaged"
-      },
-      {
-        "name": "West Manggarai",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Deaths and injuries reported"
+        "impact": "Two dead from falling building materials"
       },
       {
         "name": "Ende",
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Buildings cracked; 0.94 m tsunami at Maurole District"
+        "impact": "Tsunami rise 0.94 m; port buildings cracked"
       },
       {
-        "name": "Bima",
+        "name": "Ruteng",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Buildings cracked and partly damaged"
+      },
+      {
+        "name": "Labuan Bajo",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Buildings cracked and partly damaged"
+      },
+      {
+        "name": "Ngada",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Listed among affected regencies by IFRC"
+      },
+      {
+        "name": "Manggarai",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Listed among affected regencies by IFRC"
+      },
+      {
+        "name": "East Manggarai",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Listed among affected regencies by IFRC"
+      },
+      {
+        "name": "West Manggarai",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Listed among affected regencies by IFRC"
+      },
+      {
+        "name": "Bima City",
         "admin": "West Nusa Tenggara",
         "country": "ID",
         "kind": "city",
-        "impact": "House moderately damaged; wall cracks at sub-district office"
+        "impact": "House damaged; wall cracks at sub-district office"
+      },
+      {
+        "name": "Jeneponto",
+        "admin": "South Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Felt"
+      },
+      {
+        "name": "Selayar",
+        "admin": "South Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Felt"
+      },
+      {
+        "name": "Maros",
+        "admin": "South Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Felt"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "at least 100",
-        "sourceName": "en.antaranews.com",
-        "sourceUrl": "https://en.antaranews.com/news/428395/east-nusa-tenggara-quake-death-toll-rises-to-100"
+        "value": "127 people",
+        "sourceName": "beritasatu.com",
+        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
+      },
+      {
+        "label": "Injured",
+        "value": "1,668 people",
+        "sourceName": "beritasatu.com",
+        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
       },
       {
         "label": "Displaced",
-        "value": "3,839 people",
-        "sourceName": "human-initiative.org",
-        "sourceUrl": "https://human-initiative.org/situation-report-2-nagekeo-earthquake-east-nusa-tenggara/?lang=en"
+        "value": "181,354 people",
+        "sourceName": "beritasatu.com",
+        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
       },
       {
-        "label": "Damaged houses",
-        "value": "373 houses",
-        "sourceName": "human-initiative.org",
-        "sourceUrl": "https://human-initiative.org/situation-report-2-nagekeo-earthquake-east-nusa-tenggara/?lang=en"
+        "label": "Houses damaged",
+        "value": "97,215 houses",
+        "sourceName": "beritasatu.com",
+        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
       }
     ],
     "donation": [
       {
-        "url": "https://go.ifrc.org/countries/85",
-        "org": "IFRC GO (IFRC Secretariat)",
+        "url": "https://go.ifrc.org/emergencies/8060/overview",
+        "org": "IFRC",
         "kind": "society",
-        "note": "Indonesia country listing showing this event's DREF and funding requirements; a funding-status page, not a donation form.",
+        "note": "IFRC GO appeal record for the East Nusa Tenggara earthquake DREF operation.",
         "specific": true
+      },
+      {
+        "url": "https://ayodonor.pmi.or.id/?pages=suhu69-com",
+        "org": "Palang Merah Indonesia (PMI)",
+        "kind": "society",
+        "note": "PMI Ayodonor donation campaign helping earthquake-affected people in East Nusa Tenggara.",
+        "specific": true
+      },
+      {
+        "url": "https://ayodonor.pmi.or.id/?page=index",
+        "org": "Palang Merah Indonesia (PMI)",
+        "kind": "society",
+        "note": "PMI Ayodonor news listing with a route to the NTT earthquake donation drive.",
+        "specific": false
       }
     ],
     "sources": [
       {
-        "name": "human-initiative.org",
-        "url": "https://human-initiative.org/situation-report-2-nagekeo-earthquake-east-nusa-tenggara/?lang=en",
-        "title": "Situation Report #2 Nagekeo Earthquake, East Nusa Tenggara - Human Initiative"
+        "name": "beritasatu.com",
+        "url": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi",
+        "title": "Gempa Nagekeo: 127 Tewas, 97.215 Rumah Rusak, dan 181.354 Mengungsi"
       },
       {
-        "name": "monitor.co.ug",
-        "url": "https://www.monitor.co.ug/uganda/news/world/at-least-47-dead-in-eastern-indonesia-after-magnitude-7-7-quake-5559616",
-        "title": "At least 47 dead in eastern Indonesia after magnitude 7.7 quake"
+        "name": "go.ifrc.org",
+        "url": "https://go.ifrc.org/emergencies/8060/overview",
+        "title": "IFRC GO - Emergency - Indonesia: East Nusa Tenggara Earthquake, 2026"
+      },
+      {
+        "name": "newsofaceh.com",
+        "url": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/",
+        "title": "Gempa M 7,7 Nagekeo: BNPB Catat 20 Orang Tewas dan 21.952 Warga Mengungsi - newsofaceh.com"
       },
       {
         "name": "human-initiative.org",
         "url": "https://human-initiative.org/situation-report-1-nagekeo-earthquake-east-nusa-tenggara/?lang=en",
         "title": "Situation Report #1 Nagekeo Earthquake, East Nusa Tenggara - Human Initiative"
-      },
-      {
-        "name": "balinewsid.com",
-        "url": "https://balinewsid.com/m7-7-earthquake-strikes-east-nusa-tenggara-death-toll-rises-to-14/",
-        "title": "M7.7 Earthquake Strikes East Nusa Tenggara, Death Toll Rises to 14 - BaliNewsid"
-      },
-      {
-        "name": "en.wikipedia.org",
-        "url": "https://en.wikipedia.org/wiki/2026_East_Nusa_Tenggara_earthquake",
-        "title": "2026 Flores earthquake"
       },
       {
         "name": "en.antaranews.com",
@@ -622,41 +743,10 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-08T05:31:50.883Z",
-    "donationSearched": "2026-12-05T11:13:23.702Z",
-    "directSearched": "2026-12-05T11:13:23.702Z",
+    "donationSearched": "2026-12-08T19:06:00.786Z",
+    "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.globalgiving.org/projects/indonesia-disaster/donate/",
-        "org": "GlobalGiving",
-        "kind": "globalgiving",
-        "note": "Staple food packages, safe drinking water, emergency shelters and health services for NTT earthquake survivors.",
-        "title": "Donate to NTT Earthquake and Indonesia - Send Emergency Aid - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
-        "org": "IDEP Selaras Alam",
-        "kind": "globalgiving",
-        "note": "Food, water, shelter and medicines for families in Manggarai and East Manggarai via local partners.",
-        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
-      },
-      {
-        "url": "https://human-initiative.jp/campaign/nttearthquake/",
-        "org": "Human Initiative (Japan)",
-        "kind": "local",
-        "note": "Bedding kits, food packages and hygiene kits for families in Sikka and Nagekeo.",
-        "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
-        "published": "2026-08-24T11:13:23.702Z"
-      },
-      {
-        "url": "https://support.savethechildren.or.id/donasi-gempa-ntt",
-        "org": "Save the Children Indonesia with local partner CIS Timor",
-        "kind": "local",
-        "note": "Support for children and families in Nagekeo and Sikka.",
-        "title": "Beri Dukungan Terbaikmu untuk Masa Depan Anak Indonesia - Donasi Gempa NTT"
-      }
-    ]
+    "seen": "2026-12-08T19:06:00.786Z"
   },
   "ifrc-flood-8050": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -740,7 +830,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-12-08T05:31:50.883Z",
+    "seen": "2026-12-08T19:06:00.786Z",
     "donationSearched": "2026-12-06T14:00:59.862Z",
     "directSearched": "2026-12-06T14:00:59.862Z",
     "directSearchVersion": 2,
@@ -755,151 +845,145 @@
     ]
   },
   "ifrc-flood-8073": {
-    "at": "2026-12-06T14:00:59.862Z",
+    "at": "2026-12-08T19:06:00.786Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A flash flood on the Bhote Koshi river struck Rasuwa district, Nepal, on 26 August 2026. Settlements in Timure and Syabrubesi were damaged, and the Syaphrubesi road bridge was damaged. As of 5 December, the government reported 4,027 deaths and nearly 33,000 people affected, and survivors were still rebuilding homes. A temporary bridge was in use on 3 December. Other sources report the emergency phase is over and trekking routes have reopened.",
+    "summary": "A flash flood on the Bhote Koshi river in Rasuwa district, Nepal, began on 26 August 2026. Around 1.6 million people were reported affected. On 8 December the government declared 3,915 missing people legally dead; their bodies were not recovered. Response and recovery are still under way. Nepal Police reported 1,456 confirmed dead and 5,285 missing as of 14 October.",
     "ongoing": true,
     "places": [
       {
-        "name": "Nuwakot",
-        "admin": "Bagmati",
-        "country": "NP",
-        "kind": "district",
-        "impact": "hardest hit by damage share"
-      },
-      {
         "name": "Rasuwa",
-        "admin": "Bagmati",
+        "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "second most damage share; Timure and Syabrubesi hit"
-      },
-      {
-        "name": "Timure",
-        "admin": "Rasuwa",
-        "country": "NP",
-        "kind": "town",
-        "impact": "settlements and infrastructure damaged"
-      },
-      {
-        "name": "Syabrubesi",
-        "admin": "Rasuwa",
-        "country": "NP",
-        "kind": "town",
-        "impact": "settlements and infrastructure damaged, road bridge damaged"
-      },
-      {
-        "name": "Betrawati",
-        "country": "NP",
-        "kind": "town",
-        "impact": "most neighbouring concrete houses damaged"
-      },
-      {
-        "name": "Dhading",
-        "admin": "Bagmati",
-        "country": "NP",
-        "kind": "district",
-        "impact": "affected"
+        "impact": "Epicentre area; timure and syabrubesi affected"
       },
       {
         "name": "Chitwan",
-        "admin": "Bagmati",
+        "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "affected"
+        "impact": "Highest recovered-body counts"
+      },
+      {
+        "name": "Nawalparasi",
+        "country": "NP",
+        "kind": "district",
+        "impact": "Highest recovered-body counts"
+      },
+      {
+        "name": "Nuwakot",
+        "admin": "Bagmati Province",
+        "country": "NP",
+        "kind": "district",
+        "impact": "Affected; sheltered displaced people"
+      },
+      {
+        "name": "Dhading",
+        "admin": "Bagmati Province",
+        "country": "NP",
+        "kind": "district",
+        "impact": "Affected"
       },
       {
         "name": "Gorkha",
-        "admin": "Gandaki",
+        "admin": "Gandaki Province",
         "country": "NP",
         "kind": "district",
-        "impact": "affected"
+        "impact": "Affected"
       },
       {
         "name": "Tanahun",
-        "admin": "Gandaki",
+        "admin": "Gandaki Province",
         "country": "NP",
         "kind": "district",
-        "impact": "affected"
+        "impact": "Affected"
+      },
+      {
+        "name": "Rasuwagadhi",
+        "country": "NP",
+        "kind": "site",
+        "impact": "Border post and customs area damaged"
+      },
+      {
+        "name": "Timure",
+        "country": "NP",
+        "kind": "town",
+        "impact": "Helipad damaged"
       }
     ],
     "figures": [
       {
-        "label": "Deaths",
-        "value": "4,027",
-        "sourceName": "mymotherlode.com",
-        "sourceUrl": "https://mymotherlode.com/news/asia/11366326/nepal-flood-survivors-seethe-as-aid-lags-100-days-after-thousands-killed.html"
+        "label": "Confirmed dead",
+        "value": "1,456",
+        "sourceName": "nepaldisasterupdatelive.nxtimaginelabs.com",
+        "sourceUrl": "https://nepaldisasterupdatelive.nxtimaginelabs.com/"
+      },
+      {
+        "label": "Missing",
+        "value": "5,285",
+        "sourceName": "nepaldisasterupdatelive.nxtimaginelabs.com",
+        "sourceUrl": "https://nepaldisasterupdatelive.nxtimaginelabs.com/"
+      },
+      {
+        "label": "Legally declared dead",
+        "value": "3,915",
+        "sourceName": "english.nepalnews.com",
+        "sourceUrl": "https://english.nepalnews.com/s/nation/government-declares-3915-missing-in-bhote-koshi-floods-legally-dead/"
       },
       {
         "label": "People affected",
-        "value": "nearly 33,000 people",
-        "sourceName": "mymotherlode.com",
-        "sourceUrl": "https://mymotherlode.com/news/asia/11366326/nepal-flood-survivors-seethe-as-aid-lags-100-days-after-thousands-killed.html"
-      },
-      {
-        "label": "Homes damaged or destroyed",
-        "value": "about 7,500 homes",
-        "sourceName": "mymotherlode.com",
-        "sourceUrl": "https://mymotherlode.com/news/asia/11366326/nepal-flood-survivors-seethe-as-aid-lags-100-days-after-thousands-killed.html"
-      },
-      {
-        "label": "Displaced in holding centres",
-        "value": "1,342 people",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-flash-flood-2026-emergency-appeal-operation-update-01-mdrnp022"
+        "value": "about 1.6 million",
+        "sourceName": "redcrescent.org.mv",
+        "sourceUrl": "https://redcrescent.org.mv/mrc-nepal-solidarity-fund"
       }
     ],
     "donation": [
       {
-        "url": "https://www.ifrc.org/emergency/nepal-flash-floods-2026",
+        "url": "https://donate.redcrossredcrescent.org/?cid=1186&lang=en_EN",
         "org": "IFRC",
         "kind": "society",
-        "note": "Event page for Nepal Flash Floods 2026, linking to the Emergency Appeal.",
-        "specific": true
-      },
-      {
-        "url": "https://donate.redcrossredcrescent.org/?cid=1186&lang=en_EN",
-        "org": "Nepal Red Cross Society and IFRC",
-        "kind": "society",
-        "note": "Donation page for the IFRC appeal \"Nepal: Flash Floods 2026\".",
-        "specific": true
-      },
-      {
-        "url": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods",
-        "org": "UN Nepal (UN Resident Coordinator's office)",
-        "kind": "un",
-        "note": "UN flash appeal page for the Rasuwa floods.",
+        "note": "IFRC appeal page for gifts toward the Nepal flood response, one-time or monthly.",
         "specific": true
       },
       {
         "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
         "org": "Nepal Red Cross Society",
         "kind": "society",
-        "note": "General flood fund covering monsoon floods across Nepal, including Rasuwa.",
-        "specific": false
+        "note": "Nepal Red Cross flood appeal asking people to give for the Rasuwa flash flood.",
+        "specific": true
+      },
+      {
+        "url": "https://www.ifrc.org/emergency/nepal-flash-floods-2026",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "Event page for the MDRNP022 Emergency Appeal, linking to appeal documents.",
+        "specific": true
+      },
+      {
+        "url": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods",
+        "org": "UN Resident Coordinator's Office in Nepal",
+        "kind": "un",
+        "note": "UN flash appeal seeking US$49.5 million for the Rasuwa flood response.",
+        "specific": true
+      },
+      {
+        "url": "https://go.ifrc.org/emergencies/8073",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC Emergency Appeal for Nepal floods, CHF 25 million over 24 months"
       }
     ],
     "sources": [
       {
-        "name": "mymotherlode.com",
-        "url": "https://mymotherlode.com/news/asia/11366326/nepal-flood-survivors-seethe-as-aid-lags-100-days-after-thousands-killed.html",
-        "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - myMotherLode.com"
+        "name": "bssnews.net",
+        "url": "https://www.bssnews.net/international/418697",
+        "title": "Red Cross launches $31 mn appeal for Nepal disaster response"
       },
       {
-        "name": "greenwichtime.com",
-        "url": "https://www.greenwichtime.com/news/world/article/nepal-flood-survivors-seethe-as-aid-lags-100-days-22565852.php",
-        "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed"
-      },
-      {
-        "name": "kathmandupost.com",
-        "url": "https://kathmandupost.com/national/2026/08/26/major-flood-damages-syabrubesi-hydropower-projects-in-rasuwa",
-        "title": "Flash flood hits Rasuwa, damages hydropower projects and markets"
-      },
-      {
-        "name": "nrcs.org",
-        "url": "https://nrcs.org/resources/news-and-events/rasuwa-flood-update/",
-        "title": "Nepal Red Cross Society"
+        "name": "english.nepalnews.com",
+        "url": "https://english.nepalnews.com/s/nation/government-declares-3915-missing-in-bhote-koshi-floods-legally-dead/",
+        "title": "Government declares 3,915 missing in Bhote Koshi floods legally dead"
       },
       {
         "name": "who.int",
@@ -907,77 +991,167 @@
         "title": "2026 Rasuwa flash floods"
       },
       {
-        "name": "newsminimalist.com",
-        "url": "https://www.newsminimalist.com/articles/nepal-flood-survivors-frustrated-as-aid-lags-100-days-after-thousands-killed-1b04dce4",
-        "title": "Nepal flood survivors frustrated as aid lags 100 days after thousands killed"
+        "name": "magicalnepal.com",
+        "url": "https://www.magicalnepal.com/blog/bhote-koshi-nepal-flood-august-2026/",
+        "title": "Bhote Koshi, Nepal Flood 2026: Which Treks Are Affected"
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-08T05:31:50.883Z",
-    "donationSearched": "2026-12-06T14:00:59.862Z",
-    "directSearched": "2026-12-06T14:00:59.862Z",
+    "donationSearched": "2026-12-08T19:06:00.786Z",
+    "directSearched": "2026-12-08T19:06:00.786Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-08T19:06:00.786Z"
+  },
+  "news-flood-flood-np-b63e03869a": {
+    "at": "2026-12-08T19:06:00.786Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A flash flood on the Bhote Koshi river struck Rasuwa district in Nepal's Bagmati Province on 26 August 2026, damaging roads, bridges and customs buildings and affecting districts downstream, including Chitwan and Nawalparasi. An NDRRMA update reported 903 dead and 4,247 missing. On 3 December 2026 the government declared 3,915 missing people dead, but their bodies have not been recovered. The missing-persons process and recovery are still open. The feed's 8 December start…",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Nawalparasi",
+        "country": "NP",
+        "kind": "district",
+        "impact": "207 and 151 deaths (Bardaghat Susta East and West)"
+      },
+      {
+        "name": "Chitwan",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "district",
+        "impact": "272 deaths"
+      },
+      {
+        "name": "Nuwakot",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "district",
+        "impact": "95 deaths; Bidur bridge destroyed"
+      },
+      {
+        "name": "Gorkha",
+        "admin": "Gandaki",
+        "country": "NP",
+        "kind": "district",
+        "impact": "62 deaths"
+      },
+      {
+        "name": "Dhading",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "district",
+        "impact": "55 deaths; Malekhu monitoring station destroyed"
+      },
+      {
+        "name": "Tanahun",
+        "admin": "Gandaki",
+        "country": "NP",
+        "kind": "district",
+        "impact": "37 deaths"
+      },
+      {
+        "name": "Rasuwa",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "district",
+        "impact": "24 deaths; flash flood, roads and bridges destroyed"
+      },
+      {
+        "name": "Syabrubesi",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "town",
+        "impact": "flash flood hit; roads and market stalls destroyed"
+      },
+      {
+        "name": "Timure",
+        "admin": "Bagmati",
+        "country": "NP",
+        "kind": "town",
+        "impact": "flash flood hit; roads and market stalls destroyed"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "903",
+        "sourceName": "english.nepalnews.com",
+        "sourceUrl": "https://english.nepalnews.com/s/nation/bhote-koshi-floods-death-toll-reaches-903-more-than-4200-still-missing/"
+      },
+      {
+        "label": "Missing",
+        "value": "4,247",
+        "sourceName": "english.nepalnews.com",
+        "sourceUrl": "https://english.nepalnews.com/s/nation/bhote-koshi-floods-death-toll-reaches-903-more-than-4200-still-missing/"
+      },
+      {
+        "label": "Missing declared dead",
+        "value": "3,915 people",
+        "sourceName": "aninews.in",
+        "sourceUrl": "https://aninews.in/news/world/asia/nepal-formally-declares-all-3915-people-missing-in-bhotekoshi-floods-dead-three-months-since-the-disaster20261203142813/"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://donate.redcrossredcrescent.org/?cid=1186&lang=en_EN",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC Emergency Appeal for Nepal flash floods, passed to Nepal Red Cross Society.",
+        "specific": true
+      },
+      {
+        "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
+        "org": "Nepal Red Cross Society",
+        "kind": "society",
+        "note": "NRCS flood appeal for Rasuwa flash flood; may also cover monsoon floods.",
+        "specific": true
+      }
+    ],
+    "sources": [],
+    "membersHash": "news|NP#cd37eb21",
+    "donationSearched": "2026-12-08T19:06:00.786Z",
+    "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/nepal-flood-relief-fund/",
-        "org": "GlobalGiving",
+        "org": "GlobalGiving (flexible grants to local partner organisations)",
         "kind": "globalgiving",
-        "note": "Pooled fund giving local organisations flexible money for search, medical care, shelter, food, water.",
+        "note": "Flexible grants to local groups for rescue, medical care, shelter, food, water, recovery",
         "title": "Nepal Flood Relief Fund - GlobalGiving",
-        "published": "2026-12-06T14:00:59.862Z"
+        "published": "2026-12-05T19:06:00.786Z"
       },
       {
         "url": "https://www.globalgiving.org/projects/emergency-flood-relief-for-families-in-nepal/donate/",
         "org": "United Foundation-Nepal",
         "kind": "globalgiving",
-        "note": "Food, temporary shelter and healthcare for Rasuwa and Nuwakot families.",
+        "note": "Food, temporary shelter and healthcare for flood-hit families in Rasuwa and Nuwakot",
         "title": "Donate to Nepal Flood Relief for Rasuwa and Nuwakot Families - GlobalGiving"
       },
       {
-        "url": "https://www.globalgiving.org/projects/nepal-flash-flood-emergency-relief-2026/",
-        "org": "OBHIZATRIK Foundation and OBHIZATRIK International",
-        "kind": "globalgiving",
-        "note": "Relief supplies and grants to vetted NGOs in Rasuwa, Nuwakot and Dhading.",
-        "title": "Nepal Flash Flood Emergency Relief 2026 - GlobalGiving"
+        "url": "https://funds.anhsdc.org/",
+        "org": "America Nepal Helping Society",
+        "kind": "local",
+        "note": "Emergency relief for Bhote Koshi and Trishuli communities, gifts routed to PM relief fund",
+        "title": "Rasuwa Flood Relief Fund — ANHS"
       },
       {
         "url": "https://www.globalgiving.org/projects/bhotekoshi-flood-relief-and-early-recovery/",
         "org": "Civic Forum for Sustainable Development",
         "kind": "globalgiving",
-        "note": "Food, water, hygiene and shelter for up to 200 households.",
+        "note": "Food, water, hygiene kits, shelter and livelihood support for up to 200 Rasuwa households",
         "title": "Bhotekoshi Flood Relief & Early Recovery - GlobalGiving"
       },
       {
-        "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/",
-        "org": "Oxfam",
-        "kind": "local",
-        "note": "Hygiene kits, water tanks and shelter kits for flood-affected families.",
-        "title": "Donate to Nepal Floods Appeal",
-        "published": "2026-09-25T14:00:59.862Z"
-      },
-      {
-        "url": "https://childrenofadam.org/all-appeals/nepal-emergency/",
-        "org": "Children of Adam",
-        "kind": "local",
-        "note": "Emergency food, water, medicine and shelter for flood victims.",
-        "title": "Nepal Flood Appeal 2026",
-        "published": "2026-09-18T14:00:59.862Z"
-      },
-      {
-        "url": "https://embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal",
-        "org": "Embrace Relief",
-        "kind": "local",
-        "note": "Urgent relief for Rasuwa, Nuwakot and downstream districts.",
-        "title": "Nepal Flood: Urgent Relief Appeal"
-      },
-      {
-        "url": "https://charity.friscobasecamp.com/programs/rasuwa-flash-flood",
-        "org": "Basecamp Charity",
-        "kind": "local",
-        "note": "Shelter, food and medical aid for Rasuwa flood survivors.",
-        "title": "Rasuwa Flash Flood Emergency Relief"
+        "url": "https://www.globalgiving.org/projects/nepal-flash-flood-emergency-relief-2026/",
+        "org": "OBHIZATRIK Foundation and OBHIZATRIK International",
+        "kind": "globalgiving",
+        "note": "Relief supplies and funding for vetted local NGOs in Rasuwa, Nuwakot and Dhading",
+        "title": "Nepal Flash Flood Emergency Relief 2026 - GlobalGiving"
       }
-    ]
+    ],
+    "seen": "2026-12-08T19:06:00.786Z"
   },
   "usgs-earthquake-us6000ucly": {
     "at": "2026-12-07T16:02:35.365Z",
@@ -1044,7 +1218,7 @@
       }
     ],
     "membersHash": "usgs|CN#f680cf42",
-    "seen": "2026-12-08T05:31:50.883Z",
+    "seen": "2026-12-08T19:06:00.786Z",
     "donationSearched": "2026-12-07T16:02:35.365Z",
     "directSearched": "2026-12-07T16:02:35.365Z",
     "directSearchVersion": 2

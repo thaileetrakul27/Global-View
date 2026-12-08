@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T05:31:50.883Z",
+  "updated": "2026-12-08T19:06:00.786Z",
   "fetched": {
-    "societies": "2026-12-08T05:31:50.883Z",
-    "uncr": "2026-12-08T05:31:50.883Z"
+    "societies": "2026-12-08T19:06:00.786Z",
+    "uncr": "2026-12-08T19:06:00.786Z"
   },
   "societies": {
     "AF": {
@@ -2716,47 +2716,80 @@
         "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
       ]
     },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-07T16:02:35.365Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
-    },
-    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-07T16:02:35.365Z",
-      "chain": [
-        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      ]
-    },
-    "go.ifrc.org/countries/85": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-07T16:02:35.365Z",
-      "chain": [
-        "https://go.ifrc.org/countries/85"
-      ]
-    },
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-08T05:31:50.883Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-12-08T05:31:50.883Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-08T05:31:50.883Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
+      "blocked": true
+    },
+    "honduras.un.org/es": {
+      "ok": true,
+      "reason": "donation word \"donac*\"",
+      "chain": [
+        "https://honduras.un.org/es"
+      ],
+      "checked": "2026-12-08T19:06:00.786Z"
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
+      ],
       "blocked": true,
-      "checked": "2026-12-08T05:31:50.883Z"
+      "checked": "2026-12-08T19:06:00.786Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-08T19:06:00.786Z"
+    },
+    "go.ifrc.org/emergencies/8073": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8073"
+      ],
+      "checked": "2026-12-08T19:06:00.786Z"
+    },
+    "go.ifrc.org/emergencies/8060/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8060/overview"
+      ],
+      "checked": "2026-12-08T19:06:00.786Z"
+    },
+    "ayodonor.pmi.or.id?pages=suhu69-com": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://ayodonor.pmi.or.id/?pages=suhu69-com"
+      ],
+      "blocked": true,
+      "checked": "2026-12-08T19:06:00.786Z"
+    },
+    "ayodonor.pmi.or.id?page=index": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://ayodonor.pmi.or.id/?page=index"
+      ],
+      "checked": "2026-12-08T19:06:00.786Z"
     }
   }
 }
