@@ -54,7 +54,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-09T05:14:31.800Z",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-07T16:02:35.365Z",
     "directSearched": "2026-12-07T16:02:35.365Z",
     "directSearchVersion": 2
@@ -141,7 +141,7 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-09T05:14:31.800Z",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-08T05:31:50.883Z",
     "directSearched": "2026-12-08T05:31:50.883Z",
     "directSearchVersion": 2
@@ -227,7 +227,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-09T05:14:31.800Z",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-08T19:06:00.786Z",
     "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2,
@@ -343,10 +343,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#de1f68a2",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-09T05:14:31.800Z",
     "directSearched": "2026-12-09T05:14:31.800Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-09T05:14:31.800Z"
+    "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -819,80 +819,101 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-09T05:14:31.800Z",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-08T19:06:00.786Z",
     "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2
   },
   "ifrc-flood-8050": {
-    "at": "2026-12-06T14:00:59.862Z",
+    "at": "2026-12-09T21:41:58.689Z",
     "model": "claude-haiku-5-5",
-    "searches": 1,
-    "summary": "Monsoon flooding in Myanmar began in July 2026 and was reported from August 2026, affecting Sagaing, Rakhine, Ayeyarwady, Kachin, Mandalay and Bago regions. UNICEF reported about 600,000 people affected as of end-August 2026. No report found says the floods have ended; reports after early September were not retrieved.",
+    "searches": 4,
+    "summary": "Monsoon floods hit Myanmar from July 2026, with the IFRC DREF starting 12 August. Floodwaters submerged villages and paddy fields in Sagaing Region and Ayeyarwady Region, and affected Rakhine, Kachin and other states. UNICEF reported about 600,000 people affected as of end-August. ACAPS, updated 25 October 2026, reports floodwaters have receded in parts, but landslide debris blocks roads and conflict is hampering relief. Death and house damage figures were not found in the…",
     "ongoing": true,
     "places": [
+      {
+        "name": "Sagaing Region",
+        "country": "MM",
+        "kind": "region",
+        "impact": "villages and fields submerged; 230,000 people affected"
+      },
       {
         "name": "Wetlet",
         "admin": "Sagaing Region",
         "country": "MM",
-        "kind": "town",
-        "impact": "Floodwater reached villages and paddy fields, forcing people from homes"
+        "kind": "district",
+        "impact": "villages and paddy fields submerged"
       },
       {
-        "name": "Sagaing",
+        "name": "Lemyethna",
+        "admin": "Ayeyarwady Region",
         "country": "MM",
-        "kind": "region",
-        "impact": "230,000 people affected since July"
+        "kind": "district",
+        "impact": "embankment breach; flood-affected"
+      },
+      {
+        "name": "Yegyi",
+        "admin": "Ayeyarwady Region",
+        "country": "MM",
+        "kind": "district",
+        "impact": "flood-affected, per MIMU map"
+      },
+      {
+        "name": "Thabaung",
+        "admin": "Ayeyarwady Region",
+        "country": "MM",
+        "kind": "district",
+        "impact": "flood-affected, per MIMU map"
       },
       {
         "name": "Rakhine State",
         "country": "MM",
         "kind": "region",
-        "impact": "Flood-affected per UNICEF and UN"
-      },
-      {
-        "name": "Ayeyarwady Region",
-        "country": "MM",
-        "kind": "region",
-        "impact": "Flood-affected per UNICEF and UN"
+        "impact": "named as affected in UN and IFRC reporting"
       },
       {
         "name": "Kachin State",
         "country": "MM",
         "kind": "region",
-        "impact": "Flood-affected per UNICEF and UN"
+        "impact": "named as affected in UN reporting"
       },
       {
-        "name": "Irrawaddy",
+        "name": "Bago Region",
         "country": "MM",
         "kind": "region",
-        "impact": "Severe flooding across 41 townships in region"
+        "impact": "listed among most-affected areas"
       },
       {
-        "name": "Mandalay",
+        "name": "Kayin State",
         "country": "MM",
         "kind": "region",
-        "impact": "Severe flooding across 41 townships in region"
+        "impact": "listed among most-affected areas"
       },
       {
-        "name": "Bago",
+        "name": "Mon State",
         "country": "MM",
         "kind": "region",
-        "impact": "Severe flooding across 41 townships in region"
+        "impact": "listed among most-affected areas"
+      },
+      {
+        "name": "Tanintharyi Region",
+        "country": "MM",
+        "kind": "region",
+        "impact": "listed among most-affected areas"
+      },
+      {
+        "name": "Yangon Region",
+        "country": "MM",
+        "kind": "region",
+        "impact": "listed among most-affected areas"
       }
     ],
     "figures": [
       {
-        "label": "Affected",
-        "value": "an estimated 600,000 people",
+        "label": "People affected",
+        "value": "about 600,000 people",
         "sourceName": "unicef.org",
-        "sourceUrl": "https://www.unicef.org/myanmar/documents/myanmar-2026-monsoon-emergency-response"
-      },
-      {
-        "label": "Relocated to relief centres",
-        "value": "more than 11,400 people from 3,220 households in Sagaing",
-        "sourceName": "freemalaysiatoday.com",
-        "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/08/15/monsoon-rains-submerge-villages-fields-in-myanmar"
+        "sourceUrl": "https://www.unicef.org/myanmar/media/14256/file/Myanmar%202026%20Monsoon%20Emergency%20Response.pdf"
       }
     ],
     "donation": [
@@ -900,25 +921,32 @@
         "url": "https://www.redcross.org.mm/donate/donate-now/",
         "org": "Myanmar Red Cross Society",
         "kind": "society",
-        "note": "Myanmar Red Cross emergency fund for crisis relief; does not name this flood.",
+        "note": "General Emergency Fund for crisis relief, not specific to this flood.",
         "specific": false
       }
     ],
-    "sources": [],
-    "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-12-09T05:14:31.800Z",
-    "donationSearched": "2026-12-06T14:00:59.862Z",
-    "directSearched": "2026-12-06T14:00:59.862Z",
-    "directSearchVersion": 2,
-    "direct": [
+    "sources": [
       {
-        "url": "https://www.worldchefswithoutborders.org/disaster-relief/donate-to-support-children-affected-by-flooding-in-myanmar/",
-        "org": "Aktion Myanmar – Hilfe für Entwicklungsländer e.V.",
-        "kind": "local",
-        "note": "School supply sets for children in flood-hit areas, aiming for 5,000 to 10,000.",
-        "title": "Donate to Support Children Affected by Flooding in Myanmar"
+        "name": "acaps.org",
+        "url": "https://www.acaps.org/en/countries/myanmar",
+        "title": "Myanmar"
+      },
+      {
+        "name": "eng.mizzima.com",
+        "url": "https://eng.mizzima.com/2026/08/16/37561",
+        "title": "Monsoon rains submerge villages, fields in central Myanmar - ENG.MIZZIMA.COM"
+      },
+      {
+        "name": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/08/15/monsoon-rains-submerge-villages-fields-in-myanmar",
+        "title": "Monsoon rains submerge villages, fields in Myanmar"
       }
-    ]
+    ],
+    "membersHash": "ifrc|MM#41a7e660",
+    "donationSearched": "2026-12-09T21:41:58.689Z",
+    "directSearched": "2026-12-09T21:41:58.689Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-09T21:41:58.689Z"
   },
   "ifrc-flood-8073": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1073,7 +1101,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-09T05:14:31.800Z",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-08T19:06:00.786Z",
     "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2
@@ -1230,73 +1258,53 @@
     ]
   },
   "usgs-earthquake-us6000ucly": {
-    "at": "2026-12-07T16:02:35.365Z",
+    "at": "2026-12-09T21:41:58.689Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 5.9 earthquake struck on 21 November 2026 about 238 km southwest of Yanglong, China, near Delingha City in Qinghai Province. Local authorities reported no casualties and no collapsed buildings as of 22 November. Emergency inspections and checks in surrounding areas continued. Reports after 22 November were not found.",
-    "ongoing": true,
+    "summary": "A magnitude 5.6 earthquake, reported by Chinese sources as 5.9 by USGS, struck near Delingha City in Haixi Prefecture, Qinghai Province, China, on 21 November 2026 at 10:45 UTC. Local authorities reported no casualties and no collapsed buildings. Water, power, transport and communications remained operational as of 24 November 2026. No reports after that date were found.",
+    "ongoing": false,
     "places": [
       {
         "name": "Delingha",
         "admin": "Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai",
         "country": "CN",
         "kind": "city",
-        "impact": "Epicentre area; no casualties or collapses reported"
+        "impact": "Epicentre area; strong shaking, no collapsed buildings"
       },
       {
         "name": "Dulan County",
         "admin": "Haixi, Qinghai",
         "country": "CN",
         "kind": "district",
-        "impact": "Strong shaking felt; no damage reported"
+        "impact": "Shaking felt strongly"
       }
     ],
     "figures": [
       {
-        "label": "Casualties",
-        "value": "no casualties reported",
-        "sourceName": "myanmaritv.com",
-        "sourceUrl": "https://www.myanmaritv.com/news/56-magnitude-quake-hits-qinghai-northwest-china"
-      },
-      {
-        "label": "Houses collapsed",
-        "value": "no house collapses reported",
-        "sourceName": "webull.com",
-        "sourceUrl": "https://www.webull.com/news/15962098962711552"
+        "label": "People exposed to strong shaking",
+        "value": "about 3,312 people (modelled estimate)",
+        "sourceName": "quakemap24.com",
+        "sourceUrl": "https://quakemap24.com/en/event/5ce787c79f37c0a36255fc8335ff2238403658cb/earthquake-m5-9-delingha-city-qinghai-2026-11-21"
       }
     ],
     "donation": [],
     "sources": [
+      {
+        "name": "ecns.cn",
+        "url": "http://www.ecns.cn/cns-wire/2026-11-24/detail-ihfnkzcu9653634.shtml",
+        "title": "Warm homes, renewed hopes: Recovery in earthquake-hit regions of western China"
+      },
       {
         "name": "myanmaritv.com",
         "url": "https://www.myanmaritv.com/news/56-magnitude-quake-hits-qinghai-northwest-china",
         "title": "5.6-magnitude quake hits Qinghai in northwest China"
       },
       {
-        "name": "webull.com",
-        "url": "https://www.webull.com/news/15962098962711552",
-        "title": "At 18:45 on the 21st, a 5.6 magnitude earthquake occurred in Delingha, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province. The depth of the…"
-      },
-      {
-        "name": "thepeninsulaqatar.com",
-        "url": "https://thepeninsulaqatar.com/article/21/11/2026/56-magnitude-quake-hits-qinghai-in-nw-china",
-        "title": "5.6-magnitude quake hits Qinghai in NW China"
-      },
-      {
-        "name": "aninews.in",
-        "url": "https://aninews.in/news/world/asia/57-magnitude-earthquake-strikes-china20261121171450/",
-        "title": "5.7-magnitude earthquake strikes China"
-      },
-      {
-        "name": "quakemap24.com",
-        "url": "https://quakemap24.com/en/event/5ce787c79f37c0a36255fc8335ff2238403658cb/earthquake-m5-9-delingha-city-qinghai-2026-11-21",
-        "title": "M5.9 Earthquake near Delingha City, Qinghai (China)"
+        "name": "cedarnews.net",
+        "url": "https://cedarnews.net/newstasks/1174745/m5-7-earthquake-strikes-near-northern-qinghai-china/",
+        "title": "M5.7 earthquake strikes near NORTHERN QINGHAI, CHINA"
       }
     ],
-    "membersHash": "usgs|CN#f680cf42",
-    "seen": "2026-12-09T05:14:31.800Z",
-    "donationSearched": "2026-12-07T16:02:35.365Z",
-    "directSearched": "2026-12-07T16:02:35.365Z",
-    "directSearchVersion": 2
+    "membersHash": "usgs|CN#f680cf42"
   }
 }
