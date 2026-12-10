@@ -54,97 +54,131 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-09T21:41:58.689Z",
+    "seen": "2026-12-10T10:51:54.033Z",
     "donationSearched": "2026-12-07T16:02:35.365Z",
     "directSearched": "2026-12-07T16:02:35.365Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
-    "at": "2026-12-08T05:31:50.883Z",
+    "at": "2026-12-10T10:51:54.033Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Drought in northern South America and the Panama Isthmus remains ongoing as of 2 December 2026. FEWS NET's 2 December 2026 report says dry conditions persist in parts of northern South America. NOAA's CPC reported abnormal to severe dryness on 26 November 2026, mainly in eastern Colombia and Venezuela. Colombia's national government declared a national disaster in late July 2026. El Niño is forecast to peak around December.",
+    "summary": "Drought affecting northern South America and the Panama Isthmus is ongoing according to the latest sources, which describe 2026 conditions tied to El Niño. Colombia's meteorological agency forecasts an extreme dry season for several northern and central regions. Panama declared a nationwide emergency in August 2026, and canal rainfall since May was 34% below average. Brazil had 1,399 drought emergency situations recognised as of 11 November 2026. The sources do not verify…",
     "ongoing": true,
     "places": [
       {
-        "name": "Eastern regions",
+        "name": "Guaviare",
         "country": "CO",
         "kind": "region",
-        "impact": "Abnormal to severe dryness reported by NOAA CPC"
+        "impact": "forecast extreme dry season"
       },
       {
-        "name": "El Paso",
-        "admin": "Cesar",
-        "country": "CO",
-        "kind": "district",
-        "impact": "100 water-storage kits distributed by Red Cross"
-      },
-      {
-        "name": "Tolima and Cesar",
+        "name": "Arauca",
         "country": "CO",
         "kind": "region",
-        "impact": "Early action funding targets 2,400 people"
+        "impact": "forecast extreme dry season"
       },
       {
-        "name": "Eastern territory",
-        "country": "VE",
+        "name": "La Guajira",
+        "country": "CO",
         "kind": "region",
-        "impact": "Moderate drought in February 2026 bulletin"
+        "impact": "forecast extreme dry season"
       },
       {
-        "name": "Pacific side",
-        "country": "PA",
+        "name": "Cesar",
+        "country": "CO",
         "kind": "region",
-        "impact": "Rainfall about 60% below normal"
+        "impact": "forecast extreme dry season"
+      },
+      {
+        "name": "Magdalena",
+        "country": "CO",
+        "kind": "region",
+        "impact": "forecast extreme dry season"
+      },
+      {
+        "name": "Bolívar",
+        "country": "CO",
+        "kind": "region",
+        "impact": "forecast extreme dry season"
+      },
+      {
+        "name": "Casanare",
+        "country": "CO",
+        "kind": "region",
+        "impact": "forecast extreme dry season"
+      },
+      {
+        "name": "Cundinamarca",
+        "country": "CO",
+        "kind": "region",
+        "impact": "forecast extreme dry season"
       }
     ],
     "figures": [
       {
-        "label": "People susceptible to water supply…",
-        "value": "about 4.3 million people",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/america/medio-ambiente/2026/11/20/el-otro-extremo-de-el-nino-dos-paises-declaran-la-emergencia-por-sequias-y-corren-riesgo-las-cosechas/"
-      },
-      {
         "label": "Municipalities at high or very high…",
-        "value": "558 of 1,103 municipalities, 111 most critical",
+        "value": "558 municipalities and unincorporated areas",
         "sourceName": "latintimes.com",
         "sourceUrl": "https://www.latintimes.com/el-nino-just-hit-record-threshold-heres-every-country-latin-america-already-paying-it-599037"
+      },
+      {
+        "label": "Rainfall since May compared with…",
+        "value": "34% below",
+        "sourceName": "en.mercopress.com",
+        "sourceUrl": "https://en.mercopress.com/2026/08/31/the-panama-canal-will-cut-daily-transits-from-wednesday-because-of-drought"
+      },
+      {
+        "label": "Basin inflows compared with earlier…",
+        "value": "44% lower",
+        "sourceName": "en.mercopress.com",
+        "sourceUrl": "https://en.mercopress.com/2026/08/31/the-panama-canal-will-cut-daily-transits-from-wednesday-because-of-drought"
+      },
+      {
+        "label": "Drought-related emergency situations…",
+        "value": "1,399",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-03-2026-december-09-2026",
-        "title": "Global Weather Hazards Summary, December 03, 2026"
+        "name": "fews.net",
+        "url": "https://fews.net/es/america-latina-y-el-caribe/monitoreo-estacional/diciembre-2026",
+        "title": "Temporada de Segunda finaliza con lluvia por debajo del promedio"
       },
       {
         "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/world/global-seasonal-climate-update-target-season-october-november-december-2026",
-        "title": "Global Seasonal Climate Update - Target season: October-November-December 2026 - World"
+        "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026",
+        "title": "Public Health Situation Analysis: El Niño in the Americas, 2026-2027 (Updated 8 December, 2026) - World"
       },
       {
-        "name": "cpc.ncep.noaa.gov",
-        "url": "https://www.cpc.ncep.noaa.gov/products/international/globalweatherhazard/Current.pdf",
-        "title": "November 26, 2026"
+        "name": "hoydiariodelmagdalena.com.co",
+        "url": "https://hoydiariodelmagdalena.com.co/archivos/1315630/menos-lluvias-y-mas-riesgo-de-incendios-la-advertencia-del-ideam-para-colombia-en-diciembre",
+        "title": "Menos lluvias y más riesgo de incendios: la advertencia del IDEAM para Colombia en diciembre"
       },
       {
-        "name": "ciifen.org",
-        "url": "https://ciifen.org/wp-content/uploads/2026/04/Boletin_sequias_Feb2026.pdf",
-        "title": "Boletín de Sequía en el Oeste de Sudamérica No. 02"
+        "name": "reliefweb.int",
+        "url": "https://reliefweb.int/report/honduras/latin-america-caribbean-weekly-situation-update-28-august-2026",
+        "title": "Latin America & The Caribbean Weekly Situation Update as of 28 August 2026 - Honduras"
       },
       {
-        "name": "latintimes.com",
-        "url": "https://www.latintimes.com/el-nino-just-hit-record-threshold-heres-every-country-latin-america-already-paying-it-599037",
-        "title": "El Niño Just Hit a Record Threshold — Here's Every Country in Latin America Already Paying for It"
+        "name": "diariomarca.com.mx",
+        "url": "https://www.diariomarca.com.mx/2026/10/el-nino-amenaza-a-america-latina-pide-cruz-roja-activar-alertas/",
+        "title": "El Niño amenaza a América Latina; pide Cruz Roja activar alertas"
+      },
+      {
+        "name": "minuto60.com",
+        "url": "https://www.minuto60.com/colombia/alerta-ideam-riesgo-sequia-caribe-fenomeno-nino/18905",
+        "title": "Alerta Ideam: riesgo de sequía en el Caribe por el fenómeno de El Niño"
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-09T21:41:58.689Z",
-    "donationSearched": "2026-12-08T05:31:50.883Z",
-    "directSearched": "2026-12-08T05:31:50.883Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-10T10:51:54.033Z",
+    "directSearched": "2026-12-10T10:51:54.033Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-10T10:51:54.033Z"
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -227,7 +261,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-09T21:41:58.689Z",
+    "seen": "2026-12-10T10:51:54.033Z",
     "donationSearched": "2026-12-08T19:06:00.786Z",
     "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2,
@@ -343,7 +377,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-09T21:41:58.689Z",
+    "seen": "2026-12-10T10:51:54.033Z",
     "donationSearched": "2026-12-09T05:14:31.800Z",
     "directSearched": "2026-12-09T05:14:31.800Z",
     "directSearchVersion": 2
@@ -375,6 +409,127 @@
       }
     ],
     "membersHash": "gdacs,usgs|CN#a49711a3"
+  },
+  "gdacs-flood-fl-1104167": {
+    "at": "2026-12-10T10:51:54.033Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Heavy rains linked to El Niño have caused flooding, flash floods, landslides and river overflows in several Ecuadorian provinces, mainly on the coast. Sources date the start to 29 August 2026, not the 15 September date in the feed. As of 10 December, the disaster is ongoing, with red alerts in Guayas, Los Ríos, Manabí and Santa Elena. Reported deaths differ between sources, from 47 to 55. Rains could intensify again on 16–17 December.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Guayas",
+        "country": "EC",
+        "kind": "region",
+        "impact": "Hardest hit; 51,627 people affected"
+      },
+      {
+        "name": "Salitre",
+        "admin": "Guayas",
+        "country": "EC",
+        "kind": "district",
+        "impact": "Flooding after Pula river overflowed"
+      },
+      {
+        "name": "Los Ríos",
+        "country": "EC",
+        "kind": "region",
+        "impact": "Rain, storms and flooding; red alert"
+      },
+      {
+        "name": "Manabí",
+        "country": "EC",
+        "kind": "region",
+        "impact": "Red alert; rivers overflowed"
+      },
+      {
+        "name": "San Vicente",
+        "admin": "Manabí",
+        "country": "EC",
+        "kind": "district",
+        "impact": "Flash floods and mudslides; 600 homes damaged"
+      },
+      {
+        "name": "Santo Domingo de los Tsáchilas",
+        "country": "EC",
+        "kind": "region",
+        "impact": "Landslide buried house, five children killed"
+      },
+      {
+        "name": "Santa Elena",
+        "country": "EC",
+        "kind": "region",
+        "impact": "River burst its banks; red alert"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "55",
+        "sourceName": "riotimesonline.com",
+        "sourceUrl": "https://www.riotimesonline.com/ecuador-el-nino-rains-55-dead-197000-affected"
+      },
+      {
+        "label": "Injured",
+        "value": "74",
+        "sourceName": "timesindonesia.co.id",
+        "sourceUrl": "https://timesindonesia.co.id/english/621595/el-nio-triggers-deadly-floods-in-ecuador-47-killed-and-180000-affected"
+      },
+      {
+        "label": "People affected",
+        "value": "197,674 people",
+        "sourceName": "riotimesonline.com",
+        "sourceUrl": "https://www.riotimesonline.com/ecuador-el-nino-rains-55-dead-197000-affected"
+      },
+      {
+        "label": "Homes damaged",
+        "value": "51,456",
+        "sourceName": "tafs.uz",
+        "sourceUrl": "https://tafs.uz/en/2026/12/09/el-nino-related-rains-have-killed-47-people-in-ecuador"
+      },
+      {
+        "label": "Homes destroyed",
+        "value": "207",
+        "sourceName": "tafs.uz",
+        "sourceUrl": "https://tafs.uz/en/2026/12/09/el-nino-related-rains-have-killed-47-people-in-ecuador"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "primicias.ec",
+        "url": "https://www.primicias.ec/sociedad/lluvias-fenomeno-nino-ecuador-puerto-lopez-manabi-esmeraldas-rios-guayas-138995/",
+        "title": "El Niño en Ecuador· 55 fallecidos, 80.000 damnificados e inundaciones en varias provincias de la Costa"
+      },
+      {
+        "name": "metroecuador.com.ec",
+        "url": "https://www.metroecuador.com.ec/noticias/2026/12/09/el-nino-en-ecuador-lluvias-podrian-intensificarse-entre-el-16-y-17-de-diciembre-y-extenderse-durante-2027/",
+        "title": "El Niño en Ecuador: lluvias podrían intensificarse entre el 16 y 17 de diciembre y extenderse durante 2027"
+      },
+      {
+        "name": "tafs.uz",
+        "url": "https://tafs.uz/en/2026/12/09/el-nino-related-rains-have-killed-47-people-in-ecuador",
+        "title": "El Niño-related rains have killed 47 people in Ecuador — tafs uz"
+      },
+      {
+        "name": "riotimesonline.com",
+        "url": "https://www.riotimesonline.com/ecuador-el-nino-rains-55-dead-197000-affected",
+        "title": "El Niño Rains Kill 55 Across Ecuador"
+      },
+      {
+        "name": "timesindonesia.co.id",
+        "url": "https://timesindonesia.co.id/english/621595/el-nio-triggers-deadly-floods-in-ecuador-47-killed-and-180000-affected",
+        "title": "El Niño Triggers Deadly Floods in Ecuador, 47 Killed and 180,000 Affected - TIMES Indonesia"
+      },
+      {
+        "name": "en.tempo.co",
+        "url": "https://en.tempo.co/read/2125279/el-nino-brings-heavy-rains-to-ecuador-killing-47",
+        "title": "El Nino Brings Heavy Rains to Ecuador, Killing 47 - ASEAN & Beyond En.tempo.co"
+      }
+    ],
+    "membersHash": "gdacs,news|EC#596b573e",
+    "donationSearched": "2026-12-10T10:51:54.033Z",
+    "seen": "2026-12-10T10:51:54.033Z"
   },
   "gdacs-flood-fl-1104239": {
     "at": "2026-12-06T22:17:44.288Z",
@@ -819,7 +974,7 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-09T21:41:58.689Z",
+    "seen": "2026-12-10T10:51:54.033Z",
     "donationSearched": "2026-12-08T19:06:00.786Z",
     "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2
@@ -943,10 +1098,10 @@
       }
     ],
     "membersHash": "ifrc|MM#41a7e660",
+    "seen": "2026-12-09T21:41:58.689Z",
     "donationSearched": "2026-12-09T21:41:58.689Z",
     "directSearched": "2026-12-09T21:41:58.689Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-09T21:41:58.689Z"
+    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1101,7 +1256,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-09T21:41:58.689Z",
+    "seen": "2026-12-10T10:51:54.033Z",
     "donationSearched": "2026-12-08T19:06:00.786Z",
     "directSearched": "2026-12-08T19:06:00.786Z",
     "directSearchVersion": 2
