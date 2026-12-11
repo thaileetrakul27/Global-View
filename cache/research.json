@@ -1,36 +1,72 @@
 {
   "gdacs-drought-dr-1018332": {
-    "at": "2026-12-07T16:02:35.365Z",
+    "at": "2026-12-11T06:20:16.708Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought affecting much of Europe started on 21 December 2025. In early November 2026, the Joint Research Centre reported that conditions remained critical in most of Europe and had worsened in the Iberian Peninsula. No later report confirming easing was found. Earlier reports cover water restrictions in France and Belgium, and record low river levels in August.",
+    "searches": 4,
+    "summary": "Drought has affected much of Europe. The Copernicus European Drought Observatory reported conditions remained critical in most areas in mid-November 2026, with some improvement in eastern Europe. Reported impacts include low river levels on the Danube and Rhine, more than 500,000 hectares burned across the EU by 31 August, and an EU corn harvest cut by a fifth. On 7 December 2026 the European Commission published updated drought guidance. No source reports the drought as…",
     "ongoing": true,
     "places": [
       {
-        "name": "Wallonia",
-        "country": "BE",
-        "kind": "region",
-        "impact": "drought-related water restrictions introduced"
+        "name": "Novi Sad",
+        "country": "RS",
+        "kind": "city",
+        "impact": "Low Danube water levels shown in August 2026"
       },
       {
-        "name": "Brussels-Capital Region",
-        "country": "BE",
+        "name": "Kaub",
+        "country": "DE",
+        "kind": "site",
+        "impact": "Middle Rhine gauge read 14 cm in August 2026"
+      },
+      {
+        "name": "Northern Italy",
+        "country": "IT",
         "kind": "region",
-        "impact": "code yellow drought alert extended"
+        "impact": "Named among hardest-hit areas"
       }
     ],
-    "figures": [],
+    "figures": [
+      {
+        "label": "Land area in drought",
+        "value": "About half of Europe's land area",
+        "sourceName": "aljazeera.com",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/8/16/new-satellite-images-show-europes-disappearing-rivers-due-to-drought"
+      },
+      {
+        "label": "Wildfire area burned",
+        "value": "more than 500,000 hectares across the EU",
+        "sourceName": "climameter.org",
+        "sourceUrl": "https://www.climameter.org/20260831-europe-drought"
+      },
+      {
+        "label": "EU corn harvest reduction",
+        "value": "cut by a fifth",
+        "sourceName": "intellinews.com",
+        "sourceUrl": "https://www.intellinews.com/eu-corn-harvest-falls-to-lowest-level-in-nearly-20-years-after-drought/"
+      },
+      {
+        "label": "Austria GeoSphere stations with lowest…",
+        "value": "49 stations",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_European_drought"
+      }
+    ],
     "donation": [],
     "sources": [
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/european-and-global-drought-observatories/current-drought-situation-europe_en",
-        "title": "Current drought situation in Europe - Joint Research Centre"
+        "name": "drought.emergency.copernicus.eu",
+        "url": "https://drought.emergency.copernicus.eu/",
+        "title": "European Drought Observatory - Copernicus"
       },
       {
-        "name": "drought.emergency.copernicus.eu",
-        "url": "https://drought.emergency.copernicus.eu/europe",
-        "title": "EDO map"
+        "name": "environment.ec.europa.eu",
+        "url": "https://environment.ec.europa.eu/news/commission-publishes-updated-guidance-drought-management-2026-12-07_en",
+        "title": "Commission publishes updated guidance on drought management - Environment"
+      },
+      {
+        "name": "bakingbusiness.com",
+        "url": "https://www.bakingbusiness.com/articles/67297-brazil-weather-holds-market-attention-as-droughts-break",
+        "title": "Brazil weather holds market attention as droughts break"
       },
       {
         "name": "en.wikipedia.org",
@@ -38,26 +74,21 @@
         "title": "2026 European drought"
       },
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/worsening-drought-and-record-heat-grip-europe-fuelling-extraordinary-wildfires-and-extremely-low-2026-08-12_en",
-        "title": "Worsening drought and record heat grip Europe, fuelling extraordinary wildfires and extremely low river flows - Joint Research Centre"
+        "name": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/8/16/new-satellite-images-show-europes-disappearing-rivers-due-to-drought",
+        "title": "New satellite images show Europe’s disappearing rivers due to drought"
       },
       {
-        "name": "note.com",
-        "url": "https://note.com/hirokimiyano/n/n1dc09886fc49?hl=en",
-        "title": "European Fields Drying Up: The Record Heatwave of Summer 2026 and the Limits of the EU Food System｜宮野宏樹"
-      },
-      {
-        "name": "farmweeknow.com",
-        "url": "https://www.farmweeknow.com/general/persistent-heat-and-drought-slash-eu-corn-production-in-2026/article_77f95ea0-5f92-46c9-a167-78718944806f.html",
-        "title": "Persistent heat and drought slash EU corn production in 2026"
+        "name": "climameter.org",
+        "url": "https://www.climameter.org/20260831-europe-drought",
+        "title": "ClimaMeter - 2026/08/31 Europe Drought"
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-10T10:51:54.033Z",
-    "donationSearched": "2026-12-07T16:02:35.365Z",
-    "directSearched": "2026-12-07T16:02:35.365Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-11T06:20:16.708Z"
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-10T10:51:54.033Z",
@@ -175,212 +206,239 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
+    "seen": "2026-12-11T06:20:16.708Z",
     "donationSearched": "2026-12-10T10:51:54.033Z",
     "directSearched": "2026-12-10T10:51:54.033Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-10T10:51:54.033Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-08T19:06:00.786Z",
+    "at": "2026-12-11T06:20:16.708Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A drought in Central America began on 21 April 2026 and continues as of 8 December 2026. Reports dated 7 to 8 December describe it as ongoing, and specialists expect its intensity to hold until January 2027. Oxfam and partners assessed 58 municipalities in 15 Dry Corridor departments in Guatemala, Honduras and El Salvador. More than 91,000 households reported crop, income and water losses. WFP reports about 5 million people in Central America are currently food insecure.",
+    "summary": "A drought affecting Central America began in April 2026 and remains ongoing as of 11 December 2026. El Salvador has a nationwide Red Alert for drought, and Honduras has 103 municipalities under red alert. Crop losses have been reported in Guatemala and Costa Rica. The JRC expects the event to intensify in the coming months, while a FEWS NET outlook expected average rainfall in early December, so sources differ on the short-term picture.",
     "ongoing": true,
-    "places": [],
-    "figures": [
+    "places": [
       {
-        "label": "Households losing crops",
-        "value": "more than 91,000 households",
-        "sourceName": "lac.oxfam.org",
-        "sourceUrl": "https://lac.oxfam.org/wp-content/uploads/2026/08/Informe-CA-Fenomeno-de-El-Nino.pdf"
+        "name": "Lempa basin",
+        "country": "SV",
+        "kind": "region",
+        "impact": "183,000 people projected in crisis or worse"
       },
       {
-        "label": "Households losing corn crops in El…",
+        "name": "Jalapa",
+        "country": "GT",
+        "kind": "region",
+        "impact": "crop losses, part of maize harvest lost"
+      },
+      {
+        "name": "Guanacaste",
+        "country": "CR",
+        "kind": "region",
+        "impact": "rainfall deficits of 25% to 50%, worst affected"
+      }
+    ],
+    "figures": [
+      {
+        "label": "People in crisis food insecurity or…",
+        "value": "about 1.9 million people",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/honduras/2026/12/09/honduras-podria-sumar-mas-municipios-a-la-alerta-roja-por-sequia/"
+      },
+      {
+        "label": "People projected in crisis or worse…",
+        "value": "183,000 people",
+        "sourceName": "eldiariodehoy.com",
+        "sourceUrl": "https://www.eldiariodehoy.com/noticias/nacionales/el-fenomeno-de-el-nino-empuja-al-corredor-seco-de-america-central-a-la-lista-mundial-de-focos-de-hambre/103108/2026/"
+      },
+      {
+        "label": "People facing acute food insecurity…",
+        "value": "up to 3.2 million people",
+        "sourceName": "telesurenglish.net",
+        "sourceUrl": "https://www.telesurenglish.net/el-nino-drought-could-push-4-million-into-food-insecurity-in-central-america/"
+      },
+      {
+        "label": "Households lost corn crops (El Salvador)",
         "value": "more than 13,000 households",
         "sourceName": "news.mongabay.com",
         "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
       },
       {
-        "label": "Honduras crop loss",
-        "value": "8,772 hectares of maize and 3,080 hectares of red beans",
-        "sourceName": "kchcomunicacion.com",
-        "sourceUrl": "https://kchcomunicacion.com/2026/12/07/centroamerica-sufre-la-peor-sequia-en-56-anos-y-el-nino-agrava-la-crisis-alimentaria/"
-      },
-      {
-        "label": "Food insecure people in Central America",
-        "value": "about 5 million people",
+        "label": "People receiving WFP assistance…",
+        "value": "about 470,000 people",
         "sourceName": "latinpost.com",
         "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
-      },
-      {
-        "label": "People affected by crop losses…",
-        "value": "more than 8,300 people",
-        "sourceName": "lavozdemichoacan.com.mx",
-        "sourceUrl": "https://www.lavozdemichoacan.com.mx/mundo/medio-oriente/sequia-corredor-seco-centroamerica-inseguridad-alimentaria/"
       }
     ],
     "donation": [
       {
-        "url": "https://honduras.un.org/es",
-        "org": "Naciones Unidas en Honduras",
+        "url": "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026",
+        "org": "UN OCHA",
         "kind": "un",
-        "note": "UN Honduras homepage carrying a drought Flash Appeal release for Honduras only.",
+        "note": "Event-specific UN flash appeal for Honduras drought, covering 103 red-alert municipalities.",
+        "specific": true
+      },
+      {
+        "url": "https://go.ifrc.org/emergencies/8075/overview",
+        "org": "IFRC (IFRC GO)",
+        "kind": "society",
+        "note": "Operational overview for El Salvador drought; National Society requests international assistance.",
+        "specific": true
+      },
+      {
+        "url": "https://go.ifrc.org/countries/81",
+        "org": "IFRC (IFRC GO)",
+        "kind": "society",
+        "note": "Honduras country listing showing the Honduras Drought DREF operation, not a donation form.",
+        "specific": false
+      },
+      {
+        "url": "https://educacion.cruzrojasal.org.sv/?lang=es&redirect=0",
+        "org": "Cruz Roja Salvadoreña",
+        "kind": "society",
+        "note": "General-fund donation page from the Salvadoran Red Cross, not specific to this drought.",
         "specific": false
       }
     ],
     "sources": [
-      {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/el-salvador/2026/12/07/el-nino-en-su-maxima-intensidad-lagunas-al-borde-de-secarse-y-un-indice-global-que-coloca-a-centroamerica-entre-las-zonas-mas-vulnerables-del-planeta/",
-        "title": "El Niño en su máxima intensidad, lagunas al borde de secarse y un índice global que coloca a Centroamérica entre las zonas más vulnerables del planeta - Infobae"
-      },
       {
         "name": "publications.jrc.ec.europa.eu",
         "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
         "title": "Drought in the Intertropical Americas October 2026"
       },
       {
-        "name": "lac.oxfam.org",
-        "url": "https://lac.oxfam.org/wp-content/uploads/2026/08/Informe-CA-Fenomeno-de-El-Nino.pdf",
-        "title": "Oxfam Centroamérica · Evaluación Rápida El Niño 2026 Página 1 de 40"
+        "name": "laprensagrafica.com",
+        "url": "https://www.laprensagrafica.com/elsalvador/centroamerica-enfrentara-un-fenomeno-de-el-nino-muy-fuerte-entre-diciembre-de-2026-y-enero-de-2027-20261127-0070.html",
+        "title": "Centroamérica enfrentará un Fenómeno de El Niño “muy fuerte” entre diciembre de 2026 y enero de 2027 - La Prensa Gráfica"
       },
       {
-        "name": "ifrc.org",
-        "url": "https://www.ifrc.org/taxonomy/term/384",
-        "title": "Guatemala"
+        "name": "news.mongabay.com",
+        "url": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/",
+        "title": "El Salvador farmers seek solutions as historic drought takes its toll"
       },
       {
-        "name": "global-agriculture.com",
-        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
-        "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
+        "name": "riotimesonline.com",
+        "url": "https://www.riotimesonline.com/honduras-un-drought-appeal-60-million-2026/",
+        "title": "Honduras UN Appeal Over Dry Corridor Drought"
       },
       {
-        "name": "unocha.org",
-        "url": "https://www.unocha.org/publications/report/el-salvador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-4-de-septiembre-2026",
-        "title": "Latinoamérica y El Caribe Resumen de Situación Semanal al 4 de septiembre 2026"
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/guatemala/2026/12/11/el-episodio-de-el-nino-mas-intenso-desde-1950-y-lo-que-unicef-proyecta-para-la-infancia-centroamericana-en-2027/",
+        "title": "El episodio de El Niño más intenso desde 1950 y lo que UNICEF proyecta para la infancia centroamericana en 2027 - Infobae"
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-10T10:51:54.033Z",
-    "donationSearched": "2026-12-08T19:06:00.786Z",
-    "directSearched": "2026-12-08T19:06:00.786Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
         "org": "Paso Pacifico",
         "kind": "globalgiving",
-        "note": "Forest wildlife and rural communities in Nicaragua and El Salvador recovering from drought.",
+        "note": "Forest wildlife and rural community recovery after El Niño drought in Nicaragua, El Salvador.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-11T06:20:16.708Z"
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-09T05:14:31.800Z",
+    "at": "2026-12-11T06:20:16.708Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought affecting parts of East Africa and the Central Sahel began on 21 May 2026 and is ongoing. FEWS NET reports that the June–September 2026 rains were among the driest on its 46-year record in parts of East Africa, and the Horn of Africa rainy seasons have just begun. A 7–8 December 2026 allAfrica report says hunger is worsening in Tigray, Ethiopia, and aid is not reaching some of the worst-affected areas.",
+    "searches": 2,
+    "summary": "Drought in Ethiopia since 21 May 2026. The notes cover Ethiopia only and found no reports for the other 12 countries in the alert feed. As of 10 December 2026 the drought is ongoing. The IFRC launched an emergency appeal in early December. Regions named as affected include Amhara, Oromia, Tigray, South Ethiopia, Afar and Sidama. About 6 million people are affected, per the IFRC via Addis Standard. Flooding is forecast, not reported, for November 2026 to March 2027.",
     "ongoing": true,
     "places": [
       {
-        "name": "Eastern Tigray",
-        "admin": "Tigray",
+        "name": "Amhara",
         "country": "ET",
         "kind": "region",
-        "impact": "Critical food and livestock shortages in 11 districts"
+        "impact": "drought-affected; woredas affected"
       },
       {
-        "name": "Irob",
+        "name": "Oromia",
         "country": "ET",
-        "kind": "district",
-        "impact": "Families leaving homes searching for food"
-      },
-      {
-        "name": "Abergelle Yechila",
-        "country": "ET",
-        "kind": "district",
-        "impact": "Families leaving homes searching for food"
-      },
-      {
-        "name": "Keyih Tekli",
-        "country": "ET",
-        "kind": "district",
-        "impact": "Families leaving homes searching for food"
-      },
-      {
-        "name": "Darfur",
-        "country": "SD",
         "kind": "region",
-        "impact": "Harvests hit; displacement, including into Chad"
+        "impact": "drought-affected; woredas affected"
       },
       {
-        "name": "Blue Nile State",
-        "country": "SD",
+        "name": "Tigray",
+        "country": "ET",
         "kind": "region",
-        "impact": "Rainfall deficits undermining livelihoods"
+        "impact": "drought-affected; woredas affected"
+      },
+      {
+        "name": "South Ethiopia",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected; woredas affected"
+      },
+      {
+        "name": "Afar",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected; woredas affected"
+      },
+      {
+        "name": "Sidama",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected; woredas affected"
       }
     ],
     "figures": [
       {
-        "label": "People requiring emergency food…",
-        "value": "approximately 3.9 million people",
-        "sourceName": "allafrica.com",
-        "sourceUrl": "https://allafrica.com/stories/202612080057.html"
+        "label": "Drought-affected people",
+        "value": "approximately 6 million",
+        "sourceName": "addisstandard.com",
+        "sourceUrl": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/"
+      },
+      {
+        "label": "People the appeal would assist",
+        "value": "911,050",
+        "sourceName": "addisstandard.com",
+        "sourceUrl": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/"
+      },
+      {
+        "label": "People the Ethiopian Red Cross is…",
+        "value": "more than 900,000",
+        "sourceName": "climatecentre.org",
+        "sourceUrl": "https://www.climatecentre.org/18551/ifrc-launches-emergency-appeal-as-drought-to-flood-sequence-threatens-ethiopia/"
+      },
+      {
+        "label": "Ethiopian Red Cross ongoing support",
+        "value": "approximately 50,000 drought-affected people",
+        "sourceName": "addisstandard.com",
+        "sourceUrl": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/"
       }
     ],
     "donation": [
       {
-        "url": "https://redcross.or.ke/drought-emergency-2026/",
-        "org": "Kenya Red Cross Society",
+        "url": "https://www.ifrc.org/appeals?ac=MDRSY003",
+        "org": "IFRC",
         "kind": "society",
-        "note": "Kenya drought appeal, 'Drought Crisis 2026', with donate button; Kenya only.",
-        "specific": false
+        "note": "IFRC appeals listing for Ethiopia Drought Response (MDRET042), a DREF drought operation.",
+        "specific": true
       },
       {
-        "url": "https://donations.redcross.or.ke/home",
-        "org": "Kenya Red Cross Society",
+        "url": "https://www.ifrc.org/",
+        "org": "IFRC",
         "kind": "society",
-        "note": "Kenya Red Cross donation portal listing a Kenya drought appeal among other appeals.",
+        "note": "IFRC homepage featuring the Ethiopia Complex Emergency appeal, which also covers drought.",
         "specific": false
       }
     ],
     "sources": [
       {
-        "name": "fews.net",
-        "url": "https://fews.net/global/special-report/december-2026",
-        "title": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity"
-      },
-      {
-        "name": "allafrica.com",
-        "url": "https://allafrica.com/stories/202612080122.html",
-        "title": "Africa: All of Africa Today - December 8, 2026 - allAfrica.com"
-      },
-      {
-        "name": "allafrica.com",
-        "url": "https://allafrica.com/stories/202612080057.html",
-        "title": "Ethiopia: Drought, Crop Failures and Renewed Fighting Deepen Tigray's Food Crisis - allAfrica.com"
-      },
-      {
-        "name": "go-api.ifrc.org",
-        "url": "https://go-api.ifrc.org/api/downloadfile/93652/MDRKE068%20OU2",
-        "title": "1 OPERATION UPDATE Kenya| Complex Emergency Emergency appeal №: MDRKE068"
-      },
-      {
-        "name": "msf-switzerland.prezly.com",
-        "url": "https://msf-switzerland.prezly.com/sudan-hunger-drives-displacement-along-with-conflict-as-drought-and-aid-cuts-worsen-malnutrition-in-darfur-and-eastern-chad",
-        "title": "Sudan: Hunger drives displacement along with conflict as drought and aid cuts worsen malnutrition in Darfur and eastern Chad"
-      },
-      {
-        "name": "unocha.org",
-        "url": "https://www.unocha.org/publications/report/sudan/sudan-humanitarian-crisis-blue-nile-state-flash-update-no-1-2-december-2026",
-        "title": "Sudan: Humanitarian Crisis in Blue Nile State - Flash Update No. 1 (As of 2 December 2026)"
+        "name": "addisstandard.com",
+        "url": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/",
+        "title": "Six million Ethiopians affected by drought, more than 9.1 million face overlapping humanitarian risks: IFRC - Addis Standard"
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-10T10:51:54.033Z",
-    "donationSearched": "2026-12-09T05:14:31.800Z",
-    "directSearched": "2026-12-09T05:14:31.800Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-11T06:20:16.708Z"
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -528,8 +586,8 @@
       }
     ],
     "membersHash": "gdacs,news|EC#596b573e",
-    "donationSearched": "2026-12-10T10:51:54.033Z",
-    "seen": "2026-12-10T10:51:54.033Z"
+    "seen": "2026-12-10T10:51:54.033Z",
+    "donationSearched": "2026-12-10T10:51:54.033Z"
   },
   "gdacs-flood-fl-1104239": {
     "at": "2026-12-06T22:17:44.288Z",
@@ -799,10 +857,10 @@
     ]
   },
   "ifrc-earthquake-8060": {
-    "at": "2026-12-08T19:06:00.786Z",
+    "at": "2026-12-11T06:20:16.708Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 7.7 earthquake struck near Flores and Nagekeo, East Nusa Tenggara, Indonesia, on 15 August 2026. The main shock and tsunami warning have ended. BNPB reported 127 dead, 1,668 injured and 181,354 people in evacuation as of 1 September 2026; BNPB says these figures are provisional. BNPB cut the emergency status to 30 days. The latest source found is dated 4 September 2026.",
+    "summary": "A magnitude 7.7 earthquake struck East Nusa Tenggara, Indonesia, on 15 August 2026, with its epicentre about 30 km northeast of Mbay. Reported impacts include deaths, injuries, building damage, landslides cutting the Ende–Nagekeo road, and displacement. BNPB reported 20 dead and 21,952 displaced on 3 September, a figure that conflicts with an earlier report of 75 dead. The latest source found is dated 9 September 2026 and reports the emergency as ongoing.",
     "ongoing": true,
     "places": [
       {
@@ -810,174 +868,212 @@
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Epicentre offshore; deaths; roads cut by landslides"
+        "impact": "Epicentre; minor structural damage; about 2,000 self-evacuated"
+      },
+      {
+        "name": "Mbay",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Building collapse; strong shaking"
       },
       {
         "name": "Sikka",
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Two dead from falling building materials"
+        "impact": "Two deaths at El Say Port"
       },
       {
-        "name": "Ende",
+        "name": "Maumere Port",
         "admin": "East Nusa Tenggara",
         "country": "ID",
-        "kind": "district",
-        "impact": "Tsunami rise 0.94 m; port buildings cracked"
-      },
-      {
-        "name": "Ruteng",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "town",
-        "impact": "Buildings cracked and partly damaged"
-      },
-      {
-        "name": "Labuan Bajo",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "town",
-        "impact": "Buildings cracked and partly damaged"
-      },
-      {
-        "name": "Ngada",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Listed among affected regencies by IFRC"
+        "kind": "site",
+        "impact": "Affected by the quake"
       },
       {
         "name": "Manggarai",
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Listed among affected regencies by IFRC"
+        "impact": "Affected regency; field hospital at Reok"
+      },
+      {
+        "name": "Ngada",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Strong shaking at Riung"
+      },
+      {
+        "name": "Ende",
+        "admin": "East Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Named as affected regency"
       },
       {
         "name": "East Manggarai",
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Listed among affected regencies by IFRC"
+        "impact": "Named as affected regency"
       },
       {
         "name": "West Manggarai",
         "admin": "East Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Listed among affected regencies by IFRC"
+        "impact": "Named as affected regency"
       },
       {
-        "name": "Bima City",
+        "name": "Bima",
         "admin": "West Nusa Tenggara",
         "country": "ID",
         "kind": "city",
-        "impact": "House damaged; wall cracks at sub-district office"
+        "impact": "Building damage, including wall cracks"
       },
       {
-        "name": "Jeneponto",
-        "admin": "South Sulawesi",
+        "name": "Bima Regency",
+        "admin": "West Nusa Tenggara",
         "country": "ID",
         "kind": "district",
-        "impact": "Felt"
+        "impact": "Building damage"
       },
       {
-        "name": "Selayar",
-        "admin": "South Sulawesi",
+        "name": "Ende–Nagekeo road",
+        "admin": "East Nusa Tenggara",
         "country": "ID",
-        "kind": "district",
-        "impact": "Felt"
-      },
-      {
-        "name": "Maros",
-        "admin": "South Sulawesi",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Felt"
+        "kind": "site",
+        "impact": "Cut off by landslides"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "127 people",
-        "sourceName": "beritasatu.com",
-        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
+        "value": "20",
+        "sourceName": "newsofaceh.com",
+        "sourceUrl": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/"
       },
       {
         "label": "Injured",
-        "value": "1,668 people",
-        "sourceName": "beritasatu.com",
-        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
+        "value": "34 seriously, 133 minor",
+        "sourceName": "newsofaceh.com",
+        "sourceUrl": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/"
       },
       {
         "label": "Displaced",
-        "value": "181,354 people",
-        "sourceName": "beritasatu.com",
-        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
-      },
-      {
-        "label": "Houses damaged",
-        "value": "97,215 houses",
-        "sourceName": "beritasatu.com",
-        "sourceUrl": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi"
+        "value": "21,952 people",
+        "sourceName": "newsofaceh.com",
+        "sourceUrl": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/"
       }
     ],
     "donation": [
       {
+        "url": "https://www.pmi.or.id/",
+        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
+        "kind": "society",
+        "note": "PMI homepage with donation appeal for NTT earthquake, 'Donasi Anda, Harapan untuk NTT'.",
+        "specific": true
+      },
+      {
+        "url": "https://ayodonor.pmi.or.id/?pages=modal-138",
+        "org": "PMI (Ayodonor platform)",
+        "kind": "society",
+        "note": "Ayodonor campaign dated 18 August 2026 asking donations for NTT earthquake victims.",
+        "specific": true
+      },
+      {
         "url": "https://go.ifrc.org/emergencies/8060/overview",
-        "org": "IFRC",
+        "org": "IFRC (IFRC GO)",
         "kind": "society",
-        "note": "IFRC GO appeal record for the East Nusa Tenggara earthquake DREF operation.",
+        "note": "IFRC GO page for DREF operation MDRID029 on the NTT earthquake; operation page, not a payment page.",
         "specific": true
-      },
-      {
-        "url": "https://ayodonor.pmi.or.id/?pages=suhu69-com",
-        "org": "Palang Merah Indonesia (PMI)",
-        "kind": "society",
-        "note": "PMI Ayodonor donation campaign helping earthquake-affected people in East Nusa Tenggara.",
-        "specific": true
-      },
-      {
-        "url": "https://ayodonor.pmi.or.id/?page=index",
-        "org": "Palang Merah Indonesia (PMI)",
-        "kind": "society",
-        "note": "PMI Ayodonor news listing with a route to the NTT earthquake donation drive.",
-        "specific": false
       }
     ],
     "sources": [
       {
-        "name": "beritasatu.com",
-        "url": "https://www.beritasatu.com/nusantara/3023798/gempa-nagekeo-127-tewas-97215-rumah-rusak-dan-181354-mengungsi",
-        "title": "Gempa Nagekeo: 127 Tewas, 97.215 Rumah Rusak, dan 181.354 Mengungsi"
+        "name": "newscast.id",
+        "url": "https://www.newscast.id/peristiwa/read/16365/update-gempa-m-7-7-ntt-47-orang-tewas-5-000-warga-mengungsi",
+        "title": "Update Gempa M 7.7 NTT: 47 orang tewas, 5.000 warga mengungsi"
+      },
+      {
+        "name": "ahacentre.org",
+        "url": "https://ahacentre.org/flash-update/flash-update-no-1-m7-7-earthquake-in-east-nusa-tenggara-indonesia-15-august-2026/",
+        "title": "FLASH UPDATE: No. 1"
       },
       {
         "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/emergencies/8060/overview",
-        "title": "IFRC GO - Emergency - Indonesia: East Nusa Tenggara Earthquake, 2026"
-      },
-      {
-        "name": "newsofaceh.com",
-        "url": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/",
-        "title": "Gempa M 7,7 Nagekeo: BNPB Catat 20 Orang Tewas dan 21.952 Warga Mengungsi - newsofaceh.com"
-      },
-      {
-        "name": "human-initiative.org",
-        "url": "https://human-initiative.org/situation-report-1-nagekeo-earthquake-east-nusa-tenggara/?lang=en",
-        "title": "Situation Report #1 Nagekeo Earthquake, East Nusa Tenggara - Human Initiative"
-      },
-      {
-        "name": "en.antaranews.com",
-        "url": "https://en.antaranews.com/news/427204/77-magnitude-quake-in-nagekeo-caused-damage-to-buildings-in-bima",
-        "title": "7.7-magnitude quake in Nagekeo caused damage to buildings in Bima - ANTARA News"
+        "url": "https://go.ifrc.org/field-reports/18533",
+        "title": "IFRC GO - Field Report Details"
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-10T10:51:54.033Z",
-    "donationSearched": "2026-12-08T19:06:00.786Z",
-    "directSearched": "2026-12-08T19:06:00.786Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/nttemergencyrelief/donate/",
+        "org": "Human Initiative (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Shelter, food, water and hygiene kits for earthquake survivors.",
+        "title": "Donate to East Nusa Tenggara Earthquake Relief Fund - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
+        "org": "IDEP Selaras Alam (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Food, water, shelter and medicines in Manggarai and East Manggarai.",
+        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/indonesia-disaster/donate/",
+        "org": "BAZNAS (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Meals, temporary shelter and community kitchens.",
+        "title": "Donate to NTT Earthquake and Indonesia - Send Emergency Aid - GlobalGiving"
+      },
+      {
+        "url": "https://human-initiative.jp/campaign/nttearthquake/",
+        "org": "Human Initiative Japan",
+        "kind": "local",
+        "note": "Bedding, community kitchen and recovery support in Sikka and Nagekeo.",
+        "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
+        "published": "2026-08-24T06:20:16.708Z"
+      },
+      {
+        "url": "https://lazismupeduli.id/campaign/indonesia-siaga-ntt",
+        "org": "LAZISMU",
+        "kind": "local",
+        "note": "Basic needs and family support in evacuation sites.",
+        "title": "Campaign - Indonesia Siaga: Respon Cepat Gempa Bumi NTT",
+        "published": "2026-08-20T06:20:16.708Z"
+      },
+      {
+        "url": "https://mncpeduli.org/campaigns/ulurkan-kepedulian-bersama-mnc-peduli-untuk-ntt",
+        "org": "MNC Peduli",
+        "kind": "local",
+        "note": "Relief for earthquake survivors in Flores.",
+        "title": "Donasi Gempa Nusa Tenggara Timur"
+      },
+      {
+        "url": "https://solusipeduli.org/campaign/rudaltimurpedulintt/",
+        "org": "Rudal Timur community group",
+        "kind": "local",
+        "note": "General relief for earthquake victims in East Nusa Tenggara.",
+        "title": "Bersama Rudal Timur Peduli Gempa NTT - SolusiPeduli.org",
+        "published": "2026-09-02T06:20:16.708Z"
+      },
+      {
+        "url": "https://www.alihsan.org.au/indonesia-earthquake",
+        "org": "Al-Ihsan Foundation (Australia)",
+        "kind": "local",
+        "note": "Food and hygiene packs for affected families.",
+        "title": "Indonesia Earthquake Emergency Appeal"
+      }
+    ],
+    "seen": "2026-12-11T06:20:16.708Z"
   },
   "ifrc-flood-8050": {
     "at": "2026-12-09T21:41:58.689Z",
@@ -1104,10 +1200,10 @@
     "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
-    "at": "2026-12-08T19:06:00.786Z",
+    "at": "2026-12-11T06:20:16.708Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A flash flood on the Bhote Koshi river in Rasuwa district, Nepal, began on 26 August 2026. Around 1.6 million people were reported affected. On 8 December the government declared 3,915 missing people legally dead; their bodies were not recovered. Response and recovery are still under way. Nepal Police reported 1,456 confirmed dead and 5,285 missing as of 14 October.",
+    "searches": 4,
+    "summary": "Flash floods hit Rasuwa district in Bagmati Province, Nepal, starting 26 August 2026. The latest dated source checked, an NDRRMA bulletin of 31 August 2026, reported search, rescue and missing persons. Whether direct effects continue after that date is not confirmed.",
     "ongoing": true,
     "places": [
       {
@@ -1115,30 +1211,52 @@
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Epicentre area; timure and syabrubesi affected"
+        "impact": "Flood damaged homes, businesses, roads, bridges and hydropower"
       },
       {
-        "name": "Chitwan",
+        "name": "Timure",
         "admin": "Bagmati Province",
         "country": "NP",
-        "kind": "district",
-        "impact": "Highest recovered-body counts"
+        "kind": "town",
+        "impact": "Hit by flood; 32 police personnel missing"
       },
       {
-        "name": "Nawalparasi",
+        "name": "Rasuwagadhi",
+        "admin": "Bagmati Province",
         "country": "NP",
-        "kind": "district",
-        "impact": "Highest recovered-body counts"
+        "kind": "town",
+        "impact": "Hit by flood"
+      },
+      {
+        "name": "Syabrubesi",
+        "admin": "Bagmati Province",
+        "country": "NP",
+        "kind": "town",
+        "impact": "Hit by flood"
+      },
+      {
+        "name": "Langtang Khola Hydropower Project",
+        "admin": "Bagmati Province",
+        "country": "NP",
+        "kind": "site",
+        "impact": "60 people linked to project out of contact"
       },
       {
         "name": "Nuwakot",
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected; sheltered displaced people"
+        "impact": "Affected"
       },
       {
         "name": "Dhading",
+        "admin": "Bagmati Province",
+        "country": "NP",
+        "kind": "district",
+        "impact": "Affected"
+      },
+      {
+        "name": "Chitwan",
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
@@ -1157,109 +1275,55 @@
         "country": "NP",
         "kind": "district",
         "impact": "Affected"
-      },
-      {
-        "name": "Rasuwagadhi",
-        "country": "NP",
-        "kind": "site",
-        "impact": "Border post and customs area damaged"
-      },
-      {
-        "name": "Timure",
-        "country": "NP",
-        "kind": "town",
-        "impact": "Helipad damaged"
       }
     ],
     "figures": [
       {
-        "label": "Confirmed dead",
-        "value": "1,456",
-        "sourceName": "nepaldisasterupdatelive.nxtimaginelabs.com",
-        "sourceUrl": "https://nepaldisasterupdatelive.nxtimaginelabs.com/"
+        "label": "Deaths",
+        "value": "903",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
+      },
+      {
+        "label": "Injured",
+        "value": "267",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
       },
       {
         "label": "Missing",
-        "value": "5,285",
-        "sourceName": "nepaldisasterupdatelive.nxtimaginelabs.com",
-        "sourceUrl": "https://nepaldisasterupdatelive.nxtimaginelabs.com/"
+        "value": "4,247",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
       },
       {
-        "label": "Legally declared dead",
-        "value": "3,915",
-        "sourceName": "english.nepalnews.com",
-        "sourceUrl": "https://english.nepalnews.com/s/nation/government-declares-3915-missing-in-bhote-koshi-floods-legally-dead/"
+        "label": "Rescued",
+        "value": "10,451",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
       },
       {
-        "label": "People affected",
-        "value": "about 1.6 million",
-        "sourceName": "redcrescent.org.mv",
-        "sourceUrl": "https://redcrescent.org.mv/mrc-nepal-solidarity-fund"
+        "label": "Households needing immediate relief",
+        "value": "about 10,000 households",
+        "sourceName": "who.int",
+        "sourceUrl": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods"
       }
     ],
     "donation": [
       {
-        "url": "https://donate.redcrossredcrescent.org/?cid=1186&lang=en_EN",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC appeal page for gifts toward the Nepal flood response, one-time or monthly.",
-        "specific": true
-      },
-      {
         "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
-        "org": "Nepal Red Cross Society",
+        "org": "Red Cross Red Crescent donation platform for Nepal Red Cross Society",
         "kind": "society",
-        "note": "Nepal Red Cross flood appeal asking people to give for the Rasuwa flash flood.",
+        "note": "Donation page for Nepal Flood Emergency, naming the Rasuwa flash flood; may also cover wider monsoon floods.",
         "specific": true
-      },
-      {
-        "url": "https://www.ifrc.org/emergency/nepal-flash-floods-2026",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "Event page for the MDRNP022 Emergency Appeal, linking to appeal documents.",
-        "specific": true
-      },
-      {
-        "url": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods",
-        "org": "UN Resident Coordinator's Office in Nepal",
-        "kind": "un",
-        "note": "UN flash appeal seeking US$49.5 million for the Rasuwa flood response.",
-        "specific": true
-      },
-      {
-        "url": "https://go.ifrc.org/emergencies/8073",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC Emergency Appeal for Nepal floods, CHF 25 million over 24 months"
       }
     ],
-    "sources": [
-      {
-        "name": "bssnews.net",
-        "url": "https://www.bssnews.net/international/418697",
-        "title": "Red Cross launches $31 mn appeal for Nepal disaster response"
-      },
-      {
-        "name": "english.nepalnews.com",
-        "url": "https://english.nepalnews.com/s/nation/government-declares-3915-missing-in-bhote-koshi-floods-legally-dead/",
-        "title": "Government declares 3,915 missing in Bhote Koshi floods legally dead"
-      },
-      {
-        "name": "who.int",
-        "url": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods",
-        "title": "2026 Rasuwa flash floods"
-      },
-      {
-        "name": "magicalnepal.com",
-        "url": "https://www.magicalnepal.com/blog/bhote-koshi-nepal-flood-august-2026/",
-        "title": "Bhote Koshi, Nepal Flood 2026: Which Treks Are Affected"
-      }
-    ],
+    "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-10T10:51:54.033Z",
-    "donationSearched": "2026-12-08T19:06:00.786Z",
-    "directSearched": "2026-12-08T19:06:00.786Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-11T06:20:16.708Z"
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1411,6 +1475,95 @@
         "title": "Nepal Flash Flood Emergency Relief 2026 - GlobalGiving"
       }
     ]
+  },
+  "news-storm-storm-py-72a8459503": {
+    "at": "2026-12-11T06:20:16.708Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Storms struck Paraguay in early December 2026, with reports dated 9 and 10 December. At least 12 deaths were reported by police as of 10 December, mostly from falling trees and downed power cables in Asunción and Central department. More than 3,000 families were evacuated. Power cuts and a 30-day emergency remained in place, and rain was forecast to continue.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Asunción",
+        "admin": "Distrito Capital",
+        "country": "PY",
+        "kind": "city",
+        "impact": "Five deaths; tree fell on house"
+      },
+      {
+        "name": "Luque",
+        "admin": "Central",
+        "country": "PY",
+        "kind": "city",
+        "impact": "Pregnant woman and baby killed by falling tree"
+      },
+      {
+        "name": "Nueva Colombia",
+        "admin": "Cordillera",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Two killed by downed power cables"
+      },
+      {
+        "name": "Lambaré",
+        "admin": "Central",
+        "country": "PY",
+        "kind": "city",
+        "impact": "Damage reported"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Families evacuated",
+        "value": "more than 3,000 families",
+        "sourceName": "dailymaverick.co.za",
+        "sourceUrl": "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/"
+      },
+      {
+        "label": "People without power",
+        "value": "about 700,000 people",
+        "sourceName": "mdzol.com",
+        "sourceUrl": "https://www.mdzol.com/mundo/2026/12/10/paraguay-declara-emergencia-por-30-dias-tras-temporal-con-12-muertos-2001269.html"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "dailymaverick.co.za",
+        "url": "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/",
+        "title": "Storm kills at least 12 in Paraguay, knocks out power across country"
+      },
+      {
+        "name": "intellinews.com",
+        "url": "https://www.intellinews.com/paraguay-storm-kills-at-least-12-leaves-most-of-capital-without-power/",
+        "title": "Paraguay storm kills at least 12, leaves most of capital without power - IntelliNews"
+      },
+      {
+        "name": "yahoo.com",
+        "url": "https://www.yahoo.com/news/weather-news/articles/storm-kills-least-11-paraguay-171904024.html",
+        "title": "Storm kills at least 11 in Paraguay as flood risk grows"
+      },
+      {
+        "name": "nst.com.my",
+        "url": "https://www.nst.com.my/world/world/2026/12/1596078/storm-kills-least-12-paraguay-knocks-out-power-across-country",
+        "title": "Storm kills at least 12 in Paraguay, knocks out power across country"
+      },
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/america-latina/2026/12/09/un-temporal-dejo-al-menos-11-muertos-en-paraguay-el-gobierno-declaro-el-estado-de-emergencia-en-asuncion-y-otras-seis-regiones/",
+        "title": "Un temporal dejó al menos 11 muertos en Paraguay: el Gobierno declaró el estado de emergencia en Asunción y otras seis regiones - Infobae"
+      },
+      {
+        "name": "abc.com.py",
+        "url": "https://www.abc.com.py/nacionales/2026/12/09/bomberos-reportan-al-menos-8-muertos-en-asuncion-y-central-por-temporal/",
+        "title": "Bomberos reportan al menos 8 muertos en Asunción y Central por temporal - Nacionales - ABC Color"
+      }
+    ],
+    "membersHash": "news|PY#ff4c2e42",
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-11T06:20:16.708Z"
   },
   "usgs-earthquake-us6000ucly": {
     "at": "2026-12-09T21:41:58.689Z",

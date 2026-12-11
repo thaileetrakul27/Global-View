@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T10:51:54.033Z",
+  "updated": "2026-12-11T06:20:16.708Z",
   "fetched": {
-    "societies": "2026-12-10T10:51:54.033Z",
-    "uncr": "2026-12-10T10:51:54.033Z"
+    "societies": "2026-12-11T06:20:16.708Z",
+    "uncr": "2026-12-11T06:20:16.708Z"
   },
   "societies": {
     "AF": {
@@ -2670,65 +2670,6 @@
         "https://ayodonor.pmi.or.id/?page=index"
       ]
     },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
-    },
-    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      ]
-    },
-    "go.ifrc.org/emergencies/8073": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/8073"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "go.ifrc.org/emergencies/8060/overview": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/8060/overview"
-      ]
-    },
-    "ayodonor.pmi.or.id?pages=suhu69-com": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-09T21:41:58.689Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/?pages=suhu69-com"
-      ],
-      "blocked": true
-    },
     "redcross.org.mm": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2740,11 +2681,108 @@
     "cruzroja.org.ec": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-10T10:51:54.033Z",
       "chain": [
         "https://www.cruzroja.org.ec/"
       ],
+      "blocked": true
+    },
+    "cruzroja.org.py": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.cruzroja.org.py/"
+      ],
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "ifrc.org": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/"
+      ],
       "blocked": true,
-      "checked": "2026-12-10T10:51:54.033Z"
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "go.ifrc.org/emergencies/8075/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8075/overview"
+      ],
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "go.ifrc.org/countries/81": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/81"
+      ],
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "local4:ifrc-earthquake-8060:human-initiative.jp/campaign/nttearthquake": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://human-initiative.jp/campaign/nttearthquake/"
+      ],
+      "place": "Indonesia",
+      "name": "Human Initiative Japan",
+      "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "local4:ifrc-earthquake-8060:lazismupeduli.id/campaign/indonesia-siaga-ntt": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://lazismupeduli.id/campaign/indonesia-siaga-ntt"
+      ],
+      "place": "Indonesia",
+      "name": "https://lazismupeduli.id/campaign/indonesia-siaga-ntt",
+      "title": "Indonesia Siaga: Respon Cepat Gempa Bumi NTT",
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "local4:ifrc-earthquake-8060:mncpeduli.org/campaigns/ulurkan-kepedulian-bersama-mnc-peduli-untuk-ntt": {
+      "ok": false,
+      "reason": "HTTP 403",
+      "chain": [
+        "https://mncpeduli.org/campaigns/ulurkan-kepedulian-bersama-mnc-peduli-untuk-ntt"
+      ],
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "ayodonor.pmi.or.id?pages=modal-138": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://ayodonor.pmi.or.id/?pages=modal-138"
+      ],
+      "blocked": true,
+      "checked": "2026-12-11T06:20:16.708Z"
+    },
+    "go.ifrc.org/emergencies/8060/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8060/overview"
+      ],
+      "checked": "2026-12-11T06:20:16.708Z"
     }
   }
 }
