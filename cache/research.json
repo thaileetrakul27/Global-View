@@ -10,10 +10,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-12T00:04:59.661Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27068": {
     "at": "2026-12-12T00:04:59.661Z",
@@ -33,10 +33,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-12T00:04:59.661Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-12T00:04:59.661Z",
@@ -63,6 +63,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
     "directSearchVersion": 2,
@@ -75,8 +76,7 @@
         "title": "Darurat Erupsi Anak Krakatau : Donasi Sekarang Di Sini!",
         "published": "2026-09-09T00:04:59.661Z"
       }
-    ],
-    "seen": "2026-12-12T00:04:59.661Z"
+    ]
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-12T00:04:59.661Z",
@@ -152,128 +152,98 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-12T00:04:59.661Z"
+    "seen": "2026-12-12T15:16:59.207Z"
   },
   "gdacs-drought-dr-1023877": {
-    "at": "2026-12-10T10:51:54.033Z",
+    "at": "2026-12-12T15:16:59.207Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Drought affecting northern South America and the Panama Isthmus is ongoing according to the latest sources, which describe 2026 conditions tied to El Niño. Colombia's meteorological agency forecasts an extreme dry season for several northern and central regions. Panama declared a nationwide emergency in August 2026, and canal rainfall since May was 34% below average. Brazil had 1,399 drought emergency situations recognised as of 11 November 2026. The sources do not verify…",
+    "summary": "A drought affecting northern South America and the Panama Isthmus has been reported since March 2026. The Joint Research Centre said in October 2026 that it was still intensifying. A FEWS NET report dated 3 December 2026 found negative rainfall anomalies in Colombia and most of Venezuela for 3 to 9 December. IDEAM expects December 2026 and January 2027 to be the most critical months. Most reports are forecasts, and the notes give no reported human impacts.",
     "ongoing": true,
     "places": [
       {
         "name": "Guaviare",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "Arauca",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "La Guajira",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "Cesar",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "Magdalena",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "Bolívar",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "Casanare",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       },
       {
         "name": "Cundinamarca",
         "country": "CO",
         "kind": "region",
-        "impact": "forecast extreme dry season"
+        "impact": "Forecast extreme dry season, not a reported impact"
       }
     ],
-    "figures": [
-      {
-        "label": "Municipalities at high or very high…",
-        "value": "558 municipalities and unincorporated areas",
-        "sourceName": "latintimes.com",
-        "sourceUrl": "https://www.latintimes.com/el-nino-just-hit-record-threshold-heres-every-country-latin-america-already-paying-it-599037"
-      },
-      {
-        "label": "Rainfall since May compared with…",
-        "value": "34% below",
-        "sourceName": "en.mercopress.com",
-        "sourceUrl": "https://en.mercopress.com/2026/08/31/the-panama-canal-will-cut-daily-transits-from-wednesday-because-of-drought"
-      },
-      {
-        "label": "Basin inflows compared with earlier…",
-        "value": "44% lower",
-        "sourceName": "en.mercopress.com",
-        "sourceUrl": "https://en.mercopress.com/2026/08/31/the-panama-canal-will-cut-daily-transits-from-wednesday-because-of-drought"
-      },
-      {
-        "label": "Drought-related emergency situations…",
-        "value": "1,399",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026"
-      }
-    ],
+    "figures": [],
     "donation": [],
     "sources": [
+      {
+        "name": "publications.jrc.ec.europa.eu",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
+        "title": "Drought in the Intertropical Americas October 2026"
+      },
       {
         "name": "fews.net",
         "url": "https://fews.net/es/america-latina-y-el-caribe/monitoreo-estacional/diciembre-2026",
         "title": "Temporada de Segunda finaliza con lluvia por debajo del promedio"
       },
       {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026",
-        "title": "Public Health Situation Analysis: El Niño in the Americas, 2026-2027 (Updated 8 December, 2026) - World"
+        "name": "minuto60.com",
+        "url": "https://www.minuto60.com/colombia/alerta-ideam-riesgo-sequia-caribe-fenomeno-nino/18905",
+        "title": "Alerta Ideam: riesgo de sequía en el Caribe por el fenómeno de El Niño"
+      },
+      {
+        "name": "gdacs.org",
+        "url": "https://www.gdacs.org/report.aspx?eventtype=DR&amp=&eventid=1023877",
+        "title": "Overall Green Drought for Northern South America, Panama Isthmus-2026 in Brazil, French Guiana, Suriname from 21 Feb 2026 00:00 UTC to 20 Oct 2026 00:00 UTC"
       },
       {
         "name": "hoydiariodelmagdalena.com.co",
         "url": "https://hoydiariodelmagdalena.com.co/archivos/1315630/menos-lluvias-y-mas-riesgo-de-incendios-la-advertencia-del-ideam-para-colombia-en-diciembre",
         "title": "Menos lluvias y más riesgo de incendios: la advertencia del IDEAM para Colombia en diciembre"
-      },
-      {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/honduras/latin-america-caribbean-weekly-situation-update-28-august-2026",
-        "title": "Latin America & The Caribbean Weekly Situation Update as of 28 August 2026 - Honduras"
-      },
-      {
-        "name": "diariomarca.com.mx",
-        "url": "https://www.diariomarca.com.mx/2026/10/el-nino-amenaza-a-america-latina-pide-cruz-roja-activar-alertas/",
-        "title": "El Niño amenaza a América Latina; pide Cruz Roja activar alertas"
-      },
-      {
-        "name": "minuto60.com",
-        "url": "https://www.minuto60.com/colombia/alerta-ideam-riesgo-sequia-caribe-fenomeno-nino/18905",
-        "title": "Alerta Ideam: riesgo de sequía en el Caribe por el fenómeno de El Niño"
       }
     ],
-    "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-12T00:04:59.661Z",
-    "donationSearched": "2026-12-10T10:51:54.033Z",
-    "directSearched": "2026-12-10T10:51:54.033Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
+    "donationSearched": "2026-12-12T15:16:59.207Z",
+    "directSearched": "2026-12-12T15:16:59.207Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-12T15:16:59.207Z"
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-11T06:20:16.708Z",
@@ -391,7 +361,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-12T00:04:59.661Z",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
     "directSearchVersion": 2,
@@ -424,6 +394,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
     "directSearchVersion": 2,
@@ -444,8 +415,7 @@
         "title": "East Africa Drought Appeal - Social",
         "published": "2026-02-05T00:04:59.661Z"
       }
-    ],
-    "seen": "2026-12-12T00:04:59.661Z"
+    ]
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -1016,7 +986,7 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-12T00:04:59.661Z",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
     "directSearchVersion": 2,
@@ -1327,7 +1297,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-12T00:04:59.661Z",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
     "directSearchVersion": 2
@@ -1567,7 +1537,7 @@
       }
     ],
     "membersHash": "news|PY#ff4c2e42",
-    "seen": "2026-12-12T00:04:59.661Z",
+    "seen": "2026-12-12T15:16:59.207Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
     "directSearchVersion": 2
