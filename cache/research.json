@@ -1,94 +1,158 @@
 {
-  "gdacs-drought-dr-1018332": {
-    "at": "2026-12-11T06:20:16.708Z",
+  "eonet-volcano-eonet-27010": {
+    "at": "2026-12-12T00:04:59.661Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Drought has affected much of Europe. The Copernicus European Drought Observatory reported conditions remained critical in most areas in mid-November 2026, with some improvement in eastern Europe. Reported impacts include low river levels on the Danube and Rhine, more than 500,000 hectares burned across the EU by 31 August, and an EU corn harvest cut by a fifth. On 7 December 2026 the European Commission published updated drought guidance. No source reports the drought as…",
+    "summary": "",
+    "ongoing": true,
+    "places": [],
+    "figures": [],
+    "donation": [],
+    "sources": [],
+    "membersHash": "eonet|ID#69a5f8b2",
+    "donationSearched": "2026-12-12T00:04:59.661Z",
+    "directSearched": "2026-12-12T00:04:59.661Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-12T00:04:59.661Z"
+  },
+  "eonet-volcano-eonet-27068": {
+    "at": "2026-12-12T00:04:59.661Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Yasur Volcano on Tanna Island, Vanuatu, has shown ongoing activity. The latest dated eruption record is 15 November 2026, and the volcano was at Level 2 (major unrest) when checked on 29 November 2026. The notes found no report of a disaster starting on 30 November 2026, and no reports of evacuations, damage or ashfall from the November to December 2026 activity.",
     "ongoing": true,
     "places": [
       {
-        "name": "Novi Sad",
-        "country": "RS",
-        "kind": "city",
-        "impact": "Low Danube water levels shown in August 2026"
-      },
-      {
-        "name": "Kaub",
-        "country": "DE",
+        "name": "Yasur Volcano",
+        "country": "VU",
         "kind": "site",
-        "impact": "Middle Rhine gauge read 14 cm in August 2026"
-      },
+        "impact": "Eruption 15 Nov 2026; Level 2 unrest"
+      }
+    ],
+    "figures": [],
+    "donation": [],
+    "sources": [],
+    "membersHash": "eonet|VU#f3ad8db5",
+    "donationSearched": "2026-12-12T00:04:59.661Z",
+    "directSearched": "2026-12-12T00:04:59.661Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-12T00:04:59.661Z"
+  },
+  "eonet-volcano-eonet-27071": {
+    "at": "2026-12-12T00:04:59.661Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Anak Krakatau volcano in the Sunda Strait, between Java and Sumatra, Indonesia, had an explosive eruption in early September 2026, with an ash cloud observed on 5 September. Indonesia's volcanology agency (PVMBG) reported continuing eruptive activity in late October and early November 2026, with ash plumes up to 2,400 m. The notes could not confirm the status as of 12 December 2026, or whether the 25 November 2026 start date marks a new event.",
+    "ongoing": true,
+    "places": [
       {
-        "name": "Northern Italy",
-        "country": "IT",
-        "kind": "region",
-        "impact": "Named among hardest-hit areas"
+        "name": "Anak Krakatau",
+        "country": "ID",
+        "kind": "site",
+        "impact": "Ash plumes up to 2,400 m reported"
       }
     ],
     "figures": [
       {
-        "label": "Land area in drought",
-        "value": "About half of Europe's land area",
-        "sourceName": "aljazeera.com",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/8/16/new-satellite-images-show-europes-disappearing-rivers-due-to-drought"
+        "label": "Ash plume height",
+        "value": "up to 2,400 m (8,000 ft)",
+        "sourceName": "volcanodiscovery.com",
+        "sourceUrl": "https://www.volcanodiscovery.com/krakatau/news.html"
+      }
+    ],
+    "donation": [],
+    "sources": [],
+    "membersHash": "eonet|ID#f6ab53d7",
+    "donationSearched": "2026-12-12T00:04:59.661Z",
+    "directSearched": "2026-12-12T00:04:59.661Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.rumahzakat.org/bantuan-donasi-erupsi-anak-krakatau/",
+        "org": "Rumah Zakat",
+        "kind": "local",
+        "note": "Aid for survivors of the Anak Krakatau eruption; appeal dates to September 2026.",
+        "title": "Darurat Erupsi Anak Krakatau : Donasi Sekarang Di Sini!",
+        "published": "2026-09-09T00:04:59.661Z"
+      }
+    ],
+    "seen": "2026-12-12T00:04:59.661Z"
+  },
+  "gdacs-drought-dr-1018332": {
+    "at": "2026-12-12T00:04:59.661Z",
+    "model": "claude-haiku-5-5",
+    "searches": 2,
+    "summary": "A drought affecting parts of Europe started on 2025-12-21, according to the GDACS feed, which lists an agricultural drought covering about 1,253,858 km² and last updated on 2026-12-11. Prolonged heat and low rainfall in summer 2026 dried soils and reduced grass growth across much of western and central Europe. Weather patterns changed in late October and November, and some regions received rain. The sources give no formal end date, and current conditions in each country are…",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Lake Velence",
+        "country": "HU",
+        "kind": "site",
+        "impact": "situation critical"
       },
       {
-        "label": "Wildfire area burned",
-        "value": "more than 500,000 hectares across the EU",
-        "sourceName": "climameter.org",
-        "sourceUrl": "https://www.climameter.org/20260831-europe-drought"
+        "name": "Wallonia",
+        "country": "BE",
+        "kind": "region",
+        "impact": "drought-related restrictions"
       },
       {
-        "label": "EU corn harvest reduction",
-        "value": "cut by a fifth",
-        "sourceName": "intellinews.com",
-        "sourceUrl": "https://www.intellinews.com/eu-corn-harvest-falls-to-lowest-level-in-nearly-20-years-after-drought/"
+        "name": "Flanders",
+        "country": "BE",
+        "kind": "region",
+        "impact": "water scarcity"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Area affected in Slovakia",
+        "value": "up to 90% of the country",
+        "sourceName": "ukragroconsult.com",
+        "sourceUrl": "https://ukragroconsult.com/en/news/drought-slashes-crop-yields-across-central-europe-prompting-calls-for-eu-support/"
       },
       {
-        "label": "Austria GeoSphere stations with lowest…",
-        "value": "49 stations",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_European_drought"
+        "label": "Grain yield drop in Slovenia",
+        "value": "up to 50% in some regions",
+        "sourceName": "ukragroconsult.com",
+        "sourceUrl": "https://ukragroconsult.com/en/news/drought-slashes-crop-yields-across-central-europe-prompting-calls-for-eu-support/"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "drought.emergency.copernicus.eu",
-        "url": "https://drought.emergency.copernicus.eu/",
-        "title": "European Drought Observatory - Copernicus"
+        "name": "joint-research-centre.ec.europa.eu",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/european-agriculture-hit-hard-exceptionally-hot-and-dry-summer-2026-09-28_en",
+        "title": "European agriculture hit hard by exceptionally hot and dry summer - Joint Research Centre"
       },
       {
-        "name": "environment.ec.europa.eu",
-        "url": "https://environment.ec.europa.eu/news/commission-publishes-updated-guidance-drought-management-2026-12-07_en",
-        "title": "Commission publishes updated guidance on drought management - Environment"
+        "name": "world-grain.com",
+        "url": "https://www.world-grain.com/articles/23495-brazils-weather-holds-up-but-a-shift-looms",
+        "title": "Brazil’s weather holds up, but a shift looms"
       },
       {
-        "name": "bakingbusiness.com",
-        "url": "https://www.bakingbusiness.com/articles/67297-brazil-weather-holds-market-attention-as-droughts-break",
-        "title": "Brazil weather holds market attention as droughts break"
+        "name": "ukragroconsult.com",
+        "url": "https://ukragroconsult.com/en/news/drought-slashes-crop-yields-across-central-europe-prompting-calls-for-eu-support/",
+        "title": "Drought slashes crop yields across Central Europe, prompting calls for EU support"
+      },
+      {
+        "name": "data.consilium.europa.eu",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-13238-2026-INIT/xx/pdf",
+        "title": "13238/26 1 LIFE.1 EN/DE Council of the European Union"
+      },
+      {
+        "name": "mcusercontent.com",
+        "url": "https://mcusercontent.com/854a9a3e09405d4ab19a4a9d5/files/54088ce4-bee1-779e-5a3b-eeb54f5ddd10/Scientific_Report_EU_drought_Summer_2026_compressed.pdf",
+        "title": "Increasingly Hot Europe Faces More Severe Droughts And Growing"
       },
       {
         "name": "en.wikipedia.org",
         "url": "https://en.wikipedia.org/wiki/2026_European_drought",
         "title": "2026 European drought"
-      },
-      {
-        "name": "aljazeera.com",
-        "url": "https://www.aljazeera.com/news/2026/8/16/new-satellite-images-show-europes-disappearing-rivers-due-to-drought",
-        "title": "New satellite images show Europe’s disappearing rivers due to drought"
-      },
-      {
-        "name": "climameter.org",
-        "url": "https://www.climameter.org/20260831-europe-drought",
-        "title": "ClimaMeter - 2026/08/31 Europe Drought"
       }
     ],
-    "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,RO,RS,SE,SI,SK,UA#22223994",
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-11T06:20:16.708Z"
+    "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
+    "seen": "2026-12-12T00:04:59.661Z"
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-10T10:51:54.033Z",
@@ -206,7 +270,7 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,CR,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-11T06:20:16.708Z",
+    "seen": "2026-12-12T00:04:59.661Z",
     "donationSearched": "2026-12-10T10:51:54.033Z",
     "directSearched": "2026-12-10T10:51:54.033Z",
     "directSearchVersion": 2
@@ -327,6 +391,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
+    "seen": "2026-12-12T00:04:59.661Z",
+    "donationSearched": "2026-12-11T06:20:16.708Z",
+    "directSearched": "2026-12-11T06:20:16.708Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
@@ -335,110 +403,49 @@
         "note": "Forest wildlife and rural community recovery after El Niño drought in Nicaragua, El Salvador.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ],
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-11T06:20:16.708Z"
+    ]
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-11T06:20:16.708Z",
+    "at": "2026-12-12T00:04:59.661Z",
     "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "Drought in Ethiopia since 21 May 2026. The notes cover Ethiopia only and found no reports for the other 12 countries in the alert feed. As of 10 December 2026 the drought is ongoing. The IFRC launched an emergency appeal in early December. Regions named as affected include Amhara, Oromia, Tigray, South Ethiopia, Afar and Sidama. About 6 million people are affected, per the IFRC via Addis Standard. Flooding is forecast, not reported, for November 2026 to March 2027.",
+    "searches": 1,
+    "summary": "",
     "ongoing": true,
-    "places": [
-      {
-        "name": "Amhara",
-        "country": "ET",
-        "kind": "region",
-        "impact": "drought-affected; woredas affected"
-      },
-      {
-        "name": "Oromia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "drought-affected; woredas affected"
-      },
-      {
-        "name": "Tigray",
-        "country": "ET",
-        "kind": "region",
-        "impact": "drought-affected; woredas affected"
-      },
-      {
-        "name": "South Ethiopia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "drought-affected; woredas affected"
-      },
-      {
-        "name": "Afar",
-        "country": "ET",
-        "kind": "region",
-        "impact": "drought-affected; woredas affected"
-      },
-      {
-        "name": "Sidama",
-        "country": "ET",
-        "kind": "region",
-        "impact": "drought-affected; woredas affected"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Drought-affected people",
-        "value": "approximately 6 million",
-        "sourceName": "addisstandard.com",
-        "sourceUrl": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/"
-      },
-      {
-        "label": "People the appeal would assist",
-        "value": "911,050",
-        "sourceName": "addisstandard.com",
-        "sourceUrl": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/"
-      },
-      {
-        "label": "People the Ethiopian Red Cross is…",
-        "value": "more than 900,000",
-        "sourceName": "climatecentre.org",
-        "sourceUrl": "https://www.climatecentre.org/18551/ifrc-launches-emergency-appeal-as-drought-to-flood-sequence-threatens-ethiopia/"
-      },
-      {
-        "label": "Ethiopian Red Cross ongoing support",
-        "value": "approximately 50,000 drought-affected people",
-        "sourceName": "addisstandard.com",
-        "sourceUrl": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/"
-      }
-    ],
+    "places": [],
+    "figures": [],
     "donation": [
       {
-        "url": "https://www.ifrc.org/appeals?ac=MDRSY003",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC appeals listing for Ethiopia Drought Response (MDRET042), a DREF drought operation.",
-        "specific": true
-      },
-      {
-        "url": "https://www.ifrc.org/",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC homepage featuring the Ethiopia Complex Emergency appeal, which also covers drought.",
+        "url": "https://uganda.un.org/en/download/219297/325164",
+        "org": "United Nations in Uganda",
+        "kind": "un",
+        "note": "UN and Partners' drought appeal for Karamoja, Uganda; document only, no donate button.",
         "specific": false
       }
     ],
-    "sources": [
+    "sources": [],
+    "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
+    "donationSearched": "2026-12-12T00:04:59.661Z",
+    "directSearched": "2026-12-12T00:04:59.661Z",
+    "directSearchVersion": 2,
+    "direct": [
       {
-        "name": "addisstandard.com",
-        "url": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/",
-        "title": "Six million Ethiopians affected by drought, more than 9.1 million face overlapping humanitarian risks: IFRC - Addis Standard"
+        "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
+        "org": "Islamic Relief",
+        "kind": "local",
+        "note": "Funds food, clean water and family support in Somalia, Ethiopia and Kenya.",
+        "title": "Donate to East Africa Emergency Appeal",
+        "published": "2026-10-07T00:04:59.661Z"
+      },
+      {
+        "url": "https://www.concern.net/donate/east-africa-drought-appeal",
+        "org": "Concern Worldwide",
+        "kind": "local",
+        "note": "Funds water, cash and health services for drought-hit households in Kenya, Somalia, Ethiopia.",
+        "title": "East Africa Drought Appeal - Social",
+        "published": "2026-02-05T00:04:59.661Z"
       }
     ],
-    "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ER,ET,KE,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-11T06:20:16.708Z"
+    "seen": "2026-12-12T00:04:59.661Z"
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -1009,6 +1016,7 @@
       }
     ],
     "membersHash": "ifrc|ID#d3af87fb",
+    "seen": "2026-12-12T00:04:59.661Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
     "directSearchVersion": 2,
@@ -1072,8 +1080,7 @@
         "note": "Food and hygiene packs for affected families.",
         "title": "Indonesia Earthquake Emergency Appeal"
       }
-    ],
-    "seen": "2026-12-11T06:20:16.708Z"
+    ]
   },
   "ifrc-flood-8050": {
     "at": "2026-12-09T21:41:58.689Z",
@@ -1320,10 +1327,10 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
+    "seen": "2026-12-12T00:04:59.661Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-11T06:20:16.708Z"
+    "directSearchVersion": 2
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1560,16 +1567,16 @@
       }
     ],
     "membersHash": "news|PY#ff4c2e42",
+    "seen": "2026-12-12T00:04:59.661Z",
     "donationSearched": "2026-12-11T06:20:16.708Z",
     "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-11T06:20:16.708Z"
+    "directSearchVersion": 2
   },
   "usgs-earthquake-us6000ucly": {
-    "at": "2026-12-09T21:41:58.689Z",
+    "at": "2026-12-12T00:04:59.661Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 5.6 earthquake, reported by Chinese sources as 5.9 by USGS, struck near Delingha City in Haixi Prefecture, Qinghai Province, China, on 21 November 2026 at 10:45 UTC. Local authorities reported no casualties and no collapsed buildings. Water, power, transport and communications remained operational as of 24 November 2026. No reports after that date were found.",
+    "summary": "A M5.9 earthquake struck at 10:45 UTC on 21 November 2026 near Delingha City, Haixi prefecture, Qinghai, China, according to USGS. China Earthquake Networks Center measured 5.6. Shaking was strong in Delingha. By 22 November, three rounds of screening in the city found no casualties, collapsed houses or major property losses. The largest aftershock was M2.8. The event is not ongoing.",
     "ongoing": false,
     "places": [
       {
@@ -1577,40 +1584,45 @@
         "admin": "Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai",
         "country": "CN",
         "kind": "city",
-        "impact": "Epicentre area; strong shaking, no collapsed buildings"
+        "impact": "Epicentre; strong shaking; no casualties or collapses"
       },
       {
-        "name": "Dulan County",
-        "admin": "Haixi, Qinghai",
+        "name": "Delingha Airport",
         "country": "CN",
-        "kind": "district",
-        "impact": "Shaking felt strongly"
+        "kind": "site",
+        "impact": "Duty staff evacuated; equipment inspected"
       }
     ],
     "figures": [
       {
-        "label": "People exposed to strong shaking",
-        "value": "about 3,312 people (modelled estimate)",
-        "sourceName": "quakemap24.com",
-        "sourceUrl": "https://quakemap24.com/en/event/5ce787c79f37c0a36255fc8335ff2238403658cb/earthquake-m5-9-delingha-city-qinghai-2026-11-21"
+        "label": "Deaths",
+        "value": "0",
+        "sourceName": "chinanews.com.cn",
+        "sourceUrl": "https://www.chinanews.com.cn/sh/2026/11-22/10736213.shtml"
+      },
+      {
+        "label": "Injured",
+        "value": "0",
+        "sourceName": "chinanews.com.cn",
+        "sourceUrl": "https://www.chinanews.com.cn/sh/2026/11-22/10736213.shtml"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "ecns.cn",
-        "url": "http://www.ecns.cn/cns-wire/2026-11-24/detail-ihfnkzcu9653634.shtml",
-        "title": "Warm homes, renewed hopes: Recovery in earthquake-hit regions of western China"
+        "name": "news.cn",
+        "url": "https://www.news.cn/politics/20261121/be95910a52504b7b82e27b22f6265a33/c.html",
+        "title": "青海德令哈发生5.6级地震 暂无人员伤亡报告-新华网"
       },
       {
-        "name": "myanmaritv.com",
-        "url": "https://www.myanmaritv.com/news/56-magnitude-quake-hits-qinghai-northwest-china",
-        "title": "5.6-magnitude quake hits Qinghai in northwest China"
+        "name": "chinanews.com.cn",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-22/10736213.shtml",
+        "title": "青海德令哈5.6级地震经三轮排查无人员伤亡-中新网"
       },
       {
-        "name": "cedarnews.net",
-        "url": "https://cedarnews.net/newstasks/1174745/m5-7-earthquake-strikes-near-northern-qinghai-china/",
-        "title": "M5.7 earthquake strikes near NORTHERN QINGHAI, CHINA"
+        "name": "chinanews.com.cn",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-21/10735845.shtml",
+        "title": "青海德令哈发生5.6级地震：当地震感强烈 初步排查无人员伤亡-中新网"
       }
     ],
     "membersHash": "usgs|CN#f680cf42"
