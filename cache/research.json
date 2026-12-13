@@ -10,7 +10,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-12T15:16:59.207Z",
+    "seen": "2026-12-13T06:50:57.039Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
     "directSearchVersion": 2
@@ -33,7 +33,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-12T15:16:59.207Z",
+    "seen": "2026-12-13T06:50:57.039Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
     "directSearchVersion": 2
@@ -63,7 +63,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-12T15:16:59.207Z",
+    "seen": "2026-12-13T06:50:57.039Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
     "directSearchVersion": 2,
@@ -152,7 +152,10 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-12T15:16:59.207Z"
+    "seen": "2026-12-13T06:50:57.039Z",
+    "donationSearched": "2026-12-13T06:50:57.039Z",
+    "directSearched": "2026-12-13T06:50:57.039Z",
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-12T15:16:59.207Z",
@@ -240,140 +243,160 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
+    "seen": "2026-12-13T06:50:57.039Z",
     "donationSearched": "2026-12-12T15:16:59.207Z",
     "directSearched": "2026-12-12T15:16:59.207Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-12T15:16:59.207Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-11T06:20:16.708Z",
+    "at": "2026-12-13T06:50:57.039Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A drought affecting Central America began in April 2026 and remains ongoing as of 11 December 2026. El Salvador has a nationwide Red Alert for drought, and Honduras has 103 municipalities under red alert. Crop losses have been reported in Guatemala and Costa Rica. The JRC expects the event to intensify in the coming months, while a FEWS NET outlook expected average rainfall in early December, so sources differ on the short-term picture.",
+    "summary": "A drought affecting Central America began in March 2026, according to EU Copernicus and JRC reports. El Salvador's environment ministry declared a nationwide Red Alert on 25 August 2026, and Honduras has declared a drought emergency. Crop losses are reported across the Dry Corridor. A strong El Niño is forecast to last until at least March 2027. The GDACS feed was last updated on 12 December 2026 and lists the event as active, with no end date given.",
     "ongoing": true,
     "places": [
       {
-        "name": "Lempa basin",
+        "name": "La Unión",
         "country": "SV",
         "kind": "region",
-        "impact": "183,000 people projected in crisis or worse"
+        "impact": "Dry Corridor department named as affected by drought"
+      },
+      {
+        "name": "Usulután",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Dry Corridor department named as affected by drought"
+      },
+      {
+        "name": "San Miguel",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Dry Corridor department named as affected by drought"
+      },
+      {
+        "name": "Morazán",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Dry Corridor department named as affected by drought"
+      },
+      {
+        "name": "Jujutla",
+        "admin": "Ahuachapán",
+        "country": "SV",
+        "kind": "town",
+        "impact": "Named as affected by drought"
+      },
+      {
+        "name": "Chiquimula",
+        "country": "GT",
+        "kind": "district",
+        "impact": "Dry Corridor municipality affected by drought"
       },
       {
         "name": "Jalapa",
         "country": "GT",
-        "kind": "region",
-        "impact": "crop losses, part of maize harvest lost"
+        "kind": "district",
+        "impact": "Dry Corridor municipality; farmer lost maize"
+      },
+      {
+        "name": "Quetzaltenango",
+        "country": "GT",
+        "kind": "district",
+        "impact": "Dry Corridor municipality affected by drought"
       },
       {
         "name": "Guanacaste",
         "country": "CR",
         "kind": "region",
-        "impact": "rainfall deficits of 25% to 50%, worst affected"
+        "impact": "Worst rainfall deficits, 25–50% July to December"
       }
     ],
     "figures": [
       {
-        "label": "People in crisis food insecurity or…",
-        "value": "about 1.9 million people",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/honduras/2026/12/09/honduras-podria-sumar-mas-municipios-a-la-alerta-roja-por-sequia/"
-      },
-      {
-        "label": "People projected in crisis or worse…",
-        "value": "183,000 people",
-        "sourceName": "eldiariodehoy.com",
-        "sourceUrl": "https://www.eldiariodehoy.com/noticias/nacionales/el-fenomeno-de-el-nino-empuja-al-corredor-seco-de-america-central-a-la-lista-mundial-de-focos-de-hambre/103108/2026/"
-      },
-      {
-        "label": "People facing acute food insecurity…",
-        "value": "up to 3.2 million people",
-        "sourceName": "telesurenglish.net",
-        "sourceUrl": "https://www.telesurenglish.net/el-nino-drought-could-push-4-million-into-food-insecurity-in-central-america/"
-      },
-      {
-        "label": "Households lost corn crops (El Salvador)",
-        "value": "more than 13,000 households",
+        "label": "Households losing corn",
+        "value": "more than 13,000 households in El Salvador",
         "sourceName": "news.mongabay.com",
         "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
       },
       {
-        "label": "People receiving WFP assistance…",
-        "value": "about 470,000 people",
+        "label": "Food insecurity",
+        "value": "about 5 million people in Central America",
         "sourceName": "latinpost.com",
         "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
+      },
+      {
+        "label": "Assistance",
+        "value": "more than 470,000 people receiving WFP food or cash aid",
+        "sourceName": "latinpost.com",
+        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
+      },
+      {
+        "label": "People in crisis or worse",
+        "value": "about 1.9 million people in Honduras",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/honduras/2026/12/09/honduras-podria-sumar-mas-municipios-a-la-alerta-roja-por-sequia/"
+      },
+      {
+        "label": "People in acute humanitarian need",
+        "value": "more than 3.2 million people in Guatemala",
+        "sourceName": "global-agriculture.com",
+        "sourceUrl": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/"
       }
     ],
     "donation": [
       {
-        "url": "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026",
-        "org": "UN OCHA",
+        "url": "https://honduras.un.org/es",
+        "org": "Naciones Unidas en Honduras",
         "kind": "un",
-        "note": "Event-specific UN flash appeal for Honduras drought, covering 103 red-alert municipalities.",
+        "note": "UN Honduras page announcing the US$60 million drought Flash Appeal; not a payment form.",
         "specific": true
       },
       {
-        "url": "https://go.ifrc.org/emergencies/8075/overview",
-        "org": "IFRC (IFRC GO)",
-        "kind": "society",
-        "note": "Operational overview for El Salvador drought; National Society requests international assistance.",
+        "url": "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026",
+        "org": "OCHA",
+        "kind": "un",
+        "note": "Document describing the September 2026 Honduras drought Flash Appeal and its needs.",
         "specific": true
       },
       {
         "url": "https://go.ifrc.org/countries/81",
-        "org": "IFRC (IFRC GO)",
+        "org": "IFRC GO",
         "kind": "society",
-        "note": "Honduras country listing showing the Honduras Drought DREF operation, not a donation form.",
-        "specific": false
-      },
-      {
-        "url": "https://educacion.cruzrojasal.org.sv/?lang=es&redirect=0",
-        "org": "Cruz Roja Salvadoreña",
-        "kind": "society",
-        "note": "General-fund donation page from the Salvadoran Red Cross, not specific to this drought.",
-        "specific": false
+        "note": "IFRC GO Honduras page listing drought DREF and EAP, both at full funding; not a live appeal.",
+        "specific": true
       }
     ],
     "sources": [
       {
-        "name": "publications.jrc.ec.europa.eu",
-        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
-        "title": "Drought in the Intertropical Americas October 2026"
+        "name": "alerts-weather.com",
+        "url": "https://www.alerts-weather.com/news/orange-drought-warning-central-america/",
+        "title": "Orange Drought Warning for Central America and Mexico - Weather Alerts"
       },
       {
-        "name": "laprensagrafica.com",
-        "url": "https://www.laprensagrafica.com/elsalvador/centroamerica-enfrentara-un-fenomeno-de-el-nino-muy-fuerte-entre-diciembre-de-2026-y-enero-de-2027-20261127-0070.html",
-        "title": "Centroamérica enfrentará un Fenómeno de El Niño “muy fuerte” entre diciembre de 2026 y enero de 2027 - La Prensa Gráfica"
+        "name": "thenewhumanitarian.org",
+        "url": "https://www.thenewhumanitarian.org/analysis/2026/12/08/five-expert-takes-uns-2027-humanitarian-response-plans",
+        "title": "Five expert takes on the UN’s 2027 humanitarian response plans"
       },
       {
-        "name": "news.mongabay.com",
-        "url": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/",
-        "title": "El Salvador farmers seek solutions as historic drought takes its toll"
-      },
-      {
-        "name": "riotimesonline.com",
-        "url": "https://www.riotimesonline.com/honduras-un-drought-appeal-60-million-2026/",
-        "title": "Honduras UN Appeal Over Dry Corridor Drought"
-      },
-      {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/guatemala/2026/12/11/el-episodio-de-el-nino-mas-intenso-desde-1950-y-lo-que-unicef-proyecta-para-la-infancia-centroamericana-en-2027/",
-        "title": "El episodio de El Niño más intenso desde 1950 y lo que UNICEF proyecta para la infancia centroamericana en 2027 - Infobae"
+        "name": "global-agriculture.com",
+        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
+        "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-12T15:16:59.207Z",
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
         "org": "Paso Pacifico",
         "kind": "globalgiving",
-        "note": "Forest wildlife and rural community recovery after El Niño drought in Nicaragua, El Salvador.",
+        "note": "Forest wildlife and rural communities recovering from El Niño drought in Nicaragua, El Salvador.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-13T06:50:57.039Z",
+    "directSearched": "2026-12-13T06:50:57.039Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-13T06:50:57.039Z"
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-12T00:04:59.661Z",
@@ -394,7 +417,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-12T15:16:59.207Z",
+    "seen": "2026-12-13T06:50:57.039Z",
     "donationSearched": "2026-12-12T00:04:59.661Z",
     "directSearched": "2026-12-12T00:04:59.661Z",
     "directSearchVersion": 2,
@@ -635,6 +658,156 @@
       }
     ],
     "membersHash": "gdacs,news|MY#75b6f8db"
+  },
+  "gdacs-flood-fl-1104311": {
+    "at": "2026-12-13T06:50:57.039Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A storm and river flooding hit Asunción and central Paraguay on the night of 8–9 December 2026. Preliminary death tolls of 11 to 12 have been reported. About 5,000 families are affected nationwide, about 4,000 of them in Asunción. A 30-day state of emergency was declared, and the national emergency secretariat (SEN) is still delivering aid as of 13 December. The notes do not confirm the feed's 27 November start date.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Asunción",
+        "country": "PY",
+        "kind": "city",
+        "impact": "River flooding, storm damage, 29 shelters opened"
+      },
+      {
+        "name": "Bañado Sur",
+        "admin": "Asunción",
+        "country": "PY",
+        "kind": "district",
+        "impact": "Worst-hit area, evacuation area"
+      },
+      {
+        "name": "Bañado Norte",
+        "admin": "Asunción",
+        "country": "PY",
+        "kind": "district",
+        "impact": "Evacuation area"
+      },
+      {
+        "name": "Chacarita",
+        "admin": "Asunción",
+        "country": "PY",
+        "kind": "district",
+        "impact": "Evacuation area"
+      },
+      {
+        "name": "Copaco",
+        "admin": "Asunción",
+        "country": "PY",
+        "kind": "site",
+        "impact": "Flooding, roofs torn off, shelter"
+      },
+      {
+        "name": "Costanera Norte",
+        "admin": "Asunción",
+        "country": "PY",
+        "kind": "site",
+        "impact": "Temporary housing under construction"
+      },
+      {
+        "name": "Nanawa",
+        "admin": "Presidente Hayes",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Families flooded, temporary shelter set up"
+      },
+      {
+        "name": "Nueva Asunción",
+        "admin": "Presidente Hayes",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Families flooded"
+      },
+      {
+        "name": "Puerto Falcón",
+        "admin": "Presidente Hayes",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Families flooded"
+      },
+      {
+        "name": "Puerto Pinasco",
+        "admin": "Presidente Hayes",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Named by SEN among affected areas"
+      },
+      {
+        "name": "Central",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Storm felled trees, damaged buildings"
+      },
+      {
+        "name": "Cordillera",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Storm damage"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "12",
+        "sourceName": "particle.news",
+        "sourceUrl": "https://particle.news/story/paraguay-storm-kills-12-and-leaves-hundreds-of-thousands-without-power"
+      },
+      {
+        "label": "Families affected",
+        "value": "about 5,000 families",
+        "sourceName": "abc.com.py",
+        "sourceUrl": "https://www.abc.com.py/nacionales/2026/12/12/sen-reporta-al-menos-5000-familias-afectadas-por-inundaciones-en-todo-el-pais/"
+      },
+      {
+        "label": "Families censused in affected zones",
+        "value": "more than 4,300 families",
+        "sourceName": "ellitoral.com",
+        "sourceUrl": "https://ellitoral.com/internacionales/elnino-asuncion-inundaciones-temporal-pedroalliana-rioparaguay-sen_0_CQhP0XyzK5.html"
+      },
+      {
+        "label": "Displaced",
+        "value": "4,000 families",
+        "sourceName": "abc.com.py",
+        "sourceUrl": "https://www.abc.com.py/nacionales/2026/12/11/sen-reporta-4000-familias-desplazadas-por-inundaciones-y-anuncia-entrega-de-donaciones/"
+      },
+      {
+        "label": "Customers without electricity",
+        "value": "about 110,000 customers",
+        "sourceName": "ellitoral.com",
+        "sourceUrl": "https://ellitoral.com/internacionales/elnino-asuncion-inundaciones-temporal-pedroalliana-rioparaguay-sen_0_CQhP0XyzK5.html"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "upi.com",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/",
+        "title": "Storm kills at least 11 in Paraguay as flood risk grows - UPI.com"
+      },
+      {
+        "name": "particle.news",
+        "url": "https://particle.news/story/paraguay-storm-kills-12-and-leaves-hundreds-of-thousands-without-power",
+        "title": "Particle: Paraguay Storm Kills 12 and Leaves Hundreds of Thousands Without Power"
+      }
+    ],
+    "membersHash": "gdacs,news|PY#9000e8ce",
+    "donationSearched": "2026-12-13T06:50:57.039Z",
+    "directSearched": "2026-12-13T06:50:57.039Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://wck.org/news/paraguay-el-nino-floods/",
+        "org": "World Central Kitchen (WCK)",
+        "kind": "local",
+        "note": "Fresh meals for flood-affected residents in Asunción, with local partners and restaurants.",
+        "title": "FIRST ALERT: WCK Responds to El Niño Floods in Paraguay",
+        "published": "2026-12-13T06:50:57.039Z"
+      }
+    ],
+    "seen": "2026-12-13T06:50:57.039Z"
   },
   "ifrc-earthquake-8055": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -1177,10 +1350,10 @@
     "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
-    "at": "2026-12-11T06:20:16.708Z",
+    "at": "2026-12-13T06:50:57.039Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Flash floods hit Rasuwa district in Bagmati Province, Nepal, starting 26 August 2026. The latest dated source checked, an NDRRMA bulletin of 31 August 2026, reported search, rescue and missing persons. Whether direct effects continue after that date is not confirmed.",
+    "searches": 2,
+    "summary": "Flash floods on the Bhote Koshi river struck Rasuwa district, Nepal, from 26 August 2026, inundating and damaging towns, bridges, roads and the Rasuwagadhi border post. Several districts in Bagmati and Gandaki provinces were also affected. The IFRC launched a CHF 25 million emergency appeal. The latest report found is dated 12 October 2026, so the current status is unconfirmed.",
     "ongoing": true,
     "places": [
       {
@@ -1188,42 +1361,63 @@
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Flood damaged homes, businesses, roads, bridges and hydropower"
+        "impact": "Flash flood; towns inundated or severely damaged"
       },
       {
         "name": "Timure",
-        "admin": "Bagmati Province",
+        "admin": "Rasuwa",
         "country": "NP",
         "kind": "town",
-        "impact": "Hit by flood; 32 police personnel missing"
+        "impact": "Inundated or severely damaged; nine APF personnel missing"
       },
       {
-        "name": "Rasuwagadhi",
-        "admin": "Bagmati Province",
+        "name": "Syaphrubesi",
+        "admin": "Rasuwa",
         "country": "NP",
         "kind": "town",
-        "impact": "Hit by flood"
+        "impact": "Inundated or severely damaged"
       },
       {
-        "name": "Syabrubesi",
-        "admin": "Bagmati Province",
+        "name": "Hakubesi",
+        "admin": "Rasuwa",
         "country": "NP",
         "kind": "town",
-        "impact": "Hit by flood"
+        "impact": "Inundated or severely damaged"
       },
       {
-        "name": "Langtang Khola Hydropower Project",
-        "admin": "Bagmati Province",
+        "name": "Mailung",
+        "admin": "Rasuwa",
+        "country": "NP",
+        "kind": "town",
+        "impact": "Inundated or severely damaged"
+      },
+      {
+        "name": "Shantibazar",
+        "admin": "Rasuwa",
+        "country": "NP",
+        "kind": "town",
+        "impact": "Inundated or severely damaged"
+      },
+      {
+        "name": "Rasuwagadhi border post",
+        "admin": "Rasuwa",
         "country": "NP",
         "kind": "site",
-        "impact": "60 people linked to project out of contact"
+        "impact": "Destroyed or damaged, customs area included"
+      },
+      {
+        "name": "Bidur",
+        "admin": "Nuwakot",
+        "country": "NP",
+        "kind": "town",
+        "impact": "Flood destroyed bridge linking the town"
       },
       {
         "name": "Nuwakot",
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected"
+        "impact": "Affected; displaced people sheltering in sites"
       },
       {
         "name": "Dhading",
@@ -1231,57 +1425,30 @@
         "country": "NP",
         "kind": "district",
         "impact": "Affected"
-      },
-      {
-        "name": "Chitwan",
-        "admin": "Bagmati Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Affected"
-      },
-      {
-        "name": "Gorkha",
-        "admin": "Gandaki Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Affected"
-      },
-      {
-        "name": "Tanahun",
-        "admin": "Gandaki Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Affected"
       }
     ],
     "figures": [
       {
-        "label": "Deaths",
-        "value": "903",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
+        "label": "People affected",
+        "value": "84,270 people",
+        "sourceName": "adrc.asia",
+        "sourceUrl": "https://www.adrc.asia/publications/disaster_report/pdf/2026/ADRC_FL_NPL_Rasuwa_20260826_EN.pdf"
       },
       {
-        "label": "Injured",
-        "value": "267",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
+        "label": "Displaced",
+        "value": "3,458 people",
+        "sourceName": "adrc.asia",
+        "sourceUrl": "https://www.adrc.asia/publications/disaster_report/pdf/2026/ADRC_FL_NPL_Rasuwa_20260826_EN.pdf"
       },
       {
         "label": "Missing",
-        "value": "4,247",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
+        "value": "nine Armed Police Force personnel",
+        "sourceName": "kathmandupost.com",
+        "sourceUrl": "https://kathmandupost.com/national/2026/08/26/bhotekoshi-flood-what-we-know-what-remains-unclear"
       },
       {
-        "label": "Rescued",
-        "value": "10,451",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-flash-update-4-31-august-2026"
-      },
-      {
-        "label": "Households needing immediate relief",
-        "value": "about 10,000 households",
+        "label": "Households needing relief",
+        "value": "around 10,000 households",
         "sourceName": "who.int",
         "sourceUrl": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods"
       }
@@ -1289,18 +1456,86 @@
     "donation": [
       {
         "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
-        "org": "Red Cross Red Crescent donation platform for Nepal Red Cross Society",
+        "org": "Nepal Red Cross Society",
         "kind": "society",
-        "note": "Donation page for Nepal Flood Emergency, naming the Rasuwa flash flood; may also cover wider monsoon floods.",
+        "note": "Red Cross Red Crescent donation page for the Nepal flood emergency.",
+        "specific": true
+      },
+      {
+        "url": "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC article on the flash flood response, linking to the emergency appeal donation option.",
         "specific": true
       }
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-12T15:16:59.207Z",
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-13T06:50:57.039Z",
+    "directSearched": "2026-12-13T06:50:57.039Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/emergency-flood-relief-for-families-in-nepal/donate/",
+        "org": "United Foundation-Nepal",
+        "kind": "globalgiving",
+        "note": "Emergency relief for families in Rasuwa and Nuwakot.",
+        "title": "Donate to Nepal Flood Relief for Rasuwa and Nuwakot Families - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/nepal-flood-relief-fund/",
+        "org": "GlobalGiving",
+        "kind": "globalgiving",
+        "note": "Pooled funds for local organisations' search, medical care, shelter and food.",
+        "title": "Nepal Flood Relief Fund - GlobalGiving",
+        "published": "2026-12-06T06:50:57.039Z"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/nepal-flood-relief-1/donate/",
+        "org": "Aktion Deutschland Hilft",
+        "kind": "globalgiving",
+        "note": "Flood relief for Rasuwa and Nuwakot.",
+        "title": "Donate to Nepal Flood Relief - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/rebuilding-lives-restoring-hope-after-nepal-flood/",
+        "org": "GlobalGiving project (partner not named)",
+        "kind": "globalgiving",
+        "note": "Food, water, shelter and recovery in Rasuwa and nearby districts.",
+        "title": "Restoring Hope After Flash Flood in Nepal - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/bhotekoshi-flood-relief-and-early-recovery/",
+        "org": "Civic Forum for Sustainable Development",
+        "kind": "globalgiving",
+        "note": "Food, shelter and livelihood recovery for up to 200 households.",
+        "title": "Bhotekoshi Flood Relief & Early Recovery - GlobalGiving"
+      },
+      {
+        "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/",
+        "org": "Oxfam",
+        "kind": "local",
+        "note": "Shelter, water and hygiene support in Rasuwa.",
+        "title": "Donate to Nepal Floods Appeal",
+        "published": "2026-09-25T06:50:57.039Z"
+      },
+      {
+        "url": "https://childrenofadam.org/all-appeals/nepal-emergency/",
+        "org": "Children of Adam",
+        "kind": "local",
+        "note": "Food, clean water, medical supplies and shelter.",
+        "title": "Nepal Flood Appeal 2026",
+        "published": "2026-09-18T06:50:57.039Z"
+      },
+      {
+        "url": "https://funds.anhsdc.org/",
+        "org": "America Nepal Helping Society",
+        "kind": "local",
+        "note": "Shelter, food and water relief in Rasuwa.",
+        "title": "Rasuwa Flood Relief Fund — ANHS"
+      }
+    ],
+    "seen": "2026-12-13T06:50:57.039Z"
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
