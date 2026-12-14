@@ -1,82 +1,118 @@
 {
   "eonet-volcano-eonet-27010": {
-    "at": "2026-12-12T00:04:59.661Z",
+    "at": "2026-12-14T00:16:37.164Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "",
+    "searches": 3,
+    "summary": "Karangetang volcano on Siau Island, North Sulawesi, Indonesia, has been erupting since 8 December 2026. It erupted again on 13 December, with an ash column rising 700 m above the crater. The alert level is Level II (Waspada), and people are advised to stay out of the danger zone. The eruption is continuing. The December 2026 reports describe no deaths, evacuations or damage.",
     "ongoing": true,
-    "places": [],
-    "figures": [],
+    "places": [
+      {
+        "name": "Karangetang",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "site",
+        "impact": "erupting; ash columns up to 1,000 m"
+      },
+      {
+        "name": "Siau Island",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "region",
+        "impact": "volcano at northern end; eruptions observed"
+      },
+      {
+        "name": "Kabupaten Kepulauan Sitaro",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "danger zone 15-25 km; stay away advised"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Ash column height",
+        "value": "700 m above the crater",
+        "sourceName": "beritaprioritas.com",
+        "sourceUrl": "https://beritaprioritas.com/gunung-karangetang-kembali-erupsi/"
+      }
+    ],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "beritaprioritas.com",
+        "url": "https://beritaprioritas.com/gunung-karangetang-kembali-erupsi/",
+        "title": "Gunung Karangetang Erupsi Lagi, Kolom Abu 700 Meter — BERITA PRIORITAS"
+      },
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/karangetang/news/445479/vaac-advisory-2026-84.html",
+        "title": "Karangetang Volcanic Ash Advisory: ash plume to 7,000 ft (2,100 m) as of Dec 13, 11:00 UTC"
+      },
+      {
+        "name": "volcano.si.edu",
+        "url": "https://volcano.si.edu/reports_weekly.cfm",
+        "title": "Global Volcanism Program"
+      },
+      {
+        "name": "mediaindonesia.com",
+        "url": "https://mediaindonesia.com/nusantara/965294/gunung-karangetang-erupsi-kolom-abu-1000-meter-mengarah-ke-selatan",
+        "title": "Gunung Karangetang Erupsi, Kolom Abu 1.000 Meter Mengarah ke Selatan"
+      },
+      {
+        "name": "mediaindonesia.com",
+        "url": "https://mediaindonesia.com/nusantara/964498/gunung-karangetang-erupsi-dua-kali-kolom-abu-capai-1000-meter",
+        "title": "Gunung Karangetang Erupsi Dua Kali, Kolom Abu Capai 1.000 Meter"
+      },
+      {
+        "name": "manado.antaranews.com",
+        "url": "https://manado.antaranews.com/berita/329227/gunung-karangetang-kembali-erupsi-debu-letusan",
+        "title": "Gunung Karangetang kembali erupsi debu letusan - ANTARA News Sulawesi Utara"
+      }
+    ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-13T06:50:57.039Z",
-    "donationSearched": "2026-12-12T00:04:59.661Z",
-    "directSearched": "2026-12-12T00:04:59.661Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-14T00:16:37.164Z",
+    "directSearched": "2026-12-14T00:16:37.164Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-14T00:16:37.164Z"
   },
   "eonet-volcano-eonet-27068": {
-    "at": "2026-12-12T00:04:59.661Z",
+    "at": "2026-12-14T00:16:37.164Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Yasur Volcano on Tanna Island, Vanuatu, has shown ongoing activity. The latest dated eruption record is 15 November 2026, and the volcano was at Level 2 (major unrest) when checked on 29 November 2026. The notes found no report of a disaster starting on 30 November 2026, and no reports of evacuations, damage or ashfall from the November to December 2026 activity.",
+    "summary": "Yasur Volcano on Tanna Island, Vanuatu, is erupting, according to VolcanoDiscovery, updated 28 October 2026, which lists alert level 4 of 5. Activity includes explosions, gas, steam and ash emissions from the crater. The alert feed gives 30 November 2026 as the start date, but the research found no report of a new event beginning then. No reports from late November or December 2026 were found, so the latest status is as of late October.",
     "ongoing": true,
     "places": [
       {
         "name": "Yasur Volcano",
         "country": "VU",
         "kind": "site",
-        "impact": "Eruption 15 Nov 2026; Level 2 unrest"
+        "impact": "Erupting: explosions, ash and gas emissions"
       }
     ],
     "figures": [],
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-13T06:50:57.039Z",
-    "donationSearched": "2026-12-12T00:04:59.661Z",
-    "directSearched": "2026-12-12T00:04:59.661Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-14T00:16:37.164Z",
+    "directSearched": "2026-12-14T00:16:37.164Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-14T00:16:37.164Z"
   },
   "eonet-volcano-eonet-27071": {
-    "at": "2026-12-12T00:04:59.661Z",
+    "at": "2026-12-14T00:16:37.164Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Anak Krakatau volcano in the Sunda Strait, between Java and Sumatra, Indonesia, had an explosive eruption in early September 2026, with an ash cloud observed on 5 September. Indonesia's volcanology agency (PVMBG) reported continuing eruptive activity in late October and early November 2026, with ash plumes up to 2,400 m. The notes could not confirm the status as of 12 December 2026, or whether the 25 November 2026 start date marks a new event.",
+    "searches": 2,
+    "summary": "",
     "ongoing": true,
-    "places": [
-      {
-        "name": "Anak Krakatau",
-        "country": "ID",
-        "kind": "site",
-        "impact": "Ash plumes up to 2,400 m reported"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Ash plume height",
-        "value": "up to 2,400 m (8,000 ft)",
-        "sourceName": "volcanodiscovery.com",
-        "sourceUrl": "https://www.volcanodiscovery.com/krakatau/news.html"
-      }
-    ],
+    "places": [],
+    "figures": [],
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-13T06:50:57.039Z",
-    "donationSearched": "2026-12-12T00:04:59.661Z",
-    "directSearched": "2026-12-12T00:04:59.661Z",
+    "donationSearched": "2026-12-14T00:16:37.164Z",
+    "directSearched": "2026-12-14T00:16:37.164Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.rumahzakat.org/bantuan-donasi-erupsi-anak-krakatau/",
-        "org": "Rumah Zakat",
-        "kind": "local",
-        "note": "Aid for survivors of the Anak Krakatau eruption; appeal dates to September 2026.",
-        "title": "Darurat Erupsi Anak Krakatau : Donasi Sekarang Di Sini!",
-        "published": "2026-09-09T00:04:59.661Z"
-      }
-    ]
+    "seen": "2026-12-14T00:16:37.164Z"
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-12T00:04:59.661Z",
@@ -152,7 +188,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-13T06:50:57.039Z",
+    "seen": "2026-12-14T00:16:37.164Z",
     "donationSearched": "2026-12-13T06:50:57.039Z",
     "directSearched": "2026-12-13T06:50:57.039Z",
     "directSearchVersion": 2
@@ -243,7 +279,7 @@
       }
     ],
     "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-13T06:50:57.039Z",
+    "seen": "2026-12-14T00:16:37.164Z",
     "donationSearched": "2026-12-12T15:16:59.207Z",
     "directSearched": "2026-12-12T15:16:59.207Z",
     "directSearchVersion": 2
@@ -384,6 +420,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
+    "seen": "2026-12-14T00:16:37.164Z",
+    "donationSearched": "2026-12-13T06:50:57.039Z",
+    "directSearched": "2026-12-13T06:50:57.039Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
@@ -392,53 +432,48 @@
         "note": "Forest wildlife and rural communities recovering from El Niño drought in Nicaragua, El Salvador.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ],
-    "donationSearched": "2026-12-13T06:50:57.039Z",
-    "directSearched": "2026-12-13T06:50:57.039Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-13T06:50:57.039Z"
+    ]
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-12T00:04:59.661Z",
+    "at": "2026-12-14T00:16:37.164Z",
     "model": "claude-haiku-5-5",
-    "searches": 1,
+    "searches": 4,
     "summary": "",
     "ongoing": true,
     "places": [],
     "figures": [],
     "donation": [
       {
-        "url": "https://uganda.un.org/en/download/219297/325164",
-        "org": "United Nations in Uganda",
+        "url": "https://www.unicef.org/uganda/reports/united-nations-and-partners-appeal",
+        "org": "UNICEF Uganda for the UN and partners",
         "kind": "un",
-        "note": "UN and Partners' drought appeal for Karamoja, Uganda; document only, no donate button.",
-        "specific": false
+        "note": "2026 UN and partners appeal for Karamoja drought in Uganda, US $50 million, six months.",
+        "specific": true
+      },
+      {
+        "url": "https://go.ifrc.org/appeals/all",
+        "org": "IFRC GO",
+        "kind": "society",
+        "note": "IFRC GO appeal listing showing the DREF for Uganda drought; not a donation form.",
+        "specific": true
       }
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-13T06:50:57.039Z",
-    "donationSearched": "2026-12-12T00:04:59.661Z",
-    "directSearched": "2026-12-12T00:04:59.661Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
         "org": "Islamic Relief",
         "kind": "local",
-        "note": "Funds food, clean water and family support in Somalia, Ethiopia and Kenya.",
+        "note": "Appeal funding food, clean water and household support in Kenya, Somalia, Ethiopia.",
         "title": "Donate to East Africa Emergency Appeal",
-        "published": "2026-10-07T00:04:59.661Z"
-      },
-      {
-        "url": "https://www.concern.net/donate/east-africa-drought-appeal",
-        "org": "Concern Worldwide",
-        "kind": "local",
-        "note": "Funds water, cash and health services for drought-hit households in Kenya, Somalia, Ethiopia.",
-        "title": "East Africa Drought Appeal - Social",
-        "published": "2026-02-05T00:04:59.661Z"
+        "published": "2026-10-07T00:16:37.164Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-14T00:16:37.164Z",
+    "directSearched": "2026-12-14T00:16:37.164Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-14T00:16:37.164Z"
   },
   "gdacs-earthquake-eq-1578540": {
     "at": "2026-11-30T03:52:43.636Z",
@@ -794,6 +829,7 @@
       }
     ],
     "membersHash": "gdacs,news|PY#9000e8ce",
+    "seen": "2026-12-13T06:50:57.039Z",
     "donationSearched": "2026-12-13T06:50:57.039Z",
     "directSearched": "2026-12-13T06:50:57.039Z",
     "directSearchVersion": 2,
@@ -806,8 +842,7 @@
         "title": "FIRST ALERT: WCK Responds to El Niño Floods in Paraguay",
         "published": "2026-12-13T06:50:57.039Z"
       }
-    ],
-    "seen": "2026-12-13T06:50:57.039Z"
+    ]
   },
   "ifrc-earthquake-8055": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -1471,6 +1506,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
+    "seen": "2026-12-14T00:16:37.164Z",
     "donationSearched": "2026-12-13T06:50:57.039Z",
     "directSearched": "2026-12-13T06:50:57.039Z",
     "directSearchVersion": 2,
@@ -1534,8 +1570,7 @@
         "note": "Shelter, food and water relief in Rasuwa.",
         "title": "Rasuwa Flood Relief Fund — ANHS"
       }
-    ],
-    "seen": "2026-12-13T06:50:57.039Z"
+    ]
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1689,61 +1724,85 @@
     ]
   },
   "news-storm-storm-py-72a8459503": {
-    "at": "2026-12-11T06:20:16.708Z",
+    "at": "2026-12-14T00:16:37.164Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "Storms struck Paraguay in early December 2026, with reports dated 9 and 10 December. At least 12 deaths were reported by police as of 10 December, mostly from falling trees and downed power cables in Asunción and Central department. More than 3,000 families were evacuated. Power cuts and a 30-day emergency remained in place, and rain was forecast to continue.",
+    "summary": "A violent storm hit Paraguay overnight on 8–9 December 2026, killing at least 12 people, according to the reports found. Deaths were reported in Asunción and the Central and Cordillera departments. A 30-day state of emergency was declared on 9 December and extended on 10 December by Decree 7323, which adds two departments. Thousands were evacuated, and about 800,000 people were left without drinking water service. Relief distribution and evacuee shelters were still reported…",
     "ongoing": true,
     "places": [
       {
         "name": "Asunción",
-        "admin": "Distrito Capital",
         "country": "PY",
         "kind": "city",
-        "impact": "Five deaths; tree fell on house"
+        "impact": "Deaths; house destroyed; evacuations"
       },
       {
         "name": "Luque",
         "admin": "Central",
         "country": "PY",
         "kind": "city",
-        "impact": "Pregnant woman and baby killed by falling tree"
+        "impact": "Pregnant woman and baby killed by tree"
       },
       {
         "name": "Nueva Colombia",
-        "admin": "Cordillera",
+        "admin": "Central",
         "country": "PY",
         "kind": "town",
         "impact": "Two killed by downed power cables"
       },
       {
-        "name": "Lambaré",
+        "name": "Mariano Roque Alonso",
         "admin": "Central",
         "country": "PY",
         "kind": "city",
-        "impact": "Damage reported"
+        "impact": "Deaths reported"
+      },
+      {
+        "name": "San Bernardino",
+        "admin": "Central",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Deaths reported"
+      },
+      {
+        "name": "Cordillera",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Deaths reported"
       }
     ],
     "figures": [
       {
-        "label": "Families evacuated",
-        "value": "more than 3,000 families",
-        "sourceName": "dailymaverick.co.za",
-        "sourceUrl": "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/"
+        "label": "Deaths",
+        "value": "at least 12",
+        "sourceName": "intellinews.com",
+        "sourceUrl": "https://www.intellinews.com/paraguay-storm-kills-at-least-12-leaves-most-of-capital-without-power/"
       },
       {
-        "label": "People without power",
-        "value": "about 700,000 people",
-        "sourceName": "mdzol.com",
-        "sourceUrl": "https://www.mdzol.com/mundo/2026/12/10/paraguay-declara-emergencia-por-30-dias-tras-temporal-con-12-muertos-2001269.html"
+        "label": "Evacuated",
+        "value": "21,780 people",
+        "sourceName": "diariocronica.com.ar",
+        "sourceUrl": "https://www.diariocronica.com.ar/noticias/2026/12/13/183025-paraguay-declaro-la-emergencia-por-30-dias-tras-las-inundaciones-y-un-temporal-devastador"
+      },
+      {
+        "label": "Power",
+        "value": "83 distribution feeders and 21 distribution centers…",
+        "sourceName": "upi.com",
+        "sourceUrl": "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/"
+      },
+      {
+        "label": "Without drinking water",
+        "value": "about 800,000 people",
+        "sourceName": "timeslive.co.za",
+        "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-09-at-least-11-dead-and-widespread-power-outages-after-storms-in-paraguay/"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "dailymaverick.co.za",
-        "url": "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/",
-        "title": "Storm kills at least 12 in Paraguay, knocks out power across country"
+        "name": "hoy.com.py",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/10/temporal-alliana-amplia-emergencia-y-moviliza-a-todo-el-estado",
+        "title": "Diario HOY"
       },
       {
         "name": "intellinews.com",
@@ -1756,26 +1815,26 @@
         "title": "Storm kills at least 11 in Paraguay as flood risk grows"
       },
       {
-        "name": "nst.com.my",
-        "url": "https://www.nst.com.my/world/world/2026/12/1596078/storm-kills-least-12-paraguay-knocks-out-power-across-country",
-        "title": "Storm kills at least 12 in Paraguay, knocks out power across country"
+        "name": "usnews.com",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-09/deadly-storm-rocks-paraguay-massive-blackouts-in-the-capital",
+        "title": "Storm Kills at Least 12 in Paraguay, Knocks Out Power Across Country"
       },
       {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/america/america-latina/2026/12/09/un-temporal-dejo-al-menos-11-muertos-en-paraguay-el-gobierno-declaro-el-estado-de-emergencia-en-asuncion-y-otras-seis-regiones/",
-        "title": "Un temporal dejó al menos 11 muertos en Paraguay: el Gobierno declaró el estado de emergencia en Asunción y otras seis regiones - Infobae"
+        "name": "diariocronica.com.ar",
+        "url": "https://www.diariocronica.com.ar/noticias/2026/12/13/183025-paraguay-declaro-la-emergencia-por-30-dias-tras-las-inundaciones-y-un-temporal-devastador",
+        "title": "Paraguay declaró la emergencia por 30 días tras las inundaciones y un temporal devastador"
       },
       {
-        "name": "abc.com.py",
-        "url": "https://www.abc.com.py/nacionales/2026/12/09/bomberos-reportan-al-menos-8-muertos-en-asuncion-y-central-por-temporal/",
-        "title": "Bomberos reportan al menos 8 muertos en Asunción y Central por temporal - Nacionales - ABC Color"
+        "name": "upi.com",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/",
+        "title": "Storm kills at least 11 in Paraguay as flood risk grows - UPI.com"
       }
     ],
     "membersHash": "news|PY#ff4c2e42",
-    "seen": "2026-12-12T15:16:59.207Z",
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-14T00:16:37.164Z",
+    "directSearched": "2026-12-14T00:16:37.164Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-14T00:16:37.164Z"
   },
   "usgs-earthquake-us6000ucly": {
     "at": "2026-12-12T00:04:59.661Z",
@@ -1831,5 +1890,101 @@
       }
     ],
     "membersHash": "usgs|CN#f680cf42"
+  },
+  "usgs-earthquake-us7000u61t": {
+    "at": "2026-12-14T00:16:37.164Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A magnitude 5.8 earthquake, according to the China Earthquake Networks Center (GFZ gave 5.6), struck near Laojun village in Huining County, Baiyin, Gansu, starting 13 December 2026. One death was reported. Houses were damaged in several towns. On the morning of 14 December, rescue work was still underway and some trapped people had been rescued and taken to hospital.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Laojunpo",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "town",
+        "impact": "Houses collapsed; people buried; one death"
+      },
+      {
+        "name": "Pingtouchuan",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "town",
+        "impact": "Some houses cracked or collapsed"
+      },
+      {
+        "name": "Huining",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "district",
+        "impact": "Epicentre"
+      },
+      {
+        "name": "Xiji",
+        "admin": "Ningxia",
+        "country": "CN",
+        "kind": "district",
+        "impact": "Strong shaking felt"
+      },
+      {
+        "name": "Longde",
+        "admin": "Ningxia",
+        "country": "CN",
+        "kind": "district",
+        "impact": "Strong shaking felt"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "1",
+        "sourceName": "worldjournal.com",
+        "sourceUrl": "https://www.worldjournal.com/wj/story/121474/9938208"
+      },
+      {
+        "label": "Rescue personnel",
+        "value": "600 firefighters",
+        "sourceName": "k.sina.cn",
+        "sourceUrl": "https://k.sina.cn/article_5953740931_v162dee083067047o0y.html"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "chinanews.com.cn",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748071.shtml",
+        "title": "已成功救出数名被困群众 甘肃会宁地震搜救工作全面展开-中新网"
+      },
+      {
+        "name": "yahoo.com",
+        "url": "https://www.yahoo.com/news/world/articles/magnitude-5-6-earthquake-hits-212716793.html",
+        "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says"
+      },
+      {
+        "name": "worldjournal.com",
+        "url": "https://www.worldjournal.com/wj/story/121474/9938208",
+        "title": "中國甘肅會寧5.8地震 已1死 部分農村房屋受損"
+      },
+      {
+        "name": "news.cn",
+        "url": "https://www.news.cn/politics/20261214/02fb10c83a2743d8a35cdc84766a8f35/c.html",
+        "title": "甘肃会宁发生5.8级地震 部分农村房屋受损-新华网"
+      },
+      {
+        "name": "m.gmw.cn",
+        "url": "https://m.gmw.cn/2026-12/14/content_1304594807.htm",
+        "title": "甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量"
+      },
+      {
+        "name": "thepaper.cn",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34692871",
+        "title": "甘肃会宁县发生5.8级地震，已有被困人员被救出_直击现场_澎湃新闻-The Paper"
+      }
+    ],
+    "membersHash": "news,usgs|CN#9719323b",
+    "donationSearched": "2026-12-14T00:16:37.164Z",
+    "directSearched": "2026-12-14T00:16:37.164Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-14T00:16:37.164Z"
   }
 }
