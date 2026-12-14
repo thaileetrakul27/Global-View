@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14T00:16:37.164Z",
+  "updated": "2026-12-14T14:49:43.015Z",
   "fetched": {
-    "societies": "2026-12-14T00:16:37.164Z",
-    "uncr": "2026-12-14T00:16:37.164Z"
+    "societies": "2026-12-14T14:49:43.015Z",
+    "uncr": "2026-12-14T14:49:43.015Z"
   },
   "societies": {
     "AF": {
@@ -2561,86 +2561,77 @@
         "https://www.kksh.org.al/"
       ]
     },
-    "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
-      "ok": false,
-      "reason": "HTTP 403",
-      "checked": "2026-12-13T06:50:57.039Z",
-      "chain": [
-        "https://islamic-relief.org/emergency-response/east-africa-emergency/"
-      ]
-    },
-    "uganda.un.org/en/download/219297/325164": {
-      "ok": false,
-      "reason": "not an HTML page (application/pdf)",
-      "checked": "2026-12-13T06:50:57.039Z",
-      "chain": [
-        "https://uganda.un.org/en/download/219297/325164",
-        "https://uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf"
-      ]
-    },
-    "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-13T06:50:57.039Z",
-      "chain": [
-        "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
-      ],
-      "blocked": true
-    },
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-14T00:16:37.164Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-12-14T00:16:37.164Z"
+      ]
     },
     "unicef.org/uganda/reports/united-nations-and-partners-appeal": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-14T00:16:37.164Z",
       "chain": [
         "https://www.unicef.org/uganda/reports/united-nations-and-partners-appeal"
-      ],
-      "checked": "2026-12-14T00:16:37.164Z"
+      ]
     },
     "go.ifrc.org/countries/81": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-14T00:16:37.164Z",
       "chain": [
         "https://go.ifrc.org/countries/81"
-      ],
-      "checked": "2026-12-14T00:16:37.164Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-14T00:16:37.164Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-14T00:16:37.164Z"
+      "blocked": true
     },
     "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-14T00:16:37.164Z",
       "chain": [
         "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/"
       ],
       "place": "Nepal",
       "name": "Oxfam GB",
-      "title": "Oxfam GB | Nepal Floods Appeal",
-      "checked": "2026-12-14T00:16:37.164Z"
+      "title": "Oxfam GB | Nepal Floods Appeal"
     },
     "local4:ifrc-flood-8073:childrenofadam.org/all-appeals/nepal-emergency": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-14T00:16:37.164Z",
       "chain": [
         "https://childrenofadam.org/all-appeals/nepal-emergency/"
       ],
       "place": "Nepal",
       "name": "Children of Adam",
-      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam",
-      "checked": "2026-12-14T00:16:37.164Z"
+      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
+    },
+    "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
+      "ok": false,
+      "reason": "HTTP 403",
+      "chain": [
+        "https://islamic-relief.org/emergency-response/east-africa-emergency/"
+      ],
+      "checked": "2026-12-14T14:49:43.015Z"
+    },
+    "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
+      ],
+      "blocked": true,
+      "checked": "2026-12-14T14:49:43.015Z"
     }
   }
 }
