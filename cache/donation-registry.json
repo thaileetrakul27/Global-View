@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14T14:49:43.015Z",
+  "updated": "2026-12-15T13:09:18.476Z",
   "fetched": {
-    "societies": "2026-12-14T14:49:43.015Z",
-    "uncr": "2026-12-14T14:49:43.015Z"
+    "societies": "2026-12-15T13:09:18.476Z",
+    "uncr": "2026-12-15T13:09:18.476Z"
   },
   "societies": {
     "AF": {
@@ -2459,16 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "redcross.org.cn": {
-      "ok": true,
-      "reason": "donation word \"捐\"",
-      "checked": "2026-12-07T16:02:35.365Z",
-      "chain": [
-        "https://www.redcross.org.cn/",
-        "https://www.redcross.org.cn/login",
-        "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
-      ]
-    },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
@@ -2561,14 +2551,6 @@
         "https://www.kksh.org.al/"
       ]
     },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-14T00:16:37.164Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
     "unicef.org/uganda/reports/united-nations-and-partners-appeal": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2576,23 +2558,6 @@
       "chain": [
         "https://www.unicef.org/uganda/reports/united-nations-and-partners-appeal"
       ]
-    },
-    "go.ifrc.org/countries/81": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-14T00:16:37.164Z",
-      "chain": [
-        "https://go.ifrc.org/countries/81"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-14T00:16:37.164Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
     },
     "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
       "ok": true,
@@ -2619,19 +2584,86 @@
     "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
       "ok": false,
       "reason": "HTTP 403",
+      "checked": "2026-12-14T14:49:43.015Z",
       "chain": [
         "https://islamic-relief.org/emergency-response/east-africa-emergency/"
-      ],
-      "checked": "2026-12-14T14:49:43.015Z"
+      ]
     },
     "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-14T14:49:43.015Z",
       "chain": [
         "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
       ],
+      "blocked": true
+    },
+    "unicef.org/paraguay/temas/inundaciones": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.unicef.org/paraguay/temas/inundaciones",
+        "https://www.unicef.org/paraguay/topics/inundaciones"
+      ],
       "blocked": true,
-      "checked": "2026-12-14T14:49:43.015Z"
+      "checked": "2026-12-15T13:09:18.476Z"
+    },
+    "redcross.org.cn": {
+      "ok": true,
+      "reason": "donation word \"捐\"",
+      "chain": [
+        "https://www.redcross.org.cn/",
+        "https://www.redcross.org.cn/login",
+        "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
+      ],
+      "checked": "2026-12-15T13:09:18.476Z"
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-15T13:09:18.476Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-15T13:09:18.476Z"
+    },
+    "local4:ifrc-flood-8073:adra.org.uk/nepal-flood-emergency-appeal": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Nepal\"",
+      "chain": [
+        "https://adra.org.uk/nepal-flood-emergency-appeal/"
+      ],
+      "place": "Nepal",
+      "name": "ADRA-UK",
+      "title": "Nepal Flood Emergency Appeal | ADRA-UK",
+      "checked": "2026-12-15T13:09:18.476Z"
+    },
+    "local4:ifrc-flood-8073:embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Nepal\"",
+      "chain": [
+        "https://embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal"
+      ],
+      "place": "Nepal",
+      "name": "Embrace Relief",
+      "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief",
+      "checked": "2026-12-15T13:09:18.476Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-15T13:09:18.476Z"
     }
   }
 }
