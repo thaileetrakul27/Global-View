@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T07:23:31.970Z",
+  "updated": "2026-12-16T19:20:49.003Z",
   "fetched": {
-    "societies": "2026-12-16T07:23:31.970Z",
-    "uncr": "2026-12-16T07:23:31.970Z"
+    "societies": "2026-12-16T19:20:49.003Z",
+    "uncr": "2026-12-16T19:20:49.003Z"
   },
   "societies": {
     "AF": {
@@ -2565,16 +2565,6 @@
       "name": "Children of Adam",
       "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
     },
-    "unicef.org/paraguay/temas/inundaciones": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-15T13:09:18.476Z",
-      "chain": [
-        "https://www.unicef.org/paraguay/temas/inundaciones",
-        "https://www.unicef.org/paraguay/topics/inundaciones"
-      ],
-      "blocked": true
-    },
     "redcross.org.cn": {
       "ok": true,
       "reason": "donation word \"捐\"",
@@ -2584,23 +2574,6 @@
         "https://www.redcross.org.cn/login",
         "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
       ]
-    },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-15T13:09:18.476Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-15T13:09:18.476Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
     },
     "local4:ifrc-flood-8073:adra.org.uk/nepal-flood-emergency-appeal": {
       "ok": true,
@@ -2624,49 +2597,66 @@
       "name": "Embrace Relief",
       "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief"
     },
-    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-15T13:09:18.476Z",
-      "chain": [
-        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      ]
-    },
     "uganda.un.org/en/download/219297/325164": {
       "ok": false,
       "reason": "not an HTML page (application/pdf)",
+      "checked": "2026-12-16T07:23:31.970Z",
       "chain": [
         "https://uganda.un.org/en/download/219297/325164",
         "https://uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf"
-      ],
-      "checked": "2026-12-16T07:23:31.970Z"
+      ]
     },
     "ayodonor.pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-16T07:23:31.970Z",
       "chain": [
         "https://ayodonor.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-16T07:23:31.970Z"
+      "blocked": true
     },
     "donasi.pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-16T07:23:31.970Z",
       "chain": [
         "https://donasi.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-16T07:23:31.970Z"
+      "blocked": true
     },
     "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-16T07:23:31.970Z",
       "chain": [
         "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
       ],
+      "blocked": true
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-16T19:20:49.003Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
       "blocked": true,
-      "checked": "2026-12-16T07:23:31.970Z"
+      "checked": "2026-12-16T19:20:49.003Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-16T19:20:49.003Z"
     }
   }
 }
