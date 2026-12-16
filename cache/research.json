@@ -1,9 +1,9 @@
 {
   "eonet-volcano-eonet-27010": {
-    "at": "2026-12-14T00:16:37.164Z",
+    "at": "2026-12-16T07:23:31.970Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Karangetang volcano on Siau Island, North Sulawesi, Indonesia, has been erupting since 8 December 2026. It erupted again on 13 December, with an ash column rising 700 m above the crater. The alert level is Level II (Waspada), and people are advised to stay out of the danger zone. The eruption is continuing. The December 2026 reports describe no deaths, evacuations or damage.",
+    "searches": 2,
+    "summary": "Gunung Karangetang, a volcano on Siau Island in North Sulawesi, Indonesia, erupted on 15 December 2026 at 23:40 WITA, according to PVMBG, Indonesia's volcanology agency. The eruption sent an ash column about 1,000 m above the crater and lava fountains 500-700 m high. RRI reported on 16 December that the eruption carried a threat of lava avalanches and hot clouds. Reports said the eruption was still under way on 16 December.",
     "ongoing": true,
     "places": [
       {
@@ -11,108 +11,213 @@
         "admin": "North Sulawesi",
         "country": "ID",
         "kind": "site",
-        "impact": "erupting; ash columns up to 1,000 m"
+        "impact": "Eruption 15 Dec; ash column about 1,000 m"
       },
       {
         "name": "Siau Island",
         "admin": "North Sulawesi",
         "country": "ID",
-        "kind": "region",
-        "impact": "volcano at northern end; eruptions observed"
-      },
-      {
-        "name": "Kabupaten Kepulauan Sitaro",
-        "admin": "North Sulawesi",
-        "country": "ID",
         "kind": "district",
-        "impact": "danger zone 15-25 km; stay away advised"
+        "impact": "Volcano's location; eruption on 15 Dec"
       }
     ],
     "figures": [
       {
         "label": "Ash column height",
-        "value": "700 m above the crater",
-        "sourceName": "beritaprioritas.com",
-        "sourceUrl": "https://beritaprioritas.com/gunung-karangetang-kembali-erupsi/"
+        "value": "about 1,000 m above the crater",
+        "sourceName": "liputan6.com",
+        "sourceUrl": "https://www.liputan6.com/regional/read/8354916/gunung-karangetang-erupsi-kolom-abu-capai-1000-meter"
       }
     ],
-    "donation": [],
+    "donation": [
+      {
+        "url": "https://ayodonor.pmi.or.id/",
+        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
+        "kind": "society",
+        "note": "General PMI donation portal covering disaster response and other PMI work, not specific to this eruption.",
+        "specific": false
+      }
+    ],
     "sources": [
       {
-        "name": "beritaprioritas.com",
-        "url": "https://beritaprioritas.com/gunung-karangetang-kembali-erupsi/",
-        "title": "Gunung Karangetang Erupsi Lagi, Kolom Abu 700 Meter — BERITA PRIORITAS"
+        "name": "news.detik.com",
+        "url": "https://news.detik.com/berita/d-8799947/gunung-karangetang-sulut-erupsi",
+        "title": "Gunung Karangetang Sulut Erupsi"
       },
       {
-        "name": "volcanodiscovery.com",
-        "url": "https://www.volcanodiscovery.com/karangetang/news/445479/vaac-advisory-2026-84.html",
-        "title": "Karangetang Volcanic Ash Advisory: ash plume to 7,000 ft (2,100 m) as of Dec 13, 11:00 UTC"
+        "name": "rri.co.id",
+        "url": "https://rri.co.id/regional/2984233/gunung-karangetang-kembali-erupsi-ada-ancaman-guguran-lava-dan-awan-panas",
+        "title": "Gunung Karangetang Kembali Erupsi, Ada Ancaman Guguran Lava dan Awan Panas - RRI.co.id"
       },
       {
         "name": "volcano.si.edu",
         "url": "https://volcano.si.edu/reports_weekly.cfm",
         "title": "Global Volcanism Program"
-      },
-      {
-        "name": "mediaindonesia.com",
-        "url": "https://mediaindonesia.com/nusantara/965294/gunung-karangetang-erupsi-kolom-abu-1000-meter-mengarah-ke-selatan",
-        "title": "Gunung Karangetang Erupsi, Kolom Abu 1.000 Meter Mengarah ke Selatan"
-      },
-      {
-        "name": "mediaindonesia.com",
-        "url": "https://mediaindonesia.com/nusantara/964498/gunung-karangetang-erupsi-dua-kali-kolom-abu-capai-1000-meter",
-        "title": "Gunung Karangetang Erupsi Dua Kali, Kolom Abu Capai 1.000 Meter"
-      },
-      {
-        "name": "manado.antaranews.com",
-        "url": "https://manado.antaranews.com/berita/329227/gunung-karangetang-kembali-erupsi-debu-letusan",
-        "title": "Gunung Karangetang kembali erupsi debu letusan - ANTARA News Sulawesi Utara"
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-15T13:09:18.476Z",
-    "donationSearched": "2026-12-14T00:16:37.164Z",
-    "directSearched": "2026-12-14T00:16:37.164Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-16T07:23:31.970Z",
+    "directSearched": "2026-12-16T07:23:31.970Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-16T07:23:31.970Z"
   },
   "eonet-volcano-eonet-27068": {
-    "at": "2026-12-14T00:16:37.164Z",
+    "at": "2026-12-16T07:23:31.970Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Yasur Volcano on Tanna Island, Vanuatu, is erupting, according to VolcanoDiscovery, updated 28 October 2026, which lists alert level 4 of 5. Activity includes explosions, gas, steam and ash emissions from the crater. The alert feed gives 30 November 2026 as the start date, but the research found no report of a new event beginning then. No reports from late November or December 2026 were found, so the latest status is as of late October.",
+    "summary": "The alert feed lists an eruption at Yasur Volcano on Tanna Island, Vanuatu, starting 30 November 2026. The only status page found rates the volcano as erupting, 4 out of 5, with its last update dated 26 October 2026, before the start date. No news, government or humanitarian reports on this event were found, and no impacts or current status after 30 November 2026 have been confirmed.",
     "ongoing": true,
     "places": [
       {
-        "name": "Yasur Volcano",
+        "name": "Yasur",
         "country": "VU",
         "kind": "site",
-        "impact": "Erupting: explosions, ash and gas emissions"
+        "impact": "erupting, rated 4 out of 5"
       }
     ],
     "figures": [],
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-15T13:09:18.476Z",
-    "donationSearched": "2026-12-14T00:16:37.164Z",
-    "directSearched": "2026-12-14T00:16:37.164Z",
-    "directSearchVersion": 2
+    "directSearched": "2026-12-16T07:23:31.970Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-16T07:23:31.970Z"
   },
   "eonet-volcano-eonet-27071": {
-    "at": "2026-12-14T00:16:37.164Z",
+    "at": "2026-12-16T07:23:31.970Z",
     "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "",
+    "searches": 4,
+    "summary": "Anak Krakatau in Indonesia's Sunda Strait erupted from 4 September 2026, spreading volcanic ash over Java, Sumatra and Jakarta and closing airports. Activity continued into late November, with a plume reported on 26 November. The alert level was Level 3 (Standby) as of 4 November. Authorities advised a three-kilometre no-go radius around the crater.",
     "ongoing": true,
-    "places": [],
-    "figures": [],
-    "donation": [],
-    "sources": [],
+    "places": [
+      {
+        "name": "Anak Krakatau",
+        "country": "ID",
+        "kind": "site",
+        "impact": "Erupted 4 Sep 2026; alert Level 3"
+      },
+      {
+        "name": "Tangerang",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "city",
+        "impact": "Main airport reopening delayed by ash"
+      },
+      {
+        "name": "Jakarta",
+        "country": "ID",
+        "kind": "city",
+        "impact": "Ash fell across the capital"
+      },
+      {
+        "name": "West Jakarta",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Masks given to affected residents"
+      },
+      {
+        "name": "Banten",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Coast: residents urged to stay calm"
+      },
+      {
+        "name": "Lampung",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Coast: IFRC relief supplies sent"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Airports closed",
+        "value": "eight airports",
+        "sourceName": "setkab.go.id",
+        "sourceUrl": "https://setkab.go.id/en/govt-monitors-anak-krakatau-eruption-prepares-weather-modification-operation-and-tsunami-monitoring/"
+      },
+      {
+        "label": "Passengers affected",
+        "value": "nearly 30,000 passengers",
+        "sourceName": "aljazeera.com",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/9/6/indonesias-main-airport-suspends-flights-due-to-anak-krakatoa-eruption"
+      },
+      {
+        "label": "Flights cancelled or delayed",
+        "value": "more than 240 flights",
+        "sourceName": "aljazeera.com",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/9/6/indonesias-main-airport-suspends-flights-due-to-anak-krakatoa-eruption"
+      },
+      {
+        "label": "Masks supplied (IFRC)",
+        "value": "100,000 masks",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/indonesia/idn-volcanic-eruption-09-2026-situation-report-escalation-volcanic-activity-mt-krakatau-sunda-strait-2026-09-06"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://donasi.pmi.or.id/",
+        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
+        "kind": "society",
+        "note": "General Palang Merah Indonesia donation fund; not tied to the Krakatau eruption.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "travelmarketnews.com",
+        "url": "https://travelmarketnews.com/anak-krakatau-eruption-travel-caution-september-2026",
+        "title": "Anak Krakatau Eruption September 2026: Caution"
+      },
+      {
+        "name": "a.cf11.si.edu",
+        "url": "https://a.cf11.si.edu/reports_daily.cfm?activitydate=2026-11-04",
+        "title": "Global Volcanism Program"
+      },
+      {
+        "name": "en.antaranews.com",
+        "url": "https://en.antaranews.com/news/430005/bnpb-urges-public-not-to-panic-over-mount-anak-krakatau-eruption",
+        "title": "BNPB urges public not to panic over Mount Anak Krakatau eruption - ANTARA News"
+      },
+      {
+        "name": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/9/6/indonesias-main-airport-suspends-flights-due-to-anak-krakatoa-eruption",
+        "title": "Thousands stranded as Anak Krakatau eruption shutters Indonesian airports"
+      },
+      {
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Anak_Krakatoa",
+        "title": "Anak Krakatoa"
+      },
+      {
+        "name": "setkab.go.id",
+        "url": "https://setkab.go.id/en/govt-monitors-anak-krakatau-eruption-prepares-weather-modification-operation-and-tsunami-monitoring/",
+        "title": "Sekretariat Kabinet Republik Indonesia"
+      }
+    ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-15T13:09:18.476Z",
-    "donationSearched": "2026-12-14T00:16:37.164Z",
-    "directSearched": "2026-12-14T00:16:37.164Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-16T07:23:31.970Z",
+    "directSearched": "2026-12-16T07:23:31.970Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.rumahzakat.org/bantuan-donasi-erupsi-anak-krakatau/",
+        "org": "Rumah Zakat",
+        "kind": "local",
+        "note": "Appeal for survivors of the Anak Krakatau eruption.",
+        "title": "Darurat Erupsi Anak Krakatau : Donasi Sekarang Di Sini!",
+        "published": "2026-09-08T07:23:31.970Z"
+      },
+      {
+        "url": "https://ddbanten.com/campaign/banten-siap-siaga/",
+        "org": "Dompet Dhuafa Banten",
+        "kind": "local",
+        "note": "Masks, health services, clean water and support for ash-affected vulnerable residents.",
+        "title": "Banten Siap Siaga, Bantu Warga Terdampak Abu Vulkanik Gunung Anak Krakatau - Dompet Dhuafa Banten",
+        "published": "2026-09-08T07:23:31.970Z"
+      }
+    ],
+    "seen": "2026-12-16T07:23:31.970Z"
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-15T13:09:18.476Z",
@@ -149,10 +254,10 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
+    "seen": "2026-12-16T07:23:31.970Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-15T13:09:18.476Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-15T13:09:18.476Z",
@@ -209,10 +314,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
+    "seen": "2026-12-16T07:23:31.970Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-15T13:09:18.476Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-15T13:09:18.476Z",
@@ -225,51 +330,57 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
+    "seen": "2026-12-16T07:23:31.970Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-15T13:09:18.476Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-14T00:16:37.164Z",
+    "at": "2026-12-16T07:23:31.970Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
+    "searches": 1,
     "summary": "",
     "ongoing": true,
     "places": [],
     "figures": [],
     "donation": [
       {
-        "url": "https://www.unicef.org/uganda/reports/united-nations-and-partners-appeal",
-        "org": "UNICEF Uganda for the UN and partners",
+        "url": "https://uganda.un.org/en/download/219297/325164",
+        "org": "UN and partners in Uganda",
         "kind": "un",
-        "note": "2026 UN and partners appeal for Karamoja drought in Uganda, US $50 million, six months.",
-        "specific": true
+        "note": "Appeal document for El Niño and Karamoja drought, seeking US$50 million.",
+        "specific": false
       },
       {
         "url": "https://go.ifrc.org/appeals/all",
         "org": "IFRC GO",
         "kind": "society",
-        "note": "IFRC GO appeal listing showing the DREF for Uganda drought; not a donation form.",
-        "specific": true
+        "note": "IFRC appeals listing showing a Uganda drought DREF, now fully funded.",
+        "specific": false
       }
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-15T13:09:18.476Z",
-    "donationSearched": "2026-12-14T00:16:37.164Z",
-    "directSearched": "2026-12-14T00:16:37.164Z",
-    "directSearchVersion": 2,
     "direct": [
       {
-        "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
-        "org": "Islamic Relief",
+        "url": "https://www.globalgiving.org/projects/east-africa-hunger-relief-fund/projects/",
+        "org": "GlobalGiving (East Africa Hunger Relief Fund, with vetted partners)",
+        "kind": "globalgiving",
+        "note": "Pooled donations for vetted partner drought projects, including food support in rural Kenya.",
+        "title": "East Africa Hunger Relief Fund - GlobalGiving"
+      },
+      {
+        "url": "https://ardfa.org.au/ardfa/posts/eofy",
+        "org": "Anglican Relief and Development Fund Australia",
         "kind": "local",
-        "note": "Appeal funding food, clean water and household support in Kenya, Somalia, Ethiopia.",
-        "title": "Donate to East Africa Emergency Appeal",
-        "published": "2026-10-07T00:16:37.164Z"
+        "note": "Food, clean water and support for drought-hit families in Karamoja, Uganda.",
+        "title": "Restore Lives Today • Anglican Relief and Development Fund Australia"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-16T07:23:31.970Z",
+    "directSearched": "2026-12-16T07:23:31.970Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-16T07:23:31.970Z"
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-10T10:51:54.033Z",
@@ -584,6 +695,10 @@
       }
     ],
     "membersHash": "gdacs,news|PY#9000e8ce",
+    "seen": "2026-12-15T13:09:18.476Z",
+    "donationSearched": "2026-12-15T13:09:18.476Z",
+    "directSearched": "2026-12-15T13:09:18.476Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://wck.org/es/news/inundaciones-el-nino-paraguay/",
@@ -593,11 +708,7 @@
         "title": "Primera alerta: WCK responde a las inundaciones provocadas por El Niño en Paraguay",
         "published": "2026-12-13T13:09:18.476Z"
       }
-    ],
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-15T13:09:18.476Z"
+    ]
   },
   "ifrc-earthquake-8055": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -1317,6 +1428,10 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
+    "seen": "2026-12-16T07:23:31.970Z",
+    "donationSearched": "2026-12-15T13:09:18.476Z",
+    "directSearched": "2026-12-15T13:09:18.476Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/",
@@ -1349,11 +1464,7 @@
         "note": "Urgent relief for flood-affected families in Rasuwa.",
         "title": "Nepal Flood: Urgent Relief Appeal"
       }
-    ],
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-15T13:09:18.476Z"
+    ]
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1675,99 +1786,75 @@
     "membersHash": "usgs|CN#f680cf42"
   },
   "usgs-earthquake-us7000u61t": {
-    "at": "2026-12-14T00:16:37.164Z",
+    "at": "2026-12-16T07:23:31.970Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 5.8 earthquake, according to the China Earthquake Networks Center (GFZ gave 5.6), struck near Laojun village in Huining County, Baiyin, Gansu, starting 13 December 2026. One death was reported. Houses were damaged in several towns. On the morning of 14 December, rescue work was still underway and some trapped people had been rescued and taken to hospital.",
+    "summary": "A magnitude 5.4 (USGS) and 5.8 (CENC) earthquake struck Huining County, Gansu, China, on 14 December 2026 at 05:13 local time. The epicentre was in Laojunpo Town. Reports give at least 62 deaths in total, with 2 deaths in Xiji County, Ningxia. Search and rescue was described as basically ended by 14 December. Winter relief and resettlement of affected residents were still in progress on 16 December.",
     "ongoing": true,
     "places": [
       {
-        "name": "Laojunpo",
+        "name": "Huining County",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "district",
+        "impact": "Epicentre; houses damaged and power lines failed"
+      },
+      {
+        "name": "Laojunpo Town",
         "admin": "Gansu",
         "country": "CN",
         "kind": "town",
-        "impact": "Houses collapsed; people buried; one death"
+        "impact": "Epicentre area; houses damaged, tent shelters set up"
       },
       {
-        "name": "Pingtouchuan",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Some houses cracked or collapsed"
-      },
-      {
-        "name": "Huining",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "district",
-        "impact": "Epicentre"
-      },
-      {
-        "name": "Xiji",
+        "name": "Xiji County",
         "admin": "Ningxia",
         "country": "CN",
         "kind": "district",
-        "impact": "Strong shaking felt"
-      },
-      {
-        "name": "Longde",
-        "admin": "Ningxia",
-        "country": "CN",
-        "kind": "district",
-        "impact": "Strong shaking felt"
+        "impact": "2 killed and 1 injured"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "1",
-        "sourceName": "worldjournal.com",
-        "sourceUrl": "https://www.worldjournal.com/wj/story/121474/9938208"
+        "value": "62",
+        "sourceName": "weather.com",
+        "sourceUrl": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
       },
       {
-        "label": "Rescue personnel",
-        "value": "600 firefighters",
-        "sourceName": "k.sina.cn",
-        "sourceUrl": "https://k.sina.cn/article_5953740931_v162dee083067047o0y.html"
+        "label": "Injured",
+        "value": "at least 150",
+        "sourceName": "weather.com",
+        "sourceUrl": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+      },
+      {
+        "label": "Displaced",
+        "value": "more than 7,500 people",
+        "sourceName": "watchers.news",
+        "sourceUrl": "https://watchers.news/2026/12/15/gansu-earthquake-snow-freezing-temperatures/"
+      },
+      {
+        "label": "Houses collapsed or damaged",
+        "value": "6,380",
+        "sourceName": "finance.sina.com.cn",
+        "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkeannk4057659.shtml"
       }
     ],
     "donation": [],
-    "sources": [
+    "sources": [],
+    "membersHash": "usgs|CN#2b0588ea",
+    "donationSearched": "2026-12-16T07:23:31.970Z",
+    "directSearched": "2026-12-16T07:23:31.970Z",
+    "directSearchVersion": 2,
+    "direct": [
       {
-        "name": "chinanews.com.cn",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748071.shtml",
-        "title": "已成功救出数名被困群众 甘肃会宁地震搜救工作全面展开-中新网"
-      },
-      {
-        "name": "yahoo.com",
-        "url": "https://www.yahoo.com/news/world/articles/magnitude-5-6-earthquake-hits-212716793.html",
-        "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says"
-      },
-      {
-        "name": "worldjournal.com",
-        "url": "https://www.worldjournal.com/wj/story/121474/9938208",
-        "title": "中國甘肅會寧5.8地震 已1死 部分農村房屋受損"
-      },
-      {
-        "name": "news.cn",
-        "url": "https://www.news.cn/politics/20261214/02fb10c83a2743d8a35cdc84766a8f35/c.html",
-        "title": "甘肃会宁发生5.8级地震 部分农村房屋受损-新华网"
-      },
-      {
-        "name": "m.gmw.cn",
-        "url": "https://m.gmw.cn/2026-12/14/content_1304594807.htm",
-        "title": "甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量"
-      },
-      {
-        "name": "thepaper.cn",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34692871",
-        "title": "甘肃会宁县发生5.8级地震，已有被困人员被救出_直击现场_澎湃新闻-The Paper"
+        "url": "https://www.cswef.org/index.php/cswef/news/detail/id/1779.html",
+        "org": "China Social Welfare Foundation (中国社会福利基金会)",
+        "kind": "local",
+        "note": "Money and goods to keep quake-affected people warm, rehouse them, and support rebuilding.",
+        "title": "驰援甘肃会宁5.8级地震募捐倡议书-中国社会福利基金会"
       }
     ],
-    "membersHash": "news,usgs|CN#9719323b",
-    "seen": "2026-12-15T13:09:18.476Z",
-    "donationSearched": "2026-12-14T00:16:37.164Z",
-    "directSearched": "2026-12-14T00:16:37.164Z",
-    "directSearchVersion": 2
+    "seen": "2026-12-16T07:23:31.970Z"
   }
 }
