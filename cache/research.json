@@ -56,7 +56,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2
@@ -79,7 +79,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2
   },
@@ -196,7 +196,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
@@ -254,7 +254,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2
@@ -314,7 +314,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2
@@ -330,7 +330,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2
@@ -361,7 +361,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
@@ -1428,7 +1428,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2,
@@ -1616,6 +1616,121 @@
         "title": "Nepal Flash Flood Emergency Relief 2026 - GlobalGiving"
       }
     ]
+  },
+  "news-flood-flood-py-87023bb2cc": {
+    "at": "2026-12-17T01:49:51.465Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Floods in Paraguay linked to El Niño began with storms on 8 December 2026. On 15 December the Paraguay River reached 7.1 m in Asunción, above its 5.50 m critical level, and was still rising. Reports give 20 deaths and over 121,000 people affected. The Chamber of Deputies declared a 30-day national emergency, extendable.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Asunción",
+        "admin": "Distrito Capital",
+        "country": "PY",
+        "kind": "city",
+        "impact": "First homes flooded; 7,175 families displaced"
+      },
+      {
+        "name": "Ayolas",
+        "admin": "Misiones",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Red alert; riverside areas evacuated"
+      },
+      {
+        "name": "Central Department",
+        "country": "PY",
+        "kind": "region",
+        "impact": "14 killed by storm"
+      },
+      {
+        "name": "Amambay",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Landslide death; two girls missing"
+      },
+      {
+        "name": "San Pedro",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Isolated after bridge damage"
+      },
+      {
+        "name": "Caaguazú",
+        "country": "PY",
+        "kind": "region",
+        "impact": "One man killed"
+      },
+      {
+        "name": "Concepción",
+        "country": "PY",
+        "kind": "city",
+        "impact": "River overflowed"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "20",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/16/estragos-por-temporal-y-lluvias-asociadas-a-el-nino-dejan-ya-20-fallecidos-en-paraguay/"
+      },
+      {
+        "label": "People affected",
+        "value": "over 121,000 people",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/15/paraguay-en-emergencia-por-el-nino-17-muertos-121000-desplazados-y-un-rio-en-crecida/"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/agencias/2026/12/15/paraguay-en-emergencia-por-el-nino-17-muertos-121000-desplazados-y-un-rio-en-crecida/",
+        "title": "Paraguay, en emergencia por El Niño: 17 muertos, 121.000 desplazados y un río en crecida - Infobae"
+      },
+      {
+        "name": "telesurenglish.net",
+        "url": "https://www.telesurenglish.net/paraguay-floods-leave-17-dead/",
+        "title": "Paraguay Floods Leave 17 Dead and Thousands Displaced"
+      },
+      {
+        "name": "riotimesonline.com",
+        "url": "https://www.riotimesonline.com/paraguay-river-el-nino-banado-sur-flood-asuncion/",
+        "title": "El Niño Floods First Homes in Asunción"
+      },
+      {
+        "name": "elfinanciero.com.mx",
+        "url": "https://www.elfinanciero.com.mx/mundo/2026/12/15/rio-amenaza-con-desbordarse-en-paraguay-hay-17-muertos-y-121-mil-desplazados-por-el-fenomeno-de-el-nino/",
+        "title": "Río amenaza con desbordarse en Paraguay: Hay 17 muertos y 121 mil desplazados por el fenómeno de El Niño"
+      },
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/agencias/2026/12/16/estragos-por-temporal-y-lluvias-asociadas-a-el-nino-dejan-ya-20-fallecidos-en-paraguay/",
+        "title": "Estragos por temporal y lluvias asociadas a El Niño dejan ya 20 fallecidos en Paraguay - Infobae"
+      },
+      {
+        "name": "newsminimalist.com",
+        "url": "https://www.newsminimalist.com/articles/paraguays-el-nino-rains-kill-18-displace-over-121000-8ee91665",
+        "title": "Paraguay's El Niño rains kill 18, displace over 121,000"
+      }
+    ],
+    "membersHash": "news|PY#895d2783",
+    "donationSearched": "2026-12-17T01:49:51.465Z",
+    "directSearched": "2026-12-17T01:49:51.465Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://wck.org/news/paraguay-el-nino-floods/",
+        "org": "World Central Kitchen",
+        "kind": "local",
+        "note": "Fresh meals for residents affected by El Niño floods, via local partners and restaurants.",
+        "title": "First Alert: WCK Responds to El Niño Floods in Paraguay",
+        "published": "2026-12-14T01:49:51.465Z"
+      }
+    ],
+    "seen": "2026-12-17T01:49:51.465Z"
   },
   "news-storm-storm-py-72a8459503": {
     "at": "2026-12-14T00:16:37.164Z",
@@ -1843,7 +1958,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-16T19:20:49.003Z",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
