@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T01:49:51.465Z",
+  "updated": "2026-12-17T08:56:06.033Z",
   "fetched": {
-    "societies": "2026-12-17T01:49:51.465Z",
-    "uncr": "2026-12-17T01:49:51.465Z"
+    "societies": "2026-12-17T08:56:06.033Z",
+    "uncr": "2026-12-17T08:56:06.033Z"
   },
   "societies": {
     "AF": {
@@ -2589,42 +2589,6 @@
       "name": "Embrace Relief",
       "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief"
     },
-    "uganda.un.org/en/download/219297/325164": {
-      "ok": false,
-      "reason": "not an HTML page (application/pdf)",
-      "checked": "2026-12-16T07:23:31.970Z",
-      "chain": [
-        "https://uganda.un.org/en/download/219297/325164",
-        "https://uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf"
-      ]
-    },
-    "ayodonor.pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-16T07:23:31.970Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "donasi.pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-16T07:23:31.970Z",
-      "chain": [
-        "https://donasi.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-16T07:23:31.970Z",
-      "chain": [
-        "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
-      ],
-      "blocked": true
-    },
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
@@ -2649,6 +2613,42 @@
       "chain": [
         "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
       ]
+    },
+    "uganda.un.org/en/download/219297/325164": {
+      "ok": false,
+      "reason": "not an HTML page (application/pdf)",
+      "chain": [
+        "https://uganda.un.org/en/download/219297/325164",
+        "https://uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf"
+      ],
+      "checked": "2026-12-17T08:56:06.033Z"
+    },
+    "ayodonor.pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://ayodonor.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-17T08:56:06.033Z"
+    },
+    "donasi.pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://donasi.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-17T08:56:06.033Z"
+    },
+    "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
+      ],
+      "blocked": true,
+      "checked": "2026-12-17T08:56:06.033Z"
     }
   }
 }

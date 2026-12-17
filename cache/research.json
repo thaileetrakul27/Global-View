@@ -56,7 +56,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2
@@ -79,9 +79,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
-    "directSearchVersion": 2
+    "directSearchVersion": 2,
+    "donationSearched": "2026-12-17T08:56:06.033Z"
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-16T07:23:31.970Z",
@@ -196,7 +197,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
@@ -254,7 +255,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2
@@ -314,7 +315,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2
@@ -330,7 +331,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2
@@ -361,7 +362,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
@@ -1428,7 +1429,7 @@
       }
     ],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-15T13:09:18.476Z",
     "directSearched": "2026-12-15T13:09:18.476Z",
     "directSearchVersion": 2,
@@ -1465,6 +1466,112 @@
         "title": "Nepal Flood: Urgent Relief Appeal"
       }
     ]
+  },
+  "news-earthquake-earthquake-cn-8bfff91650": {
+    "at": "2026-12-17T08:56:06.033Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A magnitude 5.8 earthquake (China's network; USGS gave 5.4) struck Huining County, Gansu, China, at 05:13 local time on 14 December 2026. Reports cite at least 62 deaths and more than 6,300 houses damaged or destroyed. Rescue was largely complete by the evening of 14 December. Relief and resettlement of affected residents continue, and snow and freezing temperatures affect the area.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Huining",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "district",
+        "impact": "Epicentre; 60 dead, 142 injured"
+      },
+      {
+        "name": "Laojunpo",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "town",
+        "impact": "Near the epicentre, about 6 km from town seat"
+      },
+      {
+        "name": "Xiji",
+        "admin": "Ningxia",
+        "country": "CN",
+        "kind": "district",
+        "impact": "2 deaths, 5 injuries"
+      },
+      {
+        "name": "Liujiacha",
+        "admin": "Gansu",
+        "country": "CN",
+        "kind": "town",
+        "impact": "Temporary shelter set up for displaced residents"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "at least 62",
+        "sourceName": "npr.org",
+        "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+      },
+      {
+        "label": "Injured",
+        "value": "142",
+        "sourceName": "gansu.gansudaily.com.cn",
+        "sourceUrl": "https://gansu.gansudaily.com.cn/system/2026/12/14/031472971.shtml"
+      },
+      {
+        "label": "Trapped",
+        "value": "41",
+        "sourceName": "news.qq.com",
+        "sourceUrl": "https://news.qq.com/rain/a/20261214A03N2J00"
+      },
+      {
+        "label": "Evacuated",
+        "value": "455 people",
+        "sourceName": "npr.org",
+        "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+      },
+      {
+        "label": "Houses damaged or destroyed",
+        "value": "more than 6,300",
+        "sourceName": "aljazeera.com",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "npr.org",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+        "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
+      },
+      {
+        "name": "en.ce.cn",
+        "url": "http://en.ce.cn/main/latest/202612/t20261217_3333268.shtml",
+        "title": "China steps up relief efforts for quake-hit areas in its northwest--China Economic Net"
+      },
+      {
+        "name": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+        "title": "Thousands displaced by earthquake in northwest China face extreme cold"
+      },
+      {
+        "name": "china.caixin.com",
+        "url": "https://china.caixin.com/2026-12-14/102515083.html",
+        "title": "甘肃会宁发生5.8级地震 已致62人遇难（更新）_政经频道_财新网"
+      }
+    ],
+    "membersHash": "news|CN#84600ee5",
+    "donationSearched": "2026-12-17T08:56:06.033Z",
+    "directSearched": "2026-12-17T08:56:06.033Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.cswef.org/index.php/cswef/news/detail/id/1779.html",
+        "org": "China Social Welfare Foundation (中国社会福利基金会)",
+        "kind": "local",
+        "note": "Huining quake appeal: winter shelter, living support, victim compensation, medical aid, rebuilding.",
+        "title": "驰援甘肃会宁5.8级地震募捐倡议书-中国社会福利基金会"
+      }
+    ],
+    "seen": "2026-12-17T08:56:06.033Z"
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -1717,6 +1824,7 @@
       }
     ],
     "membersHash": "news|PY#895d2783",
+    "seen": "2026-12-17T01:49:51.465Z",
     "donationSearched": "2026-12-17T01:49:51.465Z",
     "directSearched": "2026-12-17T01:49:51.465Z",
     "directSearchVersion": 2,
@@ -1729,8 +1837,7 @@
         "title": "First Alert: WCK Responds to El Niño Floods in Paraguay",
         "published": "2026-12-14T01:49:51.465Z"
       }
-    ],
-    "seen": "2026-12-17T01:49:51.465Z"
+    ]
   },
   "news-storm-storm-py-72a8459503": {
     "at": "2026-12-14T00:16:37.164Z",
@@ -1958,7 +2065,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-17T01:49:51.465Z",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
