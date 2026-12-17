@@ -56,7 +56,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-17T08:56:06.033Z",
+    "seen": "2026-12-17T17:03:06.853Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2
@@ -79,10 +79,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-17T08:56:06.033Z",
+    "seen": "2026-12-17T17:03:06.853Z",
+    "donationSearched": "2026-12-17T08:56:06.033Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
-    "directSearchVersion": 2,
-    "donationSearched": "2026-12-17T08:56:06.033Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-16T07:23:31.970Z",
@@ -197,7 +197,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-17T08:56:06.033Z",
+    "seen": "2026-12-17T17:03:06.853Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
@@ -221,66 +221,191 @@
     ]
   },
   "gdacs-drought-dr-1018332": {
-    "at": "2026-12-15T13:09:18.476Z",
-    "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "A multi-year drought affecting much of Europe was ongoing as of 11 December 2026, according to ISciences. Observed conditions from December 2025 to November 2026 showed exceptional deficits from northeastern Spain across France, the Low Countries, Germany, Switzerland, Austria, Czechia, Poland, Hungary, western Ukraine, Italy and southern Sweden. Seasonal forecasts project easing to near-normal conditions across France, Italy and Iberia from December 2026 to February 2027…",
-    "ongoing": true,
-    "places": [],
-    "figures": [
-      {
-        "label": "Population exposed",
-        "value": "147,454 of 770.65 million",
-        "sourceName": "drought.emergency.copernicus.eu",
-        "sourceUrl": "https://drought.emergency.copernicus.eu/"
-      },
-      {
-        "label": "Area affected",
-        "value": "65,808 of 9.18 million km²",
-        "sourceName": "drought.emergency.copernicus.eu",
-        "sourceUrl": "https://drought.emergency.copernicus.eu/"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "isciences.com",
-        "url": "https://www.isciences.com/blog/2026/12/11/isciences-worldwide-water-watch-list-december-2026",
-        "title": "ISciences Worldwide Water Watch List December 2026 — ISCIENCES"
-      },
-      {
-        "name": "climatecentre.org",
-        "url": "https://www.climatecentre.org/17555/extreme-heat-is-drying-europe-out-say-scientists/",
-        "title": "Extreme heat is drying Europe out, say scientists"
-      }
-    ],
-    "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,HR,HU,IE,IT,LU,ME,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-17T08:56:06.033Z",
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2
-  },
-  "gdacs-drought-dr-1023877": {
-    "at": "2026-12-15T13:09:18.476Z",
+    "at": "2026-12-17T17:03:06.853Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Drought in northern South America and the Panama Isthmus is ongoing as of 10 December 2026. Sources describe it beginning around March 2026 or June 2026, not 2022. Colombia declared a national disaster situation in July 2026, and wildfires in Tolima were reported in August. Panama declared a national state of emergency in late August as Canal water levels fell and transits were cut. Brazil reported 1,399 drought-related emergency situations as of 11 November 2026.",
+    "summary": "Drought in Europe, which the GDACS feed dates from 21 December 2025, is listed across 28 countries in that feed. A Copernicus European Drought Observatory update dated 10 December 2026 says drought conditions continued improving in early December and alert classes were reduced. No source found states the drought has ended. Research was limited by a search tool usage limit.",
+    "ongoing": true,
+    "places": [],
+    "figures": [],
+    "donation": [],
+    "sources": [],
+    "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
+    "donationSearched": "2026-12-17T17:03:06.853Z",
+    "directSearched": "2026-12-17T17:03:06.853Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-17T17:03:06.853Z"
+  },
+  "gdacs-drought-dr-1018545": {
+    "at": "2026-12-17T17:03:06.853Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A drought linked to El Niño began in Southeast Asia on 21 March 2026. The notes report impacts in several Indonesian regencies, including 131 days without rain in Bantul, Yogyakarta, and Red Cross water distribution in Banten, West Java, Central Java and Bangka Belitung. As of 17 December 2026, FAO warns farm losses may intensify, and El Niño is expected to weaken next month but persist into May.",
     "ongoing": true,
     "places": [
       {
-        "name": "Tolima",
-        "country": "CO",
-        "kind": "region",
-        "impact": "Wildfires affected over 50,000 hectares"
+        "name": "Bantul",
+        "admin": "DI Yogyakarta",
+        "country": "ID",
+        "kind": "district",
+        "impact": "131 days without rain; PMI water distribution"
       },
       {
-        "name": "Panama Canal",
-        "country": "PA",
-        "kind": "site",
-        "impact": "Daily transits cut from 38 to 32 vessels"
+        "name": "Gunungkidul",
+        "admin": "DI Yogyakarta",
+        "country": "ID",
+        "kind": "district",
+        "impact": "PMI water distribution"
+      },
+      {
+        "name": "Bekasi",
+        "admin": "West Java",
+        "country": "ID",
+        "kind": "district",
+        "impact": "receiving most emergency water aid"
+      },
+      {
+        "name": "Serang",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "district",
+        "impact": "PMI water distribution"
+      },
+      {
+        "name": "Pandeglang",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "district",
+        "impact": "PMI water distribution"
+      },
+      {
+        "name": "Lebak",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "district",
+        "impact": "PMI water distribution"
+      },
+      {
+        "name": "Tangerang",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "district",
+        "impact": "PMI water distribution"
+      },
+      {
+        "name": "Belitung",
+        "admin": "Bangka Belitung",
+        "country": "ID",
+        "kind": "district",
+        "impact": "water delivered to 45 points in 12 villages"
+      },
+      {
+        "name": "Cilacap",
+        "admin": "Central Java",
+        "country": "ID",
+        "kind": "district",
+        "impact": "PMI supplied a water tank"
       }
     ],
     "figures": [
+      {
+        "label": "People targeted",
+        "value": "up to 200,000 people",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://go.ifrc.org/emergencies/7977/operation-strategy",
+        "org": "IFRC (with Palang Merah Indonesia)",
+        "kind": "society",
+        "note": "IFRC GO page for DREF operation MDRID030 Indonesia Drought, budget and aims.",
+        "specific": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "indexbox.io",
+        "url": "https://www.indexbox.io/blog/el-nio-drought-risks-threaten-southeast-asias-coming-harvests/",
+        "title": "El Niño Risks to Southeast Asia’s Agriculture and Harvests - News and Statistics - IndexBox"
+      },
+      {
+        "name": "insideclimatenews.org",
+        "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
+        "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match. - Inside Climate News"
+      },
+      {
+        "name": "streamlinefeed.co.ke",
+        "url": "https://streamlinefeed.co.ke/news/strong-el-nino-triggers-extreme-drought-across-98-year-round-wet-zones-in-indonesia",
+        "title": "Strong El Nino Triggers Extreme Drought Across 98 Year-Round Wet Zones in Indonesia"
+      },
+      {
+        "name": "en.tempo.co",
+        "url": "https://en.tempo.co/read/2098119/bmkg-2026-dry-season-expected-to-be-drier-than-30-year-norm",
+        "title": "BMKG: 2026 Dry Season Expected to Be Drier Than 30-Year Norm - Sci & Tech En.tempo.co"
+      }
+    ],
+    "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
+    "donationSearched": "2026-12-17T17:03:06.853Z",
+    "directSearched": "2026-12-17T17:03:06.853Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih",
+        "org": "Wahdah Inspirasi Zakat (WIZ)",
+        "kind": "local",
+        "note": "Clean-water alms for dry-season-affected households in Kendari, Nagekeo and Makassar.",
+        "title": "Campaign - Air Bersih untuk Saudara yang Membutuhkan"
+      }
+    ],
+    "seen": "2026-12-17T17:03:06.853Z"
+  },
+  "gdacs-drought-dr-1023877": {
+    "at": "2026-12-17T17:03:06.853Z",
+    "model": "claude-haiku-5-5",
+    "searches": 2,
+    "summary": "Drought in northern South America and the Panama Isthmus. According to the Global Drought Observatory, it has affected the region since March 2026. Bolivia declared a national emergency on 31 October 2026, and Colombia agreed a national emergency in July 2026. Officials have warned of a megadrought from December 2026 to March 2027. The drought is ongoing, and El Niño was still intensifying as of October 2026.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Amazonas",
+        "country": "BR",
+        "kind": "region",
+        "impact": "long-term rainfall deficits"
+      },
+      {
+        "name": "Roraima",
+        "country": "BR",
+        "kind": "region",
+        "impact": "long-term rainfall deficits"
+      },
+      {
+        "name": "Pará",
+        "country": "BR",
+        "kind": "region",
+        "impact": "long-term rainfall deficits"
+      },
+      {
+        "name": "Mato Grosso",
+        "country": "BR",
+        "kind": "region",
+        "impact": "long-term rainfall deficits"
+      },
+      {
+        "name": "Orinoco basin",
+        "country": "VE",
+        "kind": "region",
+        "impact": "exceptional long-term deficits"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Families affected",
+        "value": "114,048 families",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026"
+      },
       {
         "label": "Drought-related emergency situations",
         "value": "1,399",
@@ -289,52 +414,131 @@
       },
       {
         "label": "Municipalities at high or very high…",
-        "value": "558 of 1,103",
-        "sourceName": "latintimes.com",
-        "sourceUrl": "https://www.latintimes.com/el-nino-just-hit-record-threshold-heres-every-country-latin-america-already-paying-it-599037"
-      },
-      {
-        "label": "Colombia reservoir useful volume",
-        "value": "74.69%",
-        "sourceName": "contextoganadero.com",
-        "sourceUrl": "https://www.contextoganadero.com/articulo/ungrd-e-ideam-alertan-por-incendios-y-sequia-en-el-pais"
-      },
-      {
-        "label": "Panama rainfall since May",
-        "value": "34% below average",
-        "sourceName": "en.mercopress.com",
-        "sourceUrl": "https://en.mercopress.com/2026/08/31/the-panama-canal-will-cut-daily-transits-from-wednesday-because-of-drought"
-      },
-      {
-        "label": "Panama Canal basin inflows",
-        "value": "44% lower",
-        "sourceName": "en.mercopress.com",
-        "sourceUrl": "https://en.mercopress.com/2026/08/31/the-panama-canal-will-cut-daily-transits-from-wednesday-because-of-drought"
+        "value": "558",
+        "sourceName": "yahoo.com",
+        "sourceUrl": "https://www.yahoo.com/news/weather-news/articles/map-shows-where-emergencies-declared-130325344.html"
       }
     ],
     "donation": [],
     "sources": [],
-    "membersHash": "gdacs|BR,CO,GY,PA,SR,VE#e3290820",
-    "seen": "2026-12-17T08:56:06.033Z",
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
+    "donationSearched": "2026-12-17T17:03:06.853Z",
+    "directSearched": "2026-12-17T17:03:06.853Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-17T17:03:06.853Z"
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-15T13:09:18.476Z",
+    "at": "2026-12-17T17:03:06.853Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "",
+    "summary": "Drought in Central America began on 11 May 2026 and is ongoing. Sources link it to El Niño. El Salvador declared a nationwide Red Alert on 25 August 2026, and Honduras expanded its Red Alert to 103 municipalities. Crop losses are reported in El Salvador and Honduras. FAO and WFP placed the Dry Corridor among the world's 16 hunger hotspots for December 2026 to May 2027.",
     "ongoing": true,
-    "places": [],
-    "figures": [],
-    "donation": [],
-    "sources": [],
-    "membersHash": "gdacs,ifrc|BZ,CR,CU,DO,GT,HN,MX,NI,SV,US#0d2a1d89",
-    "seen": "2026-12-17T08:56:06.033Z",
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
-    "directSearchVersion": 2
+    "places": [
+      {
+        "name": "Morazán",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Red Cross early action"
+      },
+      {
+        "name": "La Unión",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Red Cross early action"
+      },
+      {
+        "name": "Lempa river basin",
+        "country": "SV",
+        "kind": "site",
+        "impact": "183,000 people projected in crisis or worse"
+      },
+      {
+        "name": "Chiquimula",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Dry Corridor; Red Cross early action"
+      },
+      {
+        "name": "Jalapa",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Dry Corridor; Red Cross early action"
+      },
+      {
+        "name": "Quetzaltenango",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Dry Corridor; Red Cross early action"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Households losing corn crops",
+        "value": "more than 13,000 households",
+        "sourceName": "news.mongabay.com",
+        "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
+      },
+      {
+        "label": "People food insecure",
+        "value": "about 5 million people",
+        "sourceName": "latinpost.com",
+        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
+      },
+      {
+        "label": "People receiving WFP assistance",
+        "value": "470,000 people",
+        "sourceName": "latinpost.com",
+        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
+      },
+      {
+        "label": "Maize lost in first 2026 season",
+        "value": "8,772 ha of maize",
+        "sourceName": "kchcomunicacion.com",
+        "sourceUrl": "https://kchcomunicacion.com/2026/12/07/centroamerica-sufre-la-peor-sequia-en-56-anos-y-el-nino-agrava-la-crisis-alimentaria/"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026",
+        "org": "UN OCHA",
+        "kind": "un",
+        "note": "Honduras Drought Flash Appeal document seeking US$60 million for government-led drought response.",
+        "specific": true
+      },
+      {
+        "url": "https://fts.unocha.org/plans/overview/2026/plans",
+        "org": "UN OCHA Financial Tracking Service",
+        "kind": "un",
+        "note": "General 2026 plans list including the Honduras Drought Flash Appeal entry; not a donation form.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "eldiariodehoy.com",
+        "url": "https://www.eldiariodehoy.com/noticias/nacionales/el-fenomeno-de-el-nino-empuja-al-corredor-seco-de-america-central-a-la-lista-mundial-de-focos-de-hambre/103108/2026/",
+        "title": "El Niño empuja al Corredor Seco de Centroamérica a la lista de hambre"
+      },
+      {
+        "name": "global-agriculture.com",
+        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
+        "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
+      }
+    ],
+    "membersHash": "gdacs,ifrc|BZ,CR,DO,GT,HN,MX,NI,SV#0d2a1d89",
+    "donationSearched": "2026-12-17T17:03:06.853Z",
+    "directSearched": "2026-12-17T17:03:06.853Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
+        "org": "Paso Pacifico",
+        "kind": "globalgiving",
+        "note": "Supports forest wildlife and rural communities in Nicaragua and El Salvador during drought recovery.",
+        "title": "Emergency appeal - effects of El Nino - GlobalGiving"
+      }
+    ],
+    "seen": "2026-12-17T17:03:06.853Z"
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-16T07:23:31.970Z",
@@ -362,7 +566,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-17T08:56:06.033Z",
+    "seen": "2026-12-17T17:03:06.853Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
@@ -1252,10 +1456,10 @@
     "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
-    "at": "2026-12-15T13:09:18.476Z",
+    "at": "2026-12-17T17:03:06.853Z",
     "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "A flash flood on the Bhote Koshi river struck Rasuwa district in Nepal's Bagmati Province on 26 August 2026, with a surge reported to have hit around the morning. Villages along the Bhotekoshi and Trishuli rivers were washed away or damaged, and roads and a bridge were destroyed. Sources conflict on death and missing counts. As of the latest IFRC update, dated 12 October 2026, relief and recovery were ongoing.",
+    "searches": 4,
+    "summary": "Severe flash floods hit Rasuwa and surrounding districts in Nepal's Bagmati and Gandaki provinces on 26 August 2026, after a sudden surge of water into the Bhote Koshi River. WHO reports homes, roads, bridges and health posts damaged, and about 10,000 households needing immediate relief. A UN flash appeal of US$49.5 million covers four months of response. Flood assessments were ongoing in the latest sources read; the status as of December 2026 is not confirmed.",
     "ongoing": true,
     "places": [
       {
@@ -1263,209 +1467,100 @@
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Flooded; villages washed away or badly damaged"
+        "impact": "Homes, markets, roads, bridges damaged after flash flood"
       },
       {
         "name": "Nuwakot",
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected by flooding"
+        "impact": "Named among affected districts"
       },
       {
         "name": "Dhading",
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected by flooding"
+        "impact": "Named among affected districts"
       },
       {
         "name": "Chitwan",
         "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected; 359 deaths reported in one blog"
+        "impact": "Named among affected districts"
       },
       {
         "name": "Gorkha",
         "admin": "Gandaki Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected by flooding"
+        "impact": "Named among affected districts"
       },
       {
         "name": "Tanahun",
         "admin": "Gandaki Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Affected by flooding"
-      },
-      {
-        "name": "Timure",
-        "country": "NP",
-        "kind": "town",
-        "impact": "Villages washed away or badly damaged"
-      },
-      {
-        "name": "Syabrubesi",
-        "country": "NP",
-        "kind": "town",
-        "impact": "Settlements washed away or badly damaged"
-      },
-      {
-        "name": "Rasuwagadhi",
-        "admin": "Rasuwa",
-        "country": "NP",
-        "kind": "site",
-        "impact": "Customs and border trade facilities damaged"
-      },
-      {
-        "name": "Briddim",
-        "admin": "Rasuwa",
-        "country": "NP",
-        "kind": "town",
-        "impact": "Food delivered by drone"
-      },
-      {
-        "name": "Bidur",
-        "admin": "Bagmati Province",
-        "country": "NP",
-        "kind": "town",
-        "impact": "Bridge linking the town destroyed"
-      },
-      {
-        "name": "Nawalparasi East",
-        "country": "NP",
-        "kind": "district",
-        "impact": "219 bodies recovered per one blog"
-      },
-      {
-        "name": "Nawalparasi West",
-        "country": "NP",
-        "kind": "district",
-        "impact": "212 bodies recovered per one blog"
+        "impact": "Named among affected districts"
       }
     ],
     "figures": [
       {
-        "label": "Deaths",
-        "value": "1,355",
-        "sourceName": "himalayantrekkers.com",
-        "sourceUrl": "https://himalayantrekkers.com/blog/rasuwa-flash-flood-2026"
+        "label": "People affected",
+        "value": "over 84,000 people",
+        "sourceName": "nepal.un.org",
+        "sourceUrl": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
       },
       {
-        "label": "Missing",
-        "value": "about 350 foreign tourists",
-        "sourceName": "english.nepalnews.com",
-        "sourceUrl": "https://english.nepalnews.com/s/explainers/95-dead-hundreds-missing-what-we-know-so-far-about-bhote-koshi-flood/"
-      },
-      {
-        "label": "Displaced",
-        "value": "about 3,761",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods"
-      },
-      {
-        "label": "Affected",
-        "value": "about 93,000 people",
-        "sourceName": "english.ratopati.com",
-        "sourceUrl": "https://english.ratopati.com/story/76920/it-is-estimated-that-93000-people-have-been-affected-by-the-rasuwa-bhotekoshi-floods"
-      },
-      {
-        "label": "Households needing relief",
+        "label": "Households needing immediate relief",
         "value": "about 10,000 households",
         "sourceName": "who.int",
         "sourceUrl": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods"
+      },
+      {
+        "label": "Flash appeal",
+        "value": "US$49.5 million over four months",
+        "sourceName": "nepal.un.org",
+        "sourceUrl": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
       }
     ],
     "donation": [
       {
-        "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
-        "org": "Red Cross Red Crescent donation platform (Nepal Red Cross Society)",
+        "url": "https://donate.redcrossredcrescent.org/ifrc/nepal-flash-floods/",
+        "org": "IFRC",
         "kind": "society",
-        "note": "Donation appeal for Rasuwa flash flood relief via Red Cross platform.",
+        "note": "IFRC donation form for Nepal flash floods 2026 Emergency Appeal, supporting Nepal Red Cross.",
         "specific": true
       },
       {
-        "url": "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding",
+        "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
+        "org": "Nepal Red Cross Society",
+        "kind": "society",
+        "note": "Nepal Flood Emergency appeal naming the Rasuwa flash flood.",
+        "specific": true
+      },
+      {
+        "url": "https://www.ifrc.org/emergency/nepal-flash-floods-2026",
         "org": "IFRC",
         "kind": "society",
-        "note": "Article linking to IFRC Nepal Floods Emergency Appeal, CHF 25 million.",
+        "note": "IFRC emergency page for Nepal flash floods 2026 Emergency Appeal, with donate link.",
         "specific": true
       },
       {
         "url": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods",
-        "org": "United Nations in Nepal",
+        "org": "UN Resident Coordinator's Office in Nepal, with OCHA",
         "kind": "un",
-        "note": "UN flash appeal page for Rasuwa floods, funding appeal rather than giving form.",
+        "note": "UN Flash Appeal for Rasuwa floods, US$49.6 million, through 31 December 2026.",
         "specific": true
       }
     ],
-    "sources": [
-      {
-        "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/emergencies/8073/reports",
-        "title": "IFRC GO - Emergency - Nepal: Rasuwa Flash Flood, 2026"
-      },
-      {
-        "name": "who.int",
-        "url": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods",
-        "title": "2026 Rasuwa flash floods"
-      },
-      {
-        "name": "metalfornepal.org",
-        "url": "https://www.metalfornepal.org/emergency-appeal-nepal-2026",
-        "title": "Emergency Appeal 2026"
-      },
-      {
-        "name": "english.nepalnews.com",
-        "url": "https://english.nepalnews.com/s/explainers/95-dead-hundreds-missing-what-we-know-so-far-about-bhote-koshi-flood/",
-        "title": "95 dead, hundreds missing: What we know so far about Bhote Koshi flood"
-      },
-      {
-        "name": "en.wikipedia.org",
-        "url": "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods",
-        "title": "2026 Nepal–Tibet floods"
-      }
-    ],
+    "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-17T08:56:06.033Z",
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
+    "donationSearched": "2026-12-17T17:03:06.853Z",
+    "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/",
-        "org": "Oxfam GB",
-        "kind": "local",
-        "note": "Water tanks and shelter kits in Rasuwa.",
-        "title": "Donate to Nepal Floods Appeal",
-        "published": "2026-09-25T13:09:18.476Z"
-      },
-      {
-        "url": "https://childrenofadam.org/all-appeals/nepal-emergency/",
-        "org": "Children of Adam",
-        "kind": "local",
-        "note": "Emergency food, clean water, medical supplies and shelter for families hit on 26 August.",
-        "title": "Nepal Flood Appeal 2026",
-        "published": "2026-09-18T13:09:18.476Z"
-      },
-      {
-        "url": "https://adra.org.uk/nepal-flood-emergency-appeal/",
-        "org": "ADRA UK",
-        "kind": "local",
-        "note": "Food, water, hygiene kits and temporary shelter in Rasuwa and Nuwakot.",
-        "title": "Nepal Flood Emergency Appeal",
-        "published": "2026-09-02T13:09:18.476Z"
-      },
-      {
-        "url": "https://embracerelief.org/campaigns/nepal-flood-urgent-relief-appeal",
-        "org": "Embrace Relief",
-        "kind": "local",
-        "note": "Urgent relief for flood-affected families in Rasuwa.",
-        "title": "Nepal Flood: Urgent Relief Appeal"
-      }
-    ]
+    "seen": "2026-12-17T17:03:06.853Z"
   },
   "news-earthquake-earthquake-cn-8bfff91650": {
     "at": "2026-12-17T08:56:06.033Z",
@@ -1559,6 +1654,7 @@
       }
     ],
     "membersHash": "news|CN#84600ee5",
+    "seen": "2026-12-17T08:56:06.033Z",
     "donationSearched": "2026-12-17T08:56:06.033Z",
     "directSearched": "2026-12-17T08:56:06.033Z",
     "directSearchVersion": 2,
@@ -1570,8 +1666,7 @@
         "note": "Huining quake appeal: winter shelter, living support, victim compensation, medical aid, rebuilding.",
         "title": "驰援甘肃会宁5.8级地震募捐倡议书-中国社会福利基金会"
       }
-    ],
-    "seen": "2026-12-17T08:56:06.033Z"
+    ]
   },
   "news-flood-flood-np-b63e03869a": {
     "at": "2026-12-08T19:06:00.786Z",
@@ -2065,7 +2160,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-17T08:56:06.033Z",
+    "seen": "2026-12-17T17:03:06.853Z",
     "donationSearched": "2026-12-16T07:23:31.970Z",
     "directSearched": "2026-12-16T07:23:31.970Z",
     "directSearchVersion": 2,
