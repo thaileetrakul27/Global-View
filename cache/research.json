@@ -18,7 +18,7 @@
     ],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2
@@ -41,7 +41,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2
@@ -115,7 +115,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2,
@@ -149,7 +149,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -265,7 +265,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
@@ -340,7 +340,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -444,7 +444,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,DO,GT,HN,MX,NI,SV#0d2a1d89",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
@@ -568,7 +568,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2,
@@ -592,10 +592,10 @@
     ]
   },
   "gdacs-earthquake-eq-1583198": {
-    "at": "2026-12-18T16:43:32.872Z",
+    "at": "2026-12-18T22:30:24.168Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 7.1 earthquake struck offshore east of Hokkaido, Japan, at 12:54 UTC on 18 December 2026, at a depth of 79.7 km according to USGS. JMA gave a preliminary magnitude of 7.2. The US Tsunami Warning System said the tsunami threat had lifted, and JMA issued no tsunami warning. The strongest shaking reported was upper 5 on Japan's seven-point scale, at Betsukai. No injuries or casualties had been confirmed by late 18 December. Aftershocks, some possibly strong, may…",
+    "summary": "A magnitude 7.1 earthquake (JMA preliminary: 7.2) struck off eastern Hokkaido, Japan, on 18 December 2026 at 12:54 UTC, about 180 km northeast of Nemuro. The strongest shaking, JMA upper 5, was recorded in Betsukai. Early reports described no tsunami warning and no confirmed injuries or major damage. Authorities were still checking damage, and a government liaison office was set up. No later damage update was found.",
     "ongoing": true,
     "places": [
       {
@@ -603,108 +603,63 @@
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Upper 5 shaking, strongest reported"
+        "impact": "strongest shaking, JMA intensity upper 5"
       },
       {
         "name": "Nemuro",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "Lower 5 shaking"
+        "impact": "outer wall of a building collapsed, no injuries"
       },
       {
         "name": "Nakashibetsu",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Town hall ceiling partly collapsed"
+        "impact": "part of town hall office ceiling fell, elevator stopped"
       },
       {
-        "name": "Aomori",
-        "country": "JP",
-        "kind": "region",
-        "impact": "Intensity 4 shaking"
-      },
-      {
-        "name": "Iwate",
-        "country": "JP",
-        "kind": "region",
-        "impact": "Intensity 4 shaking"
-      },
-      {
-        "name": "Chitose",
+        "name": "Shibetsu",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "Intensity 3 shaking"
+        "impact": "JMA intensity lower 5"
       },
       {
-        "name": "Chuo Ward",
+        "name": "Hamanaka",
         "admin": "Hokkaido",
         "country": "JP",
-        "kind": "district",
-        "impact": "Intensity 2 shaking"
+        "kind": "town",
+        "impact": "JMA intensity lower 5"
       },
       {
-        "name": "Kita Ward",
+        "name": "Kiyosato",
         "admin": "Hokkaido",
         "country": "JP",
-        "kind": "district",
-        "impact": "Intensity 2 shaking"
+        "kind": "town",
+        "impact": "JMA intensity lower 5"
       }
     ],
-    "figures": [
-      {
-        "label": "Deaths and injuries",
-        "value": "none confirmed",
-        "sourceName": "theintelligent.us",
-        "sourceUrl": "https://theintelligent.us/international/2026/magnitude-71-earthquake-strikes-eastern-hokkaido-near-shikotan"
-      },
-      {
-        "label": "People affected",
-        "value": "approximately 9,000 people experienced strong shaking",
-        "sourceName": "earthquake.usgs.gov",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-      }
-    ],
+    "figures": [],
     "donation": [],
     "sources": [
       {
-        "name": "earthquake.usgs.gov",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-        "title": "M 7.1 - East of Hokkaido, Japan"
+        "name": "nacionale.com",
+        "url": "https://www.nacionale.com/en/articles/japan-earthquake-today-hokkaido-magnitude-7-2-tsunami-warning-nemuro",
+        "title": "Japan earthquake: Magnitude 7.2 quake shakes eastern Hokkaido, with no tsunami warning for Japan"
       },
       {
-        "name": "political.org",
-        "url": "https://political.org/2026/12/18/magnitude-7-2-earthquake-strikes-off-eastern-hokkaido-japan-no-immediate-reports-of-damage-or-injuries/",
-        "title": "Magnitude 7.2 Earthquake Strikes Off Eastern Hokkaido, Japan; No Immediate Reports of Damage or Injuries"
-      },
-      {
-        "name": "moderndiplomacy.eu",
-        "url": "https://moderndiplomacy.eu/2026/12/18/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan/",
-        "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan - Modern Diplomacy"
-      },
-      {
-        "name": "theintelligent.us",
-        "url": "https://theintelligent.us/international/2026/magnitude-71-earthquake-strikes-eastern-hokkaido-near-shikotan",
-        "title": "Magnitude 7.1 earthquake strikes off eastern Hokkaido near Shikotan"
-      },
-      {
-        "name": "dimsumdaily.hk",
-        "url": "https://www.dimsumdaily.hk/magnitude-7-2-earthquake-strikes-off-hokkaido-with-no-tsunami-threat/",
-        "title": "Magnitude 7.2 earthquake strikes off Hokkaido with no tsunami threat"
-      },
-      {
-        "name": "geologypage.com",
-        "url": "https://www.geologypage.com/2026/12/hokkaido-kuril-islands-earthquake-december-18-2026.html",
-        "title": "Magnitude 7.1 earthquake strikes east of Hokkaido"
+        "name": "beinsure.com",
+        "url": "https://beinsure.com/news/magnitude-7-earthquake-strikes-off-japan-triggering-major-quake-advisory/",
+        "title": "Magnitude 7.1 earthquake strikes off Japan, triggering major quake advisory"
       }
     ],
-    "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "donationSearched": "2026-12-18T16:43:32.872Z",
-    "directSearched": "2026-12-18T16:43:32.872Z",
+    "membersHash": "gdacs,news,usgs|JP,RU#0cc84f11",
+    "donationSearched": "2026-12-18T22:30:24.168Z",
+    "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2,
-    "seen": "2026-12-18T16:43:32.872Z"
+    "seen": "2026-12-18T22:30:24.168Z"
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-10T10:51:54.033Z",
@@ -898,141 +853,107 @@
     "membersHash": "gdacs,news|MY#75b6f8db"
   },
   "gdacs-flood-fl-1104311": {
-    "at": "2026-12-15T13:09:18.476Z",
+    "at": "2026-12-18T22:30:24.168Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Flooding from the Paraguay River and heavy rain has affected Asunción and several departments since 27 November 2026. As of 15 December, the river was still rising in Asunción and emergency measures remain in place. Officials reported at least 16 deaths as of 14 December. About 41% of national territory remains under emergency status.",
+    "searches": 4,
+    "summary": "Floods in Paraguay that began on 27 November 2026 have displaced large numbers of people, with reports of 17 to 21 deaths; sources differ. Villages remain flooded and evacuations are under way. President Pedro Alliana declared a 30-day state of emergency. Officials expect more rain in the coming weeks, and the government warns the rains could continue until February.",
     "ongoing": true,
     "places": [
       {
-        "name": "Asunción",
-        "admin": "Distrito Capital",
-        "country": "PY",
-        "kind": "city",
-        "impact": "Riverside neighbourhoods flooded; tens of thousands evacuated"
-      },
-      {
         "name": "Nanawa",
-        "admin": "Presidente Hayes",
         "country": "PY",
         "kind": "town",
-        "impact": "Almost 80% of urban population evacuated"
+        "impact": "Nearly all 6,000 inhabitants evacuated"
       },
       {
-        "name": "Encarnación",
-        "admin": "Itapúa",
+        "name": "Asunción",
         "country": "PY",
         "kind": "city",
-        "impact": "About 250 mm rain; streams overflowed, low areas flooded"
+        "impact": "7,175 families displaced; 95 shelters; riverside evacuation planned"
       },
       {
-        "name": "Itapúa General Hospital",
-        "admin": "Itapúa",
-        "country": "PY",
-        "kind": "site",
-        "impact": "Access restricted after road closure"
-      },
-      {
-        "name": "Ñeembucú",
+        "name": "Presidente Hayes",
         "country": "PY",
         "kind": "region",
-        "impact": "Evacuations and rural roads cut in several districts"
+        "impact": "3,500 families affected; shelters set up"
       },
       {
         "name": "Central",
         "country": "PY",
         "kind": "region",
-        "impact": "Storm damage and deaths"
+        "impact": "2,500 families displaced"
       },
       {
-        "name": "Cordillera",
+        "name": "Caaguazú",
         "country": "PY",
         "kind": "region",
-        "impact": "One death recorded"
+        "impact": "Man died when stream torrent swept away vehicle"
+      },
+      {
+        "name": "Concepción",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Overflowed Paraguay River; greatest tension there"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "16",
-        "sourceName": "riotimesonline.com",
-        "sourceUrl": "https://www.riotimesonline.com/paraguay-storm-flood-deaths-reach-16-el-nino/"
+        "value": "18",
+        "sourceName": "larepublica.pe",
+        "sourceUrl": "https://larepublica.pe/mundo/2026/12/16/paraguay-eleva-a-18-los-muertos-por-las-lluvias-y-registra-121000-desplazados-por-las-inundaciones-1044352"
       },
       {
-        "label": "Displaced in Asunción",
-        "value": "35,340 people in 7,068 families",
-        "sourceName": "newsdigitales.com",
-        "sourceUrl": "https://www.newsdigitales.com/internacionales/352500-paraguay-mas-de-35-000-desplazados-en-asuncion-y-nuevas-tormentas-amenazan-al-pais/"
+        "label": "Displaced",
+        "value": "121,000 people",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/america/america-latina/2026/12/15/temporal-en-paraguay-17-muertos-121000-desplazados-y-alerta-por-la-crecida-del-rio/"
       },
       {
-        "label": "Families affected (national)",
-        "value": "About 5,000",
-        "sourceName": "abc.com.py",
-        "sourceUrl": "https://www.abc.com.py/nacionales/2026/12/12/sen-reporta-al-menos-5000-familias-afectadas-por-inundaciones-en-todo-el-pais/"
-      },
-      {
-        "label": "Without water",
-        "value": "About 800,000 people",
-        "sourceName": "canal12misiones.com",
-        "sourceUrl": "https://www.canal12misiones.com/noticias-de-misiones/internacionales-2/paraguay-bajo-doble-emergencia-climatica"
+        "label": "Families displaced",
+        "value": "32,830 families",
+        "sourceName": "heyday.news",
+        "sourceUrl": "https://heyday.news/es/articles/paraguay-floods-32830-families-displaced-river-nears-record-cf573c31"
       }
     ],
-    "donation": [
-      {
-        "url": "https://www.unicef.org/paraguay/temas/inundaciones",
-        "org": "UNICEF Paraguay",
-        "kind": "un",
-        "note": "UNICEF flood topic page with a general donation link, not specific to this event.",
-        "specific": false
-      }
-    ],
+    "donation": [],
     "sources": [
       {
-        "name": "canal12misiones.com",
-        "url": "https://www.canal12misiones.com/noticias-de-misiones/internacionales-2/paraguay-bajo-doble-emergencia-climatica",
-        "title": "Paraguay bajo doble emergencia climática"
+        "name": "nst.com.my",
+        "url": "https://www.nst.com.my/world/world/2026/12/1602078/el-nino-floods-paraguayan-village-displacing-nearly-all-6000-residents",
+        "title": "El Nino floods Paraguayan village, displacing nearly all 6,000 residents"
       },
       {
-        "name": "newsdigitales.com",
-        "url": "https://www.newsdigitales.com/internacionales/352500-paraguay-mas-de-35-000-desplazados-en-asuncion-y-nuevas-tormentas-amenazan-al-pais/",
-        "title": "Paraguay: más de 35.000 desplazados en Asunción y nuevas tormentas amenazan al país"
+        "name": "rollingout.com",
+        "url": "https://rollingout.com/2026/12/18/el-nino-paraguay-floods/",
+        "title": "El Niño's wrath leaves Paraguay under water"
       },
       {
-        "name": "lapatilla.com",
-        "url": "https://lapatilla.com/2026/12/13/casi-30-000-evacuados-y-mas-lluvias-en-camino-crece-la-preocupacion-en-la-capital-de-paraguay/",
-        "title": "Casi 30.000 evacuados y más lluvias en camino: crece la preocupación en la capital de Paraguay - LaPatilla.com"
+        "name": "perfil.com",
+        "url": "https://www.perfil.com/nea/el-nino-golpea-a-paraguay-17-muertos-24.300-familias-desplazadas-y-rutas-cortadas-arPwN7J8j8Fn",
+        "title": "El Niño golpea a Paraguay: 17 muertos, 24.300 familias desplazadas y rutas cortadas"
       },
       {
-        "name": "abc.com.py",
-        "url": "https://www.abc.com.py/nacionales/2026/12/12/sen-reporta-al-menos-5000-familias-afectadas-por-inundaciones-en-todo-el-pais/",
-        "title": "SEN reporta al menos 5.000 familias afectadas por inundaciones en todo el país - Nacionales - ABC Color"
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/america-latina/2026/12/15/temporal-en-paraguay-17-muertos-121000-desplazados-y-alerta-por-la-crecida-del-rio/",
+        "title": "Temporal en Paraguay: 17 muertos, 121.000 desplazados y alerta por la crecida del río - Infobae"
       },
       {
-        "name": "asunciontimes.com",
-        "url": "https://asunciontimes.com/paraguay-news/national-news/heavy-rains-flood-southern-paraguay-roads-closed-and-families-evacuated-in-itapua/",
-        "title": "Heavy Rains Flood Southern Paraguay, Roads Closed In Itapúa"
+        "name": "brunomasi.com.py",
+        "url": "https://www.brunomasi.com.py/noticias/inundaciones-en-paraguay-dejan-mas-de-24-000-evacuados-pmpfz4",
+        "title": "Inundaciones dejan más de 24.000 familias desplazadas en varios departamentos del país"
       },
       {
-        "name": "info7.mx",
-        "url": "https://www.info7.mx/internacional/inundaciones-en-paraguay-afectan-a-mas-de-4-mil-familias/6277075472",
-        "title": "Inundaciones en Paraguay afectan a más de 4 mil familias"
+        "name": "telesurenglish.net",
+        "url": "https://www.telesurenglish.net/paraguay-floods-leave-17-dead/",
+        "title": "Paraguay Floods Leave 17 Dead and Thousands Displaced"
       }
     ],
     "membersHash": "gdacs,news|PY#9000e8ce",
-    "seen": "2026-12-15T13:09:18.476Z",
-    "donationSearched": "2026-12-15T13:09:18.476Z",
-    "directSearched": "2026-12-15T13:09:18.476Z",
+    "donationSearched": "2026-12-18T22:30:24.168Z",
+    "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://wck.org/es/news/inundaciones-el-nino-paraguay/",
-        "org": "World Central Kitchen (WCK)",
-        "kind": "local",
-        "note": "Fresh meals cooked in Asunción for flood-affected families; donation appeal.",
-        "title": "Primera alerta: WCK responde a las inundaciones provocadas por El Niño en Paraguay",
-        "published": "2026-12-13T13:09:18.476Z"
-      }
-    ]
+    "seen": "2026-12-18T22:30:24.168Z"
   },
   "ifrc-earthquake-8055": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -1676,7 +1597,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -2053,6 +1974,37 @@
       }
     ]
   },
+  "news-flood-flood-tz-e2eced2b21": {
+    "at": "2026-12-18T22:30:24.168Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Flooding in Dar es Salaam, Tanzania's largest city, began on 17 December 2026 after heavy rain. Headlines report eight deaths, and heavy rain forced a highway closure in the city. The alert feed was last updated on 18 December 2026. The death toll is not confirmed against the full articles, and the current status is not verified.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Dar es Salaam",
+        "admin": "Coastal Zone",
+        "country": "TZ",
+        "kind": "city",
+        "impact": "Flooded; deaths reported; highway closed by rain"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "eight",
+        "sourceName": "garoweonline.com",
+        "sourceUrl": "https://www.garoweonline.com/en/environment/droughts-floods/dar-es-salaam-rain-deaths-rise-to-eight-as-floods-hit-city"
+      }
+    ],
+    "donation": [],
+    "sources": [],
+    "membersHash": "news|TZ#d2692e1f",
+    "donationSearched": "2026-12-18T22:30:24.168Z",
+    "directSearched": "2026-12-18T22:30:24.168Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-18T22:30:24.168Z"
+  },
   "news-landslide-landslide-pe-ae42ef1430": {
     "at": "2026-12-18T08:48:36.168Z",
     "model": "claude-haiku-5-5",
@@ -2225,8 +2177,8 @@
       }
     ],
     "membersHash": "news|PS#7b0cd3f3",
-    "donationSearched": "2026-12-18T16:43:32.872Z",
-    "seen": "2026-12-18T16:43:32.872Z"
+    "seen": "2026-12-18T16:43:32.872Z",
+    "donationSearched": "2026-12-18T16:43:32.872Z"
   },
   "news-storm-storm-py-72a8459503": {
     "at": "2026-12-14T00:16:37.164Z",
@@ -2460,7 +2412,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2,

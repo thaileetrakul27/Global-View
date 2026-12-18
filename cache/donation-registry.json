@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T16:43:32.872Z",
+  "updated": "2026-12-18T22:30:24.168Z",
   "fetched": {
-    "societies": "2026-12-18T16:43:32.872Z",
-    "uncr": "2026-12-18T16:43:32.872Z"
+    "societies": "2026-12-18T22:30:24.168Z",
+    "uncr": "2026-12-18T22:30:24.168Z"
   },
   "societies": {
     "AF": {
@@ -2567,39 +2567,6 @@
       "name": "Embrace Relief",
       "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief"
     },
-    "local4:gdacs-drought-dr-1018545:donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih": {
-      "ok": false,
-      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
-      "checked": "2026-12-17T17:03:06.853Z",
-      "chain": [
-        "https://donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih"
-      ]
-    },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-17T17:03:06.853Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ]
-    },
-    "fts.unocha.org/plans/overview/2026/plans": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-17T17:03:06.853Z",
-      "chain": [
-        "https://fts.unocha.org/plans/overview/2026/plans"
-      ]
-    },
-    "cruzrojaboliviana.org.bo": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-17T17:03:06.853Z",
-      "chain": [
-        "https://cruzrojaboliviana.org.bo/"
-      ],
-      "blocked": true
-    },
     "donate.redcrossredcrescent.org/ifrc/nepal-flash-floods": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2608,15 +2575,6 @@
         "https://donate.redcrossredcrescent.org/ifrc/nepal-flash-floods/",
         "https://donate.redcrossredcrescent.org/ifrc/nepal-flash-floods/~my-donation?_cv=1"
       ]
-    },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-17T17:03:06.853Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
     },
     "croixrouge.bi": {
       "ok": false,
@@ -2688,36 +2646,86 @@
     "palestinercs.org": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-18T16:43:32.872Z",
       "chain": [
         "https://www.palestinercs.org/"
       ],
-      "blocked": true,
-      "checked": "2026-12-18T16:43:32.872Z"
+      "blocked": true
     },
     "palestinercs.org/en": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-18T16:43:32.872Z",
       "chain": [
         "https://www.palestinercs.org/en"
-      ],
-      "checked": "2026-12-18T16:43:32.872Z"
+      ]
     },
     "unocha.org/occupied-palestinian-territory": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-18T16:43:32.872Z",
       "chain": [
         "https://www.unocha.org/occupied-palestinian-territory"
-      ],
-      "checked": "2026-12-18T16:43:32.872Z"
+      ]
     },
     "donasi.pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-18T16:43:32.872Z",
       "chain": [
         "https://donasi.pmi.or.id/"
       ],
+      "blocked": true
+    },
+    "trcs.or.tz": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://trcs.or.tz/"
+      ],
+      "checked": "2026-12-18T22:30:24.168Z"
+    },
+    "local4:gdacs-drought-dr-1018545:donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih"
+      ],
+      "checked": "2026-12-18T22:30:24.168Z"
+    },
+    "go.ifrc.org/emergencies/7977/operation-strategy": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ],
+      "checked": "2026-12-18T22:30:24.168Z"
+    },
+    "fts.unocha.org/plans/overview/2026/plans": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://fts.unocha.org/plans/overview/2026/plans"
+      ],
+      "checked": "2026-12-18T22:30:24.168Z"
+    },
+    "cruzrojaboliviana.org.bo": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzrojaboliviana.org.bo/"
+      ],
       "blocked": true,
-      "checked": "2026-12-18T16:43:32.872Z"
+      "checked": "2026-12-18T22:30:24.168Z"
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-18T22:30:24.168Z"
     }
   }
 }
