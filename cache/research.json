@@ -18,10 +18,10 @@
     ],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T08:48:36.168Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27068": {
     "at": "2026-12-18T08:48:36.168Z",
@@ -41,10 +41,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T08:48:36.168Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-18T08:48:36.168Z",
@@ -115,6 +115,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
+    "seen": "2026-12-18T16:43:32.872Z",
+    "donationSearched": "2026-12-18T08:48:36.168Z",
+    "directSearched": "2026-12-18T08:48:36.168Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.rumahzakat.org/bantuan-donasi-erupsi-anak-krakatau/",
@@ -132,11 +136,7 @@
         "title": "DPP BKPRMI Serukan Doa dan Solidaritas untuk Masyarakat Terdampak Erupsi Gunung Anak Krakatau",
         "published": "2026-09-07T08:48:36.168Z"
       }
-    ],
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T08:48:36.168Z"
+    ]
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-17T17:03:06.853Z",
@@ -149,7 +149,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-18T08:48:36.168Z",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -265,7 +265,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-18T08:48:36.168Z",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
@@ -340,7 +340,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-18T08:48:36.168Z",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -444,7 +444,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,DO,GT,HN,MX,NI,SV#0d2a1d89",
-    "seen": "2026-12-18T08:48:36.168Z",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
@@ -568,6 +568,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
+    "seen": "2026-12-18T16:43:32.872Z",
+    "donationSearched": "2026-12-18T08:48:36.168Z",
+    "directSearched": "2026-12-18T08:48:36.168Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
@@ -585,11 +589,122 @@
         "title": "East Africa Drought Appeal - Social",
         "published": "2026-02-05T08:48:36.168Z"
       }
+    ]
+  },
+  "gdacs-earthquake-eq-1583198": {
+    "at": "2026-12-18T16:43:32.872Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A magnitude 7.1 earthquake struck offshore east of Hokkaido, Japan, at 12:54 UTC on 18 December 2026, at a depth of 79.7 km according to USGS. JMA gave a preliminary magnitude of 7.2. The US Tsunami Warning System said the tsunami threat had lifted, and JMA issued no tsunami warning. The strongest shaking reported was upper 5 on Japan's seven-point scale, at Betsukai. No injuries or casualties had been confirmed by late 18 December. Aftershocks, some possibly strong, may…",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Betsukai",
+        "admin": "Hokkaido",
+        "country": "JP",
+        "kind": "town",
+        "impact": "Upper 5 shaking, strongest reported"
+      },
+      {
+        "name": "Nemuro",
+        "admin": "Hokkaido",
+        "country": "JP",
+        "kind": "city",
+        "impact": "Lower 5 shaking"
+      },
+      {
+        "name": "Nakashibetsu",
+        "admin": "Hokkaido",
+        "country": "JP",
+        "kind": "town",
+        "impact": "Town hall ceiling partly collapsed"
+      },
+      {
+        "name": "Aomori",
+        "country": "JP",
+        "kind": "region",
+        "impact": "Intensity 4 shaking"
+      },
+      {
+        "name": "Iwate",
+        "country": "JP",
+        "kind": "region",
+        "impact": "Intensity 4 shaking"
+      },
+      {
+        "name": "Chitose",
+        "admin": "Hokkaido",
+        "country": "JP",
+        "kind": "city",
+        "impact": "Intensity 3 shaking"
+      },
+      {
+        "name": "Chuo Ward",
+        "admin": "Hokkaido",
+        "country": "JP",
+        "kind": "district",
+        "impact": "Intensity 2 shaking"
+      },
+      {
+        "name": "Kita Ward",
+        "admin": "Hokkaido",
+        "country": "JP",
+        "kind": "district",
+        "impact": "Intensity 2 shaking"
+      }
     ],
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
+    "figures": [
+      {
+        "label": "Deaths and injuries",
+        "value": "none confirmed",
+        "sourceName": "theintelligent.us",
+        "sourceUrl": "https://theintelligent.us/international/2026/magnitude-71-earthquake-strikes-eastern-hokkaido-near-shikotan"
+      },
+      {
+        "label": "People affected",
+        "value": "approximately 9,000 people experienced strong shaking",
+        "sourceName": "earthquake.usgs.gov",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "earthquake.usgs.gov",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "title": "M 7.1 - East of Hokkaido, Japan"
+      },
+      {
+        "name": "political.org",
+        "url": "https://political.org/2026/12/18/magnitude-7-2-earthquake-strikes-off-eastern-hokkaido-japan-no-immediate-reports-of-damage-or-injuries/",
+        "title": "Magnitude 7.2 Earthquake Strikes Off Eastern Hokkaido, Japan; No Immediate Reports of Damage or Injuries"
+      },
+      {
+        "name": "moderndiplomacy.eu",
+        "url": "https://moderndiplomacy.eu/2026/12/18/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan/",
+        "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan - Modern Diplomacy"
+      },
+      {
+        "name": "theintelligent.us",
+        "url": "https://theintelligent.us/international/2026/magnitude-71-earthquake-strikes-eastern-hokkaido-near-shikotan",
+        "title": "Magnitude 7.1 earthquake strikes off eastern Hokkaido near Shikotan"
+      },
+      {
+        "name": "dimsumdaily.hk",
+        "url": "https://www.dimsumdaily.hk/magnitude-7-2-earthquake-strikes-off-hokkaido-with-no-tsunami-threat/",
+        "title": "Magnitude 7.2 earthquake strikes off Hokkaido with no tsunami threat"
+      },
+      {
+        "name": "geologypage.com",
+        "url": "https://www.geologypage.com/2026/12/hokkaido-kuril-islands-earthquake-december-18-2026.html",
+        "title": "Magnitude 7.1 earthquake strikes east of Hokkaido"
+      }
+    ],
+    "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
+    "donationSearched": "2026-12-18T16:43:32.872Z",
+    "directSearched": "2026-12-18T16:43:32.872Z",
     "directSearchVersion": 2,
-    "seen": "2026-12-18T08:48:36.168Z"
+    "seen": "2026-12-18T16:43:32.872Z"
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-10T10:51:54.033Z",
@@ -1561,7 +1676,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-18T08:48:36.168Z",
+    "seen": "2026-12-18T16:43:32.872Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -2015,10 +2130,103 @@
       }
     ],
     "membersHash": "news|PE#d93cb340",
+    "seen": "2026-12-18T08:48:36.168Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T08:48:36.168Z"
+    "directSearchVersion": 2
+  },
+  "news-storm-storm-ps-0604d311e1": {
+    "at": "2026-12-18T16:43:32.872Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Heavy rain and flash floods have inundated dozens of tent camps housing displaced people across the Gaza Strip, with new flooding reported on 17 and 18 December 2026. Field hospitals were flooded and shops damaged. The Government Media Office reported over 120,000 tents damaged as of 8 December. The Ministry of Health reported 13 weather-related deaths since the winter season began.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Al-Mawasi",
+        "admin": "Khan Younis Governorate",
+        "country": "PS",
+        "kind": "district",
+        "impact": "dozens of shelter camps flooded"
+      },
+      {
+        "name": "Deir al-Balah",
+        "country": "PS",
+        "kind": "town",
+        "impact": "shelter camps flooded"
+      },
+      {
+        "name": "Gaza City",
+        "admin": "Gaza Governorate",
+        "country": "PS",
+        "kind": "city",
+        "impact": "camps inundated, rainwater pools formed"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Tents flooded or damaged",
+        "value": "more than 120,000 tents",
+        "sourceName": "countercurrents.org",
+        "sourceUrl": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/"
+      },
+      {
+        "label": "People affected",
+        "value": "over 500,000 displaced people",
+        "sourceName": "countercurrents.org",
+        "sourceUrl": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/"
+      },
+      {
+        "label": "Deaths since winter season began",
+        "value": "13",
+        "sourceName": "countercurrents.org",
+        "sourceUrl": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/"
+      },
+      {
+        "label": "Displacement sites affected in latest…",
+        "value": "1,569",
+        "sourceName": "watchers.news",
+        "sourceUrl": "https://watchers.news/2026/12/08/over-103-000-tents-damaged-after-3-successive-storms-flood-gaza/"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://donate.redcrossredcrescent.org/ifrc/gaza-humanitarian-crisis-zakat-2026/~my-donation",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "Red Cross platform fund for Gaza humanitarian crisis, supporting Palestine Red Crescent Society.",
+        "specific": false
+      },
+      {
+        "url": "https://www.palestinercs.org/en",
+        "org": "Palestine Red Crescent Society",
+        "kind": "society",
+        "note": "Society homepage with general Donate for PRCS section, not tied to this storm.",
+        "specific": false
+      },
+      {
+        "url": "https://www.unocha.org/occupied-palestinian-territory",
+        "org": "UN OCHA",
+        "kind": "un",
+        "note": "2026 occupied Palestinian territory flash appeal, multi-sector, not issued for this storm.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "imemc.org",
+        "url": "https://imemc.org/article/heavy-rain-swamps-dozens-of-displacement-camps-across-gaza/",
+        "title": "Heavy Rain Swamps Dozens of Displacement Camps Across Gaza"
+      },
+      {
+        "name": "countercurrents.org",
+        "url": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/",
+        "title": "Gaza Winter Storms Kill 13 Palestinians, Damage 120,000 Tents and Affect Half a Million Displaced People"
+      }
+    ],
+    "membersHash": "news|PS#7b0cd3f3",
+    "donationSearched": "2026-12-18T16:43:32.872Z",
+    "seen": "2026-12-18T16:43:32.872Z"
   },
   "news-storm-storm-py-72a8459503": {
     "at": "2026-12-14T00:16:37.164Z",
@@ -2252,6 +2460,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
+    "seen": "2026-12-18T16:43:32.872Z",
+    "donationSearched": "2026-12-18T08:48:36.168Z",
+    "directSearched": "2026-12-18T08:48:36.168Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.cswef.org/index.php/cswef/news/detail/id/1779.html",
@@ -2260,10 +2472,6 @@
         "note": "Winter shelter, relocation allowances, medical and funeral aid, and repair of homes, schools, clinics in Huining.",
         "title": "驰援甘肃会宁5.8级地震募捐倡议书-中国社会福利基金会"
       }
-    ],
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T08:48:36.168Z"
+    ]
   }
 }

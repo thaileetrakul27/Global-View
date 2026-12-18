@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T08:48:36.168Z",
+  "updated": "2026-12-18T16:43:32.872Z",
   "fetched": {
-    "societies": "2026-12-18T08:48:36.168Z",
-    "uncr": "2026-12-18T08:48:36.168Z"
+    "societies": "2026-12-18T16:43:32.872Z",
+    "uncr": "2026-12-18T16:43:32.872Z"
   },
   "societies": {
     "AF": {
@@ -2567,42 +2567,6 @@
       "name": "Embrace Relief",
       "title": "Nepal Flood: Urgent Relief Appeal | Embrace Relief"
     },
-    "uganda.un.org/en/download/219297/325164": {
-      "ok": false,
-      "reason": "not an HTML page (application/pdf)",
-      "checked": "2026-12-17T08:56:06.033Z",
-      "chain": [
-        "https://uganda.un.org/en/download/219297/325164",
-        "https://uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf"
-      ]
-    },
-    "ayodonor.pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-17T08:56:06.033Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "donasi.pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-17T08:56:06.033Z",
-      "chain": [
-        "https://donasi.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-17T08:56:06.033Z",
-      "chain": [
-        "https://www.ifrc.org/article/nepal-flash-floods-2026-how-red-cross-responding"
-      ],
-      "blocked": true
-    },
     "local4:gdacs-drought-dr-1018545:donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih": {
       "ok": false,
       "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
@@ -2682,44 +2646,78 @@
     "cruzroja.org.pe": {
       "ok": true,
       "reason": "donation word \"donar\"",
+      "checked": "2026-12-18T08:48:36.168Z",
       "chain": [
         "https://www.cruzroja.org.pe/"
-      ],
-      "checked": "2026-12-18T08:48:36.168Z"
+      ]
     },
     "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
       "ok": false,
       "reason": "HTTP 403",
+      "checked": "2026-12-18T08:48:36.168Z",
       "chain": [
         "https://islamic-relief.org/emergency-response/east-africa-emergency/"
-      ],
-      "checked": "2026-12-18T08:48:36.168Z"
+      ]
     },
     "donations.redcross.or.ke/home": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-18T08:48:36.168Z",
       "chain": [
         "https://donations.redcross.or.ke/home"
-      ],
-      "checked": "2026-12-18T08:48:36.168Z"
+      ]
     },
     "ifrc.org/emergency/kenya-complex-emergency": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-18T08:48:36.168Z",
       "chain": [
         "https://www.ifrc.org/emergency/kenya-complex-emergency"
       ],
-      "blocked": true,
-      "checked": "2026-12-18T08:48:36.168Z"
+      "blocked": true
     },
     "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-18T08:48:36.168Z",
       "chain": [
         "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
       ],
+      "blocked": true
+    },
+    "palestinercs.org": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.palestinercs.org/"
+      ],
       "blocked": true,
-      "checked": "2026-12-18T08:48:36.168Z"
+      "checked": "2026-12-18T16:43:32.872Z"
+    },
+    "palestinercs.org/en": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.palestinercs.org/en"
+      ],
+      "checked": "2026-12-18T16:43:32.872Z"
+    },
+    "unocha.org/occupied-palestinian-territory": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.unocha.org/occupied-palestinian-territory"
+      ],
+      "checked": "2026-12-18T16:43:32.872Z"
+    },
+    "donasi.pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://donasi.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-18T16:43:32.872Z"
     }
   }
 }
