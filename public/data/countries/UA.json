@@ -2,7 +2,7 @@
   "code": "UA",
   "name": "Ukraine",
   "kind": "local",
-  "updated": "2026-12-19T14:40:30.783Z",
+  "updated": "2026-12-19T20:13:58.542Z",
   "source": {
     "name": "Google News and Bing News",
     "edition": "UA:uk",
@@ -10,69 +10,336 @@
   },
   "articles": [
     {
-      "title": "РФ атакувала великий обласний центр: зайнялися авто - є загиблий",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDlkSm12eEhsaE9jb0NlZjBfYkxMdTF3RVRkYkZlUWJOWTA5bko4NUlJeU1RQnJpSVZpOVZfcnZ2TVJhMTZfVjJIQ3ZCNy15dFdYOVJSdW1nUUl1aTN1S0ZsLTNHRi1hWGludE5TZkJUTWxhTkdPaEhLekw3cWc1VnlKNUJhVFRGRDNFZ3lTODdoNkw0YUJPSEJpZ3ZybWRuV0w5dtIBqgFBVV95cUxOS0VTZmVLZno2WmNBNGNlYUp0UEp3OHYyeE9Ba0tjTUlIRGZKX1F6dTlYUE1jUXM5X0JiSHQxczhkYlZYSGdyWHhOT25iUDAyZThSSzZQcWhuN2h4TUFDWWhhQW5HWmpEWlU3eTVzYW9udWtZanJlOC12bFBvbW1nandEUjZJSGRvQnFWenpEVmdYTjhtalFUUy1FNUJEWHUyV3p5WEp4b2JDUQ?oc=5",
-      "outlet": "ТСН",
-      "outletUrl": "https://tsn.ua",
-      "published": "2026-12-19T11:53:17.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Russia attacked a large regional center: cars caught fire, one person killed",
-      "about": [
-        "UA",
-        "RU"
-      ]
-    },
-    {
-      "title": "Демарш чи фальстарт: чому Залужний заявив про відставку з посади посла",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2F2b0JkeXBIbldpSHU3enZTTkN4RmFBYkd2aXRleGljTmk3WTBublNvOXJGTVZzSTB0Z1BVZG5uX0R1ZG5vZ1NVVHJMY3d6X1F1czlNeHpNbWdWWW9LSlNzOVZqMVI1ajRKdDI1eVlnN0lRVU5GYWFJMXFTMlhJRVMxUdIBhgFBVV95cUxPOURWcjFpY1BNWHU5OENMRkpNWlpQcER2VENETVFiX3JzcWlEU0pzN1llbGk0d2lNdjJiSEFsNlpKelJ3SnJoZ1h3ZTJJMFZTM0hBcEQ4Z3JreVg5c0hhNUtxUlFNS2xvelB4Wkw4R2hGcWdlcEMtT3g0bkJaZzhrZFlvb0xxUQ?oc=5",
-      "outlet": "Радіо Свобода",
-      "outletUrl": "https://www.radiosvoboda.org",
-      "published": "2026-12-19T11:59:54.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Demarche or false start: why Zaluzhnyi announced his resignation from the post of ambassador",
-      "about": [
-        "UA"
-      ]
-    },
-    {
-      "title": "У Запоріжжі росіяни атакували мобільну групу ППО дроном з автонаведенням — Флеш",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWNPUUlnZzBHMVlCbmNFbnVTYXhwNENvVHRaZjk4R282VzBGNE1QZjVhNVV1VHVvTXNTV1l4RUZ2amhheVF1dkhIZ0NfelRMWFE5T0JtUGF2NjV1MWQtTHdSdDlyamZ3aUhCOVhFa05TM1NxSzlXMXo5cEFYdkl0SVpxZGgxT195dlZ4RHBsQUVyVFREakxqR25HalhBTjh1cnZMNkhNYUZDdTd5NjFPTHNHa0JiWURIWHfSAasBQVVfeXFMTTc2SUlhTm1qcnVZaWVHNVRFM0ZtX1FmU3VaT0lweFBFQlhad2Z0YTladHJaLVBTcVVyYUM0MWUtaVRXM0Rtb1k3cXdBWmZ1LVJITDJkc2xJaUszQmUyWlVHVzBPdEFNbXJUSDVVdHBWUHBLcTdWMFNmNFB2V19QTHRKT0lYU2R1cTlqeVEyRnRIbTZBbFJhUUM3aE9OOW4yTERQS3lsT0hBNm4w?oc=5",
+      "title": "Залужний готується кинути виклик Зеленському та регулярно контактує з Віткоффом — Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY0NseTcxOF9sQThfVnZJV1Jzdll1WlpLZlI1NWFJVEFsbG1zUllYN1lKeUVYNk9naXd6aTc5QngtXzZ1RkpaRDduajh5NmRjN0NqaVVUemwzaEwwd2ZGbjZ4Y2pIM21IRGVrT3ZCQkxxMHBRTVUxSVpCa21EZkFCNEk2aVRlOGEyQTVhRE9teEV6UjNTbzE4ODBYT0UtTUxfYVJfb01iWnpKdlZ4LXNJX3g0c2RKdTJENGZlSk1OYlFZTC00VE85bldORW9NUUROMUJGQlJVczBQYXZuVlFLRUtB0gHQAUFVX3lxTE40Zi1ld1U5NTZOZURGQkhJR2lJV2cxQ3JaeDJvZTFsRXVZVThpOWZacnRUSmJtMXN5cjBKdmc0b0Q4U0JIbTJsMHhlUU9iaDczN3J1WWxDazE2VVRiR2swVjNSb0s5b0t3U2Y0MmtmeVRWUHVfbmxublh1Z3QzMHBqMVFiZVlrM0ZGQWJTQUZRMXJDVkJPVmxFaUJJd0F5bW14cHE3TjM1d2R5emw2a0xRWGRFUUpNMDNCejF1Rm5xblFqclp2aHNQYmtkaUlzR3I?oc=5",
       "outlet": "NV",
       "outletUrl": "https://nv.ua",
-      "published": "2026-12-19T10:27:00.000Z",
+      "published": "2026-12-19T18:11:00.000Z",
       "outlets": 5,
       "trending": true,
-      "en": "In Zaporizhzhia, Russians attacked a mobile air defense group with a drone with automatic guidance — Flash",
+      "en": "Zaluzhnyi is preparing to challenge Zelensky and regularly contacts Witkoff — Bloomberg",
+      "about": [
+        "UA",
+        "US"
+      ]
+    },
+    {
+      "title": "На Україну суне нова хвиля безпілотників: які області під загрозою",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkRzQ1pSR0FSaWo1TURHeDhIeHF2UVlybEN2emc3TExUV1BUR2Voektjd3hYM0kzUk5zcVRETlNMcDBJMUoxUnFTMjh2V2piRUVtSTk0cGtoQUhDOWxuekRHbEtrXzhhUmo1SklSTFRZdnlORUdaWWJjZHh5azRJbEswWXl2M0gtQkQ2TnRn?oc=5",
+      "outlet": "24 Канал",
+      "outletUrl": "https://24tv.ua",
+      "published": "2026-12-19T18:41:00.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "A new wave of drones is heading toward Ukraine: which regions are under threat",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "Перед вибухами на заводі у Сербії у небі пролетів невідомий об'єкт: з'явилось відео",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1RFVFhENXJab1oxLXRLSm5xc25CNHZZWWdKWnlDRENPR3lnSF9WSENKU3NNcTA5TjNaeHo2cGdmNU4wM1h6OWV1M0prOTJDX05xaDdkNkFZekc3OGFmQXo0SWlHM0JCT3VaQ0J2NC0wOUYwZ09qeUFsTjBscHlhUUF3NDNDNzdzN0RLamZxdmFxUXI50gGaAUFVX3lxTE92eExwQ1VCb0E5Z1BJX1h0cGxWZzRRRFlvaEl3Yjdid09SRW9rTGNiVGJPdWhBcDlLeVdUSnZyWDNYclhRTFZqUk9EN0J4S3dQWFdBbWM0Y29TbzlJQVBaOG1yQ3R6NFQzcTRqQkN6TVF5RExIa090NjJnSlB0LWJ3Nk1ERDZzSU1TdXdQXzBvb3E3X0NBUUhlWGc?oc=5",
+      "outlet": "24 Канал",
+      "outletUrl": "https://24tv.ua",
+      "published": "2026-12-19T16:11:25.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Before explosions at a factory in Serbia, an unidentified object flew through the sky: video appeared",
+      "about": [
+        "RS"
+      ]
+    },
+    {
+      "title": "Президент Румунії: дрони, що атакували три комерційні судна, Росія запустила з Криму",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96MkQ5S0ZFUURsQkVFTUplbGhmXzdSUlMxREg5SEFIMnhHOUhldktJU2FpV2daRXlDUHg5eXFsU2ZZRFZtV0hoVWN3TUhCbFVaa2N1MzJPNTB5cEQxd2NLS0RNbVMyWElyemZv?oc=5",
+      "outlet": "Європейська правда",
+      "outletUrl": "https://www.eurointegration.com.ua",
+      "published": "2026-12-19T14:08:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "President of Romania: drones that attacked three commercial vessels were launched by Russia from Crimea",
+      "about": [
+        "RO",
+        "RU",
+        "UA"
+      ]
+    },
+    {
+      "title": "Google представила модель Gemini Helium, яка розумніша, швидша та економніша за попередницю",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlF4WXpwNzU2UzU0NjlMZE5NUmZGTlptRkJvSU9Ldk1fbnV1LWxyQXJOcTJoZ0cxU3JqOTVQdVB4eF9laVl3QTFBakhjal8wLTZhS2J6UTd0bFRhOXdORjhHMkk3RFQ4STBTQmR0cVFQenFwcUk4eWVJdHloRHY4YWVTUHRaT3U1Wmo0c21SS0VNaU1EU2ZVSXdobm9xLUFScW15d0lTTEZ4ZFZGOGFDdHRpemJURDBSRjRtMm9hWC1SckV1N2EwbzRqdlJaUnBXUkJqUHN0TW0waVVuSldCNEh6WElSVVI1bTBEbG1vY0U?oc=5",
+      "outlet": "ms.detector.media",
+      "outletUrl": "https://ms.detector.media",
+      "published": "2026-12-19T17:43:45.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Google presents Gemini Helium model, which is smarter, faster and more economical than its predecessor",
+      "about": []
+    },
+    {
+      "title": "США попередили союзників про нове вторгнення РФ: названі напрямки і дати — The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEVrNE9PYlFGbjlmcEVVT0R2bzRoa1NWcGh3TFpOYWhWN1p3VFowcGR4ZndVYmczb3ZxdFV5N2dMNHJ4ckxmMEpVV0t5U213VmhtYnpaRDZYUWh4elJYQ0JCcndUbERrelB5ZXVLT0pjNXdUZDlnMEMwYzVqWXlMNVgyWjNJSlZaOU5iZFJpRURlX2xTdEFzMk9JckliX2xRWmZ0akp1YkpyWVNabzFfUjM5N0wwWC1oRmt0ZTZR0gHDAUFVX3lxTE5MZy1iSmFGNHRzVE9ZS0FRUzJ4YzZhdjNhTGc0eVd4ajB3OVhCWENQSWk0ckxYSXp6UzB3MG1GNng3blVqaDJmeDgtRFpqSnZMYk92eTd1TW5iS05BXy1XZDNfQlBHeDV1MWNhN2lwcHdOb2xZbEROUnpLQVM5TUVrMlZoYlp5TktENGdGc3QxY3paY3lHTGJxOUczWkwxdWlidlFpUkhSLWdQZm1DZ25GN1lXUnJWRXFkVkJzR19WVzl6WQ?oc=5",
+      "outlet": "ТСН",
+      "outletUrl": "https://tsn.ua",
+      "published": "2026-12-19T14:48:44.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "US warned allies of a new Russian invasion: directions and dates named — The Guardian",
+      "about": [
+        "US",
+        "RU",
+        "UA"
+      ]
+    },
+    {
+      "title": "Росіяни ще двічі атакували Запоріжжя – одна людина загинула, троє поранені",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92RkIwempZVHppcG1nWnQ1Slg2VDBYLXZadlZOUEZfdlU4cTZkOW91T0FGdzVGRDBuTGtlejlTcm5obzRLUGFLX1B5R3RsN3RNN2hQbmFDdGFpT0V5ZE9F0gFrQVVfeXFMUENld0ZCQ0gyazAxUHlJdDRNZHM1U2NwNE1TRFNseGNMVWdNV3R0S0wxQTlSbllMbWE4VkdzX29wOUpjc05teWF2SWFydkFFRTE4TmJjZWJxNUtpd1NtR19UeFBRdjFvV051Z2s?oc=5",
+      "outlet": "Українська правда",
+      "outletUrl": "https://www.pravda.com.ua",
+      "published": "2026-12-19T12:28:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Russians attacked Zaporizhzhia twice more – one person killed, three injured",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "Україна уразила один із найбільших російських НПЗ \"Ільський\" (відео)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0RxclROS19FdV94bG9tUmhqeXRFYWF0aWNIVmlESmZ2MldVN2U1TlY1X2Q5eDNTVG51TmxRblpQcTdxLVFGaWk2VmI5aDA3OGZnbWRkSW1ycnNuZ0tHa3NpbUpMc1R4Z0lMOENrWFZWYnZTRTRGLUhaZmYyU0R6TFF3aTFSbDI5aldjTjdOMGRnMk3SAZgBQVVfeXFMUFlweGU1M0Q5WUdSNXYwOWFpMldvRlBTbXJ4dVBWM245QnY1cUE4Rm0ybnY3MmdXbFdiUk1JOUlJV1ZCRTl4cF9ScVhzbkZqQXFxWXBQV2hNamQ2cWdxa0ZMbnlPVjZxNkQ1QVJ6UUJ4RTIzVDJyMUlHd3lLbDhRZ1dvNFhRWjBxUmpFaVc0VkJDbEpibmpPa2U?oc=5",
+      "outlet": "РБК-Україна",
+      "outletUrl": "https://www.rbc.ua",
+      "published": "2026-12-19T13:59:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Ukraine hit one of the largest Russian refineries, Ilsky (video)",
       "about": [
         "UA",
         "RU"
       ]
     },
     {
-      "title": "Виконавцю теракту у Києві 11 грудня оголосили підозру",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ291OXgwZy1ieS1IVHkwYmZfQ3R1c3pwUjVkVDNmaU1ZTEkzWDNYaXg2RkhMd3dCRHRrZExLN1ZTRDZsWHZOWV9qOWk5Y2UzaF82bVl3UXFPbU5XSEVaMUV1bUpleVdjVGdTY1RHVHdoWDcyU3pSeG5Sd09WSkFyYjZwMTZ4ZkNTLUVVdE5hVXhady1F0gGaAUFVX3lxTE9ueHdFc1FUUjgxQlVSUXZZYUs5czg5MEdGdDZpbEJpMlphQlVCZmlqWVp5Y04xTzVfVWxvNlpHTDdnbm1ZRWM0SmlYWGJUcWpMNnZBQW0zbjVLZTNXQ2txa1I2c0JjZHhEd1hlUGIzY2pXSU4za2pTcnlJOG1MdkVaaUhZdllmMDU2amhzVEVuT0VnaGhObEZqUkE?oc=5",
-      "outlet": "РБК-Україна",
-      "outletUrl": "https://www.rbc.ua",
-      "published": "2026-12-19T08:25:50.000Z",
+      "title": "У Сенаті США анонсували розслідування щодо рішення Трампа почати війну з Іраном",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNMWlsci0tLWVYNUdBVzFpdnhfTWtVenUwc3FSUW1LaXNVWTdBcW4yaVRRUHE1blFEOGZjWkNRQks0RjlObGs4ZDg2VHR3cHVqeGRlTWZRQW5Ja2lvMnZN0gFrQVVfeXFMTWdSTk9EZ0w3eDkyUEpDMm1qM2lYM294a25vMEhBQ09tUDRVNGl6ZUxFT01kd25yS1dRVlVkcXFjcWRiRDNZbzZwRDFyTU5RTEFzbkJ2ZnZDMS1UNkpXVzlCMzZKUmEzSFlGQ1U?oc=5",
+      "outlet": "Українська правда",
+      "outletUrl": "https://www.pravda.com.ua",
+      "published": "2026-12-19T15:25:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Suspect in the terrorist attack in Kyiv on December 11 charged",
+      "en": "US Senate announced an investigation into Trump's decision to start a war with Iran",
+      "about": [
+        "US",
+        "IR"
+      ]
+    },
+    {
+      "title": "Атаки на судна в Чорному морі та Ормузькій протоці: міністри восьми країн виступили зі спільною заявою",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2hZdHZKTGVqNWRoMjRHMEZSam5maHVmUmtKOUZmRTBlU1ZjOFNrdExMXzFvMFQwUDVlazhLejQya1pPVmtPQ0Y2eEt2MU1ERmJ5WXN3NXkyTlJ6NnprZldKVHVScTBTWnRjU1U0N3djWTBEd21NTzhCbzJSdmZCRW1KbHdvaWxocldCcVFQV3JNeVA2a2FJUGpVY0J5M2tVR1V6UHk5LVFUNXhlUDM1Uk1xVHhTWHFhTnhiRHlJWXdEVmxBUkIxVG9za1Blc0ZveXc?oc=5",
+      "outlet": "Rubryka",
+      "outletUrl": "https://rubryka.com",
+      "published": "2026-12-19T14:35:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Attacks on ships in the Black Sea and Strait of Hormuz: ministers of eight countries issued a joint statement",
+      "about": []
+    },
+    {
+      "title": "Хто очолить ООН після Гутерреша: Рада Безпеки погодила кандидатуру",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUFxdDBjUGx6SF8ybzVUc1NQc2JLOTNRbUpMUVlDUE0tRm9NYk54YjBqRnRIYXl0QWlleEsydDJsZFJUOU9nZVZfNjdYd3JxeXY1c1c4eXIyRkM3OGFBZXZ1UnVaRXRJSUMxTVd1cHJOeTVZNXE2c096amlPVTFWbVBvTWNuTFBQWlg5cmM0RjQ5VGMxM000Um5lSzVobnN2OHBR0gGoAUFVX3lxTFBJNWgwYmZzQzFGUldzLWlNLURwUkpRVlVHX0t1TkI3UUpqWHN1Z01BRDlIMEo4WnBPanBVQXlUckJ3ZnNtdlBVN0pFLVVsaDd2TkhvZ1FYaXUwbTVWbk93b3VCeEZnUFRlLUVicF9QbXUycDJMYS1obU9nd0EwX0hFNHBSVEQ2WTBsQWg2dmtjT2p3d0FsMDBlYlFSYTNLSWppUjRoRzBuYw?oc=5",
+      "outlet": "ТСН",
+      "outletUrl": "https://tsn.ua",
+      "published": "2026-12-19T14:04:12.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Who will head the UN after Guterres: Security Council approved the candidate",
+      "about": []
+    },
+    {
+      "title": "\"Фрея\" проти балістики: які нюанси можуть відтермінувати появу української системи",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV29FbEZlam5wODdkbkJwMGpjM3JRaFlMT1NQaE9EemNRWjY3X2huaThHVG43aDZBVVozVEtJeUFvOWIxX0FXSHRDdFNuTVd2OTFsY3VkcGhmX2szQzZRdXVndWs2bm11Tm83aHU3TXhIRG1wbUphcnpQU1hNamllMjd4RlcwaTQzbWgyd0R0bXdLd1M1NGU40gGcAUFVX3lxTE9NNGpGeG52OWdHaXZ1S08zN1hMNDdzMEVfRmQyTFBMTG5uWm1WYUdnQzI0ZjFQcjMtQXRQSlViRWlnUmtacmdaTEtjVGxLNmZXRTVRNFBGUHFXbkdYbVJ4MWdUMnMxOXFUb0k0eTFoOFRvVVdURDJqdFNPTklRLW1iN05mS1YxTS1xN1ltM29VdEpqaGVGdXdiRXRhUw?oc=5",
+      "outlet": "24 Канал",
+      "outletUrl": "https://24tv.ua",
+      "published": "2026-12-19T18:00:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "\"Freya\" against ballistic missiles: what nuances could delay the appearance of the Ukrainian system",
       "about": [
         "UA"
       ]
     },
     {
-      "title": "Google представила модель Gemini Helium, яка розумніше, швидше та економніше попередниці",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUUpPQlU1RmlCSExtQ3ZUajE5T1ltT0h1cS10Zk9GS2l5ZHl2OVE2TDJ2QkhYdmdwazl3QmZvWG1hbDFuREJwT21UTC1BcThyX1RkTkxreWl0TVd0VUZkanVmLVB2QWJ1aTNRNFIwMEtHc1oxd2FiS0NibjR6RjdnS1Z2NVVDMy1YV2FHNkQ4X2RlTGdyejF3NTlndzhvQlNCQm1vaFBEaERqd1VscHZZMmJTLXcxMFN6cWY4SXZHeHRnbDNnZko0RUdtaHNZMGc5eGdVX1AtVFNJcnk5dVVJQTBRWkVodjBPbVpr?oc=5",
-      "outlet": "ms.detector.media",
-      "outletUrl": "https://ms.detector.media",
-      "published": "2026-12-19T12:42:00.000Z",
+      "title": "Фран Фернандес: «Думаю, команді не потрібно багато змін»",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVVtRXVuREo1RzZQVWhITTh6QmtNaUtJS0lxTVI0MUMtZXQ5SW1ZQmowa3RBcUIxWkw5bFh1Q3pMNlQ3alVsSWlsTU5wd2NwY0xXc1M2OHNROUVUSUNIdUlzaEk1NDVaQUdxblJFUGoxN0l2Rzgxcnh3bmFwa3Utcm9TR2Y0bWw5LXQzbi1ub3FyY1F6MXM2OEVMTUFNd3h2TGJlN2Z30gGrAUFVX3lxTE1udTJEdm5yOFl3V1BxSnkwZGNZbmp4MDdtdXVXNWkxTXhPSWVtVWxhTE5MT2FUQ2tZQlItVGVGWHVnSF9kRk1DcHVfOURveXJrenk3eVNFVUZsazBXNVlpZi1SMFlNYWh4YlJneEc0elpXOEZxYTRPUEJvdUdxVHRxMXlxZTkzSzZsU1ItVXhDellDRlpiT1FiTnNaRXA0empDWkRFbmhLY04wQQ?oc=5",
+      "outlet": "Tribuna.com",
+      "outletUrl": "https://ua.tribuna.com",
+      "published": "2026-12-19T15:20:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Google presented the Gemini Helium model, which is smarter, faster and more economical than its predecessor",
+      "en": "Fran Fernandez: \"I think the team doesn't need many changes\"",
       "about": []
+    },
+    {
+      "title": "Інженери Sony перевірили PlayStation 5 у герметичній камері з тютюновим димом",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmpyVURlc3hWam9TYjdyREVKc3ZKRE45dXZmbkk3NnlZaUJpSjI5UERFbEVfRVhsU0VoaGFwTXpfcWJoU3hNdXE0cnh0aFhYeWhiT1RoVlpENEp1ZjN0NHhLSWI1WGFLN1pyYUpnRzlickFvR1E0TUhycmZPSmx3bWR4VFhCR2lTRUY1Nm13dVlyNzBSOXZ1MXlOdWkwSkhaSGRfWWdEbkdCbFh1ZnJCT0hrZnc?oc=5",
+      "outlet": "GameGPU",
+      "outletUrl": "https://uk.gamegpu.com",
+      "published": "2026-12-19T19:16:59.000Z",
+      "outlets": 1,
+      "trending": false,
+      "en": "Sony engineers tested PlayStation 5 in a sealed chamber with tobacco smoke",
+      "about": []
+    },
+    {
+      "title": "Збираємо ПК мрії: який ігровий комп'ютер слід збирати на 2027 рік на базі ASUS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYTBOaF9tSVNiVi1zeFlLWHRfTmpIT2ZVUHNkeDJfdzlhaTY4a1F1dHhvV0pUNnYzV1N4ZEwyWkwzWlpHZGtpUUZIU3pBQ2dMS1EwN3BxRGhiLTJ2LVk0V1dnUGIySi0tb2xsNTdQdERBYU1nVzRabXZuaENFbERKZEcwMjk3cTVEWmZJbzRDSG84SWVubmFaei1iR25kSUROYUdNd25IQUtYYngxd1B4UVg1emNCaWNVTFE?oc=5",
+      "outlet": "GameGPU",
+      "outletUrl": "https://uk.gamegpu.com",
+      "published": "2026-12-19T19:05:41.000Z",
+      "outlets": 1,
+      "trending": false,
+      "en": "Building a dream PC: which gaming computer to build for 2027 based on ASUS",
+      "about": []
+    },
+    {
+      "title": "Одразу три команди вчених наблизилися до Святого Граалю сучасної фізики",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHdYQ1U1ckpwM1hvRzhRZ3EtTWJSUmNydlVOdC1MNWhQS1VzbnVrWklObm1Pb2RUUlZGeUlDRzRMU2JtQkhpb0JoV3RmNFpPUlNCRkswY19PY3ZEM3VCa2JlbGZWVm1MTi0weHFGejAtbEJCN1lvT3d3RFFyYUY3bW9KRzc4RUdKU0psS2lXOFdNUUttRFNtczZZOHg2OTFqck1ZNjdRSGk0cENza0hxSlVpVUYzWWVxWGtsajRrNG1aZ9IB0AFBVV95cUxPRnUzWFFKVmtSR2ZCVDdSa1FmRTduY1RVQ28yalpWSUl5QW9Dbi1lR21WVWF1OFRvZ2NLTjdWaUU3X3Bsc2c0TmVNWEV0RDZER21uZkZqS3BvbzFabktwbUtrSTNlRV80RlJCWWV6UXdsNFRTeVk2QjNVbnhhYy1kbG1YRXNtNXZHUkdTb1BZRXBLSWFvZVZFT2s5Q1EtYmlZaV9NMzlYa0t6Q2xiR3VIaGlKUFZTSTd1YnZjMHRIdmhLWElFeHBKR2tpdjJFeG1a?oc=5",
+      "outlet": "УНІАН",
+      "outletUrl": "https://www.unian.ua",
+      "published": "2026-12-19T16:53:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Three teams of scientists have come close to the Holy Grail of modern physics",
+      "about": []
+    },
+    {
+      "title": "Олександра Меркушина оновила особистий рекорд з фінішем у топ-10 Кубка IBU: результати масстарту-60",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2xrSmZkazdHZmNhQ2pETjlwRFJRLVlSeC05WURySVVnX2NsbXJtQVJ3YWpZWnNhaTRKd1BZRU5hV2RJTDl4cFJUc2hsd3FsY0RYbjNKU1lWa0NYYjUtbjFEOTY3UzNfaXdYLWxselBpR0ItRUp1NDVXcXFZa2RjT2M4ekZwOXdqN0NsdkViMkhnY1Zpbko2MXo0LWU4YjNuajJORUJrZ2FCNF92V2ZsNlBZaHlTWjJSM3BSQmhxeTFTbUFkcVJkY2NSX213N2dG0gHWAUFVX3lxTE5XemtqREx5Qi1SenRDUWdxRDR6Y093bWpvZkJwMnlZRml3dENrZEdsREVoZmtCYmNkZE42eU50ZkhzTG9MR2owQVEyVkpRcmY3UEdrdnpsbFgxa1FwMWVITDhkQnFWSGV6TDNUM0lwcXEzN2ZYSUtPM09xTUxidVJPVktpVHBYcGpJLWJLTGo1MVAyUDdEN3BVR3B5QmNzYTVva2JBMWZqQTRCcEN3Tzh5eTU5SXd4VFNaODVZYUh4Zk01TUZEb3IzVjRjY1A4WC1Jczkza0E?oc=5",
+      "outlet": "Суспільне | Новини",
+      "outletUrl": "https://suspilne.media",
+      "published": "2026-12-19T13:25:08.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Oleksandra Merkushyna improved personal record with a top-10 finish in IBU Cup: mass start 60 results",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "Спікер парламенту Чехії хоче ввести заборону на продаж житла українцям",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sa2Z2THBCUVdvNE9yV3RKdklsV2lrem53SWpQbWJRLWNXd1dscFZUVnM2MEE2NnNDU1ZRYUk5dzdneHVvN3B6YVJYVll4T0hiYVhQLTBBamZvcGZJZHVoNTZaSTFsRHJzdVdj?oc=5",
+      "outlet": "Європейська правда",
+      "outletUrl": "https://www.eurointegration.com.ua",
+      "published": "2026-12-19T16:12:16.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Speaker of the Czech parliament wants to introduce a ban on selling housing to Ukrainians",
+      "about": [
+        "CZ",
+        "UA"
+      ]
+    },
+    {
+      "title": "Синоптикиня Діденко назвала дату похолодання в Україні",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc25SRzNPcS1jLTFTU0lKbFBuQjFSeHdYdFU2azEzeHVvaExxUEtPanNfVWROMXpuR3Vvamx6ZUJMR0lIUndaalNVdGVOTVpORnBMUnJ1R3ZkLUJrcGVDa3lldzdRNThxeXh1ZnVUNzZnTThIZWVPeHVlcWREN2tJbjRydk1XZTZZenRaVWhzSUY5OHh4cDBLdXVBb0UtOC1pRWdtM25OZWhFR3JkSktnbXoyaVktUdIBuwFBVV95cUxQTlN6em5rYnE1RUw5eE9nM190d2JLLXpBcy13bzZDZlRXUnVzTjIyMGg2Q19TZ3UyX2xKcFFVcmx1U1V1Mlk2SGJSSVJJWWw3Q3MwaHdZQWVPOWQzQjYtQ1FKRzVxbnhJSnlDbFdueDhPVlNfNDVqWE9ONUs4Mm5FUU9tMTAxZzF1WjVkVDNINmNCaXhjMi1IUmZVOXZiN05oUDktTG1LY2lMcHVTNEk4b3Qzc3A4OTRQTnlJ?oc=5",
+      "outlet": "УНІАН",
+      "outletUrl": "https://www.unian.ua",
+      "published": "2026-12-19T08:49:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Meteorologist Didenko named the date of cold weather in Ukraine",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "США можуть депортувати понад 4,4 тисячі сомалійських біженців - ЗМІ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0J0REFYbDdHaEtuS1paRFozd0g5QWxtZ0hRVDdpbkJoNWRJeU5MZ2hKVFdKcXFFY05iQkxzbjF1VG5SN3h1dlRCVnJmbjliM3ZMUVEtY292TVRGMEdMYXE3VVo4VTFQcXg3dTZYOV9lN0llZktEWXc2X1lBT2poc2FFYU05YVRkbkdtT3F0Nk1SbGlBQmdIb0EzV2NBbkRDQkZIY25iMFFmVUpDLTJ4bUFR0gGvAUFVX3lxTE5tZTRuUUtfNk1VSFRMQXBkOFMyOGpmRThCc0toSzdwZmFFYzczenB3b0c0VElRNW1IU0dfRkxRUXhkLUJQaHhsU01seUNCRURxZGJsZkx1QmFON0lKT1pvS01MRkoyUl9DMW50MTlsVzlOejJmTlEwcVhSb2h6SFZCMGlBWUJwVVh6NjRaMGtPSVNFMEhSMWRkTndSeXpIQjEyRnE0dXllaFo3TEVUMkE?oc=5",
+      "outlet": "Korrespondent.net",
+      "outletUrl": "https://ua.korrespondent.net",
+      "published": "2026-12-19T15:55:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "US may deport more than 4.4 thousand Somali refugees – media",
+      "about": [
+        "US",
+        "SO"
+      ]
+    },
+    {
+      "title": "У частини українців зросте \"мінімалка\": кому і наскільки підвищать зарплати 2027 року",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjNtekNHZTVvZ0E5WUlBeExZZTl2bDViWW9vb3B0WkFJTVZwa0VwWXFQMXZORmUtVkxUdFJSa1JUUW1STjlKSjhEM2dvRkJOR2t4Y2VrR3lpMzU1ZDNVWTlPNkktNFo1eUNHUDNrM1JsNG9iMHFKV3pSa3JIWjEzT0dHS21wNDVhZ0xfZzk4X0N5QmtsMktiamloaWMzTlFrY1BBdFZoS0gxVXFwV1o4U19xUHE3ME5xSU16U012Q3rSAcYBQVVfeXFMTnAzVUFDRmRGRzVpNGRmYkQxbkVXWTUzbC1oMzZUajFHRmptel9vNXk2anZsU0ZXTm43Ynp6eUlDWFhDYXFhTldWOHRMSjVkSGV0czBrSHloV3dNWVRoMU9UcWVzOEZmcnlXWVRPZ3VRd0Fhd3VnZ281LVVxamhtckdfOVF1UzlYbGpWVzVjaGZvWEZKdXlZaVJISWtad2dOWUlOUi1RWmFxNGRGdnp6cGRIU2t5Qmk2YVpwbEZuVmFUeU94WjhR?oc=5",
+      "outlet": "ТСН",
+      "outletUrl": "https://tsn.ua",
+      "published": "2026-12-19T15:54:20.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Minimum wage to rise for some Ukrainians: who and by how much salaries will be increased in 2027",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "Пояс міст-фортець на Донеччині можливо втримати — Білецький",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWlrcmYyaGFPUFgxb1JYLVdSVEEzZzY4YUEyY2FsSUJseWhSeElrTjMzS3ExUVNPRktQNC1zOXhBWGR0NTNGLXBoekhNVENpY1FUeFAtZy1GNmVWYzh4YzlJUHVzX0lQU0ZuTERQV1gyaGVPUGFWenRJMkcxb1pza1RRRVM5VWJWT21pYi1iLWlYVnJaLWZV?oc=5",
+      "outlet": "Мілітарний",
+      "outletUrl": "https://militarnyi.com",
+      "published": "2026-12-19T15:47:03.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Belt of fortress towns in Donetsk region can be held – Biletskyi",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "В Антарктиці українські полярники фіксують збільшення кількості пінгвінят",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXhRaVQtTl9URnQ1bDhlTWN3LVdULTZsUHlHVk8wSTVXQnJIWEZFT1p4cmFsM1NuZkdfWEdzazExTU1iRDAtcEktVWlTcjVRQS1UbDJyY3BVb2h5OHJvbFV5a3c4bV9kSUg2SG92VDZWc0FpeEx1WFlaajFYOGN0ckdyQVVULXowaW4yUHdtOGVQOFJBbEdvYUtselBUQ2RYekFrSXFtODBlX0dxanI5OENRM1d4UEprampPQUxLRWVYaXc?oc=5",
+      "outlet": "TrueUA",
+      "outletUrl": "https://trueua.info",
+      "published": "2026-12-19T15:29:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "In Antarctica, Ukrainian polar explorers record an increase in the number of penguin chicks",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "Найбільша перешкода – відсутність гравітації: як астронавти варять пиво на Міжнародній космічній станції",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjY0RlBjaFhia25nU0JlandZTmZQc2ZscDBEZXJ2N25HVnNkalJ2dlBjU1JBWWlqSWEyTkpGbEtGc2IwLTZoUGg2S0t3amJrRHZmclVidmwtNEJFYU5iblN2bXZhN2FCTUxGZzFybk9OUnM0ak1lMDkwSHZFVFhPMFZINkJYMlVLRllHYU92c9IBmwFBVV95cUxQdF8zS3V5dVRackJ6UHFxV254UlhwRGtCRzItSmNGM2Z2YlVPMnhUaEFxSkpEcDFXbU1QeVdwZm41WWJnUHdDWTlGeFhYbkxHM29DNm9vZm03NnNuV25Zby1zYkhSb1FfUmNYcTRyZ2E1cWFhN185a1NPN1BiMk1zamVMbTFab0Raa3Vic0cwajlwT1o5OUwzdG0zdw?oc=5",
+      "outlet": "УП. Життя",
+      "outletUrl": "https://life.pravda.com.ua",
+      "published": "2026-12-19T15:28:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "The biggest obstacle is the absence of gravity: how astronauts brew beer on the International Space Station",
+      "about": []
+    },
+    {
+      "title": "Трамп пригрозив залишити Південну Корею без американських військ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oR3lFUUc2SGpkWXA3TUJ2cG10OXRNZEs5Y0tmZmlrUHNocGdFME5Da3psc2dJY29WWDZmTmtTVUw5Yk5nUmtwX2N3d2RrdkNFeGJkVkRhbENmdS0wY2szNGp1SnlnQ0VobXNF?oc=5",
+      "outlet": "Європейська правда",
+      "outletUrl": "https://www.eurointegration.com.ua",
+      "published": "2026-12-19T08:43:05.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Trump threatened to leave South Korea without American troops",
+      "about": [
+        "US",
+        "KR"
+      ]
+    },
+    {
+      "title": "Смертельну ДТП біля Луцька вчинив підполковник СБУ. Його затримали",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenYwbnpGaTdiZ3hjYjBGZklSSUJrUHM2Y3V2UzhtY2NXNUFQY3ZWaW9LR3lPTDNOdnhMdFBkeU5WVHJPd0RYbXR5Q1NrcUlGcGVyOTdYbXdkYVZzRjR2bEx4bGM0M1ZyT1JZbHN4cDVNY3dKazRheTM1NDdYTGlyWVloc043aHZGU2J2ekM0TzlqMWJXYUQwVmc5N1RYbUVzQUdpY0RER3BNZF94UndKWg?oc=5",
+      "outlet": "Волинські Новини",
+      "outletUrl": "https://www.volynnews.com",
+      "published": "2026-12-19T15:01:36.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "SBU lieutenant colonel caused a fatal accident near Lutsk. He was detained",
+      "about": [
+        "UA"
+      ]
     },
     {
       "title": "ЗСУ посилюють удари по Кримському мосту: що задумали українські військові — в ISW розкрили деталі операції",
@@ -89,312 +356,43 @@
       ]
     },
     {
-      "title": "Японія надасть Україні додаткові 3,5 млрд доларів фінансової допомоги",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYjY0MDRZdm00b19QSjhuX1VhT2hPdVV2WXZlcTNlZWNNdTMxMWNXMlFkck8zMUgxOWhQY0x6TUp4VWc0TmNtSldhUXhLVWZsOTFrbm9fMlhDdHJneHExdlRWZ1pmQkE5TW1SWnRlRlBLUUNKR1d0V2Y4SVZhbXI2UzE0V2F4Z3hEbEFTLU9R0gGTAUFVX3lxTE1pd0cwSUY2MV9XaGFaMWdkUDJGclZLb1EybUlILXFYSUVfbWhodzFvWU9fT2s4bmhjOXhlbTlJZGNNV2J6dEN0M2hSOThxaERHR3FfcE1GaWI4b1piaHEwTDRGZ1B1WVc3OWM2WkpTZlVTbGxsaEJ6MjZBS2V6M3VhTk1VNE1hbnhRNDhpaDFtZzZQOA?oc=5",
-      "outlet": "РБК-Україна",
-      "outletUrl": "https://www.rbc.ua",
-      "published": "2026-12-19T10:00:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Japan to provide Ukraine with an additional $3.5 billion in financial aid",
-      "about": [
-        "JP",
-        "UA"
-      ]
-    },
-    {
-      "title": "Російська атака на Черкаси: з-під завалів дістали тіло 65-річного чоловіка. ФОТО",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BMDF1Z1ZuckJqbG5qdDBRcWp0WHNYN0pBR2U5MzFwZkNTVFFjQUdJZUVPNWVpU1dERkk4aWNkTmk5VmlxelRZZS1FNnhDZDQ?oc=5",
+      "title": "Українські військові атакували аеродром у Брянській області та позиції окупантів на Луганщині",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jSXF6eEFlSHlkSVNWd0Y0MWpRSlBtVGJ1WXh6UHNiN0ttN0RlalpMRnE0VDZvS0ZPWVJuUXVLU0JmTGtTTVZUaEh0YlRCMUU?oc=5",
       "outlet": "Вечірній Київ",
       "outletUrl": "https://vechirniy.kyiv.ua",
-      "published": "2026-12-19T08:32:00.000Z",
+      "published": "2026-12-19T05:24:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Russian attack on Cherkasy: body of a 65-year-old man pulled from under the rubble. PHOTO",
+      "en": "Ukrainian military attacked an airfield in Bryansk region and occupiers' positions in Luhansk region",
       "about": [
         "UA",
         "RU"
       ]
     },
     {
-      "title": "У Москві загорівся ресторан, де проходив корпоратив російських пропагандистів РБК",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzRzZkVMZDdRMEZ1emdlTzZSczVodnM5VkpSS0lYZXplTEs4ZVBhX2dGeEZ5b01XeWdyMzRVOEYza3ZZN0hKVENMNEZhT0g0TmJ3QWstMVl1d3IwajcwN3lYb1RpZHBUR1pfQ0ZQRVpfTWJPTTdQdmVrWVcyX2lXV2ZxWi04ZmZVLTVLVjZxbEJYZ9IBlwFBVV95cUxPbUE0azdSSDhpa1lGMU9rTGVobXVwWklXQ2Q4TlpmdjN4ZnJ5OC1fbjBnVk00bjNHN1VlVnRIZjBiMkMzQS01X1UwNWZKZDRIRklLN1UzWFhUX0YxcU1kN25RWkhoeU9jMjFIUi0xU183WEd0aVR2X0ZqQUV4QU9lWTBqRVUzLUtXenlrLVF1WnpiTVMzWHdr?oc=5",
+      "title": "На Харківщині армія РФ скинула авіабомбу під час евакуації мирних жителів. Фото",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeGhYWUowWUtkNVZtdXg1ZHBUWlkxNExocGpCakljM0tGb2ttYjlsWUt5Y3B4N2Z1aEIxQ0tlQXJXUUw4cXlvdTNFSEI2MDc2WWxWb2Zkbk5LODIxemgxaWliak5Bd0JleHZfby0wWjRpTVhmckNJQjhJLUlzM29YZnQ5Z3VRRW0zTlRuMGNZTENCRjl1d0tLR1B5SkVCWmttNlpXZTc2bGVxTGlBQWdZZHJNVm4xQ0dLdzk4ZjRiaW9LZnRVM1ZoYXlNSnlaNllhQzZzYVkzZ2lTZVJHbHVpTkM0STNJamZt0gHsAUFVX3lxTE1IYTRfSjE1ck1xLVFrTmNFMzBxLTV0Ml95QWdHNWNqWEtwUms2TXNBaG90cTF5UUJOcktFV0JMOUdtaGktTVh4aFVrTXRhanlMNTBESFdpZkhLMHM5TVBaQnA2WEFqdkRGSWJuWEJsMU55anlVclBVc0xsZWpsS3BLdll3MTJlRVB1cDNrZkw3cENJMmlhbWVHdHZLMVR3OEFkUlVidjVzNC0xOVc0a2JhNGx6bEJxWEJ2YzZfVk1WN3otM0thSmhmUFVqR2k1YTVSMzFycENER0xBbV84eE1SQ3I2b2EySXdTdWxt?oc=5",
+      "outlet": "OBOZ.UA",
+      "outletUrl": "https://war.obozrevatel.com",
+      "published": "2026-12-19T14:48:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "In Kharkiv region, Russian army dropped an aerial bomb during evacuation of civilians. Photo",
+      "about": [
+        "UA",
+        "RU"
+      ]
+    },
+    {
+      "title": "Російський \"Руслан\" шість разів літав до Калінінграда, щоб доставити невідомі вантажі",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHdBNGZpeDNfTTdYZjUtTFM3UDJLRElmdWY0MHpmSzdqSTRBX3p2eVNRYXhHajZ4amxtY3NSUkRDUmhGVXFOUHFlWW93RHgyejFrXzlkcUgwUE1YbDdSYXJNRWx2UnFjaWJXVTBReE9rY3MwR3lTSlVzcWdyQVB0dFZieF9taUNod25pU2ZOOTVtd9IBlwFBVV95cUxNOVg2anAwSUlsNWZ5WVhFVXl2UkVUU1c2Q044V2JsUGhMN0x5NG5pbnRVT2NBZGk0UGdJYVhUV3NIVkItbGk0bExZRXJnejZYT2REZl9vV3l5ZDBZZm5md2xMZlNoM2Q3aUhDcEZYYlprV3JVTVlQVVFPZWhsd25fdzh3Mnh4WUtTSl9TR2VNa2JaY3Rhb05r?oc=5",
       "outlet": "24 Канал",
       "outletUrl": "https://24tv.ua",
-      "published": "2026-12-19T13:29:00.000Z",
+      "published": "2026-12-19T14:40:54.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Restaurant where a corporate party of Russian propagandists was being held catches fire in Moscow — RBC",
+      "en": "Russian \"Ruslan\" flew six times to Kaliningrad to deliver unknown cargo",
       "about": [
-        "RU"
-      ]
-    },
-    {
-      "title": "Двоє українців фінішували в десятці масстарту-60 на етапі Кубку IBU в Обертілліаху",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEFqNW5sX0gzTzhJVWI4TXJmUGxHOGpXUHlEQ0d2SXFfT1g4ZXJpQTM1bktEb2pQOFpjazVWeEVUUVdPa2lJM21IUENVNkdscTNZcUJrSXdwclJwMzhQbEF2eGpVcEJIbFJ6RXJlaVUtcjl0RnotemhBS252eHR5aUYtRGV5aUNPR2Vsb19ObWVLbUJVTmtaX1pqT00zYUdwR2ZuT3pUWm1XLVVicUNz?oc=5",
-      "outlet": "Champion.com.ua",
-      "outletUrl": "https://champion.com.ua",
-      "published": "2026-12-19T11:14:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Two Ukrainians finish in the top ten of the 60 km mass start at the IBU Cup stage in Obertilliach",
-      "about": [
-        "UA",
-        "AT"
-      ]
-    },
-    {
-      "title": "РФ вдарила по великому обласному центру: виникла пожежа — горить транспорт",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWdGZ3pRQ3l3RkszNlI4RTUxRmNJMnVzdWZtWnRrbmZ3OHRZdmI2ZnVRQWpqYlFoUmtZSUJqZjZBamVhQjdPOVppVjV6U1M2ckhISTlyck81VDFUd1Z3M1o5UGZ6LW1fcnVkVXprLTVHQm5OQjMyT0xBaEhTWWhocTVTVDMteDhxTlI1OWpmSjdrUGVBalM1MXZ6M3VoVkNIVDM4RXhtVkJZQW5r0gGyAUFVX3lxTE9iM1hFNG14WWR1SVlsZzljTDRaSjhITGhVbnF4aHltZDEtQllzMnd3V2hmRzJSaF9sdmpvcEFYdElUM05rNUJndnFySm5tNFR5aFJtc0FJMTVncVBmSUh6YkdGQTZfS0haeUltVjdlbFl4ZFg1Z2ctVEdDMEw2WDRCV0YtSVMtYlBQWGpESVBud3NlQ3VvR29VYTltSWFYR1puOFpvYjRGeDBLVW9jd3pOenc?oc=5",
-      "outlet": "ТСН",
-      "outletUrl": "https://tsn.ua",
-      "published": "2026-12-19T05:43:57.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Russia struck a large regional center: a fire broke out, transport is burning",
-      "about": [
-        "UA"
-      ]
-    },
-    {
-      "title": "Качинський пропонує 5 країнам реформувати ЄС або створити новий союз",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DbnRJdFFQeXduSFlISWZoaFNraGtQTUJSSWpUWkZ6V1FPWXJKanh5R3E3b01VZ3QwMzdhV1piMm14T0xFSTZwWDVFSWNlQzl3Z01kMDNRZ2R5eDFHemNz0gFrQVVfeXFMTVFmbXNQZTJqbWw0cFQwWjZHYlFzVXNtNTlqZjVCVkEwYWhWc0xqdmtWUXA5LVp3d3lBbTBkSUZ4aUxqbFV5RC1Td2ZhWEZuRGl2OUNLaWxEUEo3WDlmWjBBWjJzS0dSZ0dMREk?oc=5",
-      "outlet": "Українська правда",
-      "outletUrl": "https://www.pravda.com.ua",
-      "published": "2026-12-19T13:04:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Kaczyński proposes that 5 countries reform the EU or create a new union",
-      "about": [
-        "PL"
-      ]
-    },
-    {
-      "title": "Xiaomi Redmi Note 18 Pro Max отримав найбільшу батарею в історії серії: 10 080 мА•год",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjFtMk45TUhxNjNta1l4dm9ERC1wY0tYX29oVmFUVEJSMWJtZmdRaDdVXzFrOVhoUHRQWngyekoxS200Z3B0TDV6UzlYRUloelpzTTJDcnFXZGFjMGFrdTVnbFJuUHJqeGJSb0JSME5xLTNLV3lJUHBHOVJDd3ZQStIBhgFBVV95cUxQckZmTlAyWGNYUGEyYW5vcHIwcngxVGp2NnNiZXlEVXFXd0Z5YnJodkZoSTNOc3NQX3lBR2k5aWJfeTdjSUIxdDBWUXljNkF2T3dBM2tNd1B3eW9DbDRIZF9sTnlOdG1XdjBjT3AyR0NRcHJ1MWF0RHBYSWFucG8xUlNUTnNOdw?oc=5",
-      "outlet": "ITC.ua",
-      "outletUrl": "https://itc.ua",
-      "published": "2026-12-19T10:04:54.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Xiaomi Redmi Note 18 Pro Max received the largest battery in the history of the series: 10,080 mAh",
-      "about": []
-    },
-    {
-      "title": "\"З00 тисяч солдатів НАТО\": у Москві звинувачують Альянс у підготовці блокади Калінінграда",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMk9CVnBtZ3NFQ2JETU1OTDlKRUtLYkVxUElxZjNtUXljRTh6cTJBdU5Xc3lLMElMMHNyVWNGUzdIdlpNMmk2cUg4a051WmwyMzFRZjZGcVdSVzhpYWZKMm90RVVoT0R2UkZHaUlNOFhDd3ZvS29YdmdlU25KV1h0LWRrNlJBNzg2U0JGcU85a9IBlAFBVV95cUxOb1YwMkJLMGNibUJzNE5YeDlucFhRN3V4MGxmOE5mNnVTMHhoOEE3NDFZdEMtZjBmZG11Ym1hM1RQdGluQmFvOG40Q2pwVXhXVk5sMWpPdWJHX0d0Yk96N0g1Vm5KMmo3eXJhNUx4LTVlZ2xFQmZQRS1CWDFEeVF2VzVCQW56U2E1dkk4NTRQNnZKR0hM?oc=5",
-      "outlet": "24 Канал",
-      "outletUrl": "https://24tv.ua",
-      "published": "2026-12-19T11:38:28.000Z",
-      "outlets": 7,
-      "trending": false,
-      "en": "\"300 thousand NATO soldiers\": in Moscow, the Alliance is accused of preparing a blockade of Kaliningrad",
-      "about": [
-        "RU"
-      ]
-    },
-    {
-      "title": "У Франції виникла пожежа на оборонному заводі Safran, що виробляє обладнання для літаків",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRU1Ud3p0bzhOTWZNNTU4dXdPRUdtc0dQTER2TGMzSDdEVWxQaGppM3B2UHd0XzZoU1p6M3ZxZUlTTGp1YU16RGl2R0NxR25hMGtSNmRjRm1uUGJUV3h3OHItdTJ6c1VkdmQzdHhNN0dib1VER0lpdVJQOUREYzl1VHY0bkVnNVdPT3Z3R0J3a05rNldMclcwTk8zY3FqRHY1MWRWZFFmWHNxb2fSAZsBQVVfeXFMTkdJVVZJSmlNdzV1SWFUY3RfZ3ZkRk1OSzIzVmtwTU1CTjhtRGJqSXFpWGF3M3l2RVpHU2xjdUFjdzJ4aklTZUY3aUd3ZXJrT080ZGVlWWwwMC1Nd1RObW9xUWZORjNOdGRveFM2NE1FZnNYLXFFZTdPRHBjY0xBYlFoZmktMFAzTkU1UG9Hb2F5a0htbzYzT0FSMGM?oc=5",
-      "outlet": "NV",
-      "outletUrl": "https://nv.ua",
-      "published": "2026-12-19T12:31:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Fire breaks out at Safran defense plant in France that produces aircraft equipment",
-      "about": [
-        "FR"
-      ]
-    },
-    {
-      "title": "Генштаб: За добу на фронті росіяни втратили понад 1 700 своїх військових і два танки",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjh6TGhjYzl1bmNNSGdpS3FXZnNVUzdUbVBIamFHV3Y2MFZxTFVmaENoUmFEYnBqYU9zTUE1c3lEakxtSEpIRG9XcmdsVUJNTXEzY3NndFMzMldwbS1mMzZ1b3dsdGlaRXUwUFZRc0lvYXR0bkRaTm1oVzRFdmhZTHExdFQ2MFFVVE15XzN5LTZXRnlTQkFaQ2NQY0EwNWVmR3ExWkk2bnh4UVRTOHNZVUYxaTPSAboBQVVfeXFMUFZ5aExoa28wSlFiX3BTTXJxZnJEMUtqVnZObVZncFlXOUxUdnFwMlY3X2Jkcm9iVmJRdm9jU2tGaDFrWmlsY1lrN2J4TGNVRlZFbGlid2dOSGRIVjRYWW9UU2NQS1J4VkxLSWk3dW0xTWlBdUtUU0VkZ19fWkIwTTFrN3Z0RDhfU2lpd2tpUXdraEk2dUhUczMwRkxCWUR4OTluWkJ2VWpFekEwaVdBUjhrMU5ZZjFyb0dn?oc=5",
-      "outlet": "Бабель",
-      "outletUrl": "https://babel.ua",
-      "published": "2026-12-19T06:34:03.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "General Staff: In a day on the front, Russians lost more than 1,700 of their soldiers and two tanks",
-      "about": [
-        "UA",
-        "RU"
-      ]
-    },
-    {
-      "title": "Напав на 7-й день після виходу з колонії: на Харківщині за секс-насилля щодо школярки судили рецидивіста",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzFQRzhLbzd2UDQwclpXYW41S2VmVnJvVUJVODBKcFVORElnZlBZLW9vaWdEVnl5NzM2Ym5SUXpFbUxWb1dYZ1RxbmdEbnMtN093QXRWU1JxOFEzVy1GWVNiNXQyLTRsU0JodHJJa0lhM0FZVmItSVJvLS1hbTJVb0hlZlN3NjdyU1RFN0E4dFdGMkI1d2oyeUZQTUNUMU5DSEdUczdoMV9tNm9W0gG4AUFVX3lxTFBoUVF6WXVwUVFjanV0eEVZMFdBRXFVNE42R0VFZGg3dUdyTjB5NnBiS2YzTTZfYTNkM3FJRFp6TlF2bzRzQzRwdEptc0pjV0dOM211b3l4Vnk3aWM1aEphNWstdzI2ZHU0MXRQelRmdGlaUnNfUEpTY0dmTDhYcW53SUJ0Vl9VeDhyVFhoY0Y5alJiZnE2TVhqQmV1RzF6dEZiYWRhZ1hIWF9SRk9Lcm96VlZYV2FrX3M?oc=5",
-      "outlet": "УП. Життя",
-      "outletUrl": "https://life.pravda.com.ua",
-      "published": "2026-12-19T12:18:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Attacked on the 7th day after leaving a colony: in Kharkiv region, a repeat offender was tried for sexual violence against a schoolgirl",
-      "about": [
-        "UA"
-      ]
-    },
-    {
-      "title": "У Румунії дрони атакували три комерційні судна, капітан одного з них зник безвісти",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQUM3U0Z4YXF2WXZ5djN2T3Njald5QXRwSzk2cWR6TzBJUHpoUm9NOC1rUmVHRmUxR2hnVlgyZWtCY0gxUm01YVBfX3NFak5HWmJqNDdDbERLX2I0RUpYSC1BSXo2NzhqT2NJcVFXT0llUzdqWWpvZFlhd3RIdFFnek90MnBhVllVOWNyQm1jSC0xOHhKU1g2ZzdMRWNZRkFEWXltTlVPQjB1VkJLZzhSTtIBoAFBVV95cUxNSDFKeEhFUHlscUhidlp5RWw0WnpmMzZDREZZQmdYNjRpM0VDbmJnbm1xZF84c0JEYUVWUW5rN0JqdEdzS0tMUmp0LUxPTzYtUDlWMWZrdnFBNnhRdnRzYk9zZ0ExdVdBanZxUXRUdTJSOFM4YmpEQnZyMk1CVUJWd0tvMlVnaG91d0taVFRGSUlTRDhkR3hteFdEX2Noc1B4?oc=5",
-      "outlet": "NV",
-      "outletUrl": "https://nv.ua",
-      "published": "2026-12-19T06:09:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "In Romania, drones attacked three commercial ships, and the captain of one of them is missing",
-      "about": [
-        "RO"
-      ]
-    },
-    {
-      "title": "Натрієва хмара навколо Європи: вчені з’ясували, звідки вона взялася",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMlJsNy00dzRWX19EQldldDZkcHhzbHpNdzdvM0tJYnI3d2NJMTM2WDNMOEh5UDdJazRnS2hKVFMzVU9JeUVBU203cVdFTE44ZWdaX3dCRXZjVG5iZEVvSFRSSkRwRDhUcnJfUVVjNWJ5dTlVR0xYRks0eUJFR1E3VEs2S1czcjVOVkNTREFQMW1MQTRTZTVDQ3RVakttZExsbFlOSHcwTzduVFVZcFl2YUZCUjnSAcMBQVVfeXFMT1hyd3FhcVBic0s5clk3RmxQR05IVUczdnJ3QmgzLVMtQnRDWl9NY3plV1lva1ptUTRMWFI1V0xPdjVsSlF4UUtGeXRFSFc1N2dHSGVjbmhucGZYYkVhbC1VS0IyNG55c2VfajN0dDV6U2tSNnNXZjZYZDB4aFV2QVVadmEyZ21BZUJDUHlUbUd2SXVjUnlaSk5qZjFCb05VQkJBMWxJWXhVZXFkaUpSakxJSmNkTXAtb3lFeXdPUXNaQWdn?oc=5",
-      "outlet": "УНІАН",
-      "outletUrl": "https://www.unian.ua",
-      "published": "2026-12-19T13:00:00.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "Sodium cloud around Europe: scientists figured out where it came from",
-      "about": []
-    },
-    {
-      "title": "Військові літаки США масово прибувають до Гуантанамо: Вашингтон готується до нового вторгнення",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTNXRzJTY3lqb2Q4NGN2WkUyUFJ1ekI3alA3U3lhdWwyNHdPdC1ncGVBRE5XaFFBeXFFbThFUWZtMnlYa2RBZ2FhUWd6ZkJRa2VVNWVUeU1wdXJMc05maElpX0xrdXoxYTJvUVlST2l6dGFoZzVKWHV1OU1tTWJfTlNvWktTODBJenVoVlhGSkJETFdWd3ozRTVOQU5YNi1iSk91ZmhBdm15NXBCX3psa0NlWHFKc1dHNkFLbjF2d3lHbXpUOE1LM9IBzgFBVV95cUxPa1FoR2pDMzZIR2pRSm1pN0xtdzVEVWFfYllpZkRHWlRBVU9tVHJzUFhFOHNuV3RSdmxkMi1hd2oydzN5S0VBWWl2YmZiTktIZjhLXzVheEhvOFhxOXIzY0QtUXlVQ0JNdW1ycXlPSHpJMlVCYVRPT1Z0Zk9zc01wS3FvV3BVR2RSZ3lNQ3hKNDlxWnk3djB6aWw1WjBFc2pQZV81T0hrb2tBMHRpSWd6Vmw1YkxsOGFZajBQNFJ3d0dhemRNQ0hkOEozSmtOUQ?oc=5",
-      "outlet": "ТСН",
-      "outletUrl": "https://tsn.ua",
-      "published": "2026-12-19T04:30:15.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "US military aircraft are massively arriving at Guantanamo: Washington is preparing for a new invasion",
-      "about": [
-        "US",
-        "CU"
-      ]
-    },
-    {
-      "title": "Суперліга GGBET: відеотрансляція матчів 19 грудня",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SFZsNTI5SlEtZ1NPekxNZUhMVldZLW1haVM5UlgzNW5IdHpEOWZFbGswV0VNazJwMVZVNVlZZWR6czVHUVU3d1hlUmN2MDhjMmN0RzViU0xmUzBIZ2t6cHdvSUxpRVpUVnlSSFoxbWF6U0ZHWG5j?oc=5",
-      "outlet": "ФБУ",
-      "outletUrl": "https://fbu.ua",
-      "published": "2026-12-19T08:08:56.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "GGBET Super League: video broadcast of matches on December 19",
-      "about": []
-    },
-    {
-      "title": "В ООН вирішили призначити тимчасового голову організації - ЗМІ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUdudFhYTHFzTjR6OE56TUZzRTIzMTZJb0N5dWRmUFlYTVU2MGdhcGc2UzEyQ2xocFBZUFVrRE1OdjFBNWNORFhMMGVyN2FRSEVpT2o0M200NmNnakk0WlRTTllNZ2w4bGZ5cklDaEZxYk5qbHFkM1dKaHpsTVhGbGQ1elVmblVFbXRrMFpORHJaSEladjV3cjVBc1JRRzFUaGxmaUdGaVhkbFHSAagBQVVfeXFMTjBaOGxSbGFFajZSOFdEc25LWXFBdWxhRmJITjZCcWd1VUhGekNIZlQ1YUtLSEtBUlJmNmhuZ1puRFAxam44Q0FYN0dlLUxGdjFYejhDclFqNVc0S1d4SndCR3FLTkt2QW9BUFhsWkw3Tm1LNmlUOVZlbEpTbGVzUGJvUGtoOE5kMGkzS2NhNTZUckl0OGpwdm8xX3dmSTNldXRTMDdTWWUt?oc=5",
-      "outlet": "Korrespondent.net",
-      "outletUrl": "https://ua.korrespondent.net",
-      "published": "2026-12-19T02:59:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "The UN decided to appoint an interim head of the organization – media",
-      "about": []
-    },
-    {
-      "title": "У Литві кулі з сигаретами зіткнулись з літаком Ryanair",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1V5QW5fVTQtOGJBcTNVazNUb0RzZTB2c0o3NEpyYUhqUC1yNGl4ZHB0VHNhQ25SVV9TcVpvMEV6VE1xb0JPMlFJVnZESWZKSE1faXpQZWJ5OFJaMlhNOG1maC1pcGxKd0NyOGJXWVBFRng3cXRUM19lM1k0QmtJUGJndk1NY3Y5b0ZOdVZzMFhDa3JpMjhuWl95ZEPSAZoBQVVfeXFMTnV2cUhlWXMtZWJYR0xBQTk3Q01zRnFmYVBrNzV6andGV0U0Zmh5Z3BtcVJhclFqa2RRZHNMelpIZ2xEWmZGYldKeVRNc1BjRTBmTkUwVEpJQ0N2SmtJbnZVTjQ0RWFUR0M4eGZSZF9ieVRETzRNalZ6Ymo5Q3A1YUt4OUNxMExiTnY5QmRoQlRVRFVtUU9jRFpWQQ?oc=5",
-      "outlet": "Korrespondent.net",
-      "outletUrl": "https://ua.korrespondent.net",
-      "published": "2026-12-19T09:37:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "In Lithuania, cigarette balloons collided with a Ryanair plane",
-      "about": [
-        "LT"
-      ]
-    },
-    {
-      "title": "Робота в Європі може обернутися рабством: у яких країнах найчастіше експлуатують українців - StopCor - інформаційний портал",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMllBeGxMNi1SU1pZWHJoSG5Xb00zdEVxT2pPcXVRZ1VDQmZmVTZBQ1dTZ0d2aHBBNUF4b2QxZWQtRkpIX2tzd2xUQWZ1dzV4TmphRWg4QzlHN0lvVHA4aEFJMzF4aXVncWxDRzdFN1cwNEpRQ3JWTmxrTFdNTF9UY3JLRFp0WVE4cC1fVWJGdHJrT2VaeEdxeVdqVDBRelh6WDdJdFBXUjFLUDNHOGFaU1hqQTJVTkNRTWhwX0ZvYWs0Wml3eW4wM25PVHVFYUNTRWd1bGxLYjN0VF9IVVBteFVDZF9pdWJxeHVxWWRNVHVNbFhJYnZOUndybW1XRGPSAYMCQVVfeXFMTUFDRWFEOC1PQWZUVVRBdEFueE5wRjV3QWFSZ2YtNEJGcGp3VWtib1V0b2lTdWhaNllwM3hrZ2dwemEtLTlJV3I5Q0NpLWRwOEl0TmtUTVAyOFk2ZGhpaXhrTEtKenJJd0c0YkJLOW1uZTBucm9ackxHUTV3Slg2NTU0OVFfMEk1Y0tXRVlMa0hWZm5YdHJpUy1sdFdUcVpqSXNvLVhnWjE0cnRvRUpIcnZLQXYwN1F3bHVjNFBpZzgtaFlFUE5OUVM1RlNfN1ZiNWZ3NS1ocXM5WkVKektOYlpVTGdON2RHb2wtam9xbzcwM3lhUUZGVVgxNlI1eFR6MFJ6cw?oc=5",
-      "outlet": "StopCor - інформаційний портал",
-      "outletUrl": "https://www.stopcor.org",
-      "published": "2026-12-19T09:30:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Work in Europe can turn into slavery: in which countries Ukrainians are most often exploited - StopCor - information portal",
-      "about": [
-        "UA"
-      ]
-    },
-    {
-      "title": "Палає резервуарний парк: супутники NASA зафіксували пожежу на Ільському НПЗ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWNuUDBzYkxHdVBZajc0Q0UzWnhyZGhDYVFLWTFZODQ3NEJSWF9tdW5UOF9FWTBpamVwQnFmR096NmhWeEJNNzU4dkxZTVh2WTJ3RUFfRnYzN3k0ZUItTTBQa2VIVUYxNmNjdTlISUlSZDhQZnVnQk5BdUlsQmRNc0RKLXhpWHpsZGFEb252V3NYN3Jr0gGaAUFVX3lxTE1mQ0x6bGtnWGRqVzk5VTNhSllLQnE1WnJMOTRrbU9JZ1VuM28xMnZ1LUNnLWFPbGNuLTdhdm80SVNlR2tsTGU4cmVVZl95ZzMyclVPZUNzSk5tZno0OWNPaXUxbkZLV2hZVjlvWUUtVm5uOFNlQk5DOXAyd3FWbDVVNTZLZjBUR2VCSjV6UXZZeWNqZHctS0l0OWc?oc=5",
-      "outlet": "24 Канал",
-      "outletUrl": "https://24tv.ua",
-      "published": "2026-12-19T09:29:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Tank farm burning: NASA satellites recorded a fire at the Ilsky oil refinery",
-      "about": [
-        "UA",
-        "RU"
-      ]
-    },
-    {
-      "title": "25 грудня чи 7 січня: опитування показало, коли українці святкують Різдво",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFNuUDdDaF95UGpWOUpKZzRuY2Z2c3FESkhaNHlkZ0dkeU96VzFQVEl1OWwzanpqdnpXbmJKSmtNakFubjFXSGZkeVVIMDhUTngxcDNKeFB6X1RQVVZqR2toRjZ0RVdwZnpSQVlnQzRtWkJjNksxMUVzd2FWa3pUeDRiNEZCUWlYdGxibUJ2T3B1RmFJTU9XX2FwbTIyUdIBqgFBVV95cUxPdGRQN051d0dhc2ZUUlZpNVA1UzlVV1d5RllXWnV0N2F1bWtVVHI0cEI4Ty1jdDJsenpEeWpUSWZmTEJlZzJsSHh4MFItVUFDOEJxWUJlbW5OcHZvMVAxX0x3Vy1QNS1fdVNJaGhCOUstTDV4VHQycHRIMFNSVFVQc2Q4Vm9ubTFtUnE3ZFFvNWJnMWFlLWpGNlVHcmdOcFJiSHFrRmtIb3V1Zw?oc=5",
-      "outlet": "УП. Життя",
-      "outletUrl": "https://life.pravda.com.ua",
-      "published": "2026-12-19T09:23:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "December 25 or January 7: poll showed when Ukrainians celebrate Christmas",
-      "about": [
-        "UA"
-      ]
-    },
-    {
-      "title": "Секретний підрозділ ФСБ націлився на Європу: NYT розкрила деталі",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZkVTTFZjUVpMU3JsRFpNVVpydGVFUEpOMGUtUTdWUEdKT1JjQzQyRU1rUVFmUzRZaVlKOS1BV3d2WHhYZGFSZXllWjBTSXlaY2dhSlh1X1FFSTFRNnZQaVZzLUZhNTlPYUw0QUpMbjhSR1BGcnFlUzIxOG5vc0R2cFVjS01fMUFZOWV2UGZQc2E1dk9lSUd1encxTDJ4ZDVFYnRSSVUtbGc2VmZGYTlaQ2JaQk1uU0JVMzd0QWgwMlZGNzdOR1RyQmNiY29EaDV0VlRhOGlESDFRZm1jUG1qUGVIS1M2d9IB_AFBVV95cUxQZUVoNGVKMVJyYkF0WjBIajVPMGZQT0hHLUdFMXYwQnFjc1VmWEx6UXRIeHg5ZmVMUUlIUDNUQTNBLThJTzdRTmdlWU8xb3pyVnV0MmxoelRWcnEzUXVBR0R4dWJPd3AwZWtaalgzTURlSkExNFlVS0h2Zm9aNVVYczRla1FSS3hCaEdwM3JocW5YQXc1dHpVTFhoTkxUc2FidERHNTFjZ2lFeW9IX0EzNktsbTBqaUlCX29XVkMxckNiQTVYbzJBQTRvVGxGX0UwQk5CWlZENGtWTlRNZUphZ3pGYXU0Y0RSUTRlRTdGbnZyaEdwS0x0SE9DNXA?oc=5",
-      "outlet": "УНІАН",
-      "outletUrl": "https://www.unian.ua",
-      "published": "2026-12-19T08:58:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Secret FSB unit targets Europe: NYT reveals details",
-      "about": [
-        "RU"
-      ]
-    },
-    {
-      "title": "\"Вони справді унікальні\": у США вперше за 88 років виявили новий вид наземних ссавців",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdzJtRDJMSHo1QlFtS21ncTE1UHAxWHJBZG1USmljMk13UDlmTWhEdTVOeGZQOW43Z3FoQlhaTmJSRS1WOVVfclhLallkejhkT2JESzd3M0VRd2V3cFRhWWRVX0tpREtxTlZ5YUxYeXc2dXRQcVlTbHV4QTgxTE5rV1hqRU5EMTkxbmlqRWd4WExfMndNSllnUHZPRVbSAagBQVVfeXFMUG5aU0dXaFBwelNleGdCU1IzVF9KT3pjM2VQNGw5a29FSVUzVDVvckxxcFNNa0VMQkltTHo0UXMxOVZpMTBkMXVhcnE3ZUpDRUtyRlVULTlOUUt4Q1h0Z0pYREFENVloUGRONXdCREwzNlRKSXEwOXBBVGZHeENObUZ1UC13Nk4wNzl2UTA3cTU4dF9yWUk1akNhY3g4SUZFT0hQbWRWZ0dX?oc=5",
-      "outlet": "УП. Життя",
-      "outletUrl": "https://life.pravda.com.ua",
-      "published": "2026-12-19T08:56:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "\"They are truly unique\": in the US, a new species of land mammal discovered for the first time in 88 years",
-      "about": [
-        "US"
-      ]
-    },
-    {
-      "title": "Довбик знову травмувався. Це вже десята травма українця у Серії А",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTB3cXBuSlBNZlhrQXZOcDQySElaT1JUNVhhd0lHYTUxWUJhQmRLdWNxV21nN2hBYVh2UzBKd1lDaXlMWnRHLVU1RmRacDVEUEx0RndROVVlTFdZUnQtUEpCWWk1eFhVTDd0OERLUm40UWM1Tk41M1BMdFgyUjFHeDVDWlppRWZCb1VueDZDM3l1eFBmVVZiT2xMUk1GYk9QZEpfaNIBqgFBVV95cUxOaHhfSTMtc08zSmpFQjJITXljVmZHRTZqRS01aU1MRHkwUTlCbVFFSUZrbDAwbEZyaXNHeVFocGhXelVlMXF6aUZFLVczNGZtMGRMRU80YVUtTE10UFZyZllHaWRkc3EtY0lwRXczdXdlZ210YnI3WUcxUzFsNjBpb2xZaXpHYU5VbU0tY3g2ck95WnFtQXlFZ1FRQ3lQSmJ6Mk5nbmVlR1gydw?oc=5",
-      "outlet": "Sport.ua",
-      "outletUrl": "https://sport.ua",
-      "published": "2026-12-19T06:42:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Dovbyk injured himself again. This is already the tenth injury for the Ukrainian in Serie A",
-      "about": []
-    },
-    {
-      "title": "Сибіга назвав атаку на три судна біля Румунії доказом небажання РФ зупиняти війну",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51VVQ0MTQtdzBWVlZ0R0J4aGJqekdoTVZrOV9nelU1MHVOOFdMSUQ5b2tnb2Q2djE4LTFDZkh0UFlPV29abEhnQU0zQzZNaXNhMURDc2NCazRZYS1xSWs5b25MV28wb3o2Smow?oc=5",
-      "outlet": "Європейська правда",
-      "outletUrl": "https://www.eurointegration.com.ua",
-      "published": "2026-12-19T08:26:32.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Sybiha calls the attack on three ships near Romania proof of Russia's unwillingness to stop the war",
-      "about": [
-        "UA",
-        "RO",
         "RU"
       ]
     }
