@@ -18,7 +18,7 @@
     ],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2
@@ -41,7 +41,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2
@@ -115,7 +115,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2,
@@ -149,7 +149,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -265,7 +265,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
@@ -340,7 +340,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -444,7 +444,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BZ,CR,DO,GT,HN,MX,NI,SV#0d2a1d89",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2,
@@ -568,7 +568,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2,
@@ -656,10 +656,10 @@
       }
     ],
     "membersHash": "gdacs,news,usgs|JP,RU#0cc84f11",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T22:30:24.168Z",
     "directSearched": "2026-12-18T22:30:24.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T22:30:24.168Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-10T10:51:54.033Z",
@@ -950,10 +950,103 @@
       }
     ],
     "membersHash": "gdacs,news|PY#9000e8ce",
+    "seen": "2026-12-18T22:30:24.168Z",
     "donationSearched": "2026-12-18T22:30:24.168Z",
     "directSearched": "2026-12-18T22:30:24.168Z",
+    "directSearchVersion": 2
+  },
+  "gdacs-flood-fl-1104326": {
+    "at": "2026-12-19T01:45:56.986Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A landslide hit the Quinta Boliviana sector of Ascensión district, Huancavelica region, Peru, on the evening of 16 December 2026, coming down Cerro Aparinacu. Homes were buried or destroyed. As of 18 December, search and recovery continued with a Navy urban search-and-rescue team joining, though steep terrain hampers rescue. Reported deaths reached 21 and about 13 people were reported missing, though figures vary across sources. The government declared a 60-day state of…",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Ascensión",
+        "admin": "Huancavelica",
+        "country": "PE",
+        "kind": "district",
+        "impact": "Landslide hit; state of emergency declared"
+      },
+      {
+        "name": "Quinta Boliviana",
+        "admin": "Huancavelica",
+        "country": "PE",
+        "kind": "site",
+        "impact": "Homes buried or destroyed by landslide"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "21",
+        "sourceName": "english.news.cn",
+        "sourceUrl": "https://english.news.cn/20261219/18bae893bc2247faacd74425b0f82c25/c.html"
+      },
+      {
+        "label": "Missing",
+        "value": "about 13",
+        "sourceName": "english.news.cn",
+        "sourceUrl": "https://english.news.cn/20261219/18bae893bc2247faacd74425b0f82c25/c.html"
+      },
+      {
+        "label": "Injured",
+        "value": "10",
+        "sourceName": "apnoticias.pe",
+        "sourceUrl": "https://www.apnoticias.pe/deslizamiento-en-huancavelica-deja-13-muertos-10-heridos-y-cuatro-desaparecidos-segun-reporte-del-indeci-1528227"
+      },
+      {
+        "label": "Houses destroyed",
+        "value": "23",
+        "sourceName": "tudiariohuanuco.pe",
+        "sourceUrl": "https://tudiariohuanuco.pe/nacional/deslizamiento-huancavelica-deja-13-fallecidos-4-desaparecidos-23-viviendas-destruidas/"
+      },
+      {
+        "label": "Houses damaged",
+        "value": "54",
+        "sourceName": "apnoticias.pe",
+        "sourceUrl": "https://www.apnoticias.pe/deslizamiento-en-huancavelica-deja-13-muertos-10-heridos-y-cuatro-desaparecidos-segun-reporte-del-indeci-1528227"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "english.news.cn",
+        "url": "https://english.news.cn/20261219/18bae893bc2247faacd74425b0f82c25/c.html",
+        "title": "Death toll from Peru landslide rises to 21-Xinhua"
+      },
+      {
+        "name": "canaln.pe",
+        "url": "https://canaln.pe/actualidad/gobernador-huancavelica-reconoce-que-deslizamiento-tomo-sorpresa-autoridades-n496946",
+        "title": "Gobernador de Huancavelica reconoce que deslizamiento tomó por sorpresa a las autoridades: \"Prácticamente nos ha sorprendido este efecto de la naturaleza\""
+      },
+      {
+        "name": "radionacional.gob.pe",
+        "url": "https://www.radionacional.gob.pe/noticias/politica/declaran-en-emergencia-al-distrito-de-ascension-en-huancavelica-por-deslizamiento-de-tierra",
+        "title": "Declaran en emergencia al distrito de Ascensión en Huancavelica por deslizamiento de tierra"
+      },
+      {
+        "name": "natureworldnews.com",
+        "url": "https://www.natureworldnews.com/articles/74596/20261217/least-13-dead-perus-huancavelica-region-after-rain-triggered-landslide.htm",
+        "title": "A rain-triggered landslide in Peru's Huancavelica region has killed at least 13 people, the civil defence agency INDECI says, as heavy Andean rains continue"
+      },
+      {
+        "name": "tudiariohuanuco.pe",
+        "url": "https://tudiariohuanuco.pe/nacional/deslizamiento-huancavelica-deja-13-fallecidos-4-desaparecidos-23-viviendas-destruidas/",
+        "title": "Deslizamiento en Huancavelica deja 13 fallecidos, 4 desaparecidos y 23 viviendas destruidas - Tu Diario Huánuco"
+      },
+      {
+        "name": "allatra.media",
+        "url": "https://allatra.media/news/natural-disasters-peru-huancavelica-ascension-landslide-toll19",
+        "title": "Search for Missing Continues After Landslide in Huancavelica, Peru"
+      }
+    ],
+    "membersHash": "gdacs,news|PE#806d6b2a",
+    "donationSearched": "2026-12-19T01:45:56.986Z",
+    "directSearched": "2026-12-19T01:45:56.986Z",
     "directSearchVersion": 2,
-    "seen": "2026-12-18T22:30:24.168Z"
+    "seen": "2026-12-19T01:45:56.986Z"
   },
   "ifrc-earthquake-8055": {
     "at": "2026-12-06T14:00:59.862Z",
@@ -1597,7 +1690,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -2000,10 +2093,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "news|TZ#d2692e1f",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T22:30:24.168Z",
     "directSearched": "2026-12-18T22:30:24.168Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-18T22:30:24.168Z"
+    "directSearchVersion": 2
   },
   "news-landslide-landslide-pe-ae42ef1430": {
     "at": "2026-12-18T08:48:36.168Z",
@@ -2412,7 +2505,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-18T22:30:24.168Z",
+    "seen": "2026-12-19T01:45:56.986Z",
     "donationSearched": "2026-12-18T08:48:36.168Z",
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2,
