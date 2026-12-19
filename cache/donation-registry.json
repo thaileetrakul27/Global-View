@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T01:45:56.986Z",
+  "updated": "2026-12-19T08:24:43.135Z",
   "fetched": {
-    "societies": "2026-12-19T01:45:56.986Z",
-    "uncr": "2026-12-19T01:45:56.986Z"
+    "societies": "2026-12-19T08:24:43.135Z",
+    "uncr": "2026-12-19T08:24:43.135Z"
   },
   "societies": {
     "AF": {
@@ -2675,35 +2675,61 @@
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-19T01:45:56.986Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-12-19T01:45:56.986Z"
+      ]
     },
     "unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-19T01:45:56.986Z",
       "chain": [
         "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026"
-      ],
-      "checked": "2026-12-19T01:45:56.986Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-19T01:45:56.986Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-19T01:45:56.986Z"
+      "blocked": true
     },
     "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-19T01:45:56.986Z",
       "chain": [
         "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ]
+    },
+    "cruzroja.org.ec": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.cruzroja.org.ec/"
       ],
-      "checked": "2026-12-19T01:45:56.986Z"
+      "blocked": true,
+      "checked": "2026-12-19T08:24:43.135Z"
+    },
+    "go.ifrc.org/emergencies/8104/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8104/overview"
+      ],
+      "checked": "2026-12-19T08:24:43.135Z"
+    },
+    "cruzroja.org.ec/donaciones": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzroja.org.ec/donaciones/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-19T08:24:43.135Z"
     }
   }
 }
