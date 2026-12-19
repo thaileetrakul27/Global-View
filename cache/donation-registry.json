@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T08:24:43.135Z",
+  "updated": "2026-12-19T14:40:30.783Z",
   "fetched": {
-    "societies": "2026-12-19T08:24:43.135Z",
-    "uncr": "2026-12-19T08:24:43.135Z"
+    "societies": "2026-12-19T14:40:30.783Z",
+    "uncr": "2026-12-19T14:40:30.783Z"
   },
   "societies": {
     "AF": {
@@ -2554,14 +2554,6 @@
         "https://www.cruzroja.org.pe/"
       ]
     },
-    "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
-      "ok": false,
-      "reason": "HTTP 403",
-      "checked": "2026-12-18T08:48:36.168Z",
-      "chain": [
-        "https://islamic-relief.org/emergency-response/east-africa-emergency/"
-      ]
-    },
     "donations.redcross.or.ke/home": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2569,24 +2561,6 @@
       "chain": [
         "https://donations.redcross.or.ke/home"
       ]
-    },
-    "ifrc.org/emergency/kenya-complex-emergency": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-18T08:48:36.168Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/kenya-complex-emergency"
-      ],
-      "blocked": true
-    },
-    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-18T08:48:36.168Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
-      ],
-      "blocked": true
     },
     "palestinercs.org": {
       "ok": false,
@@ -2708,28 +2682,54 @@
     "cruzroja.org.ec": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-19T08:24:43.135Z",
       "chain": [
         "https://www.cruzroja.org.ec/"
       ],
-      "blocked": true,
-      "checked": "2026-12-19T08:24:43.135Z"
+      "blocked": true
     },
     "go.ifrc.org/emergencies/8104/overview": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-19T08:24:43.135Z",
       "chain": [
         "https://go.ifrc.org/emergencies/8104/overview"
-      ],
-      "checked": "2026-12-19T08:24:43.135Z"
+      ]
     },
     "cruzroja.org.ec/donaciones": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-19T08:24:43.135Z",
       "chain": [
         "https://cruzroja.org.ec/donaciones/"
       ],
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
+      "ok": false,
+      "reason": "HTTP 403",
+      "chain": [
+        "https://islamic-relief.org/emergency-response/east-africa-emergency/"
+      ],
+      "checked": "2026-12-19T14:40:30.783Z"
+    },
+    "ifrc.org/emergency/kenya-complex-emergency": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/kenya-complex-emergency"
+      ],
       "blocked": true,
-      "checked": "2026-12-19T08:24:43.135Z"
+      "checked": "2026-12-19T14:40:30.783Z"
+    },
+    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-19T14:40:30.783Z"
     }
   }
 }
