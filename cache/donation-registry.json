@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T20:13:58.542Z",
+  "updated": "2026-12-19T23:32:52.483Z",
   "fetched": {
-    "societies": "2026-12-19T20:13:58.542Z",
-    "uncr": "2026-12-19T20:13:58.542Z"
+    "societies": "2026-12-19T23:32:52.483Z",
+    "uncr": "2026-12-19T23:32:52.483Z"
   },
   "societies": {
     "AF": {
@@ -2570,48 +2570,6 @@
         "https://trcs.or.tz/"
       ]
     },
-    "local4:gdacs-drought-dr-1018545:donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-18T22:30:24.168Z",
-      "chain": [
-        "https://donasi.wiz.or.id/campaign/sedekah-sumber-air-bersih"
-      ]
-    },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-18T22:30:24.168Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ]
-    },
-    "fts.unocha.org/plans/overview/2026/plans": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-18T22:30:24.168Z",
-      "chain": [
-        "https://fts.unocha.org/plans/overview/2026/plans"
-      ]
-    },
-    "cruzrojaboliviana.org.bo": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-18T22:30:24.168Z",
-      "chain": [
-        "https://cruzrojaboliviana.org.bo/"
-      ],
-      "blocked": true
-    },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-18T22:30:24.168Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
-    },
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
@@ -2700,55 +2658,89 @@
     "cruzroja.org.py": {
       "ok": true,
       "reason": "donation word \"donac*\"",
+      "checked": "2026-12-19T20:13:58.542Z",
       "chain": [
         "https://www.cruzroja.org.py/"
-      ],
-      "checked": "2026-12-19T20:13:58.542Z"
+      ]
     },
     "local4:gdacs-drought-dr-1018545:alhilal.or.id/51357-2": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "checked": "2026-12-19T20:13:58.542Z",
       "chain": [
         "https://alhilal.or.id/51357-2/",
         "https://alhilal.or.id/sedekah-air-bersih-untuk-wilayah-kekeringan-ini-cara-laziswaf-al-hilal-membantu/"
       ],
       "place": "Indonesia",
       "name": "LAZIS Al Hilal",
-      "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal",
-      "checked": "2026-12-19T20:13:58.542Z"
+      "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal"
     },
     "go-api.ifrc.org/api/DownloadFile/96758/MDRID030do": {
       "ok": false,
       "reason": "not an HTML page (application/octet-stream)",
+      "checked": "2026-12-19T20:13:58.542Z",
       "chain": [
         "https://go-api.ifrc.org/api/DownloadFile/96758/MDRID030do"
-      ],
-      "checked": "2026-12-19T20:13:58.542Z"
+      ]
     },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
+      "checked": "2026-12-19T20:13:58.542Z",
       "chain": [
         "https://honduras.un.org/es"
-      ],
-      "checked": "2026-12-19T20:13:58.542Z"
+      ]
     },
     "kksh.org.al": {
       "ok": true,
       "reason": "donation word \"dhuro*\"",
+      "checked": "2026-12-19T20:13:58.542Z",
       "chain": [
         "https://www.kksh.org.al/"
-      ],
-      "checked": "2026-12-19T20:13:58.542Z"
+      ]
     },
     "donasi.pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-19T20:13:58.542Z",
       "chain": [
         "https://donasi.pmi.or.id/"
       ],
+      "blocked": true
+    },
+    "bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi": {
+      "ok": true,
+      "reason": "donation word \"bağış*\"",
+      "chain": [
+        "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi"
+      ],
+      "checked": "2026-12-19T23:32:52.483Z"
+    },
+    "unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
+      ],
+      "checked": "2026-12-19T23:32:52.483Z"
+    },
+    "cruzrojaboliviana.org.bo": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzrojaboliviana.org.bo/"
+      ],
       "blocked": true,
-      "checked": "2026-12-19T20:13:58.542Z"
+      "checked": "2026-12-19T23:32:52.483Z"
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-19T23:32:52.483Z"
     }
   }
 }
