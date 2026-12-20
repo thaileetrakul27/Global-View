@@ -2,7 +2,7 @@
   "code": "MY",
   "name": "Malaysia",
   "kind": "local",
-  "updated": "2026-12-20T05:36:48.928Z",
+  "updated": "2026-12-20T12:56:27.126Z",
   "source": {
     "name": "Google News",
     "edition": "MY:ms",
@@ -10,82 +10,340 @@
   },
   "articles": [
     {
-      "title": "Bukan semua skim pelaburan emas terbabit pengubahan wang haram",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVFEVkdJaEdVREZHUlRsNHBtRVZtUFoyRndnNkRFSkkyNE5IckdiTG91TlVraEJ3VC14MWwzQV9kM2hkbkxTVmVRY2hyQXZRVGJXa3hUZUZUUFBDdTRkcEFINlBmSVB2MnNMc204bnJ0RXdudHJoeFg3MkhIY1FmeFdHTXVTRVFvMVExRm1hQ09Yb05RX2JGUUxSUFNkNEptaTJGZGR3cFRqczYzekZoa0pFNFpRam9URnNjekRB0gHDAUFVX3lxTE9PTERoZ09EZXQyeDA3dzRyNHFFNVAtNkZsZllYVkg1NnkwRm1RREpUa2JrYWhGc3MxNXRqdVRZeWxqMUxBOHpxaE5YazQ1ZFJITEprMVY5WkJvUmdUZXpOUDNZcVdORERhSndISFVSaGtnX0EyT0djY2x6LUJMN1ZQc1p1Z0FrSGs3OGRqWFhqbVVpTjdoazFNemllbjdsMDBsSmNRS2ZIRThndVNBTGtGem9YN2ZXT1lnX19CUXh2NW1nbw?oc=5",
-      "outlet": "Berita Harian",
-      "outletUrl": "https://www.bharian.com.my",
-      "published": "2026-12-20T04:56:33.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Not all gold investment schemes involved money laundering",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Penyanyi wanita, jurulatih peribadi maut kereta terbabas masuk parit",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlRmMUNVN3pnM1d3QTdtb1lrY2VhTFhObW1ZNFpCdnZzTFVaYVNnZVY5TGxaRUxDNERDYUlKdzlHU1FHdE1Yd215WUdlUzlPQzVMQTYzV1plb0t0UnhkOVV0b0dUVzVjRFBjUGRoTkpENEs5d2dpTW9HdlhsS19kcDB5TzRyNW5hZVlNRWc5ZmxsaEdDNXMzRHFMVXh2U2lQbXRjUkdidDVxWERPSFVOUk5Vc3lfME8ybXfSAb8BQVVfeXFMTW5nQktuX0p6cTFCa2dVRWF6RmxvSHhuNGRjdnN5ckpaUDNVMmFrUE5XNnlYVVdyNXh5bU8zLXZ4ZU1pZWw2T1lVUjZab0V1Q1dvamZZNEFMUm9va29EX205X094ZzV1ZE8xUUhMZHdSWTRtSUlaODR6VnQ1V3Y4Q19JLTZoa2RhZzBfekZOcmxKc2dQaEhldWx6Q01WOGE0TU1mRUFlVGlFMVNCTzMwdlc5UU9PLUh1aVU2VUVOZ2M?oc=5",
-      "outlet": "Harian Metro",
-      "outletUrl": "https://www.hmetro.com.my",
-      "published": "2026-12-20T01:02:57.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Female singer, personal trainer killed after car crashes into drain",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Lelaki didenda RM6,000 simpan video, bahan lucah | Sinar Harian",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOXFVRERNWGN5Z21vWkRBZ3RUQV9IY0dNSGNJeGRyZmRLRG9UZGVmbjJnR3ZZLTB1dHVRSnFDbnJ2dW9JN1huUDgxV0E4WjdpWEN1R20xZXNxSFFiYnVrU1BKaW1yLTBROGR5S2lCTFd3SVlpdzBneC01Z1dENzJNTWx4dlpUSFZXUElKVVRPVDhWLWpQdS1RbDRrbWFjUy1JSGNCQ29wSm9HQdIBXEFVX3lxTFBiZ015SnhacG45XzI3VUJSTGdFb1BoX0VKb29TZjVRdWd0c1N5alE2dGFmWm05Tk5JLU5NN2xHaUhvU1pobnkxZVdhaTZ0RWktTnNpUlZEanV2R25Z?oc=5",
+      "title": "'Fuziah bukan jurucakap PH Pahang' - Chin Chen | Sinar Harian",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaERZd2ZXUkh1UGRVckdMYjZsRy1IYTFDc2VITzlNNWlld1FhRy1lT1lBMkRWS3A1YldHX2JfUjZRc0VaNnNXNTBORTNYRDFCUi1Bd21ZQnNPNXlHOTBDcFc1cjgwc0NGX044aklveVlLUVVPZjlxY25oWEZDZTB3T0ZYX3ZEY1hqcDV4VjRyZUFjRzlONDRtYkxQYjJ0ejNHVmNWa1FXOHPSAVxBVV95cUxOSkRObVJvT1B6N0c4ZjJ6SmZCN2pQdnhVQ1JCRlM4Y0pxd0pyX215Nk1KLWFPaU5BS2JzdXVYRC1TMGdDRmliR1VvS0kwSlN5aU10WFZnUk83S3lMdg?oc=5",
       "outlet": "Sinar Harian",
       "outletUrl": "https://www.sinarharian.com.my",
-      "published": "2026-12-20T03:13:00.000Z",
+      "published": "2026-12-20T11:36:00.000Z",
       "outlets": 5,
       "trending": true,
-      "en": "Man fined RM6,000 for keeping videos, obscene material | Sinar Harian",
+      "en": "'Fuziah is not PH Pahang spokesperson' - Chin Chen | Sinar Harian",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Polis panggil pengasas, pengurusan tertinggi Kedai Emas Sri Semantan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDR3d1NPSkc3Ym5Sd19hWWdERXhqV2k2eTNuMGt3YkFxd2hjeFpMYnBOU0FmbW5lQWRMSmZvX3J6WmRiXy1haThjQk5heEt0ZUFlUkp6NjlTY3NlT1haRVg2RmZkSXlnalNKNDUwOV9jR2RqcDhuRkVMMXBwdUFhbGVrRW15YVBfRWxRM2FlRDdDMEQ1cUU2UVE4TUNaOEptMlNTY05kSTBVSVpCNjJN?oc=5",
+      "outlet": "Astro Awani",
+      "outletUrl": "https://www.astroawani.com",
+      "published": "2026-12-20T10:20:00.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Police summon founder, top management of Kedai Emas Sri Semantan",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Mangsa banjir di Perak meningkat petang ini, Pulau Pinang pulih sepenuhnya",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX3F3N1Q4ei03dWVKdzl5V1RlRUxmbHp4OW1NWEE5Z2RCUTdsMWxNR1U5OC0zM2FVckUtc0tRUXJ4ZDFYcnJRRzZXUkhpQjI2ZTJyREpQV3dfc01DLVE1RVJpdGN6U1d1RmUySUNqemdyeklnZ2xUa0xQc1REZWExeUptUE01ejNrY1h3NjJxVW9BYllMZFo2dVVLSkVDWVJsVWIxb3hjMExnd1FhTXNvZTNsRzZLUTFWQmhFNlRVMGhLYm5sMVdJ0gHHAUFVX3lxTE5fcXc3VDh6LTd1ZUp3OXlXVGVFTGZseng5bU1YQTlnZEJRN2wxbE1HVTk4LTMzYVVyRS1zS1FRcnhkMVhyclFHNldSSGlCMjZlMnJESlBXd19zTUMtUTVFUml0Y3pTV3VGZTJJQ2p6Z3J6SWdnbFRrTFBzVERlYTF5Sm1QTTV6M2tjWHc2MnFVb0FiWUxkWjZ1VUtKRUNZUmxVYjFveGMwTGd3UWFNc29lM2xHNktRMVZCaEU2VFUwaEtibmwxV0k?oc=5",
+      "outlet": "Harian Metro",
+      "outletUrl": "https://www.hmetro.com.my",
+      "published": "2026-12-20T10:41:47.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Flood victims in Perak increase this evening, Penang fully recovers",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Musim tengkujuh: PSK mohon MFL semak semula jadual perlawanan",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDBFUTJsMGY4cWdWWTM0LUtRV1Rzc3Rvc2psVTZrRzltM0s0Q2R3S0F4Wi1pWi1iZXRGendrTFhGeS0tcDlpT2t0YkQ0SVJSNWxiVXhEaURveEJzTjdWQzBqdFlEMnp3cVNBSlVkLWRQWGdqTkFtcnpDZFR0dDRiMFV1Z0xNb3dUTWFvZ2YtZzd3TzdYZ3NXNmJ6SGlDNS11T2FZbmVLQlZ4c0kwZjFIWkNsM3cwazNIMEZZNnpRTnBVZTRRal9ldXNn?oc=5",
+      "outlet": "Portal Berita RTM",
+      "outletUrl": "https://berita.rtm.gov.my",
+      "published": "2026-12-20T12:19:09.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Monsoon season: PSK asks MFL to review match schedule again",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Sistem perbankan selamat, tiada kecurian simpanan akibat serangan siber setakat ini - Fahmi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM09ndkFlN0RPMzVQX1lOYU9sbTE4ZE1yWmx4NEtLYk5ob3lZMUI4UlU3dThsS2xHMEhabndWYlAzM1d4QTdacWo5NTBYNVBSWGNhYnBDd2JldERJakhsaEpJbi02MjJvSGR5R1JuaWdCRXdLd0ZZYlJLRmZXSHBCSURHdkVmd0JhTVpEb0V1cDFpN0dFSjhOa3g0SGxvcVY3QkNXbDY2bkdLNlZRektlZGxkTFluMmUyMDcydnVB0gHDAUFVX3lxTFB2bkF4RktLWmFoeVFkOG5ra1dnd3haZjBvRHlBMFFnNEttVzd0Y1RQQW5CMEZabmZFMDAxVlQ4RGNyc2NXeDNFVGZKd1F6MUtVR2dTclFnSmg4ODAwWndyVFYtZlFYcm5zWDRUNV85eTZkcEU3bU5HX1FKME5tRTBJdVIzNEJqcHlyYVU1b0FSMlJDWUFRdFNJYVAtc1RsTE9aR01TV2ZFTTkyZXd2WkNIQThuaWFwdk5xM01qY0NDQ2o3aw?oc=5",
+      "outlet": "Harian Metro",
+      "outletUrl": "https://www.hmetro.com.my",
+      "published": "2026-12-20T06:18:20.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Banking system safe, no savings stolen due to cyber attacks so far - Fahmi",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Selangor atasi Kuching City 2-0, rampas takhta Liga Super",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQenhKVXBIU0VkUW9PcGZIbXNPeGpLemVzTzZFdnVDRzFkT3NMcHlqaEpGUlhIU1ZRYW9JbkdneFpZTmFtcFJEam9SR29XbHhBTjBtaHRNZzFIMFg2R2NtQTFGZi04OE1WXzNIREdfQU1tNlZqUS1EWlRMMlJRbk5IbG1iTnFocnJoMTMxdzVTbV9KNUk?oc=5",
+      "outlet": "Buletin TV3",
+      "outletUrl": "https://www.buletintv3.my",
+      "published": "2026-12-20T11:21:52.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Selangor beat Kuching City 2-0, seize Super League throne",
+      "about": []
+    },
+    {
+      "title": "Australia siasat ancaman siber, puluhan organisasi digodam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEg5ZG4wRFBRZGdPeWFrU0tvN2gwUGNjZGFIcUdMLWFKTzFycVhEOUVGdzI5Z0NMcWJKa29aSURJNksxWXlyajVMZ1VoNTFELTY0MTl5UFhfbkZlVHJ1VUJMZVFOZ2pScFltSks4cWc1Y0h0VE9kb0p6R1NpNWJTNS1WN0c4SmQzeU9zNWM5dGVOako0MzhKMw?oc=5",
+      "outlet": "Buletin TV3",
+      "outletUrl": "https://www.buletintv3.my",
+      "published": "2026-12-20T10:00:03.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Australia investigates cyber threat, dozens of organisations hacked",
+      "about": [
+        "AU"
+      ]
+    },
+    {
+      "title": "Pelupusan 75 peratus saham BPlant bukan syor Audit - Jabatan Audit Negara | Sinar Harian",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVmR3YkZVcDliOHFXT3BaVHZENDVmZ08yR0pnZDAzSlZPMVBWS2QyUzdxSkNHRjhVeWJzcEFhZ0F0dkIzWm5lT1p4bGJBTXB5cEF0NU5BQ1JPblpNcmhaSEdPTnRfeU9qT1VVS0FaSVRHWl9sRFdIbTB1QjIta21LbFJaMFZfNWNlLUswdVJ0TEZaMzIzNWF4ZlVxRTNFQ3RZS1ZGM05nVFp1XzA2enZiOWtqcFV3UXFqTkV2TndXdnhGVW5CRXlhM1dPZ1YxUDBp0gFcQVVfeXFMUFBJMFRRTmwtblhZSE1KVmJwRWpIYzZDQ013VmVmZm4tRzRFTDFrQ1ZZREFhdGJNZFc2UzBONWdTYWxuazVOSDZtdXpBZXl4SHRJMGIteVBPdWZSaDQ?oc=5",
+      "outlet": "Sinar Harian",
+      "outletUrl": "https://www.sinarharian.com.my",
+      "published": "2026-12-20T08:38:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Disposal of 75 percent of BPlant shares not Audit recommendation - National Audit Department | Sinar Harian",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Arab Saudi sahkan dron Houthi sasar kemudahan gas di Jeddah",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWc0TjVjRXNfQU45ZVktWWRZYlFZSFJNSlZCT0t2X0U0aDNZc1J3d1luZmRkakVrSUFwdjgwekkzWENKdGg5ZUFybkVSSlJpX1l5MlJ6NktocHpSM1U3aW05WDhuNDMxNDZHakFiN2Vibzl2MEpJOU4yMFN5dUJRYUh1WkNZRDZ3NWpITUxfYXRiN0ZJTUtiRXZDWkFRUE4zMG5qV2xXWWxYTXhSeEdEeXVn?oc=5",
+      "outlet": "Sinar Harian",
+      "outletUrl": "https://www.sinarharian.com.my",
+      "published": "2026-12-20T08:56:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Saudi Arabia confirms Houthi drones target gas facility in Jeddah",
+      "about": [
+        "SA",
+        "YE"
+      ]
+    },
+    {
+      "title": "Kepulangan Hasina cetus rusuhan, lapan maut",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNCY2xJbFhVLXN4OFlwQUhEN1Z4ZXVDbFpEbXNZU0wxUE9yNUNJUUZBX2kzUUlRNGlQZW9ERDQxQnNwU2Q0d2pqOVp6clRmWWEzY25XcG1kclQzNmhIWC1LbXZHcFdQRlJMYkxINU91aTlJano2TzhNLWNEZHdMcHhsWWo1VEFLRUZ2eExtRUs0YWc?oc=5",
+      "outlet": "Utusan Malaysia",
+      "outletUrl": "https://www.utusan.com.my",
+      "published": "2026-12-20T12:20:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Hasina's return triggers riots, eight dead",
+      "about": [
+        "BD"
+      ]
+    },
+    {
+      "title": "PKR Perak nafi terlibat gerakan cuba jatuhkan kerajaan pimpinan Saarani",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWU45NVhQY3BwaHN6RWk0U2s4aHBoMHo1YzdlSlJHUHpDQkpydXZDWG5aeU1fekxRV2ZQSVFGSm5ZSGZIZms3ODBjLWdYSEpqYmZXMnpqMG1DOUU0SFk0YmZzREh3MDFuUmFWbmlRZjlnVklmeDVQSEc4VkdqZWo4V1hQRGhjd3ZjbTBfWHBvdi1NbFNjbkZ2X3lxSldsb3BibkpDMzRoNWlhTTU4dWtySk5B?oc=5",
+      "outlet": "Malaysiakini",
+      "outletUrl": "https://www.malaysiakini.com",
+      "published": "2026-12-20T07:53:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "PKR Perak denies involvement in movement attempting to topple government led by Saarani",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Sistem pengambilan pekerja asing perlu reformasi menyeluruh - FMM",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWZDdHJ6SW5ZTU91ZTFaekdSMlVzVU5MazR0RGZ1T0FUZkViSERmOEg4d2lrdFZjWXZKdzRIUDZuakRaTFBDQWJvWDBIOFY4SVZVQnBfQURfcjFoeGdPekN0YW9LTVIwandxaWJ2ZzJ6djZEQ1BhdXRPdkREYWlXM3RoVWdQckJYdzN6R2VhbWY4Q1o4ZVQ3WUJWVWN4ZjN1blBuM2J3dkU4Um9yeVNFNE1pZHhLRndaY3RybHRHMDLSAcYBQVVfeXFMT3VseXY4ZzN2SXNoZGtKQ2VnenIwYkJrTWlSMjhlMVZZMUpwX3BHRkRSVUdGejZBNHM4SnpjSVpCYjRpcmlyMzRwYU9INnBBR1BmcFpuazZhblJOR1Vla25zaXlrd2JiTG5DM0lpU1F6cURmRFVqZi1mT25qYmRtQkJKQkFLTUpQUS1TWExGd2k5MnZrX1QyZXlyZDBTS0kySElLeG1iSUxLMnNDaDNLanNXQmVvaVJNTGRINEw3eTRTNTBFbjlR?oc=5",
+      "outlet": "Berita Harian",
+      "outletUrl": "https://www.bharian.com.my",
+      "published": "2026-12-20T07:15:28.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Foreign worker recruitment system needs comprehensive reform - FMM",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "WEC 2026: Hanya Dua Minggu Persiapan, Skuad MLBB Negara Raih Gangsa",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ya0owTnJWa3VlUHI1VFVTa0dHcmJQZHdlMUZ6eGk0Y21BMXpGcFIxR1oyTjVTck13ZUNFU2hpaGRHVExfZ3pqank3Y1ptbzF5RHFwTDF6V0I3NVpQekpCQVV3?oc=5",
+      "outlet": "Bernama",
+      "outletUrl": "https://www.bernama.com",
+      "published": "2026-12-20T10:07:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "WEC 2026: Only two weeks of preparation, national MLBB squad wins bronze",
+      "about": []
+    },
+    {
+      "title": "UMNO tiada hasrat gagalkan Kerajaan Perpaduan - Nur Jazlan",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUZJN2xqZXhhWVl3NGsxN2pGUDBvM2ctb0luTVczV0dkRWViaEJ1TlgzSnVHbk96QnlueXNlZXh2N0gwVHY1WWxndXRGcHpVOHFMVlhoZnMyTVlka0RNOFJWczRVRzYzWFF4Zi1SdlJ3VXkzR3JJRkpSUDBSemtSakxmZHNQN0dWdURIbGJlVlRncmJfSHJZYjJpZnB2clJuQjF2ejR5ME5jT2tWOWR6N3p6THExQdIBuwFBVV95cUxPUm5VMnZiNXBBN0dfN0NTQzl5WGZtbm1TZ0tiMWZScHFMRnNIUDExcUd0bTkwTl9GaVBqa1VNYVprUGlybnBhMnJ6bXBEZ2s1Z0hfWXczRXVUWmluVVlNaW1naTZyRUhmcXJOX3lIdmlLbVQxbnJSMmUzWDdydGdTTGxXYjBhQlpBdHRoUW1XeHp6WkRvZjUxdXB1TFpmclpnY190OU5HQnpsczZKRlJPdUt0emxwOUlBMDJn?oc=5",
+      "outlet": "Berita Harian",
+      "outletUrl": "https://www.bharian.com.my",
+      "published": "2026-12-20T05:56:32.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "UMNO has no intention of toppling the Unity Government - Nur Jazlan",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Lebih 80 peratus kebakaran Tapak Pelupusan Sampah Kayu Madang dipadam selepas lima hari",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ28teGJaRTRKRmxrTER0eWlROF9nUV9WWTg1N0NLeDJXclA0T0RxS3VFTXZkQllZWGZ1bEhBTjFsZ3h2NUlfMGNBV2RHOTFJZEdKN3B6Z1ZkM2RVZXJTX2dKVS04M1loeXdyTE40Y3ROQm16N3dKc3FIN3NsSDhrc1g3b1AyMWxrSVU0ZEhEQ0phU0p0bm9XVUt6OVY2NHBHZFRjNjk4X041b3RtUWd6UllNYXpBdkFFRGY1c3NBd1VfX2Z3MlFjWlVIOTJlOV9wN3ZJ0gHGAUFVX3lxTE1HdTV4bFJwcHNOcVc3V0hzVlVQYkhYUE9HV3lMMFRFZHUyOTNEaVBfTUtvaVhDWll6aWdlZURJRmtERWxwLU5hZWt5WkVqc0VtR0w4bnRfYXVVUjZfWlVzaVVrX2cxTWtyazZUeUNSaUVpdEJRdjcxaGM2eVE1Tm1JdHpOaXpDN0lvbGd2T0JKMFBzcVo1ZTVCbVRpdjNXQk1ncTYtZjhfeFpQazJVdkpSSURJcE5NNjNoaU9mNVlmbmhMb2NjZw?oc=5",
+      "outlet": "Berita Harian",
+      "outletUrl": "https://www.bharian.com.my",
+      "published": "2026-12-20T07:17:05.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Over 80 percent of fire at Kayu Madang Waste Disposal Site extinguished after five days",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Lebih 100,000 orang 'mengisi rohani' di Dataran Merdeka",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTZjSENaYlJDU2JIdngxZVNsS0ZiVnBTMTN0d3QxQ0ozdzgtaHM2WXNHQ2gzcFRfeU45ZW1ldnJ2Q0h0TjlKTTFZZjloV3BaV1dKZHhTdW9LVlVQMklmRWMtQ1cwcm04dENLSGg0ekVPelRLZDlvWVhrVGczcXluY1RSWFNLT1Q5cXYxaXZXbmNPLXhyM1o4Sjc1SV9XeTJuX3ZlRVZ5V1dwX03SAasBQVVfeXFMTi02Y0hDWmJSQ1NiSHZ4MWVTbEtGYlZwUzEzdHd0MUNKM3c4LWhzNllzR0NoM3BUX3lOOWVtZXZydkNIdE45Sk0xWWY5aFdwWldXSmR4U3VvS1ZVUDJJZkVjLUNXMHJtOHRDS0hoNHpFT3pUS2Q5b1lYa1RnM3F5bmNUUlhTS09UOXF2MWl2V25jTy14cjNaOEo3NUlfV3kybl92ZUVWeVdXcF9N?oc=5",
+      "outlet": "Harian Metro",
+      "outletUrl": "https://www.hmetro.com.my",
+      "published": "2026-12-20T11:27:14.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Over 100,000 people 'nourish spirituality' at Dataran Merdeka",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Jordan laksana hukuman mati terhadap sembilan individu babit kes keganasan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnkxRkJyN2Q3NjNPVGZUeUZMbG5WVi1PVzJCdkdMbE1ndE5HTGpuR1JSajZ5WUxQMFRsNkJSTGlPS1NUeXVxMDFabFFXUFVWLUI0aUVCUGwtQjFsRG1WZGZYV1hJaDBrUFQ4ZWRhOGZSb1FDVDVhNlIxakxtaHFyaFU5cHI3bUtUT1A4cUFCTHRoUzRJUGpLM3NFWVY5ejFZajAtN2NEU0hrWmtIMVBlTzlKZDM?oc=5",
+      "outlet": "Astro Awani",
+      "outletUrl": "https://www.astroawani.com",
+      "published": "2026-12-20T07:20:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Jordan carries out death sentence on nine individuals involved in violent crime case",
+      "about": [
+        "JO"
+      ]
+    },
+    {
+      "title": "APMM tahan tujuh pendatang asing, tekong darat di Tumpat",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeW9pNHRmbGt4cGRJZ0F1aW5helhjSEt4b24zY01rVjRMTzJlUl9KZjBpOUZCejRZeGNOZnhIcDJqU3Etb2txSmFHdURpdEtqNUJrNzFRRXdlUG5FS21TMDhRQzhVeFhnQk1sbjZqZ3lVTkcwLXlBbUdUbG5yclVEV2xBeW1PWldvd05Xel8xTGZnaG5OR1NzTVptZk5kVEk?oc=5",
+      "outlet": "Astro Awani",
+      "outletUrl": "https://www.astroawani.com",
+      "published": "2026-12-20T09:50:00.000Z",
+      "outlets": 1,
+      "trending": false,
+      "en": "APMM detains seven foreign immigrants, land smuggler in Tumpat",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "RM13 bilion pembiayaan diluluskan, hampir 350,000 PMKS, koperasi terima manfaat",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaE9hX3M2WUthcXpudmJyNzJhZUlQMGZydmpfbEEyV3dhVkhRUkxvVHpaNG45VHVza3c3UlV0QTF1Y2FlT3lLdk5mT19BVl9XNWFyTXhQd1dzRVdKalJacGotanVfMXloTkpqazhqS3BJcldibnFjZU5tYTJXN0ZSYmFsVEFoRDhiS0kyaGZSdEVEWXEtZHQ0WXROdkp2TVF0MkRsRENfbV8zNXAyTmI1M3BySTFCMlM0aS1EUQ?oc=5",
+      "outlet": "Utusan Malaysia",
+      "outletUrl": "https://www.utusan.com.my",
+      "published": "2026-12-20T10:19:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "RM13 billion financing approved, nearly 350,000 SMEs, cooperatives receive benefits",
+      "about": [
+        "MY"
+      ]
+    },
+    {
+      "title": "Tahap waspada ancaman keselamatan siber negara: CDOC ATM pantau 24 jam tanpa henti | Sinar Harian",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObU9ZeHdPdHg1VkR0NTNyWmpwN0RHZERBS2NmdS15SjNMMWVGaUFFZkc1ci1FakIzamZaeVpTWWxjejVDeElFZmljUVEySmZUOTRwODl6R21hVjY2QTNrdEtaN2RkdExibW9MR2ZUQTNNdmNqX1Z2N3FOclE0Q0RPU19MREJ5ZGlfc3l6Vnk0UzFIN2IzWVFzcDNFb1BuYTl6bjQ1NENUNHRaanlmdENva05hazBENjFCdjlOMFo3V21KaVh2b0ZEY0RQYkkyOU5yLVhOOV8tT3TSAVxBVV95cUxPUFhoX0hFOFdRNlBJVkpRcnBNdi1hcXM3dEpUbjN2WjJPVGpUVkNYMVRyejJnbThDYjRkZGhNUXozU012REV4aFktMzRjM2UtZTAxQkthREtVM25hQQ?oc=5",
+      "outlet": "Sinar Harian",
+      "outletUrl": "https://www.sinarharian.com.my",
+      "published": "2026-12-20T09:57:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "National cyber security threat level: CDOC ATM monitors 24 hours non-stop | Sinar Harian",
       "about": [
         "MY"
       ]
     },
     {
       "title": "11 maut dibunuh tentera Israel di Gaza, Hamas dakwa PM baharu ingkar gencatan senjata",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0ZFX0pDTjVqd0RaUGdOSnhDeGpRQ1k1VXRSclVqQ21BU0xMYU1QX0ZUX094RzRWRHBNeDFLZU15dWdQTmE0QWVHYUllQjctVHBBZ2NXV3l4UW9mamxBd1llYVdRS3FNQkZDeFBySGMxY0VxekoyZ1dfYU9BeE01WWh0d2FsSlpJc2tGOERXUFdsUHRNNU5OdmRLVVBhdjVjeWRuOFFkN2RLalEzQ0dzUml2SWplRi02eUd0aUFRWndZLU90Q1luTDJWcEw1V3RL0gHDAUFVX3lxTE9wQmRnQjhlTVNxSi1LNmNTWjhQak1RLXVReFdQU2VSRzRnSklEQ3h2OVhLWm5WTTFYOUZPb1VGR3VzRXQzYlBfVC0xQmNpbW1oSTFpNTlFdFhub04zckpuZkxGb2pyRmR3ZFJxVXM4TkFBNk04clBjUGY0VFRiM2t5YkhIN2g0eldtNzhkZmtyV1ZreUw5cXBSRl9fa2RlN0lyMk9YSWVnbkRFQmM5S21PVjc2aFJyR2xSUnZKS09DeTVXRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTZMTzFQRjVMdHRmTnVhVTBKZ2EwWXNCYzlKSlFRZ3NxZ3prbTdsN21pZTFrVUYwTlQ5MUpXZVRrcWdncTlqSkpzMUxJU2w3WDJnUU95ZjFaWERncnZBMXpKMEdfV0FJVnBFUTJNUDNXVEtjMlRLYmFySlFBOXRiQnl4eFBSXzdVVU92RVBUWVVRTVk1Y0k4QzM4azAzN1Q4ei1FQ29wUWZfVDRfMGgwYlFiLTRsNnlEWk12SWlR0gHDAUFVX3lxTE9wQmRnQjhlTVNxSi1LNmNTWjhQak1RLXVReFdQU2VSRzRnSklEQ3h2OVhLWm5WTTFYOUZPb1VGR3VzRXQzYlBfVC0xQmNpbW1oSTFpNTlFdFhub04zckpuZkxGb2pyRmR3ZFJxVXM4TkFBNk04clBjUGY0VFRiM2t5YkhIN2g0eldtNzhkZmtyV1ZreUw5cXBSRl9fa2RlN0lyMk9YSWVnbkRFQmM5S21PVjc2aFJyR2xSUnZKS09DeTVXRQ?oc=5",
       "outlet": "Harian Metro",
       "outletUrl": "https://www.hmetro.com.my",
       "published": "2026-12-20T04:54:24.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "11 killed by Israeli soldiers in Gaza, Hamas claims new PM violated ceasefire",
+      "en": "11 killed by Israeli soldiers in Gaza, Hamas claims new PM reneges on ceasefire",
       "about": [
         "IL",
         "PS"
       ]
     },
     {
-      "title": "PAS Pahang tolak kerjasama dengan PH, fokus penyatuan ummah",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZERoM2NYcjZJcU1EQU1oaGdjdFg5OFg4dElKdmplMUxab3RJMHRtbDdwSXk4ZXd0U1IzYnc5ZDEwekdfazB6RXlrQmlrYXRVWHRqT1BnSUtYYXc0RzYtLWdyaDJtUzhzVURaTGFUS2ZNMWZVS3ZRY3NsWkFJeTlHdXI5RGxNWFRBUWVCZk1NTEgwdGUxVEtYRnBacS1ZM3p0NHNWcDZMYllZenlISWfSAbMBQVVfeXFMTzB3MmtHeEJpenlXNzJITkgxZW4xbXIwOTZaaUxidl8tUEU3RFhOdG1CT25Kc2diVEx0bDJrQVZXUXFYeTY5cWczVFdaWUVlc0FiemtrcEJPZTUzNjF4aXM2Q01yRFd6dTY2b0d6cUZsZWtkZnROMGJIM1A1Mkp3QnRWLXAtQWdDVUJTNWd0b0stUnMwcUtIVFVydzU4alhCWUFnaUZSWHNsTGVRTHRXM3F2VjA?oc=5",
-      "outlet": "Harian Metro",
-      "outletUrl": "https://www.hmetro.com.my",
-      "published": "2026-12-20T03:48:29.000Z",
+      "title": "PM Israel, Gadi Eisenkot enggan tunduk selepas protes antikerajaan bertukar ganas",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTzZCbi1TUjUtNm9IdHNEdlNKbjlkbkR4V3FqVVhfamxUR0ZxUTY3d09qSDQzTTBpMjJ0SkFPZVptdmZtLTJLTkdESldvS3FNZmRDSUJoeTBad1ZQeFQ3eU1KcDM0WThEZjBsQ2Y1NjVUQ2h4d0p1R2ZrVldENjBrZ3VkUFIwZXQwVlJ6ZkZaS3RyakRDbkptZW9hS1JnS1k2c2tHSmt5cTRfd1JJdlUxS0hOdzVyQW9UVjhqNA?oc=5",
+      "outlet": "Astro Awani",
+      "outletUrl": "https://www.astroawani.com",
+      "published": "2026-12-20T09:40:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "PAS Pahang rejects cooperation with PH, focuses on uniting the ummah",
+      "en": "Israeli PM, Gadi Eisenkot refuses to back down after anti-government protests turn violent",
+      "about": [
+        "IL"
+      ]
+    },
+    {
+      "title": "Baru seminggu ECRL beroperasi, tempahan hotel Kelantan cecah 70 peratus | Sinar Harian",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnhfOWFDVVZBb1lhejh4WjE0WU5MNmxHUnRRV2s2a0J1QnR2MTdURE1JS0pWMGZnS0lCU0t3bDVSaUI5S09EUl9EZ1kwTmpQZVoxaWRBYXd0T0RwMlA2NkhnU0hmYTNEQjBINWpaTEpqOW1fTzBOeEQyX0h6bzVySVl5anhPUzNSN3Q3dDE5bkVlMUMwV0dJdEM5b2VfVnhHdUxhM2xNZ195WkYtN19BQi1KLTBmS01kbHRRMmxlREVqeFNqeTZsZW9uTdIBXEFVX3lxTFBZSElNTG5qaWJsMzI0LWlISlhNOGxUb05WRVc2N1BHUlZhQkFTd0s1QjBqYTN0ZmRNcmtiWVZEbTdJN1NYM3FKRnM2bkFTbW9HYW1LSjlPdUFNd3pK?oc=5",
+      "outlet": "Sinar Harian",
+      "outletUrl": "https://www.sinarharian.com.my",
+      "published": "2026-12-20T08:38:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Only a week since ECRL began operations, Kelantan hotel bookings reach 70 percent | Sinar Harian",
       "about": [
         "MY"
       ]
     },
     {
-      "title": "Keselamatan siber: Transaksi DuitNow dihadkan RM10,000",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGtmMUxVeDY0OHBoc0VDMy1wVWtYQWktUnJGYzdqckluWGJ2MTdrbWhXMGtwTlBTYzlUS0Q0REVpZ21yS19VTUpoaVhHajN2bjg5bnF5Qm1uaExYV2VFbEZjNzhXRlFKdjF3bjZlSHh4bm5UUkZOTDN0NUp3em1ELXY2dUotbW9MNE9WU2ZhUTZhOFVVR29NS2JsSDU?oc=5",
+      "title": "Polis Thailand bongkar kem pemerdagangan manusia di Krabi janji pekerjaan di Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGFzcEJfcGFmM3lPYTdVSU12NG83M0Q2a2hoSTdTbDR6LU1WcDAzTlZkUDJTczRGbFhlem9pa0hxdmxrR1Z4eldsYjZQM1c4WUdTb2tqajBic2FyZXN0dHVHaDlKOWN1MUFIOGxoeG1MWWFkaXh4dFZkSmNFTzVjNXVSOW5MTVMwUGpzQkVhUVZHWVlVWlVRZWg2LXlxWmhtZmNHWUxUR0VzN0NfVGNkQ0tVQ2RvblpwNlNLc29MQktjNkRUSE1KYkdfWEU?oc=5",
       "outlet": "Utusan Malaysia",
       "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T00:35:00.000Z",
+      "published": "2026-12-20T09:01:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Thai police bust human trafficking camp in Krabi promising jobs in Malaysia",
+      "about": [
+        "TH",
+        "MY"
+      ]
+    },
+    {
+      "title": "Rakyat Thailand kunjungi krematorium mendiang Permaisuri Sirikit",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3lNcWd4Z2hVZ2ctQVhLV1ZQU3RTMzZUdlZHLWRlYmU3UXBpeGIwYTB3R2ZYV3R6VV9wbmZNellfR0NyQzJtaHd4TGFvZUNUemdoY0Y3YVJJNG1OZXRVSjM4OFIycURnZ0VSc3JDcEJoWGhTYThvZUwwckNWdFJkYXFQaE4wa3Yzc0pyM3BFdGg5QVBvWU80VHJyZHRVdVZWcXc?oc=5",
+      "outlet": "Buletin TV3",
+      "outletUrl": "https://www.buletintv3.my",
+      "published": "2026-12-20T08:03:02.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Cyber security: DuitNow transactions limited to RM10,000",
+      "en": "Thai people visit the crematorium of the late Queen Sirikit",
       "about": [
-        "MY"
+        "TH"
+      ]
+    },
+    {
+      "title": "Korban letupan lombong di India meningkat kepada 50 mangsa",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTd5RFk1SW5lNHNROUxYd3JaYkpBaGpZdGk3NDZtSFRpN3c4S19wLTNYYlRkc0VVZzNjemNlcWpSZ2Z0N3l0SXFOUEYzN19FZ3N4cGJrQzBjUW9iZjhCZ3docnVTOG1xZGJJRUZ4X1ZuN0tDTVNMTmxFb0duQU1HT1UzNFlEZ0xNQTRjbjdBNUt2OHNWUFNVb05ZaTNSNVFRb2luWmE5Z3N6V1FCeEEycmtR0gG3AUFVX3lxTE9BajI4REp2T1hFaWdmclJrUjdGX2xuX05JWFV0ZWc5ZEdPVmZfaDN5d1Q5SFdXMlhJNzcweG9PQ2JIeHA5WkVsVHQzQjdNZHR3R0lEVTExU2loRVdDUDNuY2NjM1RwRkd2X2hlRjV5UlNpSFFmRGN6dV9nY0t2M0ZsQS05ekpMTDdxb0hOUHA4WDBXWjE5Z1lXck1Zd2h4SUYxUnphSnd1NWM4Z052OU9KZHoxNVBmaw?oc=5",
+      "outlet": "Berita Harian",
+      "outletUrl": "https://www.bharian.com.my",
+      "published": "2026-12-20T08:01:18.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Death toll from mine explosion in India rises to 50 victims",
+      "about": [
+        "IN"
       ]
     },
     {
@@ -94,7 +352,7 @@
       "outlet": "Berita Harian",
       "outletUrl": "https://www.bharian.com.my",
       "published": "2026-12-20T03:34:20.000Z",
-      "outlets": 5,
+      "outlets": 4,
       "trending": false,
       "en": "Malaysia's economic prospects promising, ringgit projected to strengthen further next week",
       "about": [
@@ -102,302 +360,44 @@
       ]
     },
     {
-      "title": "Kehilangan tonggak punca KL City tumbang - Dollah",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenc1dFZqSUxsLXJNWUJZMWNfTXFHVWZaOVVXVU4zN3JKYU9CQVdhUm05S1Vkb0d5ck8zbXc5bFNOdjZoYXRnR1FDWVBMMkNVSzRWa3J4SEJSOTlxRzNWcTh4V0J5aDN1dXVzM0xXNy1UNGRHbVNjR0VaeEhtTUw4bk1laTc0d21xYVVyTTlkUXNmWExtMjEyNGY0Y0FkbVBxaDR5ZVlNejlpUdIBrwFBVV95cUxQNlgwSWhZQWlVUTZnTDAzRV9lV2NEOEV6RHJvbVcyWlUwTVRRYzc0RzlDXzNYS29pM21PWW1kUVVJcWE5VFNXRzRBcld0M3MtSTNFQ3A4ZkhnYzgwX3cxRGtpZ29ZQ1dkdF9OYkdmUXFVQXlCMVZaMVBGY0p3eU1VLVZkY1Bua0gxUy03TnlKaTdRem1fb2hwRWRLUkY5RFJZXzRNSEVuaUJycVE3eXFj?oc=5",
-      "outlet": "Harian Metro",
-      "outletUrl": "https://www.hmetro.com.my",
-      "published": "2026-12-20T04:08:21.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Loss of pillar cause of KL City collapse - Dollah",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Serangan siber jejas sebilangan khidmat online Jabatan Ehwal Dalam Negeri Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUm9pQl84eFBxTkVsZlVrejhDZmxzVXpZNVlqbnphNzJiODZRdkgzUnBVd3lRcUFzMnY1d3dEcEp0b0NHaGFfOWVrSmI4UHJDVmJFd0FNd0lWcnJLcWV4d0tBRVc2ak5nWnNPWW5TcWJfSmtGSHZEaXhRLVI3MUhFZ21vTENRQ0NLejB1UDJqc1lCQVk4dkpVdlRmWDFCbWpjdllOb0NOMWFHdUU4SmgwWFB5SU5obXAwLTJobDNSbEdtSlk?oc=5",
-      "outlet": "BERITA Mediacorp",
-      "outletUrl": "https://berita.mediacorp.sg",
-      "published": "2026-12-20T03:51:33.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Cyber attack affects some online services of Australia's Department of Home Affairs",
-      "about": [
-        "AU"
-      ]
-    },
-    {
-      "title": "Mangsa banjir di Pulau Pinang, Perak meningkat",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0twSGtxOHh4ME9lckFrV1RYUHhsS0dvM0E0YzEyajhCQjI1Uy1ZVW8wTERhOVNVcWt1TTNVaTlMZTJmYkZyRHJaM1hMeFF3bXM3S1VfNlhBVUIzSWQ2NkJoYlNURnRlVWUzN1RiTlZDREJSN3Q4UmJNNXMwdWVfN3ZCaUxwdGppcGhkbjV2WC02QQ?oc=5",
-      "outlet": "Astro Awani",
-      "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-20T02:20:00.000Z",
-      "outlets": 3,
-      "trending": false,
-      "en": "Flood victims in Penang, Perak increase",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Polis siasat Devid Udin bawah SOSMA?",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTktTQnpkbzU1bkhicGFqR0dSSVZhc0JKSXhqX3RHZF9pNVg0U2JnbkdxTEppNEpOb0d4ZEl5djVpZUxnWXlrY1NNZk8tVVNTZHBHYTR6M2JwRjVMazJkSWlsVkdLQjhyQzVaaFZXZUZvYTBrSHcwUmw4QjBhOGFwZjQyWQ?oc=5",
+      "title": "Syria, Nepal desak PBB siasat serangan Israel ragut nyawa tentera pengaman",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2R4UFdfRVZqX0dyejNaa2xBakRRMGRRUEV3eE16OUcxcFNnYXB4aTgtMmVob3hlR1hURlcwaU1ZT29qY0FUclZhSkpJUlZJTnRJSWJqbEZSTDNnTF9EaWh6akxoWmZscmJsRUNSeklQRDhsVWRCWkxnaEdjTjlVSEdQd08zWURHdTZRa1VIM3EwM25nRnFvSExTRTM2bUtGUzh4THA0OTMyYnJqaElUdURZZHZJOVJjNUpXRg?oc=5",
       "outlet": "Utusan Malaysia",
       "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T00:37:00.000Z",
+      "published": "2026-12-20T07:00:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Police investigate Devid Udin under SOSMA?",
+      "en": "Syria, Nepal urge UN to investigate Israeli attack that killed peacekeepers",
       "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Anwar ucap tahniah kontinjen Malaysia juarai Sukan Universiti ASEAN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1RXcWJ6dEZJcTBKX0FlTjBQU0hkbTJQaWxPdm1DbjBvdW11QVlldzEwV20zd3BIVHphTmkwZ1paTVJubHV0NWRaV3E1NFRiNnBwV19OaEpHVXpOMjBQNFlEelRHSkxqa2NXcVRlTEgyc1U2Q2JMYkx2S3VDZDV4bTZWR3U4NWZYUGl0UGJUOFc1U1BZMksyWGRfT2NpaVVoU1EzYXVaTEdtUXNUdU5nRHRCbURFTVp6eXJzODZqRUV3RFl30gHKAUFVX3lxTE5nV2dRWHVRWjB4UGxxVVY3bnRRMlphVlVneDFOeWZTM0hkZHhIaUtaak0xSjI0ZldNYTdCUjg5VGRvLXJmcFp2MEFXcnFUbkxXenVhVHRQcXJYX1pHb3Fab0haVFdQUV90UG9zeFZ0TVR5WFh2Q25CMlFMSnE1Xzg2UDJXQklPd0JFVi1KYnRxdXM1WkVtNnRTQkxEY3ZEaGN6RHJFQXFsZ2ZLM2hvX3VyU1RZWGhzSDA3MjhLYnVhc0d0OGZnT1ZVclE?oc=5",
-      "outlet": "Berita Harian",
-      "outletUrl": "https://www.bharian.com.my",
-      "published": "2026-12-20T02:15:46.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Anwar congratulates Malaysian contingent for winning ASEAN University Games",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Banjir Nibong Tebal serius, punca kejadian dikenal pasti - Fadhlina",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFQyZnB4Q0xKYVpOekkwV0Z2cUtpNXQtcEZ0Rmp4d05yVWYyLTNNM1RkSk5lTlZaM2s3cXgzOWZveEdHbGNaeEh6VVM1eFFLX2Z6b1ljOGVZcU96ZFFfRmpOdmlWS2VrM1NGektsWEN1SFg1SkhodEZiZWZ0Vi1qYUhZQnRDZ3I3bWhkZjZWZ3VLWkhCTVFJSWhneW5BbkpxekxmQnd5TmVOcWM?oc=5",
-      "outlet": "Astro Awani",
-      "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-20T04:30:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Nibong Tebal flood serious, cause of incident identified - Fadhlina",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Kenyataan Hamzah ancam kebebasan badan kehakiman",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQak9JajVHakFVakJQY0pjdkp3NzhkZm9BZnlfTGlzS2x4djFwdWROMDA2WjEzRGpUVmoxekZleE5uVk5VUEpkd09iWG1oRGFLTWVEUGRka3NyVDBpS2FBLU5ZYlA0V0psbGl4T3RkNGtlZ1pRak1mXzE3bTd5OG5YeWNadFJTa3IyWnN3UEdYQUxqeHVscFk0?oc=5",
-      "outlet": "Utusan Malaysia",
-      "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T00:09:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Hamzah's statement threatens freedom of the judiciary",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Protes antikerajaan Israel bertukar ganas, 29 polis cedera",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkQxYUlWUThDZUd6SEt5NExfdVk5U0NrdDVGczV6VVV6OUlMcGpJLVdHc3NOLTRaVkpVRXI3cG5HTXdSNWx1SUhCUXdqQTluenpwNzB6Sk5OeUt2SGs5QWNRSzdsN3hmMDVmWW55TGFQX3h6enVuZDJHSjMycWdUUEJBeWpqTk5KUm5WWnltczNWWmZVak9tRy0tSWJXNmNfMVEyM2pjUQ?oc=5",
-      "outlet": "Utusan Malaysia",
-      "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T01:00:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Anti-government protest in Israel turns violent, 29 police injured",
-      "about": [
+        "SY",
+        "NP",
         "IL"
       ]
     },
     {
-      "title": "Kemudahan Larkin Sentral bertambah baik selepas ditegur MB",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXZDVFhmN09QdjlmTjlwQXQ2bWVDcUpwSElhd0lrZXdGZUdXYnRZcXJEaVRKU0Zxa20wSXJ4VVBTZ1pyX0Q3UW5hdkN1cTJIZlZESEtqcFZYX0pGUlBETFBDcXJseDFpQVBOb0VNbVJHU1Q4NkJIem1vWXI2R0RrV3VaWGtjencxbXRCVWdCMjlveE90TzNBdHlR?oc=5",
-      "outlet": "Buletin TV3",
-      "outletUrl": "https://www.buletintv3.my",
-      "published": "2026-12-20T03:46:54.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Larkin Sentral facilities improved after being reprimanded by MB",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Tabung Haji raih Anugerah Inspirasi Reformasi 2026",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2hMUVBJVXM1UV9CaTYtNEVwZUUzOGNPbFdscEkxczBqT2VnYld1NzJiM1FvWE5hUW15aENTNnFPUVpIdWF6amp0NENfcVQ4TW83RmdpSDVVRHN4WkdXRlhDNUZKdUVHajRfMFBBZzllSTNvVGlLdU9vYm1pYThjSGZWbnNjRTQ5YldEb0xBRXViVndhYVVfVw?oc=5",
-      "outlet": "Astro Awani",
-      "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-20T03:40:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Tabung Haji wins Reformation Inspiration Award 2026",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "124 mangsa di PPS susulan banjir kilat di Nibong Tebal",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSG43c3BSazFKRGJLS3hDeXlWX01kR0piQkRCeFpGN0JhREZrd044N1FRbC0wRHBxR29lT29LR2FSSlpCeHNZcnVDNDIxMjNDVTB1SWZwUmFqNjZod2RDbnJLV0dCR0NmdFIwOUl0UEUxYi14blNvQngwZGNWRW9hUHJSaWZhbk4wQW9fWHpwOWtfWERpQTlHWUYxOHc1VWRINy1sM1lhQ2o0SHZRb0xQbzBLdFY4LWFjdnFyemVHdw?oc=5",
-      "outlet": "Berita Harian",
-      "outletUrl": "https://www.bharian.com.my",
-      "published": "2026-12-20T01:51:32.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "124 victims at PPS following flash floods in Nibong Tebal",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Skandal cip Nvidia: AS senarai hitam unit Megaspeed di Indonesia, 46 entiti lain",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ2Y4ZWphV3NDRkNlRUZrbmJUaXA1YWhvbGNkeTRyMERXR3Y0MWFZMVBWV1ZqamMxYWxQdXV3X09LRXNNMTdUVl9ldGZYOHJjZGVYMXY4Nml5TnlvZW82N3NwbTFYTUdRWjkwVkozXzBIUTZXcVU0YnBrRlNQc0JnZTBuQW95Zlo1cmlYUlpPRGI2SUZIUXJSRzBpd0tHU19yck00dWlLSzYzTS1xZGlWRE50Q19wZw?oc=5",
-      "outlet": "Astro Awani",
-      "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-20T04:23:51.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "Nvidia chip scandal: US blacklists Megaspeed unit in Indonesia, 46 other entities",
-      "about": [
-        "US",
-        "ID"
-      ]
-    },
-    {
-      "title": "Melania Trump tuntut ahli Kongres mohon maaf susulan dakwaan berkaitan Epstein",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcVZHVnlvbElxZWgtRzR1elZVcGNaM1h0Y1diWUxQYjFrLUZWcU9aeFF0dWs1Ulh6Q1dQOF9OeG5BaDZhTWg1b25SWXI4TVhvanhLcXF1WGdMYjZ2ZUVUaC05dkxFQ1ZsU0NfbzZSTEFiUUpPME9acWZOR1k1R19vZGZhejlvRUVkeDMzSzdjZWtMXy1hYXVwajhqQnU4Qi1vMm90bWloMVBXY2FaSWFZRkVUS2dkbGZrTXc?oc=5",
-      "outlet": "Astro Awani",
-      "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-20T03:20:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Melania Trump demands congressmen apologise over claims linked to Epstein",
-      "about": [
-        "US"
-      ]
-    },
-    {
-      "title": "Munoz gesa JDT jangan dabik dada",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5waDh3Zm5DRFJlOFljeW12RzRUUkxDV0YydnVJTzVaazl3WE5fR2F3dUtoeVdtaEpfRmoySVpyb0RFMjVBUF82VW84SVlkcm5JZ1JZU3dQN3d6aEZkX2pTQmRNVVlrRFFDeDdYUVFPblkxcVZ1WWFZdQ?oc=5",
-      "outlet": "Kosmo Online",
-      "outletUrl": "https://www.kosmo.com.my",
-      "published": "2026-12-20T01:30:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Munoz urges JDT not to boast",
-      "about": [
-        "MY"
-      ]
-    },
-    {
-      "title": "Angka korban letupan lombong India meningkat, keluarga berang",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWh4cDFvMXNfTy1uUmZLVTBJUmtyamVOcG5ycDc4VUs3S0tsTTlXSGFnMXhjT291OS1aaXVqSTdnZmFOd0R0UzBRWVlPbUkzY3pOQlVsZ3MtNUdoWWFvQ0xvX0ZFNXF4LVF5NHZzMThVWU9CQVJXTWhnR0M4ZUdaZzFmc3JnelVoSlJwVmpIQ1BoaTZZWkpic19Oc1J0NU9OcWhIeE82ejBNOUE?oc=5",
+      "title": "Wan Rosdy jawab kenyataan Fuziah berhubung kerajaan Pahang",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbW5GMGthU1ZMTVJZVjFHeEcyV0F1eDdreFhYb1ZaUTIySnJSX1ZqVS1CMkhhMFBCRlYxZHdiNW42QjFuVF9EUFVuMWd1YzVxaE1CWEUwYzRnRmhzYk5NM28zNEpKUmJFTTNfeFNFblBzZk9LX25fNHFXYWRSZWFOMUF5OG1MVVZMOWF5V1ZkaXV6d1V4dzJ5aW01bDd1b21uTE1kZg?oc=5",
       "outlet": "Utusan Malaysia",
       "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T03:00:00.000Z",
+      "published": "2026-12-20T06:43:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Death toll from India mine explosion rises, families angry",
-      "about": [
-        "IN"
-      ]
-    },
-    {
-      "title": "Fasa baharu ancaman siber: penjenayah guna AI lancar serangan lebih agresif",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlNpSk1YQk5DYUs1eGJiQUV2ZVBOWFZPOTl1OENUUndDeFR6M01NVldxa2JyWHNNNkYyVVB2YjFEM1FxdGR0UzFqVkx6eFc5dzd6OUdQeDFsRHdjRElNd205cU5TckVzY0IxZDI2Rk5leXd1dVROT1poV1BGX0I3dXpMdXRhRU9Bd2JwcmwzckJxQVNQVERwaURBa3NVcC1RaG9XcGRydDZsOWFUZVNBMEdoZEtnaDRtWkVYZm9UY21GQXfSAcgBQVVfeXFMTjdJbnFKSkFVNmNNWXhqTklUUk1MNEVYZV9RaGFGTVQ1bUVnZTBhMVd4bUl2YjVXVk5FRkxYeER5QVZqb09BVlFfZTludzFpcWRfN0lkcEtFTkFqdi1aQUhvYnVrN0ZRZmtxVlJSUlUxWmFMekpTaTFtdHZNWnc5dVU4NW1tWGpFcUNDdkpaWU5STW5iLWk0ZnF0NW9xMEtSX2wtdkpFSjFla29HbEtXU2lvaC1sOTZJT1FKdUZQUU9iMWI5YTE0LVg?oc=5",
-      "outlet": "Harian Metro",
-      "outletUrl": "https://www.hmetro.com.my",
-      "published": "2026-12-20T03:16:53.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "New phase of cyber threats: criminals use AI to launch more aggressive attacks",
-      "about": []
-    },
-    {
-      "title": "Asia Tenggara lubuk baharu Russia rekrut tentera",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2lBdE96akRZSVBpb0FpRnVKTnMxdE1FQWEwclZoVnpyRzJkZFdiZFQxak8xZDNSYTZKQzQ3MnZ0S19tZldwM1cyQjBHSzBocEQtM3c1VWNIVVd5R1lQY1RBV1lBVUpiUW5TdGljSG1uU2dSQ2xzSG05MDUwUUV2VmFwalJEMnp0VWdSQ0FRWTFSOTVJLXc?oc=5",
-      "outlet": "Utusan Malaysia",
-      "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T02:30:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Southeast Asia a new hunting ground for Russia's military recruitment",
-      "about": [
-        "RU"
-      ]
-    },
-    {
-      "title": "Protes kos sara hidup di Perancis, puluhan individu ditahan",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEFLSy14S2RFSVMwSWZQMDF4YmNqM1BGV1RuUmRLRldzSGJhejRXb2wwNG5oc3lxQk9aWGZxN25ibmpIOFE4YjcxLXZQVG5RVWRqeGFNdjhHbVFxbHMyRlA0TUMxRjdSbGZSa2xBY0dSRmtyck1KT1lORjF2eERGVEVLT1ljZzBUVXBmU1ZxeE40MlFvNG9FWEYxT1hMaEJuUW8yd01BdHJBZVZpRjBBT2lMclN4MjRQWGE5SEpETFNveGtTbmFv0gG6AUFVX3lxTE9LUXpyX2E5dV9zcHJhMWdlM1RnWTJ3M2hISWpieC1VNXVDbk5JcDhqXzhOeEJtcXlSWjVfd0JUV0RPZ1pTa1VCWjEzdWZubk5IN213VkJ1YUtEbG9wdHRDMWpBTmFoaC1jU1ItME84VndBZG9mSm5oeTBIbzBlcDdmTzVhVXhlZW0wYy1kMnZIbzBZUUdpM01sR2RQQlBGYlZDOU80Z1lmMnk2SnRUSkdvMEVnNGdBNlZOQQ?oc=5",
-      "outlet": "Harian Metro",
-      "outletUrl": "https://www.hmetro.com.my",
-      "published": "2026-12-20T02:00:49.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Protests over cost of living in France, dozens detained",
-      "about": [
-        "FR"
-      ]
-    },
-    {
-      "title": "Malaysia perlu pelbagai sumber pertumbuhan ekonomi melangkaui sektor AI, semikonduktor",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFdIYkdVZ3pKTDdKTzI4RDB2RE0zV0xoeFdlb3pzUDNoVEE5YmREQWNrbGs5ZDNTaXpDM0x0UVg0RFFiUTMxcVc4WGpKY3dwSDJvM3UtQk1xUHpUdGUzTXVWbVVUVk12QXJwZTZYZnVsQ08zeWE0T2ljUFR0T0Jpa1J0MEVOc0xZRE5vUG5MQzVkS2xrT1NrTkl3d3BseGZEcUVINE5PclZJbG50ZmpxNC0zMEViNmpIOWZsNUl0V09Ua3JJUFhB?oc=5",
-      "outlet": "Astro Awani",
-      "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-19T20:30:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Malaysia needs multiple sources of economic growth beyond the AI and semiconductor sectors",
+      "en": "Wan Rosdy responds to Fuziah's statement regarding Pahang government",
       "about": [
         "MY"
       ]
     },
     {
-      "title": "50,000 berhimpun protes dasar ketenteraan kerajaan di Tokyo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSnBzdEczSVZPcWVCQk8zOVVRckdteGJWNnNfSHQxZ0FRS0N3cjJ5akhqT2R6cGtwTlFfdDU3c1c1aWE5VXJaVE00aWdwQjd2WmtuRTVCaVJJbXdwa3lkclNJOXlLWVNXZFFnSnFiSmZ1bG8wTnpXazV5T2syZDFZQWthNUxUNjFUSzk3ZkNLSEVBSWZtSDQzVUw5X0tjUmhXN1VobW5xYlk5dXNDWjNFVFRB0gG3AUFVX3lxTE5jaDNYdGxpdXNaOHZLaElPQWtJUUJHcHM2Z1d2QWR4ajg1cjV4cU9uWHZfVkkwVUVOWXc4OXJ1RjIzY29ueVU4QndHNkJkanZER3pZTHgtSjRlZF9WNVZlY2p1a0ZlZUx6RTRBdGRQZTY3dTVMZDU5MWlUQS10bWtMSzh2Um5OMk5NaWhsUWRBSjllM1VBR0dNaHBLa3BIRTY4eS1BREN3ZjgtS2lOTzBEcXM5QkNWRQ?oc=5",
-      "outlet": "Berita Harian",
-      "outletUrl": "https://www.bharian.com.my",
-      "published": "2026-12-20T01:30:09.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "50,000 gather in Tokyo to protest government's military policy",
-      "about": [
-        "JP"
-      ]
-    },
-    {
-      "title": "Houthi dakwa serang tiga stesen janakuasa di barat daya Arab Saudi",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ01JdUhUSW51VklWcnJRaDBYbzJLZVMtZm94dVpSZ2xBVkdTVE5ZR0RJZjhpWFhuWkNYUW54cXd2VmJJNF9tV2RCbmlKaVpGdzBFVmFGWlNibFRhRmM2T01qdmN3Tk85cjdEaFExTF9DM2pCX2VqZFE4dFNMeHM2MG90NHpaZWQ1RDY5QjExUzVsZDE4VktLN1hGRVJibmlSZEhLOHduaWhrdEtKS1VFc0gzaTIwRC1hUmNwUdIBwgFBVV95cUxQRThKNzRfN3JNM0YwYnRSdFBhUmlfSlVpMlpEM2U4dEZ3ajQ4ZnNUY0Q2NndiSUgyRDczckJtOEhHTmFBUmo3ZGFPdE4yUE1nbkNFRHFoTnRidHVGbGgwQm05NmlTY1hmZlJJS3FSZVhCdXZNeVh0NWZGWExPUWxJcnFhMXV4bHhsSl9hTFQtYzNJaGdGN1hndUU1d25vNDJJN1poWjFrZnp1a25xV1ZsajhZdk1rLW00bU5HOEdKTTQzdw?oc=5",
-      "outlet": "Harian Metro",
-      "outletUrl": "https://www.hmetro.com.my",
-      "published": "2026-12-20T00:30:23.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Houthis claim attack on three power stations in southwestern Saudi Arabia",
-      "about": [
-        "SA",
-        "YE"
-      ]
-    },
-    {
-      "title": "Anwar hargai sokongan Sabah, Sarawak pertahan Kerajaan Perpaduan",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDBYaC1jb0w2bzdoa1otejdsbHJJMkJrNnpndWxWZGpVdFlIM3M0TEhVSE9HY0g0d2JsQ0d3QU53Q0FrZGtlaUk0MXBPM1pZR0dHOHpZeUVuUFFORHN5YXZzdjd5eVNTNndYdGlMZU9TZkc4eWtOcjlQbzZiX3hYRmRwbUhydVNZWGxzWUEzWDIwSVd6U2dOMHhpQUZiMG92Mm1tYzd5YlI?oc=5",
+      "title": "Melaka perkemas agihan zakat menerusi 60 skim bantuan pada 2027 - Ab Rauf",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQktsWG5NRnRlWFNOV25jbGlndkhrLTB3blJWZHk5bkpfNFN2dWZTXzZMWFA3ZkFFVU5LZDBDU1A5R3gxUWo5YUk0MEdCNW5zQnVPc3hwYXM1OUpuTzdqM2dLX0ZhRkhpT2xxSThSM0V3WHpORGtEMzJidlRzaW11RFRaRjNyeXVKSWRubkpiczQzX1p1UU8tcVVFYzI1NVNBOHd6cVpsY2VCTmx2b2RGMUdqcVg?oc=5",
       "outlet": "Astro Awani",
       "outletUrl": "https://www.astroawani.com",
-      "published": "2026-12-19T08:40:00.000Z",
-      "outlets": 5,
+      "published": "2026-12-20T07:00:00.000Z",
+      "outlets": 4,
       "trending": false,
-      "en": "Anwar appreciates support from Sabah, Sarawak to defend the Unity Government",
+      "en": "Melaka to streamline zakat distribution through 60 aid schemes in 2027 - Ab Rauf",
       "about": [
         "MY"
-      ]
-    },
-    {
-      "title": "Tayangan filem Dune: Part Three dibatalkan di China isu kostum Dalai Lama",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnNNWXdxOGJ4aU5pNk41bV9CNUlmMVA3Vmk2VHlmaGVOX2hQVkpXMUxKYVl3T0xWX1hPV2RYLUV5VlRubVd3c0M2R3hvczF4OEo0N1JaVXd5bzY4WDBzVkRZUHhQYUN3MkpNOVJHdUt5OWY0NEdIZWQ1dkpaRk1SR3RMZXR4X1luT3dKcWt0QnNsWWpWM1QwRElZMzVBTlV2Rmc0Sm5yeTJwNXYxcjBpcEhYbzF5dkZ1NGs0?oc=5",
-      "outlet": "Utusan Malaysia",
-      "outletUrl": "https://www.utusan.com.my",
-      "published": "2026-12-20T05:00:00.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "Screening of Dune: Part Three cancelled in China over Dalai Lama costume issue",
-      "about": [
-        "CN"
       ]
     }
   ]

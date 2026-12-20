@@ -1,142 +1,197 @@
 {
   "eonet-volcano-eonet-27010": {
-    "at": "2026-12-18T08:48:36.168Z",
+    "at": "2026-12-20T12:56:27.126Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "",
+    "summary": "The Karangetang volcano on Siau Island, Sangihe Islands, North Sulawesi, Indonesia, is in eruption. The Smithsonian/USGS dates the current eruption phase to 12 July 2026. Plumes rose up to 400 m above the summit as of 19 December 2026. Alert level was lowered to Advisory on 14 December according to USGS, but the national status should be checked.",
     "ongoing": true,
-    "places": [],
-    "figures": [],
-    "donation": [
+    "places": [
       {
-        "url": "https://donasi.pmi.or.id/",
-        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
-        "kind": "society",
-        "note": "General Indonesian Red Cross donation fund, not tied to this eruption.",
-        "specific": false
+        "name": "Siau Island",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "site",
+        "impact": "Volcano eruption site; ongoing eruption"
       }
     ],
-    "sources": [],
+    "figures": [
+      {
+        "label": "Ash plume height",
+        "value": "about 1,000 m above the crater",
+        "sourceName": "antaranews.com",
+        "sourceUrl": "https://www.antaranews.com/berita/5907715/gunung-karangetang-kembali-erupsi-debu-letusan-condong-ke-selatan"
+      },
+      {
+        "label": "Incandescent material height",
+        "value": "500-700 m",
+        "sourceName": "volcano.si.edu",
+        "sourceUrl": "https://volcano.si.edu/reports_weekly.cfm"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/volcano-activity/news/452546/Volcanic-activity-worldwide-19-Dec-2026-Santiaguito-volcano-Fuego-Popocatepetl-Merapi-Semeru-.html",
+        "title": "Volcanic activity worldwide 19 Dec 2026: Santiaguito volcano, Fuego, Popocatépetl, Merapi, Semeru, ..."
+      },
+      {
+        "name": "volcano.si.edu",
+        "url": "https://volcano.si.edu/reports_weekly.cfm",
+        "title": "Global Volcanism Program"
+      },
+      {
+        "name": "news.detik.com",
+        "url": "https://news.detik.com/berita/d-8799947/gunung-karangetang-sulut-erupsi",
+        "title": "Gunung Karangetang Sulut Erupsi"
+      }
+    ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-20T05:36:48.928Z",
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-20T12:56:27.126Z",
+    "directSearched": "2026-12-20T12:56:27.126Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-20T12:56:27.126Z"
   },
   "eonet-volcano-eonet-27068": {
-    "at": "2026-12-18T08:48:36.168Z",
+    "at": "2026-12-20T12:56:27.126Z",
     "model": "claude-haiku-5-5",
-    "searches": 1,
-    "summary": "Yasur Volcano on Tanna Island, Vanuatu, is listed in an alert feed with a start date of 30 November 2026. Monitoring sources show the eruption continuing as of mid-November 2026. No source reports a new eruption on that date, and no news, government or aid reports were found. Alert Level 2 was recorded in February 2026; no later alert level was found.",
+    "searches": 4,
+    "summary": "Yasur Volcano on Tanna Island, Vanuatu, has been erupting since 30 November 2026 according to the alert feed, though sources describe near-continuous activity for centuries. A yasur.com page checked 29 November 2026 listed it as ongoing at Level 2 (major unrest). A VolcanoDiscovery advisory reported an ash plume to 3,000 ft on 26 October. No official status for December 2026 was found. No deaths, damage or evacuations were reported.",
     "ongoing": true,
     "places": [
       {
         "name": "Yasur Volcano",
+        "admin": "Tanna Province",
         "country": "VU",
         "kind": "site",
-        "impact": "Continuing eruption; alert Level 2 in February"
+        "impact": "Hazard area in Danger Zone A, about 600 m from vents"
       }
     ],
     "figures": [],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "yasur.com",
+        "url": "https://yasur.com/volcano.html",
+        "title": "Inside Yasur volcano"
+      },
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/yasur.html",
+        "title": "Yasur Volcano, Tanna Island, Vanuatu: Facts & Information"
+      },
+      {
+        "name": "yasur.com",
+        "url": "https://www.yasur.com/eruptions.html",
+        "title": "Yasur Volcano Eruption History, Vanuatu"
+      }
+    ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-20T05:36:48.928Z",
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-20T12:56:27.126Z",
+    "directSearched": "2026-12-20T12:56:27.126Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-20T12:56:27.126Z"
   },
   "eonet-volcano-eonet-27071": {
-    "at": "2026-12-18T08:48:36.168Z",
+    "at": "2026-12-20T12:56:27.126Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Anak Krakatau volcano in the Sunda Strait, Indonesia, has been active since June 2026 according to Volcano Live, with a major 25-hour eruption in early September. Eight people were reported missing in September, and flight disruption affected over 300,000 passengers. The latest report found, dated 26 November 2026, describes a plume up to 50 m high. No later report was found, and sources conflict on alert level and exclusion zone.",
+    "searches": 4,
+    "summary": "The Anak Krakatau volcano in Indonesia erupted from 4 September 2026. Ash fell in Banten and the Jakarta area, air travel was disrupted, and 8 people were reported missing. PVMBG kept Alert Level III. The latest sources found are from late November; whether activity continues on 20 December is not reported.",
     "ongoing": true,
     "places": [
       {
-        "name": "Anak Krakatau cone",
+        "name": "Lampung Selatan",
+        "admin": "Lampung",
         "country": "ID",
-        "kind": "site",
-        "impact": "Plume up to 50 m on 26 November"
+        "kind": "district",
+        "impact": "Volcanic activity continuing, BNPB reported"
       },
       {
-        "name": "Krakatau caldera",
+        "name": "Tanggamus",
+        "admin": "Lampung",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Volcanic effects monitored by BNPB"
+      },
+      {
+        "name": "Pandeglang",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Volcanic effects monitored by BNPB"
+      },
+      {
+        "name": "Soekarno-Hatta International Airport",
         "country": "ID",
         "kind": "site",
-        "impact": "Eruptive activity; restrictions apply nearby"
+        "impact": "Volcanic ash detected"
       },
       {
         "name": "Jakarta",
         "country": "ID",
         "kind": "city",
-        "impact": "Affected by September ash fall"
+        "impact": "Field-confirmed volcanic ash"
       },
       {
-        "name": "West Java",
+        "name": "Depok",
         "country": "ID",
-        "kind": "region",
-        "impact": "Affected by September ash fall"
+        "kind": "city",
+        "impact": "Field-confirmed volcanic ash"
       },
       {
-        "name": "Banten coast",
-        "admin": "Banten",
+        "name": "Bogor",
         "country": "ID",
-        "kind": "region",
-        "impact": "Named in PVMBG appeal for calm"
-      },
-      {
-        "name": "Lampung coast",
-        "admin": "Lampung",
-        "country": "ID",
-        "kind": "region",
-        "impact": "Named in PVMBG appeal for calm"
+        "kind": "city",
+        "impact": "Field-confirmed volcanic ash"
       }
     ],
     "figures": [
       {
         "label": "Missing",
-        "value": "Eight people",
+        "value": "8 people",
         "sourceName": "earthsky.org",
         "sourceUrl": "https://earthsky.org/todays-image/anak-krakatau-erupts-indonesia-september-2026/"
       },
       {
-        "label": "Passengers affected by flight disruption",
-        "value": "More than 300,000 passengers",
+        "label": "Passengers affected",
+        "value": "more than 300,000 passengers",
         "sourceName": "theconversation.com",
         "sourceUrl": "https://theconversation.com/anak-krakatau-is-erupting-in-1883-krakatau-was-devastating-could-that-happen-again-291363"
-      },
-      {
-        "label": "Stranded",
-        "value": "340,000 stranded",
-        "sourceName": "science.nasa.gov",
-        "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/anak-krakatau-rumbles-again/"
       }
     ],
     "donation": [],
-    "sources": [],
-    "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-20T05:36:48.928Z",
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
-    "direct": [
+    "sources": [
       {
-        "url": "https://www.rumahzakat.org/bantuan-donasi-erupsi-anak-krakatau/",
-        "org": "Rumah Zakat",
-        "kind": "local",
-        "note": "Survivors of the Anak Krakatau eruption, delivered by field teams.",
-        "title": "Darurat Erupsi Anak Krakatau : Donasi Sekarang Di Sini!",
-        "published": "2026-09-08T08:48:36.168Z"
+        "name": "volcano.si.edu",
+        "url": "https://volcano.si.edu/volcano.cfm?vn=262000",
+        "title": "Global Volcanism Program"
       },
       {
-        "url": "https://www.bkprmi.id/dpp-bkprmi-serukan-doa-dan-solidaritas-untuk-masyarakat-terdampak-erupsi-gunung-anak-krakatau/",
-        "org": "DPP BKPRMI",
-        "kind": "local",
-        "note": "People affected by the Anak Krakatau eruption, via BKPRMI Peduli fund.",
-        "title": "DPP BKPRMI Serukan Doa dan Solidaritas untuk Masyarakat Terdampak Erupsi Gunung Anak Krakatau",
-        "published": "2026-09-07T08:48:36.168Z"
+        "name": "journalarta.com",
+        "url": "https://journalarta.com/en/2026/11/11/anak-krakatau-eruptions-pause-monitoring-continues/",
+        "title": "Anak Krakatau Eruption Ends but Alert Level III Stays"
+      },
+      {
+        "name": "bnpb.go.id",
+        "url": "https://www.bnpb.go.id/berita/erupsi-menerus-gunung-anak-krakatau-disertai-dentuman-bnpb-imbau-masyarakat-tetap-tenang-dan-waspada",
+        "title": "<p>Aktivitas vulkanik Gunung Anak Krakatau di Kab. Lampung Selatan,masih berlangsung.</p>"
+      },
+      {
+        "name": "reliefweb.int",
+        "url": "https://reliefweb.int/report/indonesia/indonesian-humanitarian-coordination-platform-flash-update-no-1-anak-krakatau-eruption-volcanic-ashfall-and-concurrent-forest-fire-haze-situation-6-september-2026",
+        "title": "Indonesian Humanitarian Coordination Platform: Flash Update No. 1 - Anak Krakatau Eruption, Volcanic Ashfall and Concurrent Forest Fire & Haze Situation (6…"
+      },
+      {
+        "name": "theconversation.com",
+        "url": "https://theconversation.com/anak-krakatau-is-erupting-in-1883-krakatau-was-devastating-could-that-happen-again-291363",
+        "title": "Anak Krakatau is erupting. In 1883, Krakatau was devastating"
       }
-    ]
+    ],
+    "membersHash": "eonet|ID#f6ab53d7",
+    "donationSearched": "2026-12-20T12:56:27.126Z",
+    "directSearched": "2026-12-20T12:56:27.126Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-20T12:56:27.126Z"
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-19T20:13:58.542Z",
@@ -230,7 +285,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2
@@ -306,7 +361,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2,
@@ -407,7 +462,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2
@@ -507,7 +562,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,SV#816b6171",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2,
@@ -522,137 +577,110 @@
     ]
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-18T08:48:36.168Z",
+    "at": "2026-12-20T12:56:27.126Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought affecting parts of East Africa and the Sahel has been reported since September 2025, with a JRC assessment in February 2026 citing an estimated 4.6 million people affected across the region as of January 2026. An October 2026 crop report describes the driest June to September on record in some areas. Reports on the current status of the drought as of December 2026 were not found.",
+    "searches": 4,
+    "summary": "A drought affecting East Africa and parts of the Sahel began on 21 May 2026 and is ongoing as of 14 December 2026. FEWS NET reports October to December 2026 rainfall deficits across much of East Africa, and NOAA reported dryness in western Eastern Africa on 26 November 2026. IFRC estimates six million people in Ethiopia have been affected by drought.",
     "ongoing": true,
     "places": [
       {
-        "name": "Southeastern Ethiopia",
+        "name": "Amhara",
         "country": "ET",
         "kind": "region",
-        "impact": "drought harming crops, livestock and food security"
+        "impact": "drought-affected woredas (IFRC)"
       },
       {
-        "name": "East Hararghe",
-        "admin": "Oromia",
+        "name": "Oromia",
         "country": "ET",
-        "kind": "district",
-        "impact": "drought-related production losses of 54%"
-      },
-      {
-        "name": "West Hararghe",
-        "admin": "Oromia",
-        "country": "ET",
-        "kind": "district",
-        "impact": "drought-related production losses of 34%"
-      },
-      {
-        "name": "Marsabit",
-        "country": "KE",
         "kind": "region",
-        "impact": "drought conditions named in IFRC update"
+        "impact": "drought-affected woredas (IFRC)"
+      },
+      {
+        "name": "Tigray",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected woredas (IFRC)"
+      },
+      {
+        "name": "South Ethiopia",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected woredas (IFRC)"
+      },
+      {
+        "name": "Afar",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected woredas (IFRC)"
+      },
+      {
+        "name": "Sidama",
+        "country": "ET",
+        "kind": "region",
+        "impact": "drought-affected woredas (IFRC)"
       }
     ],
     "figures": [
       {
         "label": "People affected",
-        "value": "an estimated 4.6 million people",
-        "sourceName": "joint-research-centre.ec.europa.eu",
-        "sourceUrl": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/severe-drought-hits-east-africa-driving-potential-humanitarian-crisis-2026-02-10_en"
+        "value": "six million people",
+        "sourceName": "allafrica.com",
+        "sourceUrl": "https://allafrica.com/stories/202612110081.html"
       },
       {
-        "label": "Displaced",
-        "value": "over 135,000",
-        "sourceName": "joint-research-centre.ec.europa.eu",
-        "sourceUrl": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/severe-drought-hits-east-africa-driving-potential-humanitarian-crisis-2026-02-10_en"
-      },
-      {
-        "label": "Food insecurity",
-        "value": "approximately 38 million people",
-        "sourceName": "joint-research-centre.ec.europa.eu",
-        "sourceUrl": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/drought-and-conflict-drive-acute-food-insecurity-east-africa-mixed-winter-cereal-prospects-middle-2026-03-05_en"
+        "label": "People in need",
+        "value": "9,110,488 people",
+        "sourceName": "allafrica.com",
+        "sourceUrl": "https://allafrica.com/stories/202612110081.html"
       }
     ],
     "donation": [
       {
-        "url": "https://donations.redcross.or.ke/home",
-        "org": "Kenya Red Cross Society",
-        "kind": "society",
-        "note": "General drought fund with a Kenya emergency appeal covering ASAL counties.",
-        "specific": false
-      },
-      {
-        "url": "https://www.ifrc.org/emergency/kenya-complex-emergency",
+        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
         "org": "IFRC",
         "kind": "society",
-        "note": "Kenya complex emergency appeal from 2025, covering drought and other hazards.",
+        "note": "IFRC emergency appeal page for Ethiopia's multi-hazard complex emergency; not specific to this drought.",
         "specific": false
       },
       {
-        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
-        "org": "IFRC for Ethiopian Red Cross Society",
+        "url": "https://donations.redcross.or.ke/home",
+        "org": "Kenya Red Cross",
         "kind": "society",
-        "note": "Multi-hazard Ethiopia complex emergency appeal, not drought-only.",
-        "specific": false
+        "note": "Donation page for the El Niño 2026 emergency appeal."
       }
     ],
     "sources": [
       {
-        "name": "peopledaily.digital",
-        "url": "https://peopledaily.digital/news/east-africa-drought-hit-crops-now-face-el-nino-flood-threat-report",
-        "title": "East Africa drought-hit crops now face El Niño flood threat"
+        "name": "fews.net",
+        "url": "https://fews.net/east-africa/seasonal-monitor/december-2026",
+        "title": "Highly variable October through December rainfall conditions across East Africa"
       },
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/severe-drought-hits-east-africa-driving-potential-humanitarian-crisis-2026-02-10_en",
-        "title": "Severe drought hits East Africa, driving a potential humanitarian crisis - Joint Research Centre"
+        "name": "cpc.ncep.noaa.gov",
+        "url": "https://www.cpc.ncep.noaa.gov/products/international/globalweatherhazard/Current.pdf",
+        "title": "November 26, 2026"
       },
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/drought-and-conflict-drive-acute-food-insecurity-east-africa-mixed-winter-cereal-prospects-middle-2026-03-05_en",
-        "title": "Drought and conflict drive acute food insecurity in East Africa; mixed winter cereal prospects for the Middle East - Joint Research Centre"
+        "name": "allafrica.com",
+        "url": "https://allafrica.com/stories/202612110081.html",
+        "title": "Ethiopia: Six Million Ethiopians Affected By Drought, More Than 9.1 Million Face Overlapping Humanitarian Risks - IFRC - allAfrica.com"
       },
       {
-        "name": "go-api.ifrc.org",
-        "url": "https://go-api.ifrc.org/api/downloadfile/93652/MDRKE068%20OU2",
-        "title": "1 OPERATION UPDATE Kenya| Complex Emergency Emergency appeal №: MDRKE068"
+        "name": "donations.redcross.or.ke",
+        "url": "https://donations.redcross.or.ke/home",
+        "title": "Kenya Red Cross"
       },
       {
-        "name": "oxfam.org.nz",
-        "url": "https://www.oxfam.org.nz/news-media/media-releases/east-africa-drought-crisis-oxfam-warning/",
-        "title": "East Africa Drought Pushes Millions to Crisis - Oxfam Aotearoa"
-      },
-      {
-        "name": "openaccessgovernment.org",
-        "url": "https://www.openaccessgovernment.org/severe-drought-pushes-east-africa-towards-a-humanitarian-emergency/204878/",
-        "title": "Severe drought pushes East Africa towards a humanitarian emergency"
+        "name": "oxfam.org",
+        "url": "https://www.oxfam.org/en/press-releases/millions-people-across-somalia-kenya-and-ethiopia-facing-drought-crisis-cost-water",
+        "title": "Millions of people across Somalia, Kenya and Ethiopia facing drought crisis, as cost of water increases by 2000% in worst hit areas - Oxfam"
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-20T05:36:48.928Z",
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
+    "donationSearched": "2026-12-20T12:56:27.126Z",
+    "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
-        "org": "Islamic Relief",
-        "kind": "local",
-        "note": "Food, clean water and family support in Kenya, Somalia and Ethiopia.",
-        "title": "Donate to East Africa Emergency Appeal",
-        "published": "2026-10-07T08:48:36.168Z"
-      },
-      {
-        "url": "https://www.concern.net/donate/east-africa-drought-appeal",
-        "org": "Concern Worldwide",
-        "kind": "local",
-        "note": "Therapeutic food, medicines, water and cash aid in Kenya, Somalia and Ethiopia.",
-        "title": "East Africa Drought Appeal - Social",
-        "published": "2026-02-05T08:48:36.168Z"
-      }
-    ]
+    "seen": "2026-12-20T12:56:27.126Z"
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-18T22:30:24.168Z",
@@ -719,7 +747,7 @@
       }
     ],
     "membersHash": "gdacs,news,usgs|JP,RU#0cc84f11",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-18T22:30:24.168Z",
     "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2
@@ -818,7 +846,7 @@
       }
     ],
     "membersHash": "gdacs,news,usgs|TR#fdc903e7",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T23:32:52.483Z",
     "directSearched": "2026-12-19T23:32:52.483Z",
     "directSearchVersion": 2
@@ -912,7 +940,7 @@
       }
     ],
     "membersHash": "gdacs,news|EC#8f55d58d",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T08:24:43.135Z",
     "directSearched": "2026-12-19T08:24:43.135Z",
     "directSearchVersion": 2
@@ -1178,7 +1206,7 @@
       }
     ],
     "membersHash": "gdacs,news|PE#806d6b2a",
-    "seen": "2026-12-19T08:24:43.135Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T01:45:56.986Z",
     "directSearched": "2026-12-19T01:45:56.986Z",
     "directSearchVersion": 2
@@ -1825,7 +1853,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -2324,7 +2352,7 @@
       }
     ],
     "membersHash": "gdacs,news|PY#0e5d6d4a",
-    "seen": "2026-12-20T05:36:48.928Z",
+    "seen": "2026-12-20T12:56:27.126Z",
     "donationSearched": "2026-12-19T23:32:52.483Z",
     "directSearched": "2026-12-19T23:32:52.483Z",
     "directSearchVersion": 2
@@ -2704,10 +2732,10 @@
     "membersHash": "usgs|CN#f680cf42"
   },
   "usgs-earthquake-us7000u61t": {
-    "at": "2026-12-18T08:48:36.168Z",
+    "at": "2026-12-20T12:56:27.126Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A magnitude 5.4 earthquake (USGS; China Earthquake Networks Center rated it 5.8) struck Huining County, Baiyin city, Gansu, China, on 14 December 2026 local time. Search and rescue was under way on 14 December. Displaced residents were sheltering in tents on 16 December, and 500 prefabricated housing units were dispatched. Reported deaths were 62 as of 16 December per state media, with 64 in an undated report. Whether search and rescue has ended is not reported.",
+    "searches": 3,
+    "summary": "A magnitude 5.4 (USGS) earthquake struck Huining County, Baiyin City, Gansu Province, China, early on 14 December 2026; China's earthquake agency gives 5.8. State media report at least 62 deaths, 60 in Gansu and 2 in Ningxia. Search and rescue was largely completed by the night of 14 December. As of 17 December, displaced residents were still in tents and relief was arriving. No later reports were found.",
     "ongoing": true,
     "places": [
       {
@@ -2715,70 +2743,87 @@
         "admin": "Gansu",
         "country": "CN",
         "kind": "district",
-        "impact": "Epicentre; houses collapsed or damaged, people trapped"
+        "impact": "Epicentre; houses collapsed"
       },
       {
-        "name": "Pingtouchuan",
+        "name": "Laojunpo",
         "admin": "Gansu",
         "country": "CN",
         "kind": "town",
-        "impact": "Injured resident transferred; damage not reported"
+        "impact": "Residential buildings collapsed"
       },
       {
         "name": "Xiji County",
-        "admin": "Ningxia",
+        "admin": "Ningxia Hui Autonomous Region",
         "country": "CN",
         "kind": "district",
-        "impact": "2 killed, injured people, some houses damaged"
+        "impact": "Two deaths and one injury"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "62",
+        "value": "at least 62",
         "sourceName": "natureworldnews.com",
         "sourceUrl": "https://www.natureworldnews.com/articles/74562/20261216/gansu-earthquake-death-toll-rises-62-survivors-face-freezing-conditions.htm"
       },
       {
         "label": "Injured",
-        "value": "121",
-        "sourceName": "bernama.com",
-        "sourceUrl": "https://www.bernama.com/en/world/news.php?id=2647911"
-      },
-      {
-        "label": "Houses damaged or destroyed",
-        "value": "6,380",
-        "sourceName": "upi.com",
-        "sourceUrl": "https://www.upi.com/Top_News/World-News/2026/12/14/northwestern-Gansu-earthquake/7091797215903"
+        "value": "116 in Gansu and 5 in Ningxia",
+        "sourceName": "natureworldnews.com",
+        "sourceUrl": "https://www.natureworldnews.com/articles/74562/20261216/gansu-earthquake-death-toll-rises-62-survivors-face-freezing-conditions.htm"
       },
       {
         "label": "Displaced",
-        "value": "more than 7,500",
+        "value": "more than 7,500 people",
         "sourceName": "watchers.news",
         "sourceUrl": "https://watchers.news/2026/12/15/gansu-earthquake-snow-freezing-temperatures/"
       },
       {
-        "label": "People affected",
-        "value": "238,900",
+        "label": "Houses damaged or destroyed",
+        "value": "9,208 in Huining County",
         "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Xiji_earthquake"
       }
     ],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "time.com",
+        "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/",
+        "title": "What to Know About the Deadly Earthquake in China"
+      },
+      {
+        "name": "geologyscience.com",
+        "url": "https://geologyscience.com/geology-news/gansu-huining-china-earthquake-december-14-2026/",
+        "title": "Gansu Earthquake: M5.8 CENC, Mw 5.4 USGS — December 2026"
+      },
+      {
+        "name": "beinsure.com",
+        "url": "https://beinsure.com/news/china-earthquake-kills-16-injures-dozens/",
+        "title": "China earthquake kills 16 and injures dozens in Gansu and Ningxia"
+      }
+    ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-20T05:36:48.928Z",
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.cswef.org/index.php/cswef/news/detail/id/1779.html",
         "org": "China Social Welfare Foundation (中国社会福利基金会)",
         "kind": "local",
-        "note": "Winter shelter, relocation allowances, medical and funeral aid, and repair of homes, schools, clinics in Huining.",
+        "note": "Winter shelter for displaced families and rebuilding aid after Huining quake.",
         "title": "驰援甘肃会宁5.8级地震募捐倡议书-中国社会福利基金会"
+      },
+      {
+        "url": "https://www.csaf.org.cn/content/2489",
+        "org": "China Social Assistance Foundation (中华社会救助基金会)",
+        "kind": "local",
+        "note": "Emergency prefab shelters sent to Huining quake zone, funded by donations.",
+        "title": "中华社会救助基金会"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-20T12:56:27.126Z",
+    "directSearched": "2026-12-20T12:56:27.126Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-20T12:56:27.126Z"
   }
 }
