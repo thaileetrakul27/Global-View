@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T23:32:52.483Z",
+  "updated": "2026-12-20T05:36:48.928Z",
   "fetched": {
-    "societies": "2026-12-19T23:32:52.483Z",
-    "uncr": "2026-12-19T23:32:52.483Z"
+    "societies": "2026-12-20T05:36:48.928Z",
+    "uncr": "2026-12-20T05:36:48.928Z"
   },
   "societies": {
     "AF": {
@@ -2570,37 +2570,12 @@
         "https://trcs.or.tz/"
       ]
     },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-19T01:45:56.986Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
     "unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
       "checked": "2026-12-19T01:45:56.986Z",
       "chain": [
         "https://www.unocha.org/publications/report/honduras/honduras-drought-flash-appeal-sep-2026"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-19T01:45:56.986Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-19T01:45:56.986Z",
-      "chain": [
-        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
       ]
     },
     "cruzroja.org.ec": {
@@ -2711,36 +2686,69 @@
     "bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi": {
       "ok": true,
       "reason": "donation word \"bağış*\"",
+      "checked": "2026-12-19T23:32:52.483Z",
       "chain": [
         "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi"
-      ],
-      "checked": "2026-12-19T23:32:52.483Z"
+      ]
     },
     "unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-19T23:32:52.483Z",
       "chain": [
         "https://www.unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
-      ],
-      "checked": "2026-12-19T23:32:52.483Z"
+      ]
     },
     "cruzrojaboliviana.org.bo": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-19T23:32:52.483Z",
       "chain": [
         "https://cruzrojaboliviana.org.bo/"
       ],
-      "blocked": true,
-      "checked": "2026-12-19T23:32:52.483Z"
+      "blocked": true
     },
     "ifrc.org/emergency/nepal-flash-floods-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-19T23:32:52.483Z",
       "chain": [
         "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
       ],
+      "blocked": true
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-20T05:36:48.928Z"
+    },
+    "kizilay.org.tr": {
+      "ok": true,
+      "reason": "donation word \"bağış*\"",
+      "chain": [
+        "https://www.kizilay.org.tr/"
+      ],
+      "checked": "2026-12-20T05:36:48.928Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
       "blocked": true,
-      "checked": "2026-12-19T23:32:52.483Z"
+      "checked": "2026-12-20T05:36:48.928Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-20T05:36:48.928Z"
     }
   }
 }
