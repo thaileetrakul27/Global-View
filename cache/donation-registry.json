@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T00:01:26.309Z",
+  "updated": "2026-12-21T06:15:06.171Z",
   "fetched": {
-    "societies": "2026-12-21T00:01:26.309Z",
-    "uncr": "2026-12-21T00:01:26.309Z"
+    "societies": "2026-12-21T06:15:06.171Z",
+    "uncr": "2026-12-21T06:15:06.171Z"
   },
   "societies": {
     "AF": {
@@ -2459,36 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "unicef.org/uganda/reports/united-nations-and-partners-appeal": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-14T00:16:37.164Z",
-      "chain": [
-        "https://www.unicef.org/uganda/reports/united-nations-and-partners-appeal"
-      ]
-    },
-    "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-12-14T00:16:37.164Z",
-      "chain": [
-        "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/"
-      ],
-      "place": "Nepal",
-      "name": "Oxfam GB",
-      "title": "Oxfam GB | Nepal Floods Appeal"
-    },
-    "local4:ifrc-flood-8073:childrenofadam.org/all-appeals/nepal-emergency": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-12-14T00:16:37.164Z",
-      "chain": [
-        "https://childrenofadam.org/all-appeals/nepal-emergency/"
-      ],
-      "place": "Nepal",
-      "name": "Children of Adam",
-      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
-    },
     "redcross.org.cn": {
       "ok": true,
       "reason": "donation word \"捐\"",
@@ -2630,37 +2600,12 @@
         "https://www.unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
       ]
     },
-    "croixrouge.bi": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-20T05:36:48.928Z",
-      "chain": [
-        "https://croixrouge.bi/"
-      ]
-    },
     "kizilay.org.tr": {
       "ok": true,
       "reason": "donation word \"bağış*\"",
       "checked": "2026-12-20T05:36:48.928Z",
       "chain": [
         "https://www.kizilay.org.tr/"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-20T05:36:48.928Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
-    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-20T05:36:48.928Z",
-      "chain": [
-        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
       ]
     },
     "cruzroja.org.ec": {
@@ -2709,37 +2654,62 @@
     "unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la": {
       "ok": true,
       "reason": "donation word \"donac*\"",
+      "checked": "2026-12-21T00:01:26.309Z",
       "chain": [
         "https://unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la",
         "https://www.unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
-      ],
-      "checked": "2026-12-21T00:01:26.309Z"
+      ]
     },
     "go-api.ifrc.org/api/DownloadFile/96758/MDRID030do": {
       "ok": false,
       "reason": "not an HTML page (application/octet-stream)",
+      "checked": "2026-12-21T00:01:26.309Z",
       "chain": [
         "https://go-api.ifrc.org/api/DownloadFile/96758/MDRID030do"
-      ],
-      "checked": "2026-12-21T00:01:26.309Z"
+      ]
     },
     "cruzrojaboliviana.org.bo": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-21T00:01:26.309Z",
       "chain": [
         "https://cruzrojaboliviana.org.bo/"
       ],
-      "blocked": true,
-      "checked": "2026-12-21T00:01:26.309Z"
+      "blocked": true
     },
     "ifrc.org/emergency/nepal-flash-floods-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-21T00:01:26.309Z",
       "chain": [
         "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
       ],
+      "blocked": true
+    },
+    "croixrouge.bi": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://croixrouge.bi/"
+      ],
+      "checked": "2026-12-21T06:15:06.171Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
       "blocked": true,
-      "checked": "2026-12-21T00:01:26.309Z"
+      "checked": "2026-12-21T06:15:06.171Z"
+    },
+    "nepal.un.org/en/323258-flash-appeal-rasuwa-floods": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
+      ],
+      "checked": "2026-12-21T06:15:06.171Z"
     }
   }
 }
