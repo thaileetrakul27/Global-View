@@ -47,7 +47,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
@@ -87,7 +87,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
@@ -188,151 +188,124 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1018332": {
-    "at": "2026-12-19T20:13:58.542Z",
+    "at": "2026-12-21T23:27:07.774Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A drought in Europe, recorded from late 2025 by GDACS, is easing according to the Copernicus drought observatory's 12 December 2026 update, which reports alert and warning classes reduced in early December. Sources report no end date. The EU domain has 795 of 4.14 million km² affected, with 45,945 of 446.34 million inhabitants exposed.",
+    "summary": "Drought in Europe, recorded by GDACS from 21 December 2025, affected many European countries, with orange alerts across about 29 countries. A October 2026 copy of GDACS listed an area of about 1.76 million km². Latest reports from the EU Joint Research Centre and Copernicus, dated December 2026, say drought conditions kept improving and alert levels were reduced.",
     "ongoing": true,
     "places": [
       {
-        "name": "Wallonia",
-        "country": "BE",
+        "name": "Great Plain",
+        "country": "HU",
         "kind": "region",
-        "impact": "drought-related water restrictions"
-      },
-      {
-        "name": "Brussels-Capital Region",
-        "country": "BE",
-        "kind": "region",
-        "impact": "code yellow drought alert extended"
+        "impact": "Dry winter and spring conditions"
       },
       {
         "name": "Lake Velence",
         "country": "HU",
         "kind": "site",
-        "impact": "critical situation in 2026"
+        "impact": "Reported in critical condition"
       },
       {
         "name": "Rhine",
         "country": "DE",
         "kind": "site",
-        "impact": "record low water levels disrupted supply chains"
+        "impact": "Record-low water levels disrupted supply chains"
       },
       {
         "name": "Po",
         "country": "IT",
         "kind": "site",
-        "impact": "reportedly dried up, seawater intrusion"
+        "impact": "Reported to have dried up"
       }
     ],
     "figures": [
       {
         "label": "Area affected",
-        "value": "795 of 4.14 million km²",
-        "sourceName": "drought.emergency.copernicus.eu",
-        "sourceUrl": "https://drought.emergency.copernicus.eu/"
-      },
-      {
-        "label": "People exposed",
-        "value": "45,945 of 446.34 million inhabitants",
-        "sourceName": "drought.emergency.copernicus.eu",
-        "sourceUrl": "https://drought.emergency.copernicus.eu/"
-      },
-      {
-        "label": "Slovakia area affected",
-        "value": "up to 90% of the country",
-        "sourceName": "ukragroconsult.com",
-        "sourceUrl": "https://ukragroconsult.com/en/news/drought-slashes-crop-yields-across-central-europe-prompting-calls-for-eu-support/"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "drought.emergency.copernicus.eu",
-        "url": "https://drought.emergency.copernicus.eu/",
-        "title": "Drought Observatories"
-      },
-      {
-        "name": "mareaecologista.com",
-        "url": "https://mareaecologista.com/wp-content/uploads/2026/08/scientific_report_EU_drought_Summer_2026_2_compressed.pdf",
-        "title": "Increasingly Hot Europe Faces More Severe Droughts And Growing"
-      },
-      {
-        "name": "heute.at",
-        "url": "https://www.heute.at/storage/pdf-uploads/scientific-report-eu-drought-summer-2026-2-1784793575.pdf",
-        "title": "scientific report - EU drought Summer 2026"
-      },
-      {
-        "name": "en.wikipedia.org",
-        "url": "https://en.wikipedia.org/wiki/2026_European_drought",
-        "title": "2026 European drought"
-      },
-      {
-        "name": "ukragroconsult.com",
-        "url": "https://ukragroconsult.com/en/news/drought-slashes-crop-yields-across-central-europe-prompting-calls-for-eu-support/",
-        "title": "Drought slashes crop yields across Central Europe, prompting calls for EU support"
-      },
-      {
-        "name": "english.news.cn",
-        "url": "https://english.news.cn/europe/20260822/00e9424833144affad3946228dbb8bfc/c.html",
-        "title": "Economic Watch: Heatwaves, drought put European agriculture under mounting pressure-Xinhua"
-      }
-    ],
-    "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-21T16:05:54.750Z",
-    "donationSearched": "2026-12-19T20:13:58.542Z",
-    "directSearched": "2026-12-19T20:13:58.542Z",
-    "directSearchVersion": 2
-  },
-  "gdacs-drought-dr-1018545": {
-    "at": "2026-12-19T20:13:58.542Z",
-    "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "A drought in Indonesia, linked to the El Niño phenomenon, is covered in 2026 reports. The latest dated source, from 22 September 2026, describes it as ongoing. BMKG reports a 131-day rainless spell in Bantul, Yogyakarta. Forecasts point to drought risk across Southeast Asia, but the sources give no confirmed impacts in other countries. The sources give no status after September 2026.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Bantul",
-        "admin": "Yogyakarta",
-        "country": "ID",
-        "kind": "district",
-        "impact": "131 days without rain"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Zones in dry season",
-        "value": "556 seasonal zones (61.91% of Indonesia's land area)",
-        "sourceName": "jakartaweekly.com",
-        "sourceUrl": "https://jakartaweekly.com/el-nino-delays-indonesias-2026-2027-rainy-season/"
-      },
-      {
-        "label": "Zones forecast rainy-season onset in…",
-        "value": "185 zones (24.66 percent)",
-        "sourceName": "streamlinefeed.co.ke",
-        "sourceUrl": "https://streamlinefeed.co.ke/news/strong-el-nino-triggers-extreme-drought-across-98-year-round-wet-zones-in-indonesia"
+        "value": "about 1.76 million km²",
+        "sourceName": "worldsaid.com",
+        "sourceUrl": "https://worldsaid.com/updates/1881-orange-drought-alert-stretches-across-29-european-countries/"
       }
     ],
     "donation": [
       {
-        "url": "https://go-api.ifrc.org/api/DownloadFile/96758/MDRID030do",
-        "org": "IFRC",
+        "url": "https://www.drk.de/en/home/international-aid/where-we-work/grc-international-relief-in-europe/",
+        "org": "German Red Cross",
         "kind": "society",
-        "note": "IFRC DREF appeal document for Indonesia drought response, MDRID030, 2026.",
-        "specific": true
+        "note": "General humanitarian aid in Europe donation page covering several crises, not this drought.",
+        "specific": false
       }
     ],
+    "sources": [],
+    "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
+    "donationSearched": "2026-12-21T23:27:07.774Z",
+    "directSearched": "2026-12-21T23:27:07.774Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-21T23:27:07.774Z"
+  },
+  "gdacs-drought-dr-1018545": {
+    "at": "2026-12-21T23:27:07.774Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Drought affecting parts of South-East Asia since 21 March 2026, with reported impacts in Indonesia, including water shortages around Bekasi and Central Kalimantan. Drought conditions were reported emerging in Timor-Leste on 15 December 2026. The notes say the event is ongoing as of 21 December 2026, but no December 2026 Indonesian report on current conditions was found.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Bekasi",
+        "admin": "West Java",
+        "country": "ID",
+        "kind": "city",
+        "impact": "Drought and clean water shortages; most emergency water aid"
+      },
+      {
+        "name": "Bantul",
+        "admin": "Special Region of Yogyakarta",
+        "country": "ID",
+        "kind": "district",
+        "impact": "131 days without rain"
+      },
+      {
+        "name": "Central Kalimantan",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Barito River partly dried; wells ran dry"
+      },
+      {
+        "name": "Bogor Regency",
+        "admin": "West Java",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Some areas began experiencing drought"
+      }
+    ],
+    "figures": [],
+    "donation": [],
     "sources": [
       {
-        "name": "streamlinefeed.co.ke",
-        "url": "https://streamlinefeed.co.ke/news/strong-el-nino-triggers-extreme-drought-across-98-year-round-wet-zones-in-indonesia",
-        "title": "Strong El Nino Triggers Extreme Drought Across 98 Year-Round Wet Zones in Indonesia"
+        "name": "go.ifrc.org",
+        "url": "https://go.ifrc.org/appeals/all?region=2",
+        "title": "All Appeals"
+      },
+      {
+        "name": "brusselsmorning.com",
+        "url": "https://brusselsmorning.com/red-cross-launches-emergency-relief-fund-for-indonesia-drought-crisis/105669/",
+        "title": "Red Cross Launches Relief Fund for Indonesia Drought"
+      },
+      {
+        "name": "global-agriculture.com",
+        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-is-already-costing-southeast-asias-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/",
+        "title": "El Niño is Already Costing Southeast Asia’s Farmers Millions"
+      },
+      {
+        "name": "rri.co.id",
+        "url": "https://rri.co.id/nasional/2612539/bmkg-kemarau-2026-diprediksi-lebih-kering-dan-berdurasi-lebih-panjang",
+        "title": "BMKG: Kemarau 2026 Diprediksi Lebih Kering dan Berdurasi Lebih Panjang - RRI.co.id"
       },
       {
         "name": "en.tempo.co",
@@ -340,210 +313,177 @@
         "title": "BMKG: 2026 Dry Season Expected to Be Drier Than 30-Year Norm - Sci & Tech En.tempo.co"
       },
       {
-        "name": "en.tempo.co",
-        "url": "https://en.tempo.co/read/2120133/indonesias-2026-rainy-season-is-arriving-late-bmkg-spills-why",
-        "title": "Indonesia's 2026 Rainy Season Is Arriving Late: BMKG Spills Why - Environment En.tempo.co"
-      },
-      {
-        "name": "datasurfr.ai",
-        "url": "https://datasurfr.ai/advisories/drought-conditions-in-indonesia-2026-el-nino-impact-and-business-continuity-guide/",
-        "title": "Drought Conditions in Indonesia 2026: El Niño Impact and Business Continuity Guide - datasurfr"
-      },
-      {
-        "name": "preparecenter.org",
-        "url": "https://preparecenter.org/wp-content/uploads/2026/08/El_Nino_Briefing_IFRC_AP.pdf",
-        "title": "1 IFRC network: saving and changing lives around the world #CountOnUs El Niño"
-      },
-      {
-        "name": "jakartaweekly.com",
-        "url": "https://jakartaweekly.com/el-nino-delays-indonesias-2026-2027-rainy-season/",
-        "title": "El Niño Delays Indonesia’s 2026/2027 Rainy Season"
+        "name": "streamlinefeed.co.ke",
+        "url": "https://streamlinefeed.co.ke/news/strong-el-nino-triggers-extreme-drought-across-98-year-round-wet-zones-in-indonesia",
+        "title": "Strong El Nino Triggers Extreme Drought Across 98 Year-Round Wet Zones in Indonesia"
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-21T16:05:54.750Z",
-    "donationSearched": "2026-12-19T20:13:58.542Z",
-    "directSearched": "2026-12-19T20:13:58.542Z",
-    "directSearchVersion": 2,
     "direct": [
       {
-        "url": "https://peduli.rsiypdhi.com/2026/10/05/masih-dibutuhkan-1-000-tangki-air-bersih-untuk-gunungkidul-dan-sekitarnya-mari-bersama-hadirkan-setetes-harapan/",
-        "org": "Lazis RSIY PDHI Peduli (zakat arm of a Yogyakarta hospital)",
+        "url": "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P",
+        "org": "NU Peduli Pemalang via NU Care-LAZISNU",
         "kind": "local",
-        "note": "Water tanker deliveries for drought-hit communities in Gunungkidul, Yogyakarta; Rp200,000 per tank.",
-        "title": "Masih Dibutuhkan 1.000 Tangki Air Bersih untuk Gunungkidul dan Sekitarnya, Mari Bersama Hadirkan Setetes Harapan…",
-        "published": "2026-10-05T20:13:58.542Z"
-      },
-      {
-        "url": "https://alhilal.or.id/51357-2/",
-        "org": "LAZISWAF Al Hilal (Pesantren Al Hilal)",
-        "kind": "local",
-        "note": "Water delivered by tanker truck to drought areas across Indonesia.",
-        "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal",
-        "published": "2026-09-17T20:13:58.542Z"
+        "note": "Clean-water deliveries for drought-hit villages in Pemalang; donation details are in the article.",
+        "title": "NU Peduli Pemalang Galang Donasi Air Bersih untuk Warga Terdampak Kekeringan",
+        "published": "2026-08-02T23:27:07.774Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-21T23:27:07.774Z",
+    "directSearched": "2026-12-21T23:27:07.774Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-21T23:27:07.774Z"
   },
   "gdacs-drought-dr-1023877": {
-    "at": "2026-12-19T20:13:58.542Z",
+    "at": "2026-12-21T23:27:07.774Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Drought affecting northern South America and the Panama Isthmus. JRC reports it began in March 2026 over Brazil and Bolivia, reached Central America by May and most of the region by July. In Colombia, IDEAM reported 256 municipalities under vegetation-fire threat on 5 December 2026. A UPRA projection shows high drought risk through February 2027. The notes describe the event as ongoing; sources disagree on the start date.",
+    "searches": 4,
+    "summary": "A drought affecting northern South America and the Panama Isthmus is ongoing, according to the latest sources. The JRC reports a severe drought in the Intertropical Americas since March 2026. In early December 2026, the Panama Canal Authority reported record-low November rainfall and said it will lower the maximum vessel draft on 27 December. The feed's start date of 2022-09-21 could not be confirmed.",
     "ongoing": true,
     "places": [
       {
-        "name": "Vichada",
-        "country": "CO",
-        "kind": "region",
-        "impact": "Projected high drought risk; not confirmed"
-      },
-      {
-        "name": "Casanare",
-        "country": "CO",
-        "kind": "region",
-        "impact": "Projected high drought risk; not confirmed"
-      },
-      {
-        "name": "Meta",
-        "country": "CO",
-        "kind": "region",
-        "impact": "Projected high drought risk; not confirmed"
-      },
-      {
-        "name": "Bolívar",
-        "country": "CO",
-        "kind": "region",
-        "impact": "Projected high drought risk; not confirmed"
-      },
-      {
-        "name": "Córdoba",
-        "country": "CO",
-        "kind": "region",
-        "impact": "Projected high drought risk; not confirmed"
-      },
-      {
-        "name": "Panama Canal watershed",
+        "name": "Gatun Lake",
         "country": "PA",
         "kind": "site",
-        "impact": "Rainfall about 34% below normal, May-August"
+        "impact": "Water level low; canal operations affected"
+      },
+      {
+        "name": "Alhajuela Lake",
+        "country": "PA",
+        "kind": "site",
+        "impact": "Water level low; canal operations affected"
       }
     ],
     "figures": [
       {
-        "label": "Municipalities under vegetation-fire…",
-        "value": "256 municipalities",
-        "sourceName": "contextoganadero.com",
-        "sourceUrl": "https://www.contextoganadero.com/articulo/ungrd-e-ideam-alertan-por-incendios-y-sequia-en-el-pais"
+        "label": "Gatun Lake level",
+        "value": "86.29 feet",
+        "sourceName": "pancanal.com",
+        "sourceUrl": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
       },
       {
-        "label": "Municipalities at high water supply risk",
-        "value": "558 municipalities and unmunicipalised areas",
-        "sourceName": "minuto60.com",
-        "sourceUrl": "https://www.minuto60.com/colombia/alerta-ideam-riesgo-sequia-caribe-fenomeno-nino/18905"
+        "label": "Rainfall",
+        "value": "driest November on record",
+        "sourceName": "icis.com",
+        "sourceUrl": "https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/"
       },
       {
-        "label": "People susceptible to water supply…",
-        "value": "about 4.3 million people",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/america/medio-ambiente/2026/11/20/el-otro-extremo-de-el-nino-dos-paises-declaran-la-emergencia-por-sequias-y-corren-riesgo-las-cosechas/"
+        "label": "Agricultural drought area",
+        "value": "1,295,448 km²",
+        "sourceName": "gdacs.org",
+        "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=DR&amp=&eventid=1023877"
       }
     ],
-    "donation": [],
-    "sources": [
+    "donation": [
       {
-        "name": "contextoganadero.com",
-        "url": "https://www.contextoganadero.com/articulo/riesgo-de-sequia-en-colombia-alerta-para-bolivar-y-cordoba",
-        "title": "Riesgo de sequía en Colombia: alerta para Bolívar y Córdoba"
-      },
-      {
-        "name": "publications.jrc.ec.europa.eu",
-        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
-        "title": "Drought in the Intertropical Americas October 2026"
+        "url": "https://www.ifrc.org/national-societies-directory/bolivian-red-cross",
+        "org": "IFRC with the Bolivian Red Cross",
+        "kind": "society",
+        "note": "Directory page listing a DREF drought operation for Bolivia only, not a public appeal.",
+        "specific": false
       }
     ],
+    "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-21T16:05:54.750Z",
-    "donationSearched": "2026-12-19T20:13:58.542Z",
-    "directSearched": "2026-12-19T20:13:58.542Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-21T23:27:07.774Z",
+    "directSearched": "2026-12-21T23:27:07.774Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-21T23:27:07.774Z"
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-19T20:13:58.542Z",
+    "at": "2026-12-21T23:27:07.774Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "Drought has spread across Central America's Dry Corridor, home to more than 10 million people, according to a UNDRR report of 16 December 2026. The GDACS feed dates the start to 11 May 2026, while a weather-alert site gives 21 April. El Salvador and Panama have declared national emergencies, and crop losses are reported in El Salvador, Honduras and Guatemala. The peak is expected between October 2026 and January 2027, and forecasts point to worsening conditions.",
+    "summary": "A drought affecting Central America began on 11 May 2026 and is ongoing. In Guatemala, 901,392 families were affected by the prolonged drought, and 53 deaths from acute malnutrition were reported through epidemiological week 47. Forecasts say El Niño effects may persist through March to May 2027.",
     "ongoing": true,
     "places": [
       {
-        "name": "Chiquimula",
+        "name": "Suchitepéquez",
         "country": "GT",
-        "kind": "city",
-        "impact": "crop losses reported"
+        "kind": "region",
+        "impact": "144,713 families affected, highest impact"
       },
       {
         "name": "Jalapa",
         "country": "GT",
-        "kind": "town",
-        "impact": "farmer lost part of maize crop"
-      },
-      {
-        "name": "Lake Güija",
-        "country": "SV",
-        "kind": "site",
-        "impact": "lower water levels hit fishing and farming"
-      },
-      {
-        "name": "Chiapas",
-        "country": "MX",
         "kind": "region",
-        "impact": "exceptional rainfall deficits"
+        "impact": "93,984 families affected"
+      },
+      {
+        "name": "Chimaltenango",
+        "country": "GT",
+        "kind": "region",
+        "impact": "81,387 families affected"
+      },
+      {
+        "name": "Quiché",
+        "country": "GT",
+        "kind": "region",
+        "impact": "72,864 families affected"
+      },
+      {
+        "name": "Chiquimula",
+        "country": "GT",
+        "kind": "region",
+        "impact": "69,989 families affected"
+      },
+      {
+        "name": "Santa Rosa",
+        "country": "GT",
+        "kind": "region",
+        "impact": "first to receive food rations"
+      },
+      {
+        "name": "San Marcos",
+        "country": "GT",
+        "kind": "region",
+        "impact": "first to receive food rations"
+      },
+      {
+        "name": "Chiantla",
+        "admin": "Huehuetenango",
+        "country": "GT",
+        "kind": "district",
+        "impact": "family cabbage field damaged"
       }
     ],
     "figures": [
       {
-        "label": "Households that lost corn crops",
-        "value": "more than 13,000 households",
-        "sourceName": "news.mongabay.com",
-        "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
-      },
-      {
-        "label": "People food insecure (projected), El…",
-        "value": "732,000 people",
+        "label": "Families affected",
+        "value": "901,392 families",
         "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/el-salvador/2026/12/04/la-inseguridad-alimentaria-que-afecta-a-732-mil-personas-en-el-salvador-tiene-su-origen-en-la-sequia-meteorologica/"
+        "sourceUrl": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/"
       },
       {
-        "label": "People food insecure (projected)…",
-        "value": "3.2 million people",
-        "sourceName": "kchcomunicacion.com",
-        "sourceUrl": "https://kchcomunicacion.com/2026/12/07/centroamerica-sufre-la-peor-sequia-en-56-anos-y-el-nino-agrava-la-crisis-alimentaria/"
+        "label": "Deaths",
+        "value": "53 deaths from acute malnutrition",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/"
       },
       {
-        "label": "People receiving WFP food and cash aid…",
+        "label": "Land damaged",
+        "value": "361,663.91 hectares",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/"
+      },
+      {
+        "label": "People receiving food and cash…",
         "value": "more than 470,000 people",
         "sourceName": "latinpost.com",
         "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
       }
     ],
-    "donation": [
-      {
-        "url": "https://honduras.un.org/es",
-        "org": "Naciones Unidas en Honduras",
-        "kind": "un",
-        "note": "UN Honduras site listing a US$60 million Honduras drought Flash Appeal, September 2026.",
-        "specific": false
-      }
-    ],
+    "donation": [],
     "sources": [
       {
-        "name": "undrr.org",
-        "url": "https://www.undrr.org/news/latin-america-and-caribbean-prepare-drought-and-floods-el-nino-strengthens",
-        "title": "Latin America and the Caribbean prepare for drought and floods as El Niño strengthens"
+        "name": "breakingbelizenews.com",
+        "url": "https://www.breakingbelizenews.com/2026/12/21/caribbean-climate-experts-warn-of-extreme-drought-heat-and-bushfire-risks-including-in-parts-of-belize/",
+        "title": "Caribbean Climate Experts warn of extreme drought, heat and bushfire risks, including in parts of Belize"
       },
       {
-        "name": "thetropicalperspective.substack.com",
-        "url": "https://thetropicalperspective.substack.com/p/seasonal-climate-outlook-for-the",
-        "title": "Seasonal Climate Outlook for the Tropical Americas — December 2026"
+        "name": "aol.com",
+        "url": "https://www.aol.com/articles/climate-change-super-el-ni-110000000.html",
+        "title": "Climate change and a super El Niño are bringing deadly drought to Central America - AOL"
       },
       {
         "name": "alerts-weather.com",
@@ -551,30 +491,35 @@
         "title": "Orange Drought Warning for Central America and Mexico - Weather Alerts"
       },
       {
-        "name": "news.mongabay.com",
-        "url": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/",
-        "title": "El Salvador farmers seek solutions as historic drought takes its toll"
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/",
+        "title": "La superficie dañada por la variabilidad climática suma 361.663,91 hectáreas, con Suchitepéquez como el territorio de mayor impacto, según el informe…"
       },
       {
-        "name": "tunota.com",
-        "url": "https://www.tunota.com/mundo/cuatro-paises-ponen-a-prueba-sus-planes-para-enfrentar-la-sequia-2026-11-22",
-        "title": "Cuatro países ponen a prueba sus planes para enfrentar la sequía"
+        "name": "breakingbelizenews.com",
+        "url": "https://www.breakingbelizenews.com/2026/12/04/met-service-warns-heat-season-could-hit-a-month-early-as-el-nino-cuts-belizes-rainfall/",
+        "title": "Met Service warns heat season could hit a month early as El Niño cuts Belize's rainfall"
+      },
+      {
+        "name": "belizelivenews.com",
+        "url": "https://belizelivenews.com/2026/12/04/drought-warning-belize-told-to-prepare-now-as-the-heat-heads-in-early/",
+        "title": "Drought warning: Belize told to prepare now as the heat heads in early"
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,SV#816b6171",
-    "seen": "2026-12-21T16:05:54.750Z",
-    "donationSearched": "2026-12-19T20:13:58.542Z",
-    "directSearched": "2026-12-19T20:13:58.542Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
-        "org": "Paso Pacifico",
+        "org": "Paso Pacifico (via GlobalGiving)",
         "kind": "globalgiving",
-        "note": "Helps wildlife and rural communities in Nicaragua and El Salvador recover from drought.",
+        "note": "Supports rural communities and forest wildlife in Nicaragua and El Salvador recovering from El Niño drought.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-21T23:27:07.774Z",
+    "directSearched": "2026-12-21T23:27:07.774Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-21T23:27:07.774Z"
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-20T12:56:27.126Z",
@@ -677,7 +622,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
@@ -764,7 +709,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-21T00:01:26.309Z",
     "directSearched": "2026-12-21T00:01:26.309Z",
     "directSearchVersion": 2
@@ -863,16 +808,16 @@
       }
     ],
     "membersHash": "gdacs,news,usgs|TR#fdc903e7",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-19T23:32:52.483Z",
     "directSearched": "2026-12-19T23:32:52.483Z",
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104167": {
-    "at": "2026-12-19T08:24:43.135Z",
+    "at": "2026-12-21T23:27:07.774Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Flooding and landslides have hit Ecuador's coastal provinces of Manabí and Santa Elena. As of 19 December 2026, emergency services report at least 11 dead and 12 missing in San Vicente and Manta. The search for the missing was due to resume on 19 December, weather permitting. A 90-day national emergency was declared under SNGR resolution 447-2026 on 13 December.",
+    "summary": "Flash floods and mudslides linked to El Niño rains hit San Vicente and Manta in Manabí province, Ecuador, in December 2026. Flooding in San Vicente occurred on 5 and 18 December, burying homes, and a disaster zone was declared. As of 21 December, one person remains missing in San Vicente. Ecuador declared a 90-day national state of emergency on 13 December. Reported death toll figures conflict.",
     "ongoing": true,
     "places": [
       {
@@ -880,87 +825,119 @@
         "admin": "Manabí",
         "country": "EC",
         "kind": "town",
-        "impact": "Four ravines overflowed; nine deaths, 12 missing"
+        "impact": "flash floods, mudslide buried dozens of homes"
       },
       {
         "name": "Manta",
         "admin": "Manabí",
         "country": "EC",
         "kind": "city",
-        "impact": "Río Burro overflowed; streets flooded; two deaths"
+        "impact": "flood deaths reported"
       },
       {
-        "name": "Santa Elena",
+        "name": "Puerto López",
+        "admin": "Manabí",
         "country": "EC",
-        "kind": "region",
-        "impact": "Affected zones toured by emergency committee president"
+        "kind": "town",
+        "impact": "flooding reported, not confirmed"
+      },
+      {
+        "name": "El Tillal",
+        "admin": "Manabí",
+        "country": "EC",
+        "kind": "district",
+        "impact": "hard hit by flooding"
       }
     ],
     "figures": [
       {
-        "label": "Deaths in Manabí",
-        "value": "at least 11",
-        "sourceName": "kuwaittimes.com",
-        "sourceUrl": "https://kuwaittimes.com/article/55784/world/floods-leave-11-dead-12-missing-in-ecuador/"
+        "label": "Deaths, San Vicente",
+        "value": "19",
+        "sourceName": "france24.com",
+        "sourceUrl": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
       },
       {
-        "label": "Missing in Manabí",
-        "value": "12",
-        "sourceName": "kuwaittimes.com",
-        "sourceUrl": "https://kuwaittimes.com/article/55784/world/floods-leave-11-dead-12-missing-in-ecuador/"
+        "label": "Deaths, San Vicente (Manabí prefect)",
+        "value": "at least 27",
+        "sourceName": "koreatimes.co.kr",
+        "sourceUrl": "https://www.koreatimes.co.kr/world/20261221/death-toll-in-ecuador-coastal-town-battered-by-el-nino-rains-rises-to-19"
       },
       {
-        "label": "Deaths nationwide (as of 12 Dec)",
-        "value": "60",
-        "sourceName": "watchers.news",
-        "sourceUrl": "https://watchers.news/2026/12/13/ecuador-el-nino-rainfall-death-toll-60/"
+        "label": "Deaths, nationwide",
+        "value": "at least 85",
+        "sourceName": "aljazeera.com",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
       },
       {
-        "label": "Injuries nationwide (as of 12 Dec)",
-        "value": "82",
-        "sourceName": "watchers.news",
-        "sourceUrl": "https://watchers.news/2026/12/13/ecuador-el-nino-rainfall-death-toll-60/"
+        "label": "Missing, San Vicente",
+        "value": "1",
+        "sourceName": "latintimes.com",
+        "sourceUrl": "https://www.latintimes.com/ecuador-san-vicente-flood-mudslide-death-toll-603160"
       },
       {
-        "label": "People impacted nationwide (as of 12…",
-        "value": "224,610 people",
-        "sourceName": "watchers.news",
-        "sourceUrl": "https://watchers.news/2026/12/13/ecuador-el-nino-rainfall-death-toll-60/"
+        "label": "Displaced, San Vicente",
+        "value": "at least 250 families",
+        "sourceName": "koreatimes.co.kr",
+        "sourceUrl": "https://www.koreatimes.co.kr/world/20261221/death-toll-in-ecuador-coastal-town-battered-by-el-nino-rains-rises-to-19"
       }
     ],
     "donation": [
       {
-        "url": "https://go.ifrc.org/emergencies/8104/overview",
-        "org": "IFRC GO with Ecuadorian Red Cross",
+        "url": "https://cruzroja.org.ec/donaciones/",
+        "org": "Cruz Roja Ecuatoriana",
         "kind": "society",
-        "note": "ENSO floods operation (DREF) covering Manabí and Santa Elena; partial match, confirm first.",
+        "note": "General Red Cross donation fund listing purposes; does not mention this flood.",
         "specific": false
       },
       {
-        "url": "https://cruzroja.org.ec/donaciones/",
-        "org": "Ecuadorian Red Cross",
+        "url": "https://go.ifrc.org/emergencies/8104/overview",
+        "org": "IFRC",
         "kind": "society",
-        "note": "General donation fund for contingency plans and emergencies; does not mention this flood.",
-        "specific": false
+        "note": "IFRC GO page for national El Niño floods emergency; not specific to San Vicente."
       }
     ],
     "sources": [
       {
-        "name": "kuwaittimes.com",
-        "url": "https://kuwaittimes.com/article/55784/world/floods-leave-11-dead-12-missing-in-ecuador/",
-        "title": "Floods leave 11 dead, 12 missing in Ecuador"
+        "name": "anews.com.tr",
+        "url": "https://www.anews.com.tr/world/2026/12/21/death-toll-from-el-nino-fueled-rains-mudslide-climbs-to-19-in-ecuador",
+        "title": "Death toll from El Nino-fueled rains, mudslide climbs to 19 in Ecuador"
       },
       {
-        "name": "es-us.noticias.yahoo.com",
-        "url": "https://es-us.noticias.yahoo.com/inundaciones-provocadas-ni%C3%B1o-dejan-11-065655312.html",
-        "title": "Las inundaciones provocadas por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador - Yahoo Noticias"
+        "name": "sana.sy",
+        "url": "https://sana.sy/en/international/2370314/",
+        "title": "Death toll rises to 19 in Ecuador’s coastal town as El Niño rains trigger floods"
+      },
+      {
+        "name": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+        "title": "Death toll rises to 19 in Ecuador floods linked to El Nino"
+      },
+      {
+        "name": "eluniverso.com",
+        "url": "https://www.eluniverso.com/comunidad/ecuador/hasta-300-comidas-diarias-y-ayuda-desde-guayaquil-el-trabajo-de-voluntarios-por-las-familias-de-manabi-nota/",
+        "title": "Hasta 300 comidas diarias y ayuda desde Guayaquil: el trabajo de voluntarios por las familias de Manabí"
+      },
+      {
+        "name": "koreatimes.co.kr",
+        "url": "https://www.koreatimes.co.kr/world/20261221/death-toll-in-ecuador-coastal-town-battered-by-el-nino-rains-rises-to-19",
+        "title": "Death toll in Ecuador coastal town battered by El Niño rains rises to 19 - The Korea Times"
       }
     ],
-    "membersHash": "gdacs,news|EC#8f55d58d",
-    "seen": "2026-12-20T12:56:27.126Z",
-    "donationSearched": "2026-12-19T08:24:43.135Z",
-    "directSearched": "2026-12-19T08:24:43.135Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,news|EC#4720bb7a",
+    "donationSearched": "2026-12-21T23:27:07.774Z",
+    "directSearched": "2026-12-21T23:27:07.774Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://igcat.org/a-call-for-solidarity-supporting-manabi-world-region-of-gastronomy-2026/",
+        "org": "IGCAT (appeal launched by Alfredo Harmsen)",
+        "kind": "local",
+        "note": "Relief for families in Manabí after San Vicente floods, benefiting Fundación Sri Sathya Sai Baba.",
+        "title": "A Call for Solidarity: Supporting Manabí, World Region of Gastronomy 2026 - IGCAT",
+        "published": "2026-12-14T23:27:07.774Z"
+      }
+    ],
+    "seen": "2026-12-21T23:27:07.774Z"
   },
   "gdacs-flood-fl-1104311": {
     "at": "2026-12-21T16:05:54.750Z",
@@ -1096,10 +1073,40 @@
       }
     ],
     "membersHash": "gdacs,news|PY#0700a839",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-21T16:05:54.750Z",
     "directSearched": "2026-12-21T16:05:54.750Z",
+    "directSearchVersion": 2
+  },
+  "gdacs-flood-fl-1104320": {
+    "at": "2026-12-21T23:27:07.774Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Torrential rain triggered landslides in Kinshasa, the capital of the Democratic Republic of the Congo, killing at least 20 people, according to a report dated 21 December 2026. The event started on 7 December 2026. The notes could not confirm whether rain, landslide or evacuation activity is continuing.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Kinshasa",
+        "country": "CD",
+        "kind": "city",
+        "impact": "Landslides in several neighbourhoods; at least 20 killed"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "at least 20",
+        "sourceName": "washingtonpost.com",
+        "sourceUrl": "https://www.washingtonpost.com/world/2026/12/21/congo-rain-landslides-kinshasa/5fc6fedc-fd4e-11f1-80de-af242cb53285_story.html"
+      }
+    ],
+    "donation": [],
+    "sources": [],
+    "membersHash": "gdacs,news|CD#b4818c37",
+    "donationSearched": "2026-12-21T23:27:07.774Z",
+    "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2,
-    "seen": "2026-12-21T16:05:54.750Z"
+    "seen": "2026-12-21T23:27:07.774Z"
   },
   "gdacs-flood-fl-1104326": {
     "at": "2026-12-19T01:45:56.986Z",
@@ -1639,7 +1646,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -2717,7 +2724,7 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-21T16:05:54.750Z",
+    "seen": "2026-12-21T23:27:07.774Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2,
