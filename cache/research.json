@@ -47,7 +47,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
@@ -87,7 +87,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
@@ -188,7 +188,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
@@ -285,7 +285,7 @@
       }
     ],
     "membersHash": "gdacs|AL,AT,BA,BE,BG,BY,CH,CZ,DE,DK,ES,FR,GR,HR,HU,IE,IT,LU,ME,MK,PL,PT,RO,RS,SE,SI,SK,UA#22223994",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2
@@ -361,7 +361,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2,
@@ -462,7 +462,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2
@@ -562,7 +562,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,SV#816b6171",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-19T20:13:58.542Z",
     "directSearched": "2026-12-19T20:13:58.542Z",
     "directSearchVersion": 2,
@@ -677,16 +677,16 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,DJ,ER,ET,KE,NG,RW,SD,SO,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583198": {
-    "at": "2026-12-18T22:30:24.168Z",
+    "at": "2026-12-21T00:01:26.309Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A magnitude 7.1 earthquake (JMA preliminary: 7.2) struck off eastern Hokkaido, Japan, on 18 December 2026 at 12:54 UTC, about 180 km northeast of Nemuro. The strongest shaking, JMA upper 5, was recorded in Betsukai. Early reports described no tsunami warning and no confirmed injuries or major damage. Authorities were still checking damage, and a government liaison office was set up. No later damage update was found.",
+    "searches": 3,
+    "summary": "A magnitude 7.1 (USGS) or 7.4 (JMA) earthquake struck off eastern Hokkaido, Japan, at 21:54 local time on 18 December 2026, at a depth of about 80 km. The strongest shaking, JMA intensity upper 5, was recorded in Betsukai. No deaths, injuries or damage have been reported. No tsunami warning was issued in Japan. A JMA megaquake advisory covering about a week was issued on 19 December and was still running as of 20 December.",
     "ongoing": true,
     "places": [
       {
@@ -694,63 +694,80 @@
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "strongest shaking, JMA intensity upper 5"
+        "impact": "strongest shaking, intensity upper 5"
       },
       {
         "name": "Nemuro",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "outer wall of a building collapsed, no injuries"
+        "impact": "shaking, intensity lower 5"
       },
       {
         "name": "Nakashibetsu",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "part of town hall office ceiling fell, elevator stopped"
+        "impact": "shaking, intensity lower 5"
       },
       {
         "name": "Shibetsu",
         "admin": "Hokkaido",
         "country": "JP",
-        "kind": "city",
-        "impact": "JMA intensity lower 5"
+        "kind": "town",
+        "impact": "shaking, intensity lower 5"
       },
       {
         "name": "Hamanaka",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "JMA intensity lower 5"
+        "impact": "shaking, intensity lower 5"
       },
       {
         "name": "Kiyosato",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "JMA intensity lower 5"
+        "impact": "shaking, intensity lower 5"
       }
     ],
-    "figures": [],
+    "figures": [
+      {
+        "label": "People affected",
+        "value": "approximately 9,000 people",
+        "sourceName": "earthquake.usgs.gov",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+      }
+    ],
     "donation": [],
     "sources": [
       {
         "name": "nacionale.com",
         "url": "https://www.nacionale.com/en/articles/japan-earthquake-today-hokkaido-magnitude-7-2-tsunami-warning-nemuro",
-        "title": "Japan earthquake: Magnitude 7.2 quake shakes eastern Hokkaido, with no tsunami warning for Japan"
+        "title": "Japan earthquake: Hokkaido quake revised to M7.4, and an advisory warns a larger quake could follow"
       },
       {
-        "name": "beinsure.com",
-        "url": "https://beinsure.com/news/magnitude-7-earthquake-strikes-off-japan-triggering-major-quake-advisory/",
-        "title": "Magnitude 7.1 earthquake strikes off Japan, triggering major quake advisory"
+        "name": "ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/japan-hokkaido-earthquake-no-tsunami-warning-1880937",
+        "title": "Strong Magnitude 7.2 Earthquake Rocks Eastern Hokkaido as Japan Says No Tsunami Danger, Checks Nuclear Plants"
+      },
+      {
+        "name": "usnews.com",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-18/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-japans-weather-agency-says",
+        "title": "Japan Warns of Possible Major Earthquake After Magnitude 7.4 Quake off Hokkaido"
+      },
+      {
+        "name": "earthquake.usgs.gov",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+        "title": "M 7.1 - East of Hokkaido, Japan - Earthquake Hazards Program"
       }
     ],
-    "membersHash": "gdacs,news,usgs|JP,RU#0cc84f11",
-    "seen": "2026-12-20T18:56:40.034Z",
-    "donationSearched": "2026-12-18T22:30:24.168Z",
-    "directSearched": "2026-12-18T22:30:24.168Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
+    "donationSearched": "2026-12-21T00:01:26.309Z",
+    "directSearched": "2026-12-21T00:01:26.309Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-21T00:01:26.309Z"
   },
   "gdacs-earthquake-eq-1583419": {
     "at": "2026-12-19T23:32:52.483Z",
@@ -846,7 +863,7 @@
       }
     ],
     "membersHash": "gdacs,news,usgs|TR#fdc903e7",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-19T23:32:52.483Z",
     "directSearched": "2026-12-19T23:32:52.483Z",
     "directSearchVersion": 2
@@ -944,76 +961,6 @@
     "donationSearched": "2026-12-19T08:24:43.135Z",
     "directSearched": "2026-12-19T08:24:43.135Z",
     "directSearchVersion": 2
-  },
-  "gdacs-flood-fl-1104239": {
-    "at": "2026-12-06T22:17:44.288Z",
-    "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Flooding in Kuala Langat district, Selangor, Malaysia, with evacuations in late November and early December. The 15 October 2026 start date is not confirmed; the earliest Kuala Langat flooding found was 8 November. On 6 December the last two relief centres closed and all 129 remaining evacuees returned home. Clean-up of about 50 affected homes continues.",
-    "ongoing": false,
-    "places": [
-      {
-        "name": "Kuala Langat",
-        "admin": "Selangor",
-        "country": "MY",
-        "kind": "district",
-        "impact": "Main affected area; flooding and evacuations"
-      },
-      {
-        "name": "Shah Alam",
-        "admin": "Selangor",
-        "country": "MY",
-        "kind": "city",
-        "impact": "Evacuees sheltered there in early December"
-      },
-      {
-        "name": "Klang",
-        "admin": "Selangor",
-        "country": "MY",
-        "kind": "city",
-        "impact": "Evacuees sheltered there in early December"
-      },
-      {
-        "name": "Bukit Tadom",
-        "country": "MY",
-        "kind": "town",
-        "impact": "Relief centres; homes cleared of flood debris"
-      },
-      {
-        "name": "Labohan Dagang",
-        "country": "MY",
-        "kind": "town",
-        "impact": "Relief centre; homes cleared of flood debris"
-      },
-      {
-        "name": "Kampung Paya Rumput",
-        "country": "MY",
-        "kind": "town",
-        "impact": "Affected homes cleared by volunteers"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Evacuees",
-        "value": "129 people from 33 families",
-        "sourceName": "malaymail.com",
-        "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/06/selangors-last-two-flood-relief-centres-close-all-129-remaining-evacuees-return-home/246211"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "malaymail.com",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/06/selangors-last-two-flood-relief-centres-close-all-129-remaining-evacuees-return-home/246211",
-        "title": "Selangor’s last two flood relief centres close, all 129 remaining evacuees return home"
-      },
-      {
-        "name": "mediaselangor.com",
-        "url": "https://mediaselangor.com/en/2026/11/405895",
-        "title": "Intense rainfall, high tides caused flooding in Kuala Langat — JPS"
-      }
-    ],
-    "membersHash": "gdacs,news|MY#75b6f8db"
   },
   "gdacs-flood-fl-1104311": {
     "at": "2026-12-18T22:30:24.168Z",
@@ -1853,7 +1800,7 @@
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-17T17:03:06.853Z",
     "directSearched": "2026-12-17T17:03:06.853Z",
     "directSearchVersion": 2
@@ -2229,6 +2176,132 @@
         "published": "2026-12-14T01:49:51.465Z"
       }
     ]
+  },
+  "news-flood-flood-py-900f2fc033": {
+    "at": "2026-12-21T00:01:26.309Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Flooding on the Paraguay and Pilcomayo rivers began 19 December 2026, linked to El Niño. The Paraguay River at Puerto Antequera reached 8.42 m, a historic peak. Nanawa was almost entirely submerged. Reports give 25 deaths and 34,593 families displaced or evacuated. The government declared a 30-day national emergency. Flooding and evacuations were still continuing as of 20 December.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Nanawa",
+        "country": "PY",
+        "kind": "town",
+        "impact": "almost entirely submerged; nearly all residents evacuated"
+      },
+      {
+        "name": "Asunción",
+        "country": "PY",
+        "kind": "city",
+        "impact": "families forced out; riverside neighbourhoods inundated"
+      },
+      {
+        "name": "Concepción",
+        "country": "PY",
+        "kind": "region",
+        "impact": "4,400 families evacuated"
+      },
+      {
+        "name": "Puerto Antequera",
+        "admin": "San Pedro",
+        "country": "PY",
+        "kind": "town",
+        "impact": "flooded; evacuation ongoing"
+      },
+      {
+        "name": "Puerto Pinasco",
+        "admin": "Presidente Hayes",
+        "country": "PY",
+        "kind": "town",
+        "impact": "600 families assisted"
+      },
+      {
+        "name": "Puerto Pilcomayo",
+        "country": "PY",
+        "kind": "site",
+        "impact": "river 2.45 m above evacuation level"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "25",
+        "sourceName": "elcomercio.pe",
+        "sourceUrl": "https://elcomercio.pe/mundo/latinoamerica/paraguay-inundaciones-por-fenomeno-el-nino-dejan-25-muertos-y-mas-de-34000-familias-desplazadas-noticia/"
+      },
+      {
+        "label": "Families displaced or evacuated",
+        "value": "34,593 families",
+        "sourceName": "neahoy.com",
+        "sourceUrl": "https://neahoy.com/2026/12/20/una-crecida-que-atraviesa-fronteras-y-afecta-la-vida-de-miles-de-familias-en-la-region/"
+      },
+      {
+        "label": "People in shelters (Asunción)",
+        "value": "54,835 people",
+        "sourceName": "neahoy.com",
+        "sourceUrl": "https://neahoy.com/2026/12/20/una-crecida-que-atraviesa-fronteras-y-afecta-la-vida-de-miles-de-familias-en-la-region/"
+      },
+      {
+        "label": "Families displaced in Asunción",
+        "value": "6,000 families",
+        "sourceName": "breakingbelizenews.com",
+        "sourceUrl": "https://www.breakingbelizenews.com/2026/12/20/international-news-thousands-displaced-as-el-nino-floodwaters-swallow-nearly-entire-paraguayan-village/"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la",
+        "org": "UNICEF Paraguay",
+        "kind": "un",
+        "note": "Spanish UNICEF appeal for children affected by the current floods, donations by email.",
+        "specific": true
+      },
+      {
+        "url": "https://www.unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la",
+        "org": "UNICEF Paraguay",
+        "kind": "un",
+        "note": "English version of UNICEF appeal supporting flood emergency response, donations by email.",
+        "specific": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "neahoy.com",
+        "url": "https://neahoy.com/2026/12/20/una-crecida-que-atraviesa-fronteras-y-afecta-la-vida-de-miles-de-familias-en-la-region/",
+        "title": "Una crecida que atraviesa fronteras y afecta la vida de miles de familias en la región - NEA HOY"
+      },
+      {
+        "name": "abc.com.py",
+        "url": "https://www.abc.com.py/nacionales/2026/12/20/rio-paraguay-alcanza-los-842-en-puerto-antequera-evacuacion-resistencia-y-solidaridad-en-medio-de-la-peor-crisis-de-su-historia/",
+        "title": "Río Paraguay alcanza los 8,42 en Puerto Antequera: evacuación, resistencia y solidaridad en medio de la peor crisis de su historia - Nacionales - ABC Color"
+      },
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/america-latina/2026/12/20/paraguay-cerrara-temporalmente-uno-de-los-principales-pasos-fronterizos-con-argentina-por-las-inundaciones-provocadas-por-el-nino/",
+        "title": "Paraguay cerrará temporalmente uno de los principales pasos fronterizos con Argentina por las inundaciones provocadas por El Niño"
+      },
+      {
+        "name": "hngn.com",
+        "url": "https://www.hngn.com/articles/274177/20261219/floods-landslides-kill-least-32-ecuador-peru.htm",
+        "title": "Floods, Landslides Kill at Least 32 in Ecuador and Peru"
+      },
+      {
+        "name": "barlekhatoday.com",
+        "url": "https://barlekhatoday.com/en/news/bn-20261218-23805",
+        "title": "Landslide kills 21 in Peru as floods displace more than 32,000 families in Paraguay — Barlekha Today"
+      },
+      {
+        "name": "elcomercio.pe",
+        "url": "https://elcomercio.pe/mundo/latinoamerica/paraguay-inundaciones-por-fenomeno-el-nino-dejan-25-muertos-y-mas-de-34000-familias-desplazadas-noticia/",
+        "title": "Paraguay: inundaciones por Fenómeno El Niño dejan 25 muertos y más de 34.000 familias desplazadas"
+      }
+    ],
+    "membersHash": "news|PY#f5ae58d1",
+    "donationSearched": "2026-12-21T00:01:26.309Z",
+    "directSearched": "2026-12-21T00:01:26.309Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-21T00:01:26.309Z"
   },
   "news-flood-flood-py-a0f0dc4157": {
     "at": "2026-12-19T23:32:52.483Z",
@@ -2805,7 +2878,7 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-20T18:56:40.034Z",
+    "seen": "2026-12-21T00:01:26.309Z",
     "donationSearched": "2026-12-20T12:56:27.126Z",
     "directSearched": "2026-12-20T12:56:27.126Z",
     "directSearchVersion": 2,

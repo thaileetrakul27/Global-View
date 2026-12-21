@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T18:56:40.034Z",
+  "updated": "2026-12-21T00:01:26.309Z",
   "fetched": {
-    "societies": "2026-12-20T18:56:40.034Z",
-    "uncr": "2026-12-20T18:56:40.034Z"
+    "societies": "2026-12-21T00:01:26.309Z",
+    "uncr": "2026-12-21T00:01:26.309Z"
   },
   "societies": {
     "AF": {
@@ -2598,14 +2598,6 @@
       "name": "LAZIS Al Hilal",
       "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal"
     },
-    "go-api.ifrc.org/api/DownloadFile/96758/MDRID030do": {
-      "ok": false,
-      "reason": "not an HTML page (application/octet-stream)",
-      "checked": "2026-12-19T20:13:58.542Z",
-      "chain": [
-        "https://go-api.ifrc.org/api/DownloadFile/96758/MDRID030do"
-      ]
-    },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
@@ -2622,15 +2614,6 @@
         "https://www.kksh.org.al/"
       ]
     },
-    "donasi.pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-19T20:13:58.542Z",
-      "chain": [
-        "https://donasi.pmi.or.id/"
-      ],
-      "blocked": true
-    },
     "bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi": {
       "ok": true,
       "reason": "donation word \"bağış*\"",
@@ -2646,24 +2629,6 @@
       "chain": [
         "https://www.unicef.org/paraguay/en/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
       ]
-    },
-    "cruzrojaboliviana.org.bo": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-19T23:32:52.483Z",
-      "chain": [
-        "https://cruzrojaboliviana.org.bo/"
-      ],
-      "blocked": true
-    },
-    "ifrc.org/emergency/nepal-flash-floods-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-19T23:32:52.483Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
-      ],
-      "blocked": true
     },
     "croixrouge.bi": {
       "ok": false,
@@ -2735,11 +2700,46 @@
     "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-20T18:56:40.034Z",
       "chain": [
         "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
       ],
+      "blocked": true
+    },
+    "unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la": {
+      "ok": true,
+      "reason": "donation word \"donac*\"",
+      "chain": [
+        "https://unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la",
+        "https://www.unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
+      ],
+      "checked": "2026-12-21T00:01:26.309Z"
+    },
+    "go-api.ifrc.org/api/DownloadFile/96758/MDRID030do": {
+      "ok": false,
+      "reason": "not an HTML page (application/octet-stream)",
+      "chain": [
+        "https://go-api.ifrc.org/api/DownloadFile/96758/MDRID030do"
+      ],
+      "checked": "2026-12-21T00:01:26.309Z"
+    },
+    "cruzrojaboliviana.org.bo": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzrojaboliviana.org.bo/"
+      ],
       "blocked": true,
-      "checked": "2026-12-20T18:56:40.034Z"
+      "checked": "2026-12-21T00:01:26.309Z"
+    },
+    "ifrc.org/emergency/nepal-flash-floods-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/nepal-flash-floods-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-21T00:01:26.309Z"
     }
   }
 }
