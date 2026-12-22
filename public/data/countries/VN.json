@@ -2,7 +2,7 @@
   "code": "VN",
   "name": "Vietnam",
   "kind": "local",
-  "updated": "2026-12-22T07:11:53.128Z",
+  "updated": "2026-12-22T16:18:59.352Z",
   "source": {
     "name": "Google News and Bing News",
     "edition": "VN:vi",
@@ -10,70 +10,363 @@
   },
   "articles": [
     {
-      "title": "Sáu Đại tướng Quân đội cùng dự cuộc gặp mặt ý nghĩa ngày 22/12",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc2tyRFljNTFGTElYeXZ2dk1FODZLTHhGTXVVc09veFdXTEdVbjIwZ1RqbUt4Z3hHWUtlb3ZfYUgxVlhRQUItSlJlbFdDRVQ5cllwSmNzamhxMXNsS1pYMERQbzVVcGloLXFOZ3gxanBHV2ExajI5M3R2S3YyQzEtczdBZ2NaaTZITmJDN3JQQTJmLWFKYkhPVnhaOFlQaU0?oc=5",
-      "outlet": "Báo Tiền Phong",
-      "outletUrl": "https://tienphong.vn",
-      "published": "2026-12-22T05:16:47.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Six Army generals attend a meaningful meeting on December 22",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "TP.HCM công bố đề thi và đáp án môn toán của học sinh lớp 5, 9, 12",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVBnbHhUaXNfbDJWQXdZcFA4M0NYMUdmTXpFNjk1WG1IWW1xbDJNN0dFbVJwM1EzajdRVXpQNXVaNGNFcFQyYWx6cjFGZDFaQktycTRGQlZ4N09MSGkySldSb2RSQkoxelp1Q0tLbVZsQ29hWjhfdWl3TF9lWHJTNGJvSG9KZTI4NEpvWHQ0NUNaWTRzejRFZVNJYzJVMFNWbWxxRUlTdHI?oc=5",
-      "outlet": "Báo Tuổi Trẻ",
-      "outletUrl": "https://tuoitre.vn",
-      "published": "2026-12-22T04:48:00.000Z",
-      "outlets": 4,
-      "trending": true,
-      "en": "Ho Chi Minh City publishes math exam papers and answer keys for grades 5, 9 and 12 students",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Xét xử cựu cảnh sát giao thông không cứu giúp nam sinh lớp 12 gặp tai nạn ở Đắk Lắk",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY190Z2NCOGpPb0VJTWxSVi1PMzRZbHphc0huTWtQcDgtdmxnU2JpbGJ5VFl2bmhna0liVVRLdS1hRUF2bVV0aE9YRGxqVWhOcWdURURqZTVCUEhoZ25yZDZBTzA0RDZxcDdLcVFVZHA5ZklzUm1fckdyREx4RVIwY2lFQUdoMHVNT1IxbnNmZTFtZVdPajd5MEJXc29vdlVCa3pNcjlMVTk0UGFpS0VPeUFLaGVadThhdXZPUzZJb2NPWXM?oc=5",
-      "outlet": "Báo Tuổi Trẻ",
-      "outletUrl": "https://tuoitre.vn",
-      "published": "2026-12-22T03:38:00.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Trial of former traffic police officer who did not rescue a 12th-grade male student in an accident in Dak Lak",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Tổng thống Ukraine phê duyệt chiến dịch tấn công tầm xa mới vào Nga",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeE9CTWZ3X3JfYjF0cWJoSmtMRVQ1cXh3bXdyMW9rOFpaM3Jrd0xNSThiTF9jUVBMYUVlMUstYjVUMlJMWVlkRmtuNHB4T2Itc0RFb2tud1pNVVVZWGxyZDh3WFNvdmJwbHJuRmpqaWc5VXVQR1JTUnhFcW5GR2Vyc1FndUxWVTY2TGhzZzdFak5sMDQ2bWhfaS1HYlhoMEE?oc=5",
-      "outlet": "Báo VietNamNet",
-      "outletUrl": "https://vietnamnet.vn",
-      "published": "2026-12-22T03:38:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Ukrainian President approves new long-range strike campaign against Russia",
-      "about": [
-        "UA",
-        "RU"
-      ]
-    },
-    {
-      "title": "Hư hại của tiêm kích F-16 Ukraine sau chạm trán với UAV Nga",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcm5FMHdFdG9KTGZpRVNkdXhEYzQxcm15X0FTLXJZZkxFT052S3hxd0xtVERIeWxIV0RiakNTWGtrc1laYWFBRFlqWXJzd1dKTFBUVnl3VkxSVmUxY3lhcWVZOUJySkFlNmpTY2VXZUJBTlBlNGtEdmVkUXdoZHhubXQ0b01SZ3JkSlVleVE4cXZlbUUtQ2hxRm04eEVrRThxZTZiaHNVbnNwWFlrclp0RmZB?oc=5",
+      "title": "Miền Bắc sắp đón thêm đợt không khí lạnh cường độ mạnh",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeEo1cjhjRkRyWE5BaDNWRmhXSFN1RF92N1pWSjU1XzByZGdETENfaUpSVzNZOXNFemRnamY1Z1BaYmQ2QTNyU2hJX3JJNWtDbWhKNElrZTZ3TU5ZX0VBdGZBemFHRjRCS19OeGhUNVBjMTBaYkE0c2pGdExObm5KbDhtZFZuT3M5Tmc5Skt6dGdNWnhVRk1tdm5LazNOQjk5YWxiamZoUmdPeDVv?oc=5",
       "outlet": "Báo Dân trí",
       "outletUrl": "https://dantri.com.vn",
-      "published": "2026-12-22T03:58:57.000Z",
+      "published": "2026-12-22T14:26:00.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Northern Vietnam is set to welcome another strong cold air wave",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Cựu CSGT lĩnh 3 năm tù vì không cứu nam sinh gặp nạn sau truy đuổi",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEtteXVtNkViTktJNHc3NG9JQ0ZZNy1ldmxUb1F3ZnZ5SGwwZUZhTWttRnBEVUpkRGdFdWNwMzNKX29naXZJSUhZazRaVmJmT2Q3cUJLV2pqRV9VTmpHV1BvVnFENkVaNjVKc3FBVzRma05Cemk0LTFGeEk2bFBKY2JCZzlva3g5RTg3NllJNmF5LTlVbFdJQkZjdDFpTnYyeWpJ?oc=5",
+      "outlet": "Báo VietNamNet",
+      "outletUrl": "https://vietnamnet.vn",
+      "published": "2026-12-22T11:09:00.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Former traffic police officer sentenced to 3 years in prison for failing to rescue a male student in distress after a chase",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Thủ tướng Lê Minh Hưng: Tiếp tục tạo điều kiện \"chưa từng có tiền lệ\" cho khoa học công nghệ",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU3Ywc3pKSUhLZlZnWHhyWkhlTmhOUzVON0JrbHJTd2VrM1hjVVA3Um1GMWE3R3ctb0hraGpJYzFwcFlzWF9KTFJzNkpncGp3VVVDUTNnMEtKSmRJa0dHQzhNWk9mVndWNWZEMnJJQjNGS3ljNVhlZ0s1Vm41eVF0bDNVMzU4aVNzUFJWZ2ZVRGNlU3YxaFFsRnV5OGxTTU9neFFQanRzWVBmMERDNjZPZ2UxbFZ3a2JhYU1HMTVWNnVxdEkwYlBwZ3F3cy0tVkdm?oc=5",
+      "outlet": "baochinhphu.vn",
+      "outletUrl": "https://baochinhphu.vn",
+      "published": "2026-12-22T14:15:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Damage to Ukrainian F-16 fighter jet after encounter with Russian UAV",
+      "en": "Prime Minister Le Minh Hung: Continue to create \"unprecedented\" conditions for science and technology",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "HAGL thoát nhóm cuối bảng V-League",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02Z2Vjd2J2dm5tMEd1NlplRjY4Sk5WblNOeUYxcktNQWxwMWdYMm5INXRtLW1ERklOcEZpajNSYi1ZQVhGanpmLUtPUjcwcmdSWVZVUjBKblhoOGowaVZPc0hIZWlqOUhLUV9BOFgxQ2x3UmZ6RzAzeQ?oc=5",
+      "outlet": "VnExpress",
+      "outletUrl": "https://vnexpress.net",
+      "published": "2026-12-22T14:30:07.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "HAGL escapes the bottom group of V-League",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Thủ tướng Lê Minh Hưng: Việc gì cản trở phát triển, gây bức xúc thì phải ưu tiên thanh tra trước",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTEtKZ0lGVGl4VUpfeTZ5TUxPQV9tMWZJdG5rQ2RvS0NmbHJqYWc0RHhLTFotNjhxVG9ndnExek1CYTdzVzFVcmZBczlhbDZPTnBfbzFrcG9qMFY5akhFNUljcno0QXNkM0E4MXVkYWpGMXQyYmJ2VUMyNUxCSDN2Wmg2bGVpdUoxQUp0b3hNLXpsQWJTaHNhNTV4WndpVTJBQ0R5aHF5SGpZYUZUbm5hME9EMmxvZEVVT2p0M2ctaWNBSXc1dUJHdENWNzFzQ0Zhamc?oc=5",
+      "outlet": "Báo Tuổi Trẻ",
+      "outletUrl": "https://tuoitre.vn",
+      "published": "2026-12-22T13:35:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Prime Minister Le Minh Hung: Whatever hinders development and causes public outrage must be inspected first",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "\"Nơi đề nghị tăng biên chế phải giải trình vì sao vẫn thiếu\"",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXFScmhDbEFzZTZUMGJ0cHNkZ1RTV0RTUTAtSUpTajlQUnI4YUVuQmpHWUhiOGttZmFfQlJpU2xHeHlnM0xUU0hHUGthRlV1RnIySjBiSVI4aGtiN0dUajZwSkN2Wm12N3A5dU56bjBwOTZSLXItUUFZX2xZWGM4N1VxbGswVmIyWkR4ZDRPQ0ZoUHc2YmRPOURNNm5YZlNGeFBSWmM3UWtxb1lkU0Ew?oc=5",
+      "outlet": "Báo Dân trí",
+      "outletUrl": "https://dantri.com.vn",
+      "published": "2026-12-22T12:06:59.000Z",
+      "outlets": 4,
+      "trending": true,
+      "en": "\"Localities requesting staff increases must explain why they are still short\"",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Tổng thống Ukraine thay loạt đại sứ",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEx1Yzk2V0pLbXZ5RzlLMVZaeG1nSkc1aDJtRW5LWXgwYWZ4ZDk1MlZqUzRiRlNkWi1zR213d1ZTRktGOXlKZDVNdDNNcFB2bm5CZWRsT1NpOXBocHZ0Y0NOaVRJT2tOVk1wVVlvVmRseHNid2ZhSmhuNUNUQ0lTU1ZqMFRxS0FiMGh0c2hSVnpDZw?oc=5",
+      "outlet": "Báo Dân trí",
+      "outletUrl": "https://dantri.com.vn",
+      "published": "2026-12-22T12:24:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Ukrainian President replaces a series of ambassadors",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "5 vấn đề được chờ đợi từ cuộc gặp giữa Tổng thống Mỹ và Thủ tướng Israel",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3NfQW5BMjdORjJIOWFnVHdSclJsUENfVkpqTlJBdWJjXzdHeTlCX3piTWkzakdzRFozcmlBVi0ydXptejBxYU9OYy1zc285WWFPaEhaeGptcVpPUHpfZjhFRURDUUt2WUlqX2l5NWtkeE9jOUNtakRpdmxja2VRTjNYNmN0N1pYV003TkkyamtZOWlUS1c5WURYek55Mld4bVhGNDE2LTVRNi1PUGs5SWNIb3d3TU0yNzc4VG15MmkyV2c?oc=5",
+      "outlet": "Báo Dân trí",
+      "outletUrl": "https://dantri.com.vn",
+      "published": "2026-12-22T09:27:11.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "5 issues expected from the meeting between the US President and the Israeli Prime Minister",
+      "about": [
+        "US",
+        "IL"
+      ]
+    },
+    {
+      "title": "Bảng xếp hạng V-League sau vòng 13: Nam Định xây chắc ngôi đầu",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEZXcTF0UVBBN0IyejdZaDJNZ2I1c3BoZW4zVmhGU1NXOHJERk9GS24tTkN4RXAwOEUyYlJFSTA5VXp6eVBkUnA0QUJKbDRjVDhESkFJQUxUVEZCVVdwa3lWWkJXcS12eW5uSVRTT2NWOFhzOUxJdnNPNlI4LTdlenh1ZGdtVDUzSnRDcWtmODJwQTR1V0lKTGFZX05UR1diTXQyVjVR?oc=5",
+      "outlet": "Báo Tuổi Trẻ",
+      "outletUrl": "https://tuoitre.vn",
+      "published": "2026-12-22T14:14:00.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "V-League standings after round 13: Nam Dinh firmly consolidates top spot",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Kuwait phản ứng sau vụ tấn công mới nhất của Iran - Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGlSN05qemFfS2w5VWFhMlc3ZXJZUEF4NThWSXE2LURQOHluLVJLTE5xaXpYT3pqaDBZY09JTUZ5azgxc3hhUGFqUGZ4Y25RTkJqTDY3MTI5LXZaQThwWmtJS0NGeVRJWVFDNTlEeDRlbldsUmdaOUFSY1h2Zng5ZXU5eGZCTDlVcmdpZlJBX24?oc=5",
+      "outlet": "Báo Tin tức và Dân tộc - TTXVN",
+      "outletUrl": "https://baotintuc.vn",
+      "published": "2026-12-22T09:51:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Kuwait responds after Iran's latest attack - Tin tuc va Dan toc newspaper - TTXVN",
+      "about": [
+        "KW",
+        "IR"
+      ]
+    },
+    {
+      "title": "Cầu thủ đốt lưới nhà, Thể Công Viettel thua Ninh Bình",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUdLWEVJbmFGT2ZsVGhQRGp3bkVFTkZzNGhNSXJlNzl5cmpEUkVkQmlTMTB1TTNzQkFlWUhvcldzZHNBSGpiSjBNdW1OUXduTU4xdnpfdUgzX3NwV3I4Q2pwQkI0VzRhYjRfVkstTE5DVXY1ZFA3cDdRQWhjUkkweVkxQ09tZUtVSmpOcDVSY0s?oc=5",
+      "outlet": "Báo VietNamNet",
+      "outletUrl": "https://vietnamnet.vn",
+      "published": "2026-12-22T13:03:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Player scores own goal, Thể Công Viettel lose to Ninh Binh",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Chiến sự Ukraine: Ông Zelensky phê duyệt tấn công tầm xa vào Nga; Matxcơva tập kích Zaporizhzhia 756 lần",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYkpnX3VSN3hrMUtoajY4eUtXTHlSWTh4UlNkcGVUb2Q5eFEwbUl5aXpiRGFqdTI1R2o1blYyNzBtYmtfYUtMMld2TGVTUFFxZ2tydWFtbkhxbjViWW9xNHpnclZaUkZRN3ZWbUZjYndJclFBeGF2RjNlMk1ycWVDVkh3blA0WDdBN2hLRFp3Sl9JXzlzVTRtVkRENkRkYUV2cy1TSnBsQ2VzSm1FeUVGOWVBWkd3Wk9iTjZ3MlRwc2o1WnJoeW5XWVBBU29iUVZnbHFjNnRFZkZnZk9P?oc=5",
+      "outlet": "Báo Tuổi Trẻ",
+      "outletUrl": "https://tuoitre.vn",
+      "published": "2026-12-22T08:50:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Ukraine war: Mr Zelensky approves long-range strikes into Russia; Moscow attacks Zaporizhzhia 756 times",
       "about": [
         "UA",
         "RU"
+      ]
+    },
+    {
+      "title": "Nga nói không liên quan tới vụ nổ gây thương vong tại nhà máy ở Serbia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWi1Nbi1EM0lQVFJtN0p1WVFWSkRKRGc2NDhvUXVJX2NpMDJZSEJ0MU4xQTJxSGIyb19WcERhdFVhR1RZbnVGcDRjS1hlUW44UXFObVBtS0ZCbHlFck9jUjBsYnNXbkk3bDJ6OUg4bnEzb0JaWGM5SGRVQ0h5UnotRkNxSlR0Wk8ybG12YjZEMG02SDg?oc=5",
+      "outlet": "Báo VietNamNet",
+      "outletUrl": "https://vietnamnet.vn",
+      "published": "2026-12-22T10:19:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Russia says it is not related to the explosion that caused casualties at a factory in Serbia",
+      "about": [
+        "RU",
+        "RS"
+      ]
+    },
+    {
+      "title": "Đại tướng Phan Văn Giang: Tiếp tục lan tỏa phẩm chất Bộ đội Cụ Hồ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcUxheFU1cVVXLXR1WUw5MUNtMDRsSC12dGJMU0ZqYlhxNzBqN0VDVmdBcE1ESllDYWhsaHREOS1VNXRHOHpOU0RCZkpVWGNTN1I4NTVFMGhUNFVlYlhQWUZsUDdlSGRHZzVYS2hBZDRuMmFuWTlRcHdsbnhyZXp5XzJnR1ZKNFN4UDh1YVhNaDlSWFFjMlBJVEZFMUZWVTJLeXNiUjFycmRKRkYw?oc=5",
+      "outlet": "Thanh Niên",
+      "outletUrl": "https://thanhnien.vn",
+      "published": "2026-12-22T09:28:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "General Phan Van Giang: Continue to spread the qualities of Uncle Ho's Army",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp đại biểu Giáo hội Công giáo Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcW9JSkxKU2paRWRWOXZVeWlHbUNPajNTZ0U1M1JVVnBGZFhPN25ZWmZfRk5BVnFGSmFzQU1KNTF2YzYyMlIydkZsN1RBYk9Qd29iUkhfYS1QdFA3VkhtZ3lRcmFFZ2lLR2hPZ0ctZFZfS0pMUEFteG53ekVwUWZ5V0ZwRVJScHh6UV9aY3ZYY1VXLVRKT3JRelhBTlFGYW1od3pxY3ZDMVNDOXltYjNMelluUFNYdnM?oc=5",
+      "outlet": "Báo Tuổi Trẻ",
+      "outletUrl": "https://tuoitre.vn",
+      "published": "2026-12-22T11:45:00.000Z",
+      "outlets": 1,
+      "trending": false,
+      "en": "General Secretary and President To Lam receives delegation of the Catholic Church of Vietnam",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Nga tuyên bố có bằng chứng châu Âu chuẩn bị cho xung đột quân sự năm 2030",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTJNckpzcmdURnhqWnhnVjdmOHVjdUttazBQNmJpWG02UHJjSFZrNWJqTm1PQzNjT09xbnl4T2pTRmIzc19QVVpxQ0JqN0k0dU1manNuMXoybzA5Rkw3UUE1Y0VpeVVlZC1PUXdYM1hkVDNGNm4xa2hOSzlReDdOOU5IWGtmckhDNWN5bkFLVm1iZlNsbTQwcUlUNWxGN3RhT19tVW1hMlh4bXFrem00MmxQbFNYQVE?oc=5",
+      "outlet": "Thanh Niên",
+      "outletUrl": "https://thanhnien.vn",
+      "published": "2026-12-22T09:50:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Russia claims it has evidence that Europe is preparing for military conflict in 2030",
+      "about": [
+        "RU"
+      ]
+    },
+    {
+      "title": "Bốn yếu tố khiến Israel hủy kế hoạch tấn công Iran",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWhFX0FLQnpfeWJYQ3hVOF9sZ3U2Q0o3eGE1Y1VkOXV4UjNxOW5PTlBDUmhGUzljMmczdkItTTU3UVBjQW1zYlI0ZGltcVNNTUZydTNWWloyZ3o3MlhkSlRRNXhYd29PblduWHJWczJ0djNJYmJkNGcwMUxsajFQQVotc2hkVjExNFRjY0JR?oc=5",
+      "outlet": "Báo VietNamNet",
+      "outletUrl": "https://vietnamnet.vn",
+      "published": "2026-12-22T13:14:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Four factors that led Israel to cancel its plan to attack Iran",
+      "about": [
+        "IL",
+        "IR"
+      ]
+    },
+    {
+      "title": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUo2UWVrOHlEVHlOcTJDYm81aTgxSGhaanJkaU0xX1hqU3Q2UlhFeWMwT1NjS1JaRkVLOEZVN3F0a1o5MGVDTUptVW1rV2cwY01GUUlmT0NiV3Q5bWcyRlNiTHFEOUJPWlpBblh3SXVINlJETnFnRHl3aWd6Wl80MW1BQmdFWVJfODhPdkhvZWQtWFNYekt3?oc=5",
+      "outlet": "VnExpress",
+      "outletUrl": "https://vnexpress.net",
+      "published": "2026-12-22T09:34:14.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Mr Le Quoc Minh re-elected Chairman of the Vietnam Journalists Association",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Tuyển Việt Nam tạo cú nhảy vọt ấn tượng nhất châu Á trên BXH FIFA 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWd1U0xMUjJGWUUtRlNUWEdSXzBJSXVBbjN2b3R1eWFRWGtxYi0zcHVpaENCYUxnbTJJVVFEbEFuNHBrYXNNQkZmS2dIRVNaU3VRaXlwLVpCQnNaZmFUSHFUVzljMVd5ZjNhU21pZl81RGl4WWtta3dmYWNpYjNkUjY2YS13cXBvZDJRbWdFWHRYVmp1UnpSa1AyYVFodWEyNTNKUEdJT01jcTg?oc=5",
+      "outlet": "Báo Tiền Phong",
+      "outletUrl": "https://tienphong.vn",
+      "published": "2026-12-22T10:21:34.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Vietnam's team makes the most impressive leap in Asia in the FIFA rankings 2026",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Bộ GD-ĐT: Cách tuyển lớp 10 chuyên sẽ giữ nguyên ở năm học 2027-2028",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2FwLWMtcG9QTjI4Q3ZxX0NPb3lPOTJha25tbnUyOURNNGMwSDBfZ0c5a2ZuS1I5MUZtLVhOV0ZVRFlPZVM3QzN0RzdhYmJaX0hON1hFTWxuUWpoT3hVY3FIQk1TQmV3QlFyZ0wyeWxmV3d1YWJUZlZhUEhzMDRjZW1FRWNpWkhMZmk5SGVpSjZYM1NqVm05T1B6TVVoLUJQ?oc=5",
+      "outlet": "Báo VietNamNet",
+      "outletUrl": "https://vietnamnet.vn",
+      "published": "2026-12-22T12:43:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Ministry of Education and Training: Grade 10 specialized class admission method will remain unchanged in the 2027-2028 school year",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "2 tướng Pháp mất tích, Zaporizhzhia biến mất khỏi báo cáo Bộ Tổng tham mưu - Nga bất ngờ nhận tin xấu về Transnistria",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdHlTNWlDRlROb3lSLVF5cXFiQm5FeU0ydEF4cS1tWFQ3LV95V19FQ25KZDdnSTUtd3F2TUUwbGl6SWg0bjhXcWZUbDQ4YWpjLUJzaXpVT0NTVVhGWWNOVWtfeERCbEZHUk5FRVB0YzFQek5ZRGx6Ym5ldjZ6eG4xdEdKYmp0MVZxemVVVXpndXRXMXMwd0RwNUJPZmd1Qzg4dzJGblhzTC01Sm9VazRFUmJ5VXNPOWFRamlHR1hmX3RrMFZYLWJubmtrMXVFQlRaVVhZVjNXdS0tX1pVSjI1bFJUOEVlMVk3?oc=5",
+      "outlet": "SOHA",
+      "outletUrl": "https://soha.vn",
+      "published": "2026-12-22T14:02:00.000Z",
+      "outlets": 1,
+      "trending": false,
+      "en": "2 French generals missing, Zaporizhzhia disappears from General Staff report - Russia unexpectedly receives bad news about Transnistria",
+      "about": [
+        "FR",
+        "UA",
+        "RU",
+        "MD"
+      ]
+    },
+    {
+      "title": "Nổ lớn tại công ty ở TP HCM, một người chết",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMk1OVmg0czJVTkIwbDBOYVR0UF9Lb3VyM083Q08yekF1dlBmU3YzUkRHVVY0TmdRa2FLWDJDYVpIRVcyTU81TXdOdXJQZ2pFdXF2enl3LWRfUTJzOGtOcElPRzBDMEhaYTNubHdYdEpvVVFKYjZfM2FfeDF4Q2JyUXpZcm84UzZfbXc?oc=5",
+      "outlet": "VnExpress",
+      "outletUrl": "https://vnexpress.net",
+      "published": "2026-12-22T11:30:51.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Large explosion at a company in Ho Chi Minh City, one person dead",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Thời tiết đầu năm 2027 có gì đáng chú ý?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGE5eTdyWk15Z1dGd1ZOc2M5aHBtbHJ6ZWlqUFlvOXFGT3B0cF9fWDdsUTY5R3NHWXp2SDZxWVZEUy1NcjFrX3QzWS1KcVp5ZldxbEdyLU0wWm9zeThURHdTRlFXTkRqMjdQM2pudUtleFVXZVZVSng3NHVnaEtTdEUyRTlrYVlNMjg1VkhLVWRKNGhKbll1Rm1YemYxOFE?oc=5",
+      "outlet": "Tin tức 24h",
+      "outletUrl": "https://www.24h.com.vn",
+      "published": "2026-12-22T11:30:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "What is notable about the weather at the beginning of 2027?",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Ukraine nói lần đầu bắn tên lửa đạn đạo tự sản xuất vào mục tiêu của Nga",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGlLUVVBaFdqNlk0RjlpdkFVWUdlaXBPWU1aT3psZlAwRUs3ZTctSTc3SW13RTRVZDFWQl9XZVV3azBhc0FYWkNfc3FYRWtHNy16WUI4VXg0NlZjNXkyRHRXRGRwbTR0WTlySks4M0I4M0luUXV0ZXE0bUJnMWVEZ0xsOTdfd3JMRDlYWHRkZzlQdWk2N2t1a3VaUmZFVHp0SGMtNjNodU9aYi1CeHZIcnJZeWQ0bmJOSXlKWXRkaDJwNkU?oc=5",
+      "outlet": "Báo Dân trí",
+      "outletUrl": "https://dantri.com.vn",
+      "published": "2026-12-22T11:02:24.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Ukraine says it fired a domestically produced ballistic missile at a Russian target for the first time",
+      "about": [
+        "UA",
+        "RU"
+      ]
+    },
+    {
+      "title": "Dự báo thời tiết ngày mai 23.12: Miền Bắc rét đậm, rét hại",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU4zd0hIUlJIRzVmcjZ0M0N1ZFVLdFdzY2tORGxaeUlETUk5alBpcktqN054eWFlREttX3pIa2xjZVZOVWJHbjlYdktQOUsyZXpaZHpLLUk1NTlxd2tZMHMwZm03X0FMc0VUN09WaDhDQmU4bEJMZ1d6V0NnVndtNkIyM091OXc5WWxKMFN5U2h1bVNlckQzUkk2QWRUcnlwbzdRS2J1YWE?oc=5",
+      "outlet": "Laodong.vn",
+      "outletUrl": "https://laodong.vn",
+      "published": "2026-12-22T11:00:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Weather forecast for tomorrow 23.12: Northern region very cold, severe cold",
+      "about": [
+        "VN"
+      ]
+    },
+    {
+      "title": "Tân tổng thống Pháp có thể phải đối mặt bài toán nợ công nghìn tỉ euro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc25LR2NqMkQxbm5DaS1YYy1IQmVTU1dOeTNHVTZFX0NLajNKWU9jTFB5OHNCVHBlNExFVmxqdndaMzBXVUpjeTNmR0VBVFloUVA4N1ZadjJWTGJZQk5zd3l5V2FRSktETTduUEthb0FQS0JEUzNidDN6SFNoaExxWTd0eEZhdHg3WktXN3RoRTZzQTZGVUIzN2lfUjh5UTJPbWZ6VEM0d0xKeThMWGtn?oc=5",
+      "outlet": "Laodong.vn",
+      "outletUrl": "https://laodong.vn",
+      "published": "2026-12-22T11:00:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "New French president may face public debt problem of trillions of euros",
+      "about": [
+        "FR"
+      ]
+    },
+    {
+      "title": "Tàu chở 6 người bị sóng đánh chìm ở biển Lâm Đồng",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHpQeDBibURteUtHLXVzZ0xPbENodHFtQVVHbEdERTdTMklwN2ozTU1JYzloeTlhUWlxRVE2WldKbHQyd3dMU292TUtmNm1jTnhlUDVUenRfVWxLOG8xQ1d3QU82MTVvWTJ3UEU5QmxQUmIwbTlhZ2hiS2JrWEx1YzNJYUlwWWRlOHdNTg?oc=5",
+      "outlet": "VnExpress",
+      "outletUrl": "https://vnexpress.net",
+      "published": "2026-12-22T10:35:06.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Boat carrying 6 people sunk by waves in Lam Dong sea",
+      "about": [
+        "VN"
       ]
     },
     {
@@ -82,7 +375,7 @@
       "outlet": "Báo Tiền Phong",
       "outletUrl": "https://tienphong.vn",
       "published": "2026-12-22T02:41:24.000Z",
-      "outlets": 5,
+      "outlets": 4,
       "trending": false,
       "en": "Lao Cai and Son La mobilise forces to search for missing male student on Ta Chi Nhu peak",
       "about": [
@@ -90,323 +383,30 @@
       ]
     },
     {
-      "title": "Thiết bị mạng 5G Việt Nam có đơn hàng xuất khẩu sang ba nước",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemI5dXpmXzZBN2JudjhBREdjTDNocTkzeEdMTnc4MGJ6Q2FaRFZHaHFKM1BRV2FlOFkzZ3ZNYWtueVhyUDdEV2czSmJxZ0ZfSjBHbF8teWs0cjU3OE52dmstRVQzdDloZnVMNHF5SWR4YjRobnp1dnQzN05PYXBZeXlxRnRCTGg0a1dvNVU2bUJYelJDNkRSREVZZw?oc=5",
-      "outlet": "Báo VietNamNet",
-      "outletUrl": "https://vietnamnet.vn",
-      "published": "2026-12-22T02:26:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Vietnamese 5G network equipment has export orders to three countries",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Campuchia vượt qua bóng đá Việt Nam, Thái Lan trên bảng xếp hạng châu Á",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRTlIcHlUWjR6Qk5sMTktTnZWNHBHQzk2QTlQbGpUeTdjRFVja0I1RGlaNWF6Z3dkdnZXZ21UbGJjSzlMN0NEcWRHU002bmtlTHhmU3h3aHVwZ2Z0S2w1TFBqdE1QTURrc2JmVHBGWHgzUkFpbTV6ekV4YW1KeGhtUGFKTWt3czFMczN3THVmVXJ0R1BreDJXNndnd2Q0ckpvS3pIZERpZWs4bkV4MUkwTm5aQ1luVTZNTlRRSmE3ejM?oc=5",
+      "title": "Bộ trưởng Ukraine sắp từ chức, thông báo sẽ gia nhập quân đội",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdkpIVktlSFM4aE14Qnp6YVVxdWVwMlZManUzMkhuSXA2UGNjeGFpZF8zYjRDVXBwVWtNLXJLX1ZaSTkxdE55UUtpOUg4ejBLSFBjWHFieERjeDNpOTJvNnZKWTIwN0llUWhhMVJOelFSbmtoeTliZi1QNndzeTZraEx1alI1OHhYWGxXbFVBTi1iTG1yc1p6Nzhwb0E2b3BOYWFIM244WUNKVmlvLXROWjY2UQ?oc=5",
       "outlet": "Báo Dân trí",
       "outletUrl": "https://dantri.com.vn",
-      "published": "2026-12-22T04:30:00.000Z",
-      "outlets": 5,
+      "published": "2026-12-22T15:07:54.000Z",
+      "outlets": 1,
       "trending": false,
-      "en": "Cambodia overtakes Vietnam and Thailand football in Asian rankings",
-      "about": [
-        "KH",
-        "VN",
-        "TH"
-      ]
-    },
-    {
-      "title": "Kẻ giấu xác người phụ nữ trên núi diễn lại hành vi",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLUpkSWdBSHpXamVMSko5c2V2TThlVW0zN0o2SXF4NnpIdWItZkRvc0xLSHQwT19URWhRTmlNb2piWG44UUZTWDkzWWI4R09VS3BzdktUVHhGR1Zsc3ZHNnRRdjNQc2xwUTYyQk85ajFOSUdmeWZmVExHaVduNFhZMFZqUHNDaThCb1pMSEVB?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T00:56:45.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Man who hid a woman's body on a mountain reenacts his actions",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Nga phản bác cáo buộc về thảm kịch nổ nhà máy quốc phòng Serbia",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUF2X0dCTFVmWEZZMk1CWWFMZk9ob1dwSGRDenB5RUp3YlFOYlJMZVBNQm1vQzVzYTYtcGhjMmZPNnNqQnF3QlN4alhOTmFQRDB0SGstSEV0M0JRT3NZdV9ockFHTldlTXBqVFNrWld0RW1CYmt2czNqMmRILW5sUlpZbktvWXJsWHctVDd3bXJHMmZrdm81RXcya3gxR2tfcjNnUEFCNFVNSFlHdU1wM3lNR3owX00?oc=5",
-      "outlet": "Báo Dân trí",
-      "outletUrl": "https://dantri.com.vn",
-      "published": "2026-12-22T05:07:01.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Russia rejects accusations over the tragedy of the explosion at a Serbian defence factory",
-      "about": [
-        "RU",
-        "RS"
-      ]
-    },
-    {
-      "title": "Sáng nay TPHCM 23 độ C, chiều tối đề phòng mưa dông trái mùa",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmMtQksweTh2MXJjaWpCdkVhVW5EbWFBcEhha3ktYzdpLWU2UHRXcTFpYy12ZDJQSWRlRlNJdDYyZ2lmU2gwOU9oMUVpNnA4TVZuZ2FSZ2lPWnpUMWUweV9QYkVnRnNuR3VUZTVwNS02bDBnMVMtNWVhSV9DeG5CcDdscC1sbE1rTEZIQWN3cWY5WktzdkJVaVowZmR3NG5vNjBsRjJXd3drNUozNGU2V0t1VQ?oc=5",
-      "outlet": "Báo Dân trí",
-      "outletUrl": "https://dantri.com.vn",
-      "published": "2026-12-21T23:16:31.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "This morning Ho Chi Minh City 23°C, with thunderstorms possible in the evening due to off-season rain",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaE9ieGl1WklnOTJuamFhR3FoMW1uRE15MnpGZWMtSTk1X2YxX1FlUF9aQjIwWXZ1V0ZsQWhaTU4tM19XaW93SjlwcXRQNmJZTXotcm1BRXlrMW5tUzhjd3VaNFdQOXB1bHo4eTFTWFgzUkdoemE2eDd5NjNCQTlmZzVsYlhISldTak5VMVJjbVBJV0w3bGlzN0RBUnVUOHlD?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T00:05:42.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Kim Jong-un vows to strengthen North Korea's nuclear force posture",
-      "about": [
-        "KP"
-      ]
-    },
-    {
-      "title": "Thứ trưởng Y tế: Sau mỗi chuyến xe chuyển viện là một gia đình xa nhà tốn kém",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcXF3RjZMcW41aXFtV3NqVGRIXy05SjY0OTZYM2l4QlI1dmZpUjNYS0tTajdpN19NbUZ3RUNxY3AxWldoSVdYOFU2Y3lucUkwb0xwZ0haVlpxWl9iSTI3bDFfd1Z4YmJMT1RLN2ZSR2pCejVTd09tWFcxOUw1OGxqczBIWlljRFRQQUNKT2d6WHJTeDRZNDFyRjRrZDVDb29jOTJzZEZucm1TdThZcldLRg?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T04:48:45.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Deputy Minister of Health: after each patient transfer trip, a family is far from home and spending heavily",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Dự báo thời tiết hôm nay 22.12: Miền Bắc hửng nắng trước đợt không khí lạnh",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX05Ycm5MVnc1dGhZM0xDZF9Xb1RpenlFRE1lbUcxZTFYTTZSU1c0b3VCbnpJQWd6dW5mY1Q0T19MVjJkOERySjNUbG1nS1hpUWZXTTVPdlU2Mkt5cXA5NjVnXy1XQmFGOW9QQTdxaks1SG5scEtScXdzVEwwOVZmb09MSHAyZlhDNHl4RjM0TE5JRVI3UzZPMDhOckNoNUdaYVhLUC13QVh5WnNiQ0RlQWJwbEJmY3pTWDBqTWhSdmo?oc=5",
-      "outlet": "Laodong.vn",
-      "outletUrl": "https://laodong.vn",
-      "published": "2026-12-21T21:00:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Weather forecast today 22.12: Northern region to see sunshine before a cold air mass arrives",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Tin tức thế giới 22-12: Tỉ phú Musk chia cho trẻ em gần 3 tỉ USD; Quốc hội Mỹ siết xuất khẩu chip",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGlvdHFBc1BrQkw3SzdhUHdMejM0R2xWVXJwdEFHeWkxRkJaUFhhRlktUmlPTTVvaEJDMWh3RDhkQXMzTDFRdlFRaEhGaUdIWE9wNWhuTmUyWlo0Mkt0S2E1dEc4NXZKNjZhV0l4MnI5VDNsNkxKdUVnT1dlZFFDdnJVaDljQXNvY3BwRlFGUGtXYUlTczVHSV96UG5DczhSVHNqVVNxbC1qQ1lxb0FwcmxzZW10UmZhMnB5QzZyUThidUZOdWN6M0g4OVBXUEZlTGw0?oc=5",
-      "outlet": "Báo Tuổi Trẻ",
-      "outletUrl": "https://tuoitre.vn",
-      "published": "2026-12-21T23:50:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "World news 22-12: Musk gives nearly 3 billion USD to children; US Congress tightens chip exports",
-      "about": [
-        "US"
-      ]
-    },
-    {
-      "title": "Việt Nam vươn xa đến đâu sau 40 năm Đổi mới?",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeE1zSXpseHFkTUx3cnVIWkZZcXAwZnNYREVrdTMwRkVMRmgtcFk3N29RUDFRdGhzLVdLeHMyckVmdW5sclNpdXUxdGl5UGN5MUlTTTd2ZWszNlo5VnJrRDktUVdHT2xIV1dubnoya1ZvZUZXZ3dmM0g2NmRPUkFzV1FCUEo?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T00:08:23.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "How far has Vietnam reached after 40 years of Doi Moi?",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Chiếc khăn rằn Nam Bộ quân nhân Việt Nam tặng lính gìn giữ hòa bình quốc tế",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlY1MEdLd0k4dUt0RDNuWllCUmN4ZlpZWWxieHdXTy0tWXhSSDlFS1YtZG1ZMGsxMk5iSVhxTmo3MnkwVFlSYzBUdGVxRjRvNGVXWndHUlh1MjJEYUxZbzFoRDY1QjNHNThQWklmSkRFOFVMS1dCS1hSQ3ZCaHJPd2kybnFnNFF1LTlFNmQycVQtVWVOaXI2OVZOdw?oc=5",
-      "outlet": "Báo VietNamNet",
-      "outletUrl": "https://vietnamnet.vn",
-      "published": "2026-12-22T03:50:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "The Southern Vietnamese checkered scarf that Vietnamese military personnel give to international peacekeepers",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Chelsea thua 10 người của Aston Villa tại Stamford Bridge",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3NaaDE0SzRzcWlsOTA3THhNWXM3a3Uwd18zdEVZZ09jOEpMV3NKOHk1Q1pKcmowVVVCSGRiOVdRTzZoV3dEUkxraEVGanRRR19xVmhhRnoyQ0EycHMzT3lta2otakxPZ0l5Z281U3Bkb2FQNU9tOWNJY0NVMVJXRDR5WERaeGxwRHRLaHJqNkY2RmZ1T1FKTjU3TVpzN2t1VTB0aUUwdFFyZHRWSURr?oc=5",
-      "outlet": "Báo Dân trí",
-      "outletUrl": "https://dantri.com.vn",
-      "published": "2026-12-22T00:46:07.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Chelsea lose to 10-man Aston Villa at Stamford Bridge",
-      "about": [
-        "GB"
-      ]
-    },
-    {
-      "title": "Tour săn tuyết Trung Quốc 7 triệu đồng hút khách Việt",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN3B1ZHVwNTYxUGhGemFTSm13QUlfYkZoWGU1dXJQNi1YVHBRMkQxU202RkpnTi03VWV1YXc1cTV0cFlpbHlNZDhETXFxMHFtQVc1UmlaMDF0eEt1bGpfTGFQdlZsYWJPUFZKbGZVVXc4REw0MUJUMzhRZGxKNHNLd0ttd1FLMVctYjBjdzB1TXpYUQ?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T00:00:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Chinese snow-hunting tour for 7 million VND attracts Vietnamese visitors",
-      "about": [
-        "CN",
-        "VN"
-      ]
-    },
-    {
-      "title": "Tiêu điểm quốc tế ngày 22.12: Hậu quả vụ nổ kho vũ khí Ukraine | Israel ra tối hậu thư cho Hamas",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYUFpZGlfQXpDb0x4bzNDOGVHX3diaTZhNGlGUXZucGkzSDNYTzBveElwVzg0VXVZdzVONWpIdFAwcl9kQjI4aGNGbC1NSlBYcDBfYk9oVzVfX0hwc29USnlqbm5seTc0VXplX21BeDRteTVlRjBBTkhCRXhRZzF2TEhsMGdCcFpxeXZCMC1mQ0lQT1BDLUVEbmdFcW5yaDg4TW92VVNkeTFiXzF1Nkl1OF9fbl9hQkIwN19QazhMNC1ldXpNNWRTb3dSS2xyQW45d0E?oc=5",
-      "outlet": "Báo Thanh Niên",
-      "outletUrl": "https://thanhnien.vn",
-      "published": "2026-12-21T22:30:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "International spotlight December 22: Aftermath of Ukrainian weapons depot explosion | Israel issues ultimatum to Hamas",
-      "about": [
-        "UA",
-        "IL",
-        "PS"
-      ]
-    },
-    {
-      "title": "Tòa xét đơn xin giảm án của kẻ sát hại 3 ba mẹ con ở Đồng Nai",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeW9uVm1KZ244UmlwLXFGblBUaFhfOEdpaldtd09mcEtVUGpNM3RXX29XVm9rVTBDMFpQQ0JoemNsN0cwZ1hUSDdUVGRBYThVWlBZN0NzaExsd0VMTUxvT2Z6Yi1yeHZUd1Y3UE9wRGFKYzNuX0NheWs5UDFNWVVYSzlsRm0tQm5KTFloWWVjZ2x6M1hyRnN2dTY0UnM?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T03:44:14.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Court considers appeal for sentence reduction by killer of three mother and children in Dong Nai",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Lý do Tổng thống Zelensky sẵn sàng từ chức để đổi lấy hòa bình cho Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEJwZ29malJwT3pKbjM3MVZiQUUxaTczR2JzcE1ZakZJTTE2VkRoMnFLQlJyNTZ5RXZ5Vm55OFlPVldxREFCQ1UwV3NReWlXbklVbEdjd29jUWQtMF9XbWg5MENrWE5yWFMyekJreEpGenBIZFp6eXpGSkpvc0RhWlZ5dTNvUWl5TFNYMUQwcDZ5aGVrdGhjSDg3NUtHelhrSVFBQkxwbzRzSktDSUh1TUJHckxhUzJueFh6RG1tMjZqN29wTnc?oc=5",
-      "outlet": "Báo Dân trí",
-      "outletUrl": "https://dantri.com.vn",
-      "published": "2026-12-22T03:44:11.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Reason President Zelensky is ready to resign in exchange for peace for Ukraine",
+      "en": "Ukrainian minister to resign soon, announces he will join the army",
       "about": [
         "UA"
       ]
     },
     {
-      "title": "Đức tiếp tục vay 210 tỷ euro: Lãnh đạo tập đoàn Trumpf cảnh báo kịch bản 'vụ nổ lớn'",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGd1NDVRQi1DTHNLaEFGakI3Ni1ObVlRcTgwX253dFhQeHd3ME8zUEpNcFlySFFPQnpUbmQzSDJTUFpPVVlRd0cxRGdrZGNoWnlFdGJNRzBwY2F0YXU3ajNBVUFhVW5tTE9kSE9LdlpONjRObl82Z2lxNnVtV3FvZTRueDNCblpaZnF3azZ1a0NZeGc5SVZaeUMxMTV4LURTbjBnSG5xTkd3NXA4N1B6a245VHlxUU1kTGZ1Uw?oc=5",
-      "outlet": "SOHA",
-      "outletUrl": "https://soha.vn",
-      "published": "2026-12-22T04:40:00.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "Germany continues borrowing 210 billion euros: Trumpf group leader warns of a 'big explosion' scenario",
-      "about": [
-        "DE"
-      ]
-    },
-    {
-      "title": "Đề toán lớp 5 TP.HCM: Giáo viên khen hay, phụ huynh tranh luận chuyện '4 trang, 35 phút'",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmM4UUQ3aHl1MlBaWlo0dDJ4YkhUMGR2bkdpcDNZNmVoenpwbUNGbmlLNWpfVEdXeGhrUTJCTlE5THU4VE10MlhQSjhCRHdwa0JkMDNnTDN1UVF6VFRiVzlReHpnWFM0N1VwNFU4SUFjaW9OLV9WVFVkWHNpN0lvbWs5SXFqSVQ3d1p6NjJBaERwWVhZRmYwZXJWMkhpRDhfZXU1RkYtWkgxSDhqclJiOHhnekNEenBnaXdxR3FYZ3Rmdw?oc=5",
+      "title": "1 nghi phạm bị truy nã đặc biệt trong vụ bắt cóc đòi tiền chuộc tại Campuchia ra đầu thú",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlE5SUEtYm5Fak5UVkJzcS1ncHZ5VTIwRk9KTWlWUDZFYWQ3UXJFYWhsRkNXUTB0WmYtNXgtdXctY1ZWN01WcTN0U0ozTUpFQU9QWC00WnBXWjRkMHpGNkU3ZUxnTF9nNDg1MU91WTBHaGRSX19UUy1RWnNRQXVCc0FqR0RncnhOXzMzb2hDelMweEVVR1NuQnpDYlNqekZ4alpBZnUtRGU3OWk4QUdGeDFwTUpGWmhZcFFQY0N1Yzd1NnMyMGJLTmhB?oc=5",
       "outlet": "Báo Tuổi Trẻ",
       "outletUrl": "https://tuoitre.vn",
-      "published": "2026-12-22T04:00:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Grade 5 math exam in HCMC: teacher praises it, parents debate '4 pages, 35 minutes'",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Cụ bà 84 tuổi cưới người yêu cũ trong viện dưỡng lão",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDVpWVFWYzV4eHJpa3p2MktzZ0ZILTV3TjRCS29UYjdURzJHZzUzOU1MZTRfaEJWVVhKcS0wczNiaFN2R0xIYmM2T3I1SWFicmZ0b1RqTWZZSlIzanlMcTVwRy1YYXRNSzJYR2R6QnVMSzVJdWhoYkFGdThsQTR3T3JJb2d5Z3hJV0NXTmZXM18?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T03:16:57.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "84-year-old woman marries her former lover in a nursing home",
-      "about": [
-        "VN"
-      ]
-    },
-    {
-      "title": "Iran tuyên bố tấn công hệ thống Patriot của Mỹ tại Kuwait - Báo Tin tức và Dân tộc - TTXVN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXdhcmI2TjlCdmNoUXRSZWVicmx3QnV6VzlRd0ZiYUlSR1RRcHVURmo2V2xDV3ZhbXprQl9TVlFSdkJMQkpoUXNaZXF5d2ZtNGo4eklxakJoNTA0c0NNUFBkNGU5VE9CY3lHcEJfZGVfYlVDQWlVazlUMlhKT2pQRVVZaTJpdmh3MjRONWxGV1RBRk85WUprR0xOaw?oc=5",
-      "outlet": "Báo Tin tức và Dân tộc - TTXVN",
-      "outletUrl": "https://baotintuc.vn",
-      "published": "2026-12-22T00:58:15.000Z",
+      "published": "2026-12-22T10:02:00.000Z",
       "outlets": 1,
       "trending": false,
-      "en": "Iran claims it attacked a US Patriot system in Kuwait - Tin tuc and Dan toc newspaper - TTXVN",
+      "en": "1 suspect on special wanted list in kidnapping-for-ransom case in Cambodia surrenders",
       "about": [
-        "IR",
-        "US",
-        "KW"
-      ]
-    },
-    {
-      "title": "Siêu máy tính đưa ra dự đoán về số phận của Man United ở Premier League",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGdRODFLSm5WVmhkRVo3RjQ1UExVaHF3LXpseUVydjdyWFdMcVpod3NuMC1VYXVtNFBadURaLU93T0h2cXZqQWZ3WnJEZkx2TUJETkl4RWQ3RlgzMkRwZHVfQ0ljR01rVVhJeGNVYW9NTmRrbDIwd3M0SURYVjRLVExGY0tUQVZsdlpxRERPVTU5LVVjMC1sRFQzUzNmaTlTTFFucU9QdGZMRHBPcWcyd0dlbw?oc=5",
-      "outlet": "Báo Tuổi Trẻ",
-      "outletUrl": "https://tuoitre.vn",
-      "published": "2026-12-21T23:50:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Supercomputer predicts the fate of Man United in the Premier League",
-      "about": [
-        "GB"
-      ]
-    },
-    {
-      "title": "Ngoại binh Brazil khiến hai cầu thủ nhận thẻ đỏ ở một trận V.League",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGlyV3lUV0drWDVnaEpodmh2Sk5NMGtHU0RLeGozQnRCYnhSQ1FGemxiZ2NQNkNZTXdjS213WXJCTnctYV9ORlFKc3RkRG42alFQV1hQdEM4U2lvMkh6a0F5ekxid3BaVlV1UkxFY3FSNDY2alBKMG5wb2tPZFNUNlZBVVQ5aFlLc0JqT3Z6d0VUejJDclBzbXozbkdCLW1UWUE?oc=5",
-      "outlet": "Znews",
-      "outletUrl": "https://znews.vn",
-      "published": "2026-12-21T23:18:56.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Brazilian foreign player causes two players to receive red cards in a V.League match",
-      "about": [
+        "KH",
         "VN"
-      ]
-    },
-    {
-      "title": "Cựu Thủ tướng Israel bị tố ra lệnh quân sự trái luật để níu kéo quyền lực",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2dzUnhubzltZWtCT202REZVb2ZCdml0aWpnYU0tVXU0UWR3UEg5ZXE2dng3dmZ1RkxYTTRDRkVGMVJKN21fODFYdEZWYmJYOFU4aTVSbEhtSnVLM0FrTFg3YmFiazAzS2dzd0N4U3hVVkROSFl6bVhUT3ZPZFU2OFFNMDNuYm5wN3o2VVNfa1Q2V1FoZ2phbHI5dG1nd2FFZU5yQ2t5U2lXQXNEYll3OVNDZw?oc=5",
-      "outlet": "Laodong.vn",
-      "outletUrl": "https://laodong.vn",
-      "published": "2026-12-22T02:34:47.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Former Israeli Prime Minister accused of ordering illegal military action to cling to power",
-      "about": [
-        "IL"
-      ]
-    },
-    {
-      "title": "Chính quyền Trump muốn chi tiền hỗ trợ người nghỉ việc chăm con",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU3RfSmJ5UjBneUE1Nll0NGlEQTQ3VVlyN21wT29pWUtHaXZGMXZocW1vTVFMcVhNM0c0eEdoaTdiMTB5Vk10X2xiSm5uVlR3bEc0Ymt0MkZMdkVmaFpnZzBlTElyRkl0dDBZVTF4aW5PODBKb3Q3cFc0S3JCVTRCTF9BQWRlWi1fa3RNQzVSVjVvMnNQeWhhbVJQNmJuS3M?oc=5",
-      "outlet": "VnExpress",
-      "outletUrl": "https://vnexpress.net",
-      "published": "2026-12-22T02:24:44.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Trump administration wants to spend money supporting people who quit work to care for children",
-      "about": [
-        "US"
       ]
     }
   ]
