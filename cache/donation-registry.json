@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T11:59:08.672Z",
+  "updated": "2026-12-23T19:28:30.560Z",
   "fetched": {
-    "societies": "2026-12-23T11:59:08.672Z",
-    "uncr": "2026-12-23T11:59:08.672Z"
+    "societies": "2026-12-23T19:28:30.560Z",
+    "uncr": "2026-12-23T19:28:30.560Z"
   },
   "societies": {
     "AF": {
@@ -2593,14 +2593,6 @@
         "https://www.drk.de/en/home/international-aid/where-we-work/grc-international-relief-in-europe/"
       ]
     },
-    "uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf": {
-      "ok": false,
-      "reason": "not an HTML page (application/pdf)",
-      "checked": "2026-12-22T16:18:59.352Z",
-      "chain": [
-        "https://uganda.un.org/sites/default/files/2026-10/UN%20and%20Partners%20Appeal%20for%20Uganda%20El%20Nino%20and%20Karamoja%20%202026%20-%202027.pdf"
-      ]
-    },
     "redcross.org.cn": {
       "ok": true,
       "reason": "donation word \"捐\"",
@@ -2674,61 +2666,86 @@
     "croixrouge.bi": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-23T11:59:08.672Z",
       "chain": [
         "https://croixrouge.bi/"
-      ],
-      "checked": "2026-12-23T11:59:08.672Z"
+      ]
     },
     "cruzrojaboliviana.org.bo": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-23T11:59:08.672Z",
       "chain": [
         "https://cruzrojaboliviana.org.bo/"
       ],
-      "blocked": true,
-      "checked": "2026-12-23T11:59:08.672Z"
+      "blocked": true
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-23T11:59:08.672Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-23T11:59:08.672Z"
+      "blocked": true
     },
     "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-23T11:59:08.672Z",
       "chain": [
         "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/"
       ],
       "place": "Nepal",
       "name": "Oxfam GB",
-      "title": "Oxfam GB | Nepal Floods Appeal",
-      "checked": "2026-12-23T11:59:08.672Z"
+      "title": "Oxfam GB | Nepal Floods Appeal"
     },
     "local4:ifrc-flood-8073:childrenofadam.org/all-appeals/nepal-emergency": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-23T11:59:08.672Z",
       "chain": [
         "https://childrenofadam.org/all-appeals/nepal-emergency/"
       ],
       "place": "Nepal",
       "name": "Children of Adam",
-      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam",
-      "checked": "2026-12-23T11:59:08.672Z"
+      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
     },
     "local4:ifrc-flood-8073:arcfornepal.org/nepal-flood-relief": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
+      "checked": "2026-12-23T11:59:08.672Z",
       "chain": [
         "https://arcfornepal.org/nepal-flood-relief"
       ],
       "place": "Nepal",
       "name": "ARC for Nepal",
-      "title": "Emergency Flood Relief Fund for Nepal &mdash; ARC for Nepal",
-      "checked": "2026-12-23T11:59:08.672Z"
+      "title": "Emergency Flood Relief Fund for Nepal &mdash; ARC for Nepal"
+    },
+    "croixrouge-rdc.org": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.croixrouge-rdc.org/"
+      ],
+      "checked": "2026-12-23T19:28:30.560Z"
+    },
+    "member.redcrosseth.org/donate": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://member.redcrosseth.org/donate",
+        "https://member.redcrosseth.org/en/donate"
+      ],
+      "checked": "2026-12-23T19:28:30.560Z"
+    },
+    "go.ifrc.org/countries/81": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/81"
+      ],
+      "checked": "2026-12-23T19:28:30.560Z"
     }
   }
 }
