@@ -17,7 +17,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
@@ -33,7 +33,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
@@ -113,7 +113,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2,
@@ -262,7 +262,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2,
@@ -328,7 +328,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
@@ -450,7 +450,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,SV#816b6171",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2,
@@ -576,7 +576,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BI,CD,CF,CM,ET,KE,NG,SD,SS,TD,UG#de1f68a2",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2,
@@ -689,10 +689,10 @@
       }
     ],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-23T02:55:02.461Z",
     "directSearched": "2026-12-23T02:55:02.461Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-23T02:55:02.461Z"
+    "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583419": {
     "at": "2026-12-22T07:11:53.128Z",
@@ -750,7 +750,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-22T07:11:53.128Z",
     "directSearched": "2026-12-22T07:11:53.128Z",
     "directSearchVersion": 2
@@ -866,7 +866,7 @@
       }
     ],
     "membersHash": "gdacs,news|EC#4720bb7a",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2,
@@ -1487,111 +1487,96 @@
     "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
-    "at": "2026-12-17T17:03:06.853Z",
+    "at": "2026-12-23T11:59:08.672Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Severe flash floods hit Rasuwa and surrounding districts in Nepal's Bagmati and Gandaki provinces on 26 August 2026, after a sudden surge of water into the Bhote Koshi River. WHO reports homes, roads, bridges and health posts damaged, and about 10,000 households needing immediate relief. A UN flash appeal of US$49.5 million covers four months of response. Flood assessments were ongoing in the latest sources read; the status as of December 2026 is not confirmed.",
+    "summary": "A flash flood on the Bhote Koshi river struck Rasuwa district, Nepal, on the morning of 26 August 2026. The latest source found is an IFRC/Emergency Response Unit situation report dated 11 October 2026, covering water, sanitation and shelter work in Rasuwa and Bidur. A report for 28 September to 4 October 2026 describes a move into rehabilitation. No reports after mid-October 2026 were found.",
     "ongoing": true,
     "places": [
       {
         "name": "Rasuwa",
-        "admin": "Bagmati Province",
         "country": "NP",
         "kind": "district",
-        "impact": "Homes, markets, roads, bridges damaged after flash flood"
+        "impact": "Flash flood; water, sanitation and shelter response"
       },
       {
-        "name": "Nuwakot",
-        "admin": "Bagmati Province",
+        "name": "Bidur",
         "country": "NP",
-        "kind": "district",
-        "impact": "Named among affected districts"
-      },
-      {
-        "name": "Dhading",
-        "admin": "Bagmati Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Named among affected districts"
-      },
-      {
-        "name": "Chitwan",
-        "admin": "Bagmati Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Named among affected districts"
-      },
-      {
-        "name": "Gorkha",
-        "admin": "Gandaki Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Named among affected districts"
-      },
-      {
-        "name": "Tanahun",
-        "admin": "Gandaki Province",
-        "country": "NP",
-        "kind": "district",
-        "impact": "Named among affected districts"
+        "kind": "town",
+        "impact": "Water, sanitation and shelter response"
       }
     ],
-    "figures": [
-      {
-        "label": "People affected",
-        "value": "over 84,000 people",
-        "sourceName": "nepal.un.org",
-        "sourceUrl": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      },
-      {
-        "label": "Households needing immediate relief",
-        "value": "about 10,000 households",
-        "sourceName": "who.int",
-        "sourceUrl": "https://www.who.int/nepal/emergencies/2026-rasuwa-flash-floods"
-      },
-      {
-        "label": "Flash appeal",
-        "value": "US$49.5 million over four months",
-        "sourceName": "nepal.un.org",
-        "sourceUrl": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods"
-      }
-    ],
+    "figures": [],
     "donation": [
-      {
-        "url": "https://donate.redcrossredcrescent.org/ifrc/nepal-flash-floods/",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC donation form for Nepal flash floods 2026 Emergency Appeal, supporting Nepal Red Cross.",
-        "specific": true
-      },
       {
         "url": "https://donate.redcrossredcrescent.org/~share?cid=1180&lang=en_EN",
         "org": "Nepal Red Cross Society",
         "kind": "society",
-        "note": "Nepal Flood Emergency appeal naming the Rasuwa flash flood.",
-        "specific": true
-      },
-      {
-        "url": "https://www.ifrc.org/emergency/nepal-flash-floods-2026",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC emergency page for Nepal flash floods 2026 Emergency Appeal, with donate link.",
-        "specific": true
-      },
-      {
-        "url": "https://nepal.un.org/en/323258-flash-appeal-rasuwa-floods",
-        "org": "UN Resident Coordinator's Office in Nepal, with OCHA",
-        "kind": "un",
-        "note": "UN Flash Appeal for Rasuwa floods, US$49.6 million, through 31 December 2026.",
-        "specific": true
+        "note": "Nepal Flood Emergency fund; also covers monsoon floods and landslides, not only Rasuwa.",
+        "specific": false
       }
     ],
     "sources": [],
     "membersHash": "ifrc|NP#4cac74df",
-    "seen": "2026-12-23T02:55:02.461Z",
-    "donationSearched": "2026-12-17T17:03:06.853Z",
-    "directSearched": "2026-12-17T17:03:06.853Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-23T11:59:08.672Z",
+    "directSearched": "2026-12-23T11:59:08.672Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/",
+        "org": "Oxfam GB",
+        "kind": "local",
+        "note": "Shelter, hygiene and water supplies in Rasuwa and nearby districts",
+        "title": "Donate to Nepal Floods Appeal",
+        "published": "2026-09-25T11:59:08.672Z"
+      },
+      {
+        "url": "https://funds.anhsdc.org/",
+        "org": "ANHS",
+        "kind": "local",
+        "note": "Shelter, food, water and early recovery; passed to PM's Disaster Relief Fund",
+        "title": "Rasuwa Flood Relief Fund — ANHS"
+      },
+      {
+        "url": "https://childrenofadam.org/all-appeals/nepal-emergency/",
+        "org": "Children of Adam",
+        "kind": "local",
+        "note": "Food, clean water, medical supplies and shelter; accepts Zakat and Sadaqah",
+        "title": "Nepal Flood Appeal 2026",
+        "published": "2026-09-18T11:59:08.672Z"
+      },
+      {
+        "url": "https://amityfoundation.org/eng/index.php/2026/09/04/nepal-flash-flood-emergency-appeal/",
+        "org": "Amity Foundation",
+        "kind": "local",
+        "note": "Emergency appeal via local partners for families in Rasuwa and Nuwakot",
+        "title": "Amity Foundation Nepal Flash Flood Emergency Appeal - Amity Foundation",
+        "published": "2026-09-04T11:59:08.672Z"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/emergency-flood-relief-for-families-in-nepal/donate/",
+        "org": "United Foundation-Nepal",
+        "kind": "globalgiving",
+        "note": "Project #78988: emergency food, shelter and healthcare for Rasuwa and Nuwakot families",
+        "title": "Donate to Nepal Flood Relief for Rasuwa and Nuwakot Families - GlobalGiving"
+      },
+      {
+        "url": "https://www.globalgiving.org/projects/nepal-flood-relief-fund/",
+        "org": "GlobalGiving",
+        "kind": "globalgiving",
+        "note": "Pooled fund for local organisations: search, medical care, shelter and water",
+        "title": "Nepal Flood Relief Fund - GlobalGiving",
+        "published": "2026-12-06T11:59:08.672Z"
+      },
+      {
+        "url": "https://arcfornepal.org/nepal-flood-relief",
+        "org": "ARC for Nepal",
+        "kind": "local",
+        "note": "Supplies, shelter and recovery in Rasuwa",
+        "title": "Nepal Flood Emergency Relief Fund"
+      }
+    ],
+    "seen": "2026-12-23T11:59:08.672Z"
   },
   "news-earthquake-earthquake-cn-8bfff91650": {
     "at": "2026-12-17T08:56:06.033Z",
@@ -2614,7 +2599,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-23T02:55:02.461Z",
+    "seen": "2026-12-23T11:59:08.672Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
