@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T21:54:08.447Z",
+  "updated": "2026-12-23T02:55:02.461Z",
   "fetched": {
-    "societies": "2026-12-22T21:54:08.447Z",
-    "uncr": "2026-12-22T21:54:08.447Z"
+    "societies": "2026-12-23T02:55:02.461Z",
+    "uncr": "2026-12-23T02:55:02.461Z"
   },
   "societies": {
     "AF": {
@@ -2585,74 +2585,6 @@
         "https://www.unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
       ]
     },
-    "local4:gdacs-flood-fl-1104167:igcat.org/a-call-for-solidarity-supporting-manabi-world-region-of-gastronomy-2026": {
-      "ok": false,
-      "reason": "HTTP 404",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://igcat.org/a-call-for-solidarity-supporting-manabi-world-region-of-gastronomy-2026/"
-      ]
-    },
-    "cruzroja.org.ec": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://www.cruzroja.org.ec/"
-      ],
-      "blocked": true
-    },
-    "cruzroja.org.ec/donaciones": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://cruzroja.org.ec/donaciones/"
-      ],
-      "blocked": true
-    },
-    "go.ifrc.org/emergencies/8104/overview": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/8104/overview"
-      ]
-    },
-    "croixrouge-rdc.org": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://www.croixrouge-rdc.org/"
-      ]
-    },
-    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
-      ],
-      "blocked": true
-    },
-    "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
-      "ok": false,
-      "reason": "a news article",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
-      ]
-    },
-    "ifrc.org/national-societies-directory/bolivian-red-cross": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://www.ifrc.org/national-societies-directory/bolivian-red-cross"
-      ],
-      "blocked": true
-    },
     "drk.de/en/home/international-aid/where-we-work/grc-international-relief-in-europe": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2721,6 +2653,66 @@
         "https://www.redcross.org.cn/login",
         "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
       ]
+    },
+    "local4:gdacs-flood-fl-1104167:igcat.org/a-call-for-solidarity-supporting-manabi-world-region-of-gastronomy-2026": {
+      "ok": false,
+      "reason": "HTTP 404",
+      "chain": [
+        "https://igcat.org/a-call-for-solidarity-supporting-manabi-world-region-of-gastronomy-2026/"
+      ],
+      "checked": "2026-12-23T02:55:02.461Z"
+    },
+    "cruzroja.org.ec": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.cruzroja.org.ec/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-23T02:55:02.461Z"
+    },
+    "cruzroja.org.ec/donaciones": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzroja.org.ec/donaciones/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-23T02:55:02.461Z"
+    },
+    "go.ifrc.org/emergencies/8104/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8104/overview"
+      ],
+      "checked": "2026-12-23T02:55:02.461Z"
+    },
+    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
+      ],
+      "blocked": true,
+      "checked": "2026-12-23T02:55:02.461Z"
+    },
+    "ifrc.org/national-societies-directory/bolivian-red-cross": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/national-societies-directory/bolivian-red-cross"
+      ],
+      "blocked": true,
+      "checked": "2026-12-23T02:55:02.461Z"
+    },
+    "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
+      "ok": false,
+      "reason": "a news article",
+      "chain": [
+        "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
+      ],
+      "checked": "2026-12-23T02:55:02.461Z"
     }
   }
 }
