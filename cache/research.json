@@ -17,7 +17,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
@@ -33,7 +33,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
@@ -113,7 +113,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2,
@@ -338,6 +338,8 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
+    "seen": "2026-12-24T09:20:12.602Z",
+    "donationSearched": "2026-12-24T00:50:17.312Z",
     "direct": [
       {
         "url": "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P",
@@ -347,9 +349,7 @@
         "title": "NU Peduli Pemalang Galang Donasi Air Bersih untuk Warga Terdampak Kekeringan",
         "published": "2026-08-02T23:27:07.774Z"
       }
-    ],
-    "donationSearched": "2026-12-24T00:50:17.312Z",
-    "seen": "2026-12-24T00:50:17.312Z"
+    ]
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -402,7 +402,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
@@ -486,7 +486,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2,
@@ -625,7 +625,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#47c7d0b3",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2
@@ -729,16 +729,16 @@
       }
     ],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-23T02:55:02.461Z",
     "directSearched": "2026-12-23T02:55:02.461Z",
     "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583419": {
-    "at": "2026-12-22T07:11:53.128Z",
+    "at": "2026-12-24T09:20:12.602Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A magnitude 5.7 earthquake (AFAD; USGS 5.8) struck near Erciş in Van province, eastern Turkey, at 00:36 local time on 20 December 2026. As of 21 December, AFAD reported 5 injured and 248 aftershocks, and damage assessment was still under way. Schools in Muradiye district were closed on 21 and 22 December.",
+    "summary": "A magnitude 5.7 to 5.8 earthquake struck near Muradiye and Erciş in Van Province, eastern Türkiye, on 19 December 2026 (local time 20 December, 00:36). Five people were injured and two were still receiving treatment. AFAD recorded 248 aftershocks and 558 people were given shelter support, while damage assessment continued. A further M5.4 shock hit Muradiye on 21 December.",
     "ongoing": true,
     "places": [
       {
@@ -746,37 +746,88 @@
         "admin": "Van",
         "country": "TR",
         "kind": "district",
-        "impact": "Epicentre area; schools closed 21-22 Dec"
+        "impact": "Epicentre; five injured; schools closed two days"
       },
       {
         "name": "Erciş",
         "admin": "Van",
         "country": "TR",
         "kind": "district",
-        "impact": "Felt; no damage reported"
+        "impact": "Residents left homes overnight; felt shaking"
+      },
+      {
+        "name": "Ağrı",
+        "country": "TR",
+        "kind": "region",
+        "impact": "Earthquake felt"
+      },
+      {
+        "name": "Iğdır",
+        "country": "TR",
+        "kind": "region",
+        "impact": "Earthquake felt"
+      },
+      {
+        "name": "Hakkari",
+        "country": "TR",
+        "kind": "region",
+        "impact": "Earthquake felt"
+      },
+      {
+        "name": "Bitlis",
+        "country": "TR",
+        "kind": "region",
+        "impact": "Earthquake felt"
       }
     ],
     "figures": [
       {
+        "label": "Deaths",
+        "value": "0",
+        "sourceName": "gazetevatan.com",
+        "sourceUrl": "https://www.gazetevatan.com/galeri/van-depreminde-son-durum-can-ve-mal-kaybi-var-mi-hangi-ilceler-etkilendi-5-7lik-depremin-bilancosu-2478656"
+      },
+      {
         "label": "Injured",
         "value": "5",
-        "sourceName": "istanbulgazetesi.com.tr",
-        "sourceUrl": "https://www.istanbulgazetesi.com.tr/afaddan-van-depremine-iliskin-aciklama-5-yarali-248-artci"
+        "sourceName": "tr.euronews.com",
+        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
+      },
+      {
+        "label": "Sheltered",
+        "value": "558 people",
+        "sourceName": "tr.euronews.com",
+        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
+      },
+      {
+        "label": "Houses partially damaged",
+        "value": "2 in Muradiye",
+        "sourceName": "gazetevatan.com",
+        "sourceUrl": "https://www.gazetevatan.com/galeri/van-depreminde-son-durum-can-ve-mal-kaybi-var-mi-hangi-ilceler-etkilendi-5-7lik-depremin-bilancosu-2478656"
       },
       {
         "label": "Aftershocks",
         "value": "248",
         "sourceName": "tr.euronews.com",
         "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
-      },
-      {
-        "label": "People given shelter support",
-        "value": "558 people",
-        "sourceName": "cumhuriyet.com.tr",
-        "sourceUrl": "https://www.cumhuriyet.com.tr/turkiye/afad-van-daki-5-7-buyuklugundeki-depremin-bilancosunu-acikladi-2566667"
       }
     ],
-    "donation": [],
+    "donation": [
+      {
+        "url": "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi",
+        "org": "Türk Kızılay",
+        "kind": "society",
+        "note": "General emergency-relief fund for disaster victims, not specific to this earthquake.",
+        "specific": false
+      },
+      {
+        "url": "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi",
+        "org": "Türk Kızılay",
+        "kind": "society",
+        "note": "General household-goods fund for disaster victims, not specific to this earthquake.",
+        "specific": false
+      }
+    ],
     "sources": [
       {
         "name": "tr.euronews.com",
@@ -784,16 +835,21 @@
         "title": "AFAD: Van'daki 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildi"
       },
       {
-        "name": "habergo.com.tr",
-        "url": "https://www.habergo.com.tr/haber/van-daki-deprem-sonrasi-turk-kizilay-dan-ercis-te-sicak-corba-destegi",
-        "title": "Van Depremi Sonrası Türk Kızılay'dan Erciş'te Çorba Desteği - HaberGo"
+        "name": "haberler.com",
+        "url": "https://www.haberler.com/haber/diri-fay-nedir-vandaki-depremler-hangi-fayda-oldu-20548529-haberi/",
+        "title": "Diri fay nedir, Van'daki depremler hangi fayda oldu? - Haberler"
+      },
+      {
+        "name": "geologypage.com",
+        "url": "https://www.geologypage.com/2026/12/muradiye-van-earthquake-december-20-2026.html",
+        "title": "Magnitude 5.7 Earthquake Strikes Muradiye, Van, in Eastern Türkiye"
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-24T00:50:17.312Z",
-    "donationSearched": "2026-12-22T07:11:53.128Z",
-    "directSearched": "2026-12-22T07:11:53.128Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-24T09:20:12.602Z",
+    "directSearched": "2026-12-24T09:20:12.602Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-24T09:20:12.602Z"
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -2515,7 +2571,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T09:20:12.602Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
