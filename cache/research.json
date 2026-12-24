@@ -17,7 +17,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
@@ -33,7 +33,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2
@@ -113,7 +113,7 @@
       }
     ],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2,
@@ -193,79 +193,151 @@
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1018545": {
-    "at": "2026-12-21T23:27:07.774Z",
+    "at": "2026-12-24T00:50:17.312Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Drought affecting parts of South-East Asia since 21 March 2026, with reported impacts in Indonesia, including water shortages around Bekasi and Central Kalimantan. Drought conditions were reported emerging in Timor-Leste on 15 December 2026. The notes say the event is ongoing as of 21 December 2026, but no December 2026 Indonesian report on current conditions was found.",
+    "summary": "Drought in Indonesia, the only country with reported impacts in the notes, started 21 March 2026 and is ongoing. By 12 October, BMKG said about 76 per cent of Indonesia was in the dry season. Reported impacts include low river water disrupting West Kalimantan palm oil mills, clean-water shortages in Java and other provinces, and an IFRC DREF response. No end date has been reported. The notes found no reports of impacts in other countries in the feed.",
     "ongoing": true,
     "places": [
       {
-        "name": "Bekasi",
-        "admin": "West Java",
+        "name": "West Kalimantan",
         "country": "ID",
-        "kind": "city",
-        "impact": "Drought and clean water shortages; most emergency water aid"
-      },
-      {
-        "name": "Bantul",
-        "admin": "Special Region of Yogyakarta",
-        "country": "ID",
-        "kind": "district",
-        "impact": "131 days without rain"
+        "kind": "region",
+        "impact": "13 of 50 palm oil mills disrupted by low river water"
       },
       {
         "name": "Central Kalimantan",
         "country": "ID",
         "kind": "region",
-        "impact": "Barito River partly dried; wells ran dry"
+        "impact": "Parts of Barito River dried; residents buying water"
       },
       {
-        "name": "Bogor Regency",
-        "admin": "West Java",
+        "name": "Boyolali",
+        "admin": "Central Java",
         "country": "ID",
         "kind": "district",
-        "impact": "Some areas began experiencing drought"
+        "impact": "Emergency clean-water distribution; drought alert extended"
+      },
+      {
+        "name": "Banyumas",
+        "admin": "Central Java",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Emergency clean-water distribution"
+      },
+      {
+        "name": "Klaten",
+        "admin": "Central Java",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Emergency clean-water distribution"
+      },
+      {
+        "name": "Bekasi",
+        "admin": "West Java",
+        "country": "ID",
+        "kind": "city",
+        "impact": "Reduced access to clean water for thousands of households"
+      },
+      {
+        "name": "Bima",
+        "admin": "West Nusa Tenggara",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Reduced access to clean water for thousands of households"
+      },
+      {
+        "name": "Bantul",
+        "admin": "Yogyakarta",
+        "country": "ID",
+        "kind": "district",
+        "impact": "131 days without rain, longest in Indonesia"
+      },
+      {
+        "name": "Tangerang",
+        "admin": "Banten",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Water tankers in use since June"
       }
     ],
-    "figures": [],
-    "donation": [],
+    "figures": [
+      {
+        "label": "Share of Indonesia in dry season",
+        "value": "around 76 per cent",
+        "sourceName": "jawawa.id",
+        "sourceUrl": "https://jawawa.id/newsitem/severe-drought-threatens-indonesia-in-october-2026-bmkg-identifies-22-provinces-1791802233"
+      },
+      {
+        "label": "People targeted",
+        "value": "230K",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/countries/85"
+      },
+      {
+        "label": "Bore wells",
+        "value": "109 bore wells across seven provinces",
+        "sourceName": "tanahair.net",
+        "sourceUrl": "https://tanahair.net/government-ramps-up-el-nino-preparedness-as-fires-and-drought-intensify-across-indonesia/"
+      },
+      {
+        "label": "Indonesian Red Cross personnel",
+        "value": "680 personnel across 16 provinces",
+        "sourceName": "brusselsmorning.com",
+        "sourceUrl": "https://brusselsmorning.com/red-cross-launches-emergency-relief-fund-for-indonesia-drought-crisis/105669/"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://www.ifrc.org/appeals?ac=&c=&co=&f=&r=&t=&ti=dref",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC appeals listing showing Indonesia Drought DREF MDRID030, without a donate button.",
+        "specific": true
+      },
+      {
+        "url": "https://go.ifrc.org/emergencies/7977/operation-strategy",
+        "org": "IFRC GO",
+        "kind": "society",
+        "note": "IFRC GO operation strategy page for the Indonesia drought DREF, not a donation form.",
+        "specific": true
+      },
+      {
+        "url": "https://ayodonor.pmi.or.id/index.php",
+        "org": "Palang Merah Indonesia (PMI)",
+        "kind": "society",
+        "note": "PMI donation platform hosting general disaster campaigns across Indonesia, not specific to this drought.",
+        "specific": false
+      }
+    ],
     "sources": [
       {
-        "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/appeals/all?region=2",
-        "title": "All Appeals"
+        "name": "eco-business.com",
+        "url": "https://www.eco-business.com/news/overheated-world-asias-worst-extreme-weather-events-of-2026/",
+        "title": "Overheated world: Asia’s worst extreme weather events of 2026"
       },
       {
-        "name": "brusselsmorning.com",
-        "url": "https://brusselsmorning.com/red-cross-launches-emergency-relief-fund-for-indonesia-drought-crisis/105669/",
-        "title": "Red Cross Launches Relief Fund for Indonesia Drought"
+        "name": "clstr.news",
+        "url": "https://clstr.news/situations/indonesia-bmkg-weather-and-maritime-alerts",
+        "title": "Indonesia 2026 drought, fire & water aid response"
       },
       {
-        "name": "global-agriculture.com",
-        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-is-already-costing-southeast-asias-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/",
-        "title": "El Niño is Already Costing Southeast Asia’s Farmers Millions"
+        "name": "globalimpact.earth",
+        "url": "https://globalimpact.earth/problem/indonesia-drought-and-water-stress-crisis",
+        "title": "Indonesia Drought and Water Stress Crisis..."
       },
       {
-        "name": "rri.co.id",
-        "url": "https://rri.co.id/nasional/2612539/bmkg-kemarau-2026-diprediksi-lebih-kering-dan-berdurasi-lebih-panjang",
-        "title": "BMKG: Kemarau 2026 Diprediksi Lebih Kering dan Berdurasi Lebih Panjang - RRI.co.id"
+        "name": "jawawa.id",
+        "url": "https://jawawa.id/newsitem/severe-drought-threatens-indonesia-in-october-2026-bmkg-identifies-22-provinces-1791802233",
+        "title": "Severe Drought Threatens Indonesia in October 2026, BMKG Identifies 22 Provinces - jawawa"
       },
       {
-        "name": "en.tempo.co",
-        "url": "https://en.tempo.co/read/2098119/bmkg-2026-dry-season-expected-to-be-drier-than-30-year-norm",
-        "title": "BMKG: 2026 Dry Season Expected to Be Drier Than 30-Year Norm - Sci & Tech En.tempo.co"
-      },
-      {
-        "name": "streamlinefeed.co.ke",
-        "url": "https://streamlinefeed.co.ke/news/strong-el-nino-triggers-extreme-drought-across-98-year-round-wet-zones-in-indonesia",
-        "title": "Strong El Nino Triggers Extreme Drought Across 98 Year-Round Wet Zones in Indonesia"
+        "name": "climatecentre.org",
+        "url": "https://www.climatecentre.org/18047/study-climate-change-and-el-nino-combine-to-intensify-indonesian-fire-weather/",
+        "title": "Study: Climate change and El Niño combine to intensify Indonesian fire weather"
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-23T19:28:30.560Z",
-    "donationSearched": "2026-12-21T23:27:07.774Z",
-    "directSearched": "2026-12-21T23:27:07.774Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P",
@@ -275,7 +347,9 @@
         "title": "NU Peduli Pemalang Galang Donasi Air Bersih untuk Warga Terdampak Kekeringan",
         "published": "2026-08-02T23:27:07.774Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-24T00:50:17.312Z",
+    "seen": "2026-12-24T00:50:17.312Z"
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -328,7 +402,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
@@ -412,6 +486,10 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
+    "seen": "2026-12-24T00:50:17.312Z",
+    "donationSearched": "2026-12-23T19:28:30.560Z",
+    "directSearched": "2026-12-23T19:28:30.560Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
@@ -420,11 +498,7 @@
         "note": "Wildlife, rural water and livelihood recovery in Nicaragua and El Salvador after drought.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ],
-    "donationSearched": "2026-12-23T19:28:30.560Z",
-    "directSearched": "2026-12-23T19:28:30.560Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-23T19:28:30.560Z"
+    ]
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-23T19:28:30.560Z",
@@ -551,10 +625,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#47c7d0b3",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-23T19:28:30.560Z"
+    "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-23T02:55:02.461Z",
@@ -655,7 +729,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-23T02:55:02.461Z",
     "directSearched": "2026-12-23T02:55:02.461Z",
     "directSearchVersion": 2
@@ -716,7 +790,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-22T07:11:53.128Z",
     "directSearched": "2026-12-22T07:11:53.128Z",
     "directSearchVersion": 2
@@ -1327,130 +1401,6 @@
         "title": "Indonesia Earthquake Emergency Appeal"
       }
     ]
-  },
-  "ifrc-flood-8050": {
-    "at": "2026-12-09T21:41:58.689Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Monsoon floods hit Myanmar from July 2026, with the IFRC DREF starting 12 August. Floodwaters submerged villages and paddy fields in Sagaing Region and Ayeyarwady Region, and affected Rakhine, Kachin and other states. UNICEF reported about 600,000 people affected as of end-August. ACAPS, updated 25 October 2026, reports floodwaters have receded in parts, but landslide debris blocks roads and conflict is hampering relief. Death and house damage figures were not found in the…",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Sagaing Region",
-        "country": "MM",
-        "kind": "region",
-        "impact": "villages and fields submerged; 230,000 people affected"
-      },
-      {
-        "name": "Wetlet",
-        "admin": "Sagaing Region",
-        "country": "MM",
-        "kind": "district",
-        "impact": "villages and paddy fields submerged"
-      },
-      {
-        "name": "Lemyethna",
-        "admin": "Ayeyarwady Region",
-        "country": "MM",
-        "kind": "district",
-        "impact": "embankment breach; flood-affected"
-      },
-      {
-        "name": "Yegyi",
-        "admin": "Ayeyarwady Region",
-        "country": "MM",
-        "kind": "district",
-        "impact": "flood-affected, per MIMU map"
-      },
-      {
-        "name": "Thabaung",
-        "admin": "Ayeyarwady Region",
-        "country": "MM",
-        "kind": "district",
-        "impact": "flood-affected, per MIMU map"
-      },
-      {
-        "name": "Rakhine State",
-        "country": "MM",
-        "kind": "region",
-        "impact": "named as affected in UN and IFRC reporting"
-      },
-      {
-        "name": "Kachin State",
-        "country": "MM",
-        "kind": "region",
-        "impact": "named as affected in UN reporting"
-      },
-      {
-        "name": "Bago Region",
-        "country": "MM",
-        "kind": "region",
-        "impact": "listed among most-affected areas"
-      },
-      {
-        "name": "Kayin State",
-        "country": "MM",
-        "kind": "region",
-        "impact": "listed among most-affected areas"
-      },
-      {
-        "name": "Mon State",
-        "country": "MM",
-        "kind": "region",
-        "impact": "listed among most-affected areas"
-      },
-      {
-        "name": "Tanintharyi Region",
-        "country": "MM",
-        "kind": "region",
-        "impact": "listed among most-affected areas"
-      },
-      {
-        "name": "Yangon Region",
-        "country": "MM",
-        "kind": "region",
-        "impact": "listed among most-affected areas"
-      }
-    ],
-    "figures": [
-      {
-        "label": "People affected",
-        "value": "about 600,000 people",
-        "sourceName": "unicef.org",
-        "sourceUrl": "https://www.unicef.org/myanmar/media/14256/file/Myanmar%202026%20Monsoon%20Emergency%20Response.pdf"
-      }
-    ],
-    "donation": [
-      {
-        "url": "https://www.redcross.org.mm/donate/donate-now/",
-        "org": "Myanmar Red Cross Society",
-        "kind": "society",
-        "note": "General Emergency Fund for crisis relief, not specific to this flood.",
-        "specific": false
-      }
-    ],
-    "sources": [
-      {
-        "name": "acaps.org",
-        "url": "https://www.acaps.org/en/countries/myanmar",
-        "title": "Myanmar"
-      },
-      {
-        "name": "eng.mizzima.com",
-        "url": "https://eng.mizzima.com/2026/08/16/37561",
-        "title": "Monsoon rains submerge villages, fields in central Myanmar - ENG.MIZZIMA.COM"
-      },
-      {
-        "name": "freemalaysiatoday.com",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/08/15/monsoon-rains-submerge-villages-fields-in-myanmar",
-        "title": "Monsoon rains submerge villages, fields in Myanmar"
-      }
-    ],
-    "membersHash": "ifrc|MM#41a7e660",
-    "seen": "2026-12-09T21:41:58.689Z",
-    "donationSearched": "2026-12-09T21:41:58.689Z",
-    "directSearched": "2026-12-09T21:41:58.689Z",
-    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -2565,7 +2515,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-23T19:28:30.560Z",
+    "seen": "2026-12-24T00:50:17.312Z",
     "donationSearched": "2026-12-22T16:18:59.352Z",
     "directSearched": "2026-12-22T16:18:59.352Z",
     "directSearchVersion": 2

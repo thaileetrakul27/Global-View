@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T19:28:30.560Z",
+  "updated": "2026-12-24T00:50:17.312Z",
   "fetched": {
-    "societies": "2026-12-23T19:28:30.560Z",
-    "uncr": "2026-12-23T19:28:30.560Z"
+    "societies": "2026-12-24T00:50:17.312Z",
+    "uncr": "2026-12-24T00:50:17.312Z"
   },
   "societies": {
     "AF": {
@@ -2725,27 +2725,52 @@
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-23T19:28:30.560Z",
       "chain": [
         "https://www.croixrouge-rdc.org/"
-      ],
-      "checked": "2026-12-23T19:28:30.560Z"
+      ]
     },
     "member.redcrosseth.org/donate": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-23T19:28:30.560Z",
       "chain": [
         "https://member.redcrosseth.org/donate",
         "https://member.redcrosseth.org/en/donate"
-      ],
-      "checked": "2026-12-23T19:28:30.560Z"
+      ]
     },
     "go.ifrc.org/countries/81": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-23T19:28:30.560Z",
       "chain": [
         "https://go.ifrc.org/countries/81"
+      ]
+    },
+    "redcrosseth.org": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://redcrosseth.org/"
       ],
-      "checked": "2026-12-23T19:28:30.560Z"
+      "checked": "2026-12-24T00:50:17.312Z"
+    },
+    "go.ifrc.org/emergencies/7977/operation-strategy": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ],
+      "checked": "2026-12-24T00:50:17.312Z"
+    },
+    "ayodonor.pmi.or.id/index.php": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://ayodonor.pmi.or.id/index.php"
+      ],
+      "blocked": true,
+      "checked": "2026-12-24T00:50:17.312Z"
     }
   }
 }
