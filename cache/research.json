@@ -1,140 +1,154 @@
 {
   "eonet-volcano-eonet-27010": {
-    "at": "2026-12-22T16:18:59.352Z",
+    "at": "2026-12-24T17:42:05.506Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Karangetang volcano on Siau Island, Indonesia, has had continuing eruptive activity at its North Crater. The Smithsonian weekly report for 10 to 16 December 2026 describes lava effusion, small explosions and an ash plume about 1 km above the summit on 15 December. On 14 December the alert level was lowered to Advisory. Sources give two different start dates, 8 December 2026 and 12 July 2026. No casualties, evacuations or damage to communities are reported in these sources.",
+    "searches": 3,
+    "summary": "Karangetang volcano on Siau Island, North Sulawesi, Indonesia, is in continuing eruption. Indonesia's volcanology agency reported activity at the North Crater during 10-16 December. A VAAC notice on 23 December estimated an ash plume at 14,000 ft (4,300 m). Sources differ on the start date: the alert feed gives 8 December, while the Global Volcanism Program lists 12 July 2026. No deaths or evacuation figures for the current eruption were found.",
     "ongoing": true,
     "places": [
       {
-        "name": "North Crater (Kawah Dua)",
+        "name": "Karangetang",
+        "admin": "North Sulawesi",
         "country": "ID",
         "kind": "site",
-        "impact": "lava covers about 50% of crater floor"
+        "impact": "North Crater eruption; ash plumes, rumbling"
+      },
+      {
+        "name": "Sitaro Regency",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Siau Island; ash drifting from eruption"
       }
     ],
     "figures": [],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/volcano-activity/news/455930/Volcanic-activity-worldwide-23-Dec-2026-Santiaguito-volcano-Fuego-Merapi-Semeru-Sheveluch-Kara.html",
+        "title": "Volcanic activity worldwide 23 Dec 2026: Santiaguito volcano, Fuego, Merapi, Semeru, Sheveluch, Kara..."
+      },
+      {
+        "name": "volcano.si.edu",
+        "url": "https://volcano.si.edu/reports_weekly.cfm",
+        "title": "Global Volcanism Program"
+      },
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/karangetang.html",
+        "title": "Karangetang Volcano, Sulawesi & Sangihe Islands, Indonesia: Facts & Information"
+      },
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/volcano-activity/news/452546/Volcanic-activity-worldwide-19-Dec-2026-Santiaguito-volcano-Fuego-Popocatepetl-Merapi-Semeru-.html",
+        "title": "Volcanic activity worldwide 19 Dec 2026: Santiaguito volcano, Fuego, Popocatépetl, Merapi, Semeru, ..."
+      },
+      {
+        "name": "geologyscience.com",
+        "url": "https://geologyscience.com/geology-news/karangetang-ongoing-eruption-december-2026/",
+        "title": "Karangetang Volcano Continues Eruptive Activity"
+      }
+    ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-24T09:20:12.602Z",
-    "donationSearched": "2026-12-22T16:18:59.352Z",
-    "directSearched": "2026-12-22T16:18:59.352Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-24T17:42:05.506Z",
+    "directSearched": "2026-12-24T17:42:05.506Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-24T17:42:05.506Z"
   },
   "eonet-volcano-eonet-27068": {
-    "at": "2026-12-22T16:18:59.352Z",
+    "at": "2026-12-24T17:42:05.506Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "",
-    "ongoing": true,
-    "places": [],
-    "figures": [],
-    "donation": [],
-    "sources": [],
-    "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-24T09:20:12.602Z",
-    "donationSearched": "2026-12-22T16:18:59.352Z",
-    "directSearched": "2026-12-22T16:18:59.352Z",
-    "directSearchVersion": 2
-  },
-  "eonet-volcano-eonet-27071": {
-    "at": "2026-12-22T16:18:59.352Z",
-    "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "The Anak Krakatau volcano in Indonesia's Sunda Strait began a major eruption in September 2026, according to BNPB. Ash spread over Banten, Jakarta and Lampung. Eight airports halted operations on 5-6 September, and more than 270,000 passengers were stranded. As of 29 November 2026, the latest reporting found, PVMBG barred entry within 2 km of the eruption centre and continuous tremor was recorded. No reports after early December were found.",
+    "summary": "Yasur Volcano on Tanna Island, Vanuatu, is listed as currently erupting as of 23 December 2026, citing Smithsonian/USGS weekly reporting. The alert feed gives 30 November 2026 as the start date, but no source describes a new onset that day. Alert level 2 (major unrest) was recorded on 29 November 2026. No reports of deaths, displacement or damage were found.",
     "ongoing": true,
     "places": [
       {
-        "name": "Anak Krakatau",
+        "name": "Yasur Volcano",
+        "country": "VU",
+        "kind": "site",
+        "impact": "Level 2 unrest; Danger Zone A hazard area"
+      }
+    ],
+    "figures": [],
+    "donation": [],
+    "sources": [
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/volcano-activity/news/455930/Volcanic-activity-worldwide-23-Dec-2026-Santiaguito-volcano-Fuego-Merapi-Semeru-Sheveluch-Kara.html",
+        "title": "Volcanic activity worldwide 23 Dec 2026: Santiaguito volcano, Fuego, Merapi, Semeru, Sheveluch, Kara..."
+      },
+      {
+        "name": "yasur.com",
+        "url": "https://yasur.com/",
+        "title": "Yasur volcano, Tanna Island"
+      },
+      {
+        "name": "yasur.com",
+        "url": "https://yasur.com/volcano.html",
+        "title": "Inside Yasur volcano"
+      },
+      {
+        "name": "volcanolive.com",
+        "url": "https://volcanolive.com/yasur.html",
+        "title": "Yasur Volcano, Vanuatu - Eruption History & Updates"
+      }
+    ],
+    "membersHash": "eonet|VU#f3ad8db5",
+    "donationSearched": "2026-12-24T17:42:05.506Z",
+    "directSearched": "2026-12-24T17:42:05.506Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-24T17:42:05.506Z"
+  },
+  "eonet-volcano-eonet-27071": {
+    "at": "2026-12-24T17:42:05.506Z",
+    "model": "claude-haiku-5-5",
+    "searches": 2,
+    "summary": "Anak Krakatau volcano in the Sunda Strait, Indonesia, has been erupting since 26 June 2026, with a sustained episode on 4 to 6 September 2026 that closed airports and disrupted nearly 3,000 flights. The latest source found, dated 29 November 2026, reports continuous tremor. Sources conflict on the current alert level, and no reports after 29 November were found.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Anak Krakatau cone",
         "country": "ID",
         "kind": "site",
-        "impact": "Eruption; entry barred within 2 km"
+        "impact": "Eruption centre; entry barred within 2 km"
       },
       {
-        "name": "Banten coastal areas",
-        "admin": "Banten",
+        "name": "Anak Krakatau new islands",
         "country": "ID",
-        "kind": "region",
-        "impact": "Potential tsunami concern; ash reached coast"
-      },
-      {
-        "name": "Tangerang",
-        "admin": "Banten",
-        "country": "ID",
-        "kind": "city",
-        "impact": "Soekarno-Hatta airport halted operations"
-      },
-      {
-        "name": "Jakarta",
-        "country": "ID",
-        "kind": "city",
-        "impact": "Ash spread across capital"
-      },
-      {
-        "name": "Kalianda",
-        "admin": "Lampung",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Masks handed out amid ash fall"
+        "kind": "site",
+        "impact": "Entry barred within 1 km; lava added about 0.2 km² of land"
       }
     ],
     "figures": [
       {
-        "label": "Airports closed",
-        "value": "eight",
-        "sourceName": "aljazeera.com",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/9/6/indonesias-main-airport-suspends-flights-due-to-anak-krakatoa-eruption"
+        "label": "Flights disrupted",
+        "value": "nearly 3,000 flights",
+        "sourceName": "earth.com",
+        "sourceUrl": "https://www.earth.com/earth-science/anak-krakatau-erupts-as-enormous-ash-cloud-spreads-across-indonesia/"
       },
       {
-        "label": "Passengers stranded",
-        "value": "more than 270,000",
-        "sourceName": "aljazeera.com",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/9/6/indonesias-main-airport-suspends-flights-due-to-anak-krakatoa-eruption"
-      },
-      {
-        "label": "Masks distributed",
-        "value": "105,000 masks",
-        "sourceName": "rri.co.id",
-        "sourceUrl": "https://rri.co.id/banten/daerah-3t/2712698/pmi-banten-distribusikan-105-ribu-masker-hadapi-erupsi"
+        "label": "Plume height",
+        "value": "up to about 1,400 m above the vent",
+        "sourceName": "a.cf11.si.edu",
+        "sourceUrl": "https://a.cf11.si.edu/reports_daily.cfm?activitydate=2026-11-04"
       }
     ],
-    "donation": [],
-    "sources": [
+    "donation": [
       {
-        "name": "volcanolive.com",
-        "url": "https://volcanolive.com/krakatau.html",
-        "title": "Anak Krakatau Volcano"
-      },
-      {
-        "name": "en.antaranews.com",
-        "url": "https://en.antaranews.com/news/430005/bnpb-urges-public-not-to-panic-over-mount-anak-krakatau-eruption",
-        "title": "BNPB urges public not to panic over Mount Anak Krakatau eruption - ANTARA News"
+        "url": "https://ayodonor.pmi.or.id/index.php",
+        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
+        "kind": "society",
+        "note": "PMI general donation platform covering disasters and health; no Krakatau-specific appeal.",
+        "specific": false
       }
     ],
+    "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
-    "seen": "2026-12-24T09:20:12.602Z",
-    "donationSearched": "2026-12-22T16:18:59.352Z",
-    "directSearched": "2026-12-22T16:18:59.352Z",
+    "donationSearched": "2026-12-24T17:42:05.506Z",
+    "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.rumahzakat.org/bantuan-donasi-erupsi-anak-krakatau/",
-        "org": "Rumah Zakat",
-        "kind": "local",
-        "note": "Masks and urgent health needs for survivors of the Anak Krakatau eruption in Banten and Lampung.",
-        "title": "Darurat Erupsi Anak Krakatau : Donasi Sekarang Di Sini!",
-        "published": "2026-09-08T16:18:59.352Z"
-      },
-      {
-        "url": "https://ddbanten.com/campaign/banten-siap-siaga/",
-        "org": "Dompet Dhuafa Banten",
-        "kind": "local",
-        "note": "Masks, health services, clean water and vulnerable groups affected by Anak Krakatau volcanic ash.",
-        "title": "Banten Siap Siaga, Bantu Warga Terdampak Abu Vulkanik Gunung Anak Krakatau - Dompet Dhuafa Banten",
-        "published": "2026-09-07T16:18:59.352Z"
-      }
-    ]
+    "seen": "2026-12-24T17:42:05.506Z"
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -338,7 +352,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-24T09:20:12.602Z",
+    "seen": "2026-12-24T17:42:05.506Z",
     "donationSearched": "2026-12-24T00:50:17.312Z",
     "direct": [
       {
@@ -402,7 +416,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-24T09:20:12.602Z",
+    "seen": "2026-12-24T17:42:05.506Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
@@ -486,7 +500,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-24T09:20:12.602Z",
+    "seen": "2026-12-24T17:42:05.506Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2,
@@ -625,7 +639,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#47c7d0b3",
-    "seen": "2026-12-24T09:20:12.602Z",
+    "seen": "2026-12-24T17:42:05.506Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2
@@ -729,7 +743,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-24T09:20:12.602Z",
+    "seen": "2026-12-24T17:42:05.506Z",
     "donationSearched": "2026-12-23T02:55:02.461Z",
     "directSearched": "2026-12-23T02:55:02.461Z",
     "directSearchVersion": 2
@@ -846,10 +860,10 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
+    "seen": "2026-12-24T17:42:05.506Z",
     "donationSearched": "2026-12-24T09:20:12.602Z",
     "directSearched": "2026-12-24T09:20:12.602Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-24T09:20:12.602Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -978,143 +992,92 @@
     ]
   },
   "gdacs-flood-fl-1104311": {
-    "at": "2026-12-21T16:05:54.750Z",
+    "at": "2026-12-24T17:42:05.506Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Floods linked to El Niño have affected Paraguay since a storm on 8 December prompted an emergency declaration. As of 21 December, the Paraguay River was still rising in Asunción, and flooding at Puerto Falcón suspended the San Ignacio de Loyola bridge crossing. EFE reported 25 deaths on 20 December.",
+    "searches": 4,
+    "summary": "The Paraguay River flood, linked to El Niño, began on 27 November 2026. As of 24 December the river was still rising in Asunción, close to its 1983 record. The national government declared a 120-day, extendable \"catástrofe climática\" on 23 December. 24 deaths were reported as of 23 December, and more than 200,000 people were affected.",
     "ongoing": true,
     "places": [
       {
-        "name": "Puerto Falcón",
-        "admin": "Presidente Hayes",
-        "country": "PY",
-        "kind": "site",
-        "impact": "customs complex flooded; border crossing closed"
-      },
-      {
-        "name": "Nanawa",
-        "admin": "Presidente Hayes",
-        "country": "PY",
-        "kind": "town",
-        "impact": "about 80% of town centre under water"
-      },
-      {
-        "name": "Villa Hayes",
-        "admin": "Presidente Hayes",
-        "country": "PY",
-        "kind": "town",
-        "impact": "man died of electrocution while pumping water"
-      },
-      {
         "name": "Asunción",
+        "admin": "Central",
         "country": "PY",
         "kind": "city",
-        "impact": "river at 8.07 m; over 35,000 displaced"
-      },
-      {
-        "name": "Concepción",
-        "country": "PY",
-        "kind": "city",
-        "impact": "river at 9.04 m; wall overtopped; evacuations"
+        "impact": "River at highest level; riverside families most affected"
       },
       {
         "name": "San Pedro",
-        "country": "PY",
-        "kind": "town",
-        "impact": "water treatment plant flooded; no safe drinking water"
-      },
-      {
-        "name": "Encarnación",
-        "admin": "Itapúa",
+        "admin": "San Pedro",
         "country": "PY",
         "kind": "city",
-        "impact": "stream overflow closed section of Route PY06"
+        "impact": "Water treatment plant flooded; no safe drinking water"
       },
       {
-        "name": "Cerrito",
-        "admin": "Ñeembucú",
+        "name": "Concepción",
+        "admin": "Concepción",
         "country": "PY",
-        "kind": "town",
-        "impact": "river levels rose 60 cm"
+        "kind": "city",
+        "impact": "River passed record; 9.65 metres Wednesday"
       },
       {
-        "name": "Paso de Patria",
-        "admin": "Ñeembucú",
+        "name": "Presidente Hayes",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Families sheltered"
+      },
+      {
+        "name": "Nanawa",
         "country": "PY",
         "kind": "town",
-        "impact": "river levels rose 40 cm"
+        "impact": "Almost all ~6,000 residents evacuated"
       }
     ],
     "figures": [
       {
-        "label": "Deaths",
-        "value": "25",
-        "sourceName": "diariopanorama.com",
-        "sourceUrl": "https://www.diariopanorama.com/noticia/576933/por-efectos-nino-paraguay-cerrara-uno-sus-principales-pasos-fronterizos-argentina"
-      },
-      {
-        "label": "Families evacuated",
-        "value": "34,314 families",
-        "sourceName": "ground.news",
-        "sourceUrl": "https://ground.news/article/paraguay-flood-deaths-hit-24-as-river-rises_e4129d"
-      },
-      {
-        "label": "People in shelters",
-        "value": "54,835 people",
-        "sourceName": "ground.news",
-        "sourceUrl": "https://ground.news/article/paraguay-flood-deaths-hit-24-as-river-rises_e4129d"
-      },
-      {
-        "label": "People displaced",
-        "value": "more than 35,000 people",
-        "sourceName": "plan-international.org",
-        "sourceUrl": "https://plan-international.org/news/2026/12/16/paraguay-el-nino-linked-floods-force-35000-from-homes/"
-      },
-      {
-        "label": "Families affected",
-        "value": "more than 34,000 families",
-        "sourceName": "diariopanorama.com",
-        "sourceUrl": "https://www.diariopanorama.com/noticia/576933/por-efectos-nino-paraguay-cerrara-uno-sus-principales-pasos-fronterizos-argentina"
+        "label": "Families sheltered",
+        "value": "11,788 families",
+        "sourceName": "paho.org",
+        "sourceUrl": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "diarioelargentino.com",
-        "url": "https://diarioelargentino.com/internacionales/paraguay-cierra-provisoriamente-uno-de-sus-principales-pasos-fronterizos-con-argentina-por-las-inundaciones",
-        "title": "Paraguay cierra provisoriamente uno de sus principales pasos fronterizos con Argentina por las inundaciones"
+        "name": "upi.com",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936",
+        "title": "Paraguay River nears 43-year flood record on Christmas Eve - UPI.com"
       },
       {
-        "name": "elheraldo.com.ar",
-        "url": "https://www.elheraldo.com.ar/noticias/interes-general/paraguay-cerrara-temporalmente-uno-de-los-principales-pasos-fronterizos-con-argentina-por-las-inundaciones-provocadas-por-el-nino",
-        "title": "Paraguay cerrará temporalmente uno de los principales pasos fronterizos con Argentina por las inundaciones provocadas por El Niño"
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/america-latina/2026/12/24/paraguay-decreto-la-catastrofe-climatica-por-las-inundaciones-con-un-balance-de-24-muertos/",
+        "title": "Paraguay declara la \"catástrofe climática\" por inundaciones: 24 muertos - Infobae"
       },
       {
-        "name": "rollingout.com",
-        "url": "https://rollingout.com/2026/12/18/el-nino-paraguay-floods/",
-        "title": "El Niño's wrath leaves Paraguay under water"
-      },
-      {
-        "name": "ground.news",
-        "url": "https://ground.news/article/paraguay-flood-deaths-hit-24-as-river-rises_e4129d",
-        "title": "Paraguay Flood Deaths Hit 24 as River Rises"
-      },
-      {
-        "name": "plan-international.org",
-        "url": "https://plan-international.org/news/2026/12/16/paraguay-el-nino-linked-floods-force-35000-from-homes/",
-        "title": "Paraguay: El Niño linked floods force 35,000 from their homes"
+        "name": "perfil.com",
+        "url": "https://www.perfil.com/sociedad/paraguay-decreto-la-catastrofe-climatica-por-las-inundaciones-a4wzi0n2IAHG",
+        "title": "Paraguay decretó la “catástrofe climática” por inundaciones y en Corrientes también siguen en emergencia"
       },
       {
         "name": "reliefweb.int",
         "url": "https://reliefweb.int/report/paraguay/paraguay-severe-storms-and-flooding-asuncion-san-pedro-and-other-affected-areas-situational-report-no-2-december-14th-2026",
         "title": "Paraguay: Severe Storms and Flooding in Asunción, San Pedro and Other Affected Areas - Situational Report No. 2 (December 14th, 2026) - Paraguay"
+      },
+      {
+        "name": "paho.org",
+        "url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud",
+        "title": "Paraguay: la emergencia por las inundaciones plantea importantes desafíos para la salud de las comunidades afectadas - OPS/OMS"
+      },
+      {
+        "name": "meteo24news.gr",
+        "url": "https://meteo24news.gr/english-edition/paraguay-floods-december-2026-el-nino/",
+        "title": "Paraguay Floods: 160,000 People Affected as El Niño Fuels Historic River Flooding"
       }
     ],
-    "membersHash": "gdacs,news|PY#0700a839",
-    "seen": "2026-12-22T16:18:59.352Z",
-    "donationSearched": "2026-12-21T16:05:54.750Z",
-    "directSearched": "2026-12-21T16:05:54.750Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,ifrc,news|PY#bea05edc",
+    "donationSearched": "2026-12-24T17:42:05.506Z",
+    "directSearched": "2026-12-24T17:42:05.506Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-24T17:42:05.506Z"
   },
   "gdacs-flood-fl-1104320": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -2493,10 +2456,10 @@
     "membersHash": "usgs|CN#f680cf42"
   },
   "usgs-earthquake-us7000u61t": {
-    "at": "2026-12-22T16:18:59.352Z",
+    "at": "2026-12-24T17:42:05.506Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A magnitude 5.4 earthquake (USGS; 5.8 per China's CENC) struck Huining County, Gansu, China, on 14 December 2026 at 05:13 local time, at a depth of 10 km. State media reported at least 62 deaths, with 2 in Xiji County, Ningxia. Thousands were displaced. As of 22 December, relief operations continue and residents remain in temporary shelters and resettlement sites.",
+    "searches": 4,
+    "summary": "A magnitude 5.4 earthquake struck Gansu province, China, on 14 December 2026 at 05:13 Beijing time, according to the feed. Wikipedia places the epicentre in Huining County, and reports at least 64 deaths, at least 148 injured and at least 7,000 displaced. These figures are unofficial and undated. Official sources were not checked, and one headline gives the magnitude as 5.8. The current status could not be confirmed.",
     "ongoing": true,
     "places": [
       {
@@ -2504,76 +2467,47 @@
         "admin": "Gansu",
         "country": "CN",
         "kind": "district",
-        "impact": "Epicentre area; houses collapsed or damaged, people trapped"
-      },
-      {
-        "name": "Laojunpo Town",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Rescue operations and temporary shelters"
-      },
-      {
-        "name": "Liujiacha Village",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "One of the worst-hit areas; damaged rural houses"
-      },
-      {
-        "name": "Pingtouchuan Town",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Firefighters and relief deployed"
-      },
-      {
-        "name": "Liushugou Village",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Donations distributed"
-      },
-      {
-        "name": "Xiji County",
-        "admin": "Ningxia",
-        "country": "CN",
-        "kind": "district",
-        "impact": "2 killed, 1 injured"
+        "impact": "epicentre"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "62 confirmed",
-        "sourceName": "weather.com",
-        "sourceUrl": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+        "value": "at least 64",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
       },
       {
         "label": "Injured",
-        "value": "150",
-        "sourceName": "weather.com",
-        "sourceUrl": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+        "value": "at least 148",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+      },
+      {
+        "label": "Houses damaged or destroyed",
+        "value": "9,208",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+      },
+      {
+        "label": "People affected",
+        "value": "238,900",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
       },
       {
         "label": "Displaced",
-        "value": "more than 7,500",
-        "sourceName": "watchers.news",
-        "sourceUrl": "https://watchers.news/2026/12/15/gansu-earthquake-snow-freezing-temperatures/"
-      },
-      {
-        "label": "Government funds allocated",
-        "value": "140 million yuan",
-        "sourceName": "chinadaily.com.cn",
-        "sourceUrl": "https://www.chinadaily.com.cn/a/202612/14/WS6b1f9df5e4b03ebf851a21fc.html"
+        "value": "at least 7,000",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
       }
     ],
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-24T09:20:12.602Z",
-    "donationSearched": "2026-12-22T16:18:59.352Z",
-    "directSearched": "2026-12-22T16:18:59.352Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-24T17:42:05.506Z",
+    "directSearched": "2026-12-24T17:42:05.506Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-24T17:42:05.506Z"
   }
 }
