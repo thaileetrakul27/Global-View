@@ -51,10 +51,10 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-24T17:42:05.506Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27068": {
     "at": "2026-12-24T17:42:05.506Z",
@@ -95,10 +95,10 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-24T17:42:05.506Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-24T17:42:05.506Z",
@@ -145,10 +145,10 @@
     ],
     "sources": [],
     "membersHash": "eonet|ID#f6ab53d7",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-24T17:42:05.506Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1018332": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -352,7 +352,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-24T17:42:05.506Z",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T00:50:17.312Z",
     "direct": [
       {
@@ -416,7 +416,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-24T17:42:05.506Z",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
@@ -500,7 +500,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-24T17:42:05.506Z",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2,
@@ -639,7 +639,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#47c7d0b3",
-    "seen": "2026-12-24T17:42:05.506Z",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2
@@ -743,7 +743,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-24T17:42:05.506Z",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-23T02:55:02.461Z",
     "directSearched": "2026-12-23T02:55:02.461Z",
     "directSearchVersion": 2
@@ -860,7 +860,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-24T17:42:05.506Z",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T09:20:12.602Z",
     "directSearched": "2026-12-24T09:20:12.602Z",
     "directSearchVersion": 2
@@ -1074,10 +1074,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-24T17:42:05.506Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104320": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -1201,6 +1201,106 @@
     "donationSearched": "2026-12-19T01:45:56.986Z",
     "directSearched": "2026-12-19T01:45:56.986Z",
     "directSearchVersion": 2
+  },
+  "gdacs-flood-fl-1104329": {
+    "at": "2026-12-24T23:24:50.105Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Flooding and landslides in Kinshasa, Democratic Republic of Congo, began on the night of 19 to 20 December 2026. As of 24 December, at least 115 people had died, 12 were reported missing, and rains were expected to continue until at least February. Provincial authorities issued a provisional toll; figures are still being updated.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Kinshasa",
+        "admin": "Kinshasa city-province",
+        "country": "CD",
+        "kind": "city",
+        "impact": "21 of 24 municipalities and 123 neighbourhoods affected"
+      },
+      {
+        "name": "Mont-Ngafula",
+        "admin": "Kinshasa city-province",
+        "country": "CD",
+        "kind": "district",
+        "impact": "Landslides killed at least 20 people"
+      },
+      {
+        "name": "Bandalungwa",
+        "admin": "Kinshasa city-province",
+        "country": "CD",
+        "kind": "district",
+        "impact": "One death"
+      },
+      {
+        "name": "Ndjili River",
+        "admin": "Kinshasa city-province",
+        "country": "CD",
+        "kind": "site",
+        "impact": "Flooded after heavy rains and poor drainage"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "at least 115",
+        "sourceName": "cp24.com",
+        "sourceUrl": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/"
+      },
+      {
+        "label": "Missing",
+        "value": "12",
+        "sourceName": "afreeque.com",
+        "sourceUrl": "https://afreeque.com/en/news/heavy-rains-kill-115-and-leave-12-missing-in-kinshasa"
+      },
+      {
+        "label": "Households affected",
+        "value": "more than 5,600",
+        "sourceName": "usnews.com",
+        "sourceUrl": "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa"
+      },
+      {
+        "label": "People affected",
+        "value": "66,198 people",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/field-reports/18737"
+      },
+      {
+        "label": "Houses destroyed",
+        "value": "1,046 completely destroyed",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "cp24.com",
+        "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
+        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+      },
+      {
+        "name": "go.ifrc.org",
+        "url": "https://go.ifrc.org/field-reports/18737",
+        "title": "IFRC GO - Field Report Details"
+      },
+      {
+        "name": "afreeque.com",
+        "url": "https://afreeque.com/en/news/heavy-rains-kill-115-and-leave-12-missing-in-kinshasa",
+        "title": "Deadly rains devastate Kinshasa as authorities reveal the toll"
+      },
+      {
+        "name": "usnews.com",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa",
+        "title": "At Least 115 People Killed in Congo During Days of Flooding in the Capital Kinshasa"
+      },
+      {
+        "name": "political.org",
+        "url": "https://political.org/2026/12/24/floods-kill-at-least-115-in-congos-capital-kinshasa-health-ministry-report-shows/",
+        "title": "Floods Kill at Least 115 in Congo’s Capital Kinshasa, Health Ministry Report Shows"
+      }
+    ],
+    "membersHash": "gdacs,news|CD#6d0dee2f",
+    "donationSearched": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-24T23:24:50.105Z"
   },
   "ifrc-earthquake-8060": {
     "at": "2026-12-11T06:20:16.708Z",
@@ -2505,9 +2605,9 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
+    "seen": "2026-12-24T23:24:50.105Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-24T17:42:05.506Z"
+    "directSearchVersion": 2
   }
 }

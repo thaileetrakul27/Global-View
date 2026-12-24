@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T17:42:05.506Z",
+  "updated": "2026-12-24T23:24:50.105Z",
   "fetched": {
-    "societies": "2026-12-24T17:42:05.506Z",
-    "uncr": "2026-12-24T17:42:05.506Z"
+    "societies": "2026-12-24T23:24:50.105Z",
+    "uncr": "2026-12-24T23:24:50.105Z"
   },
   "societies": {
     "AF": {
@@ -2627,14 +2627,6 @@
       "name": "ARC for Nepal",
       "title": "Emergency Flood Relief Fund for Nepal &mdash; ARC for Nepal"
     },
-    "croixrouge-rdc.org": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-23T19:28:30.560Z",
-      "chain": [
-        "https://www.croixrouge-rdc.org/"
-      ]
-    },
     "member.redcrosseth.org/donate": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2642,14 +2634,6 @@
       "chain": [
         "https://member.redcrosseth.org/donate",
         "https://member.redcrosseth.org/en/donate"
-      ]
-    },
-    "go.ifrc.org/countries/81": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-23T19:28:30.560Z",
-      "chain": [
-        "https://go.ifrc.org/countries/81"
       ]
     },
     "redcrosseth.org": {
@@ -2714,20 +2698,36 @@
     "cruzrojaboliviana.org.bo": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-24T17:42:05.506Z",
       "chain": [
         "https://cruzrojaboliviana.org.bo/"
       ],
-      "blocked": true,
-      "checked": "2026-12-24T17:42:05.506Z"
+      "blocked": true
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-24T17:42:05.506Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-24T17:42:05.506Z"
+      "blocked": true
+    },
+    "croixrouge-rdc.org": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.croixrouge-rdc.org/"
+      ],
+      "checked": "2026-12-24T23:24:50.105Z"
+    },
+    "go.ifrc.org/countries/81": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/81"
+      ],
+      "checked": "2026-12-24T23:24:50.105Z"
     }
   }
 }
