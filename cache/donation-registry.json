@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-25T16:10:20.265Z",
+  "updated": "2026-12-25T21:43:06.761Z",
   "fetched": {
-    "societies": "2026-12-25T16:10:20.265Z",
-    "uncr": "2026-12-25T16:10:20.265Z"
+    "societies": "2026-12-25T21:43:06.761Z",
+    "uncr": "2026-12-25T21:43:06.761Z"
   },
   "societies": {
     "AF": {
@@ -2459,22 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "palestinercs.org/en": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-18T16:43:32.872Z",
-      "chain": [
-        "https://www.palestinercs.org/en"
-      ]
-    },
-    "unocha.org/occupied-palestinian-territory": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-18T16:43:32.872Z",
-      "chain": [
-        "https://www.unocha.org/occupied-palestinian-territory"
-      ]
-    },
     "trcs.or.tz": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2628,24 +2612,6 @@
         "https://redcrosseth.org/"
       ]
     },
-    "cruzrojaboliviana.org.bo": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-24T17:42:05.506Z",
-      "chain": [
-        "https://cruzrojaboliviana.org.bo/"
-      ],
-      "blocked": true
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-24T17:42:05.506Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
@@ -2682,28 +2648,54 @@
     "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-25T16:10:20.265Z",
       "chain": [
         "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
       ],
-      "blocked": true,
-      "checked": "2026-12-25T16:10:20.265Z"
+      "blocked": true
     },
     "ifrc.org/national-societies-directory/bolivian-red-cross": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-25T16:10:20.265Z",
       "chain": [
         "https://www.ifrc.org/national-societies-directory/bolivian-red-cross"
       ],
-      "blocked": true,
-      "checked": "2026-12-25T16:10:20.265Z"
+      "blocked": true
     },
     "bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi": {
       "ok": false,
       "reason": "HTTP 404",
+      "checked": "2026-12-25T16:10:20.265Z",
       "chain": [
         "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi"
+      ]
+    },
+    "donations.redcross.or.ke/home": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://donations.redcross.or.ke/home"
       ],
-      "checked": "2026-12-25T16:10:20.265Z"
+      "checked": "2026-12-25T21:43:06.761Z"
+    },
+    "cruzrojaboliviana.org.bo": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzrojaboliviana.org.bo/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-25T21:43:06.761Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-25T21:43:06.761Z"
     }
   }
 }

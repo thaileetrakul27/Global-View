@@ -51,7 +51,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -95,7 +95,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -352,7 +352,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T00:50:17.312Z",
     "directSearched": "2026-12-25T06:45:06.067Z",
     "directSearchVersion": 2
@@ -408,94 +408,71 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-23T19:28:30.560Z",
+    "at": "2026-12-25T21:43:06.761Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A drought affecting Central America began in May 2026, after starting in March over central-eastern Brazil and Bolivia. As of 19 December 2026, the IOM reported that maize and bean stocks were largely exhausted across much of the Dry Corridor. Forecasters expect El Niño conditions to persist into January 2027. In Honduras, 103 municipalities were under red alert as of 16 September 2026.",
+    "searches": 3,
+    "summary": "A drought affecting Central America began on 21 May 2026 according to the GDACS feed and is linked to El Niño. Reports focus on El Salvador, Honduras, Guatemala and Panama. Oxfam documented effects on more than 91,000 rural households (July to August 2026). WFP reports more than 470,000 people receiving food or cash aid. As of 19 December 2026, the drought is ongoing and El Niño is expected to persist into 2027.",
     "ongoing": true,
     "places": [
       {
-        "name": "Choluteca",
-        "country": "HN",
-        "kind": "region",
-        "impact": "under red drought alert"
+        "name": "Chiantla",
+        "admin": "Huehuetenango",
+        "country": "GT",
+        "kind": "town",
+        "impact": "highland farmers report lost crops"
       },
       {
-        "name": "Comayagua",
-        "country": "HN",
-        "kind": "region",
-        "impact": "under red drought alert"
-      },
-      {
-        "name": "El Paraíso",
-        "country": "HN",
-        "kind": "region",
-        "impact": "under red drought alert"
-      },
-      {
-        "name": "Francisco Morazán",
-        "country": "HN",
-        "kind": "region",
-        "impact": "under red drought alert"
-      },
-      {
-        "name": "La Paz",
-        "country": "HN",
-        "kind": "region",
-        "impact": "under red drought alert"
-      },
-      {
-        "name": "Valle",
-        "country": "HN",
-        "kind": "region",
-        "impact": "under red drought alert"
+        "name": "Lake Güija",
+        "country": "SV",
+        "kind": "site",
+        "impact": "water levels dropped about 2 metres"
       }
     ],
-    "figures": [],
-    "donation": [
+    "figures": [
       {
-        "url": "https://honduras.un.org/es",
-        "org": "UN Country Team in Honduras (Naciones Unidas en Honduras)",
-        "kind": "un",
-        "note": "Press release for the US$60 million drought Flash Appeal; reference page, not a payment form.",
-        "specific": true
+        "label": "Households with lost corn crops",
+        "value": "more than 13,000 households",
+        "sourceName": "news.mongabay.com",
+        "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
       },
       {
-        "url": "https://go.ifrc.org/countries/81",
-        "org": "IFRC GO",
-        "kind": "society",
-        "note": "Tracking page for Honduras drought operation MDRHN029 with CHF 856,325 required.",
-        "specific": true
+        "label": "Rural households affected (assessment)",
+        "value": "more than 91,000 rural households",
+        "sourceName": "lac.oxfam.org",
+        "sourceUrl": "https://lac.oxfam.org/wp-content/uploads/2026/09/El_Nino_2026_-EN.pdf"
+      },
+      {
+        "label": "People receiving WFP food or cash aid",
+        "value": "more than 470,000 people",
+        "sourceName": "latinpost.com",
+        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
       }
     ],
+    "donation": [],
     "sources": [
       {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/el-salvador/2026/12/19/la-oim-advierte-que-el-nino-elevara-la-migracion-desde-el-corredor-seco-en-2027/",
-        "title": "La OIM advierte que El Niño elevará la migración desde el Corredor Seco en 2027 - Infobae"
+        "name": "tldrdailynews.com",
+        "url": "https://tldrdailynews.com/news/world/climate-and-environment/record-el-nino-drives-severe-drought-and-hunger-in-central-america-clxk8q3cdn",
+        "title": "Record El Niño Drives Severe Drought and Hunger in Central America"
       },
       {
-        "name": "laprensagrafica.com",
-        "url": "https://www.laprensagrafica.com/elsalvador/centroamerica-enfrentara-un-fenomeno-de-el-nino-muy-fuerte-entre-diciembre-de-2026-y-enero-de-2027-20261127-0070.html",
-        "title": "Centroamérica enfrentará un Fenómeno de El Niño “muy fuerte” entre diciembre de 2026 y enero de 2027 - La Prensa Gráfica"
+        "name": "reliefweb.int",
+        "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-19-december-2026",
+        "title": "Public Health Situation Analysis: El Niño in the Americas, 2026-2027 (Updated 19 December, 2026) - World"
       },
       {
-        "name": "publications.jrc.ec.europa.eu",
-        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
-        "title": "Drought in the Intertropical Americas October 2026"
+        "name": "global-agriculture.com",
+        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
+        "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-25T16:10:20.265Z",
-    "donationSearched": "2026-12-23T19:28:30.560Z",
-    "directSearched": "2026-12-23T19:28:30.560Z",
-    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
@@ -504,137 +481,91 @@
         "note": "Wildlife, rural water and livelihood recovery in Nicaragua and El Salvador after drought.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-25T21:43:06.761Z"
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-23T19:28:30.560Z",
+    "at": "2026-12-25T21:43:06.761Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "Drought in northern Ethiopia, in the Amhara and Tigray regions, has caused deaths, food shortages and displacement since May 2026. As of 23 December 2026, Atsbi district in Tigray reports seven hunger deaths, and farmers in Dejach Meda (Telemt) woreda are fleeing their homes. The notes found no reports on the other ten countries in the feed.",
+    "summary": "A drought in East Africa and the Central Sahel, starting 21 May 2026, was linked to El Niño. Sources report that heat and drought degraded crop and pasture yields across East Africa from June to September 2026. The latest drought-specific report is dated 7 October 2026. No source found gives drought conditions for late December 2026. No deaths, displacement or house-damage figures were reported.",
     "ongoing": true,
     "places": [
       {
-        "name": "Atsbi",
-        "admin": "Tigray",
-        "country": "ET",
-        "kind": "district",
-        "impact": "Seven hunger deaths; severe food shortages"
+        "name": "Southern South Sudan",
+        "country": "SS",
+        "kind": "region",
+        "impact": "drought upgraded"
       },
       {
-        "name": "Dejach Meda (Telemt)",
-        "admin": "Amhara",
+        "name": "Northern Ethiopia",
         "country": "ET",
-        "kind": "district",
-        "impact": "Deaths and displacement; residents fleeing"
+        "kind": "region",
+        "impact": "under drought"
       },
       {
-        "name": "Yeda",
-        "admin": "Amhara",
+        "name": "Central Ethiopia",
         "country": "ET",
-        "kind": "district",
-        "impact": "Drought in 18 of 22 kebeles"
+        "kind": "region",
+        "impact": "under drought"
       },
       {
-        "name": "Tselemt",
-        "admin": "Amhara",
-        "country": "ET",
-        "kind": "district",
-        "impact": "16 dead; hundreds of families displaced"
-      },
-      {
-        "name": "Janamora",
-        "admin": "Amhara",
-        "country": "ET",
-        "kind": "district",
-        "impact": "Residents migrating"
+        "name": "North-eastern Kenya",
+        "country": "KE",
+        "kind": "region",
+        "impact": "soil moisture below normal"
       }
     ],
-    "figures": [
-      {
-        "label": "Deaths in Atsbi",
-        "value": "seven",
-        "sourceName": "allafrica.com",
-        "sourceUrl": "https://allafrica.com/stories/202612220505.html"
-      },
-      {
-        "label": "Deaths in Tselemt",
-        "value": "16",
-        "sourceName": "voiceofamhara.com",
-        "sourceUrl": "https://voiceofamhara.com/drought-kills-16-uproots-hundreds-of-families-in-northern-ethiopias-tselemt-district/"
-      },
-      {
-        "label": "People facing serious problems in Yeda…",
-        "value": "95,500",
-        "sourceName": "ethiopiaobserver.com",
-        "sourceUrl": "https://www.ethiopiaobserver.com/2026/08/29/rain-shortage-triggers-drought-in-north-gondars-yeda-woreda/"
-      },
-      {
-        "label": "Households affected in North Gondar Zone",
-        "value": "115,000 households",
-        "sourceName": "thereporterethiopia.com",
-        "sourceUrl": "https://www.thereporterethiopia.com/54135/"
-      }
-    ],
+    "figures": [],
     "donation": [
+      {
+        "url": "https://donations.redcross.or.ke/home",
+        "org": "Kenya Red Cross Society",
+        "kind": "society",
+        "note": "General Kenya Red Cross donation page; lists drought and El Nino appeals, undated.",
+        "specific": false
+      },
       {
         "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
         "org": "IFRC",
         "kind": "society",
-        "note": "General IFRC appeal covering Ethiopia's drought, floods, insecurity and disease outbreaks.",
-        "specific": false
-      },
-      {
-        "url": "https://member.redcrosseth.org/donate",
-        "org": "Ethiopian Red Cross Society",
-        "kind": "society",
-        "note": "General donation page with causes, including WASH projects in drought-affected areas.",
-        "specific": false
-      },
-      {
-        "url": "https://redcrosseth.org/",
-        "org": "Ethiopian Red Cross Society",
-        "kind": "society",
-        "note": "General donate page naming no specific appeal.",
+        "note": "IFRC fund for Ethiopian Red Cross complex emergency, covering drought among several shocks.",
         "specific": false
       }
     ],
     "sources": [
       {
-        "name": "allafrica.com",
-        "url": "https://allafrica.com/stories/202612220505.html",
-        "title": "Ethiopia: News - TPLF Warns of Looming Famine in Tigray, Calls for Urgent International Action - allAfrica.com"
+        "name": "joint-research-centre.ec.europa.eu",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/el-nino-weather-extremes-worsen-food-security-east-africa-and-central-america-and-threaten-next-2026-10-07_en",
+        "title": "El Niño weather extremes worsen food security in East Africa and Central America and threaten next season crops in Southern Africa and South America - Joint…"
       },
       {
-        "name": "ethiopiaobserver.com",
-        "url": "https://www.ethiopiaobserver.com/2026/12/23/drought-forces-families-to-flee-as-people-livestock-die-in-north-gondar/",
-        "title": "Drought forces families to flee as people, livestock die in North Gondar - Ethiopia Observer"
+        "name": "reliefweb.int",
+        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-august-27-2026-september-2-2026",
+        "title": "Global Weather Hazards Summary, August 27, 2026 - September 2, 2026 - World"
       },
       {
-        "name": "wazema.substack.com",
-        "url": "https://wazema.substack.com/p/abiy-and-somali-president-hold-bilateral",
-        "title": "Abiy and Somali President Hold Bilateral Talks"
+        "name": "fscluster.org",
+        "url": "https://fscluster.org/sites/default/files/2026-07/Welthungerhilfe%20(WHH)%20El%20Ni%C3%B1o%20Potential%20Implications%20Briefing.pdf",
+        "title": "This briefing brings together recent climate outlooks and early warning"
       },
       {
-        "name": "ethiopiaobserver.com",
-        "url": "https://www.ethiopiaobserver.com/2026/08/29/rain-shortage-triggers-drought-in-north-gondars-yeda-woreda/",
-        "title": "Rain shortage triggers drought in North Gondar’s Yeda woreda - Ethiopia Observer"
+        "name": "joint-research-centre.ec.europa.eu",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/east-africa-middle-east-and-central-asia-hit-repeated-droughts-2021-2026-05-20_en",
+        "title": "East Africa, the Middle East and Central Asia hit by repeated droughts since 2021 - Joint Research Centre"
       },
       {
-        "name": "voiceofamhara.com",
-        "url": "https://voiceofamhara.com/drought-kills-16-uproots-hundreds-of-families-in-northern-ethiopias-tselemt-district/",
-        "title": "Drought Kills 16, Uproots Hundreds of Families in Northern Ethiopia’s Tselemt District - Voice of Amhara"
-      },
-      {
-        "name": "thereporterethiopia.com",
-        "url": "https://www.thereporterethiopia.com/54135/",
-        "title": "Empty Granaries, Waiting Lists: El Niño-Driven Drought Deepens Food Crisis Across Northern Ethiopia"
+        "name": "joint-research-centre.ec.europa.eu",
+        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/el-nino-drives-crop-failure-central-america-and-east-africa-and-threatens-next-season-southern-2026-09-03_en",
+        "title": "El Niño drives crop failure in Central America and East Africa and threatens the next season in Southern Africa, East Africa, Western South America, and…"
       }
     ],
-    "membersHash": "gdacs,ifrc,news|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#47c7d0b3",
-    "seen": "2026-12-25T16:10:20.265Z",
-    "donationSearched": "2026-12-23T19:28:30.560Z",
-    "directSearched": "2026-12-23T19:28:30.560Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
+    "donationSearched": "2026-12-25T21:43:06.761Z",
+    "directSearched": "2026-12-25T21:43:06.761Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-25T21:43:06.761Z"
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-25T06:45:06.067Z",
@@ -703,7 +634,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-25T06:45:06.067Z",
     "directSearched": "2026-12-25T06:45:06.067Z",
     "directSearchVersion": 2
@@ -820,7 +751,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T09:20:12.602Z",
     "directSearched": "2026-12-24T09:20:12.602Z",
     "directSearchVersion": 2
@@ -1034,7 +965,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -1135,7 +1066,7 @@
       }
     ],
     "membersHash": "gdacs,news|PE#960712e8",
-    "seen": "2026-12-25T06:45:06.067Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-25T06:45:06.067Z",
     "directSearched": "2026-12-25T06:45:06.067Z",
     "directSearchVersion": 2
@@ -1237,7 +1168,7 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T23:24:50.105Z"
   },
   "ifrc-earthquake-8060": {
@@ -2543,7 +2474,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-25T16:10:20.265Z",
+    "seen": "2026-12-25T21:43:06.761Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
