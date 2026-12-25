@@ -51,7 +51,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -95,7 +95,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -352,18 +352,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-24T00:50:17.312Z",
-    "direct": [
-      {
-        "url": "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P",
-        "org": "NU Peduli Pemalang via NU Care-LAZISNU",
-        "kind": "local",
-        "note": "Clean-water deliveries for drought-hit villages in Pemalang; donation details are in the article.",
-        "title": "NU Peduli Pemalang Galang Donasi Air Bersih untuk Warga Terdampak Kekeringan",
-        "published": "2026-08-02T23:27:07.774Z"
-      }
-    ]
+    "directSearched": "2026-12-25T06:45:06.067Z",
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -416,7 +408,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
@@ -500,7 +492,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2,
@@ -639,16 +631,16 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#47c7d0b3",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-23T19:28:30.560Z",
     "directSearched": "2026-12-23T19:28:30.560Z",
     "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583198": {
-    "at": "2026-12-23T02:55:02.461Z",
+    "at": "2026-12-25T06:45:06.067Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "A magnitude 7.1 earthquake (JMA revised to 7.4) struck east of Hokkaido, Japan, at 21:54 local time on 18 December 2026. Reports found no deaths or injuries as of 19 December. Minor damage was reported in Nemuro and Nakashibetsu, and JMA issued a seven-day advisory until 10pm on 25 December. No tsunami damage was reported.",
+    "summary": "A magnitude 7.1 earthquake struck offshore east of Hokkaido, Japan, on 18 December 2026, about 180 km northeast of Nemuro. JMA revised the magnitude to 7.4. Strongest shaking reached upper 5 on the Japanese scale at Betsukai. Early reports listed no injuries and no residential damage. A JMA megaquake advisory covered Hokkaido and six other prefectures for about a week. No later damage reports were found.",
     "ongoing": true,
     "places": [
       {
@@ -656,97 +648,65 @@
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Strongest shaking in Japan, upper 5 intensity"
+        "impact": "upper 5 shaking, strongest in area"
       },
       {
         "name": "Nemuro",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "Two building walls down, lower 5 shaking"
-      },
-      {
-        "name": "Umegae",
-        "admin": "Hokkaido",
-        "country": "JP",
-        "kind": "district",
-        "impact": "Outer wall of a building collapsed, no injuries"
+        "impact": "lower 5 shaking; building outer wall collapsed, no injuries"
       },
       {
         "name": "Nakashibetsu",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Ceiling fell at town hall, lower 5 shaking"
+        "impact": "lower 5 shaking; town hall ceiling collapsed"
       },
       {
         "name": "Shibetsu",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "Lower 5 shaking"
+        "impact": "lower 5 shaking"
       },
       {
         "name": "Hamanaka",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Lower 5 shaking"
+        "impact": "lower 5 shaking"
       },
       {
         "name": "Kiyosato",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Lower 5 shaking"
+        "impact": "lower 5 shaking"
       }
     ],
     "figures": [
       {
         "label": "Injured",
-        "value": "none reported as of 19 December",
-        "sourceName": "jen.jiji.com",
-        "sourceUrl": "https://jen.jiji.com/partners/nation/20261219NATION-40074815/"
+        "value": "0",
+        "sourceName": "readyatlas.org",
+        "sourceUrl": "https://www.readyatlas.org/news/m7-1-earthquake-strikes-off-hokkaido-and-the-kuril-islands-today-shaking-tsunami-status-and-latest-updates"
+      },
+      {
+        "label": "People affected",
+        "value": "about 9,000 people felt strong shaking",
+        "sourceName": "earthquake.usgs.gov",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
       }
     ],
     "donation": [],
-    "sources": [
-      {
-        "name": "earthquake.usgs.gov",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-        "title": "M 7.1 - East of Hokkaido, Japan - Earthquake Hazards Program"
-      },
-      {
-        "name": "jen.jiji.com",
-        "url": "https://jen.jiji.com/partners/nation/20261219NATION-40074815/",
-        "title": "Japan issues seven-day advisory after 7.4 quake off Hokkaido"
-      },
-      {
-        "name": "readyatlas.org",
-        "url": "https://www.readyatlas.org/news/m7-1-earthquake-strikes-off-hokkaido-and-the-kuril-islands-today-shaking-tsunami-status-and-latest-updates",
-        "title": "M7.1 Earthquake Off Hokkaido and Kuril Islands Today: Tsunami Status"
-      },
-      {
-        "name": "heyday.news",
-        "url": "https://heyday.news/articles/hokkaido-quake-megaquake-advisory-seven-prefectures-174fd253",
-        "title": "Hokkaido M7.4 quake triggers week-long Japan megaquake advisory"
-      },
-      {
-        "name": "nationthailand.com",
-        "url": "https://www.nationthailand.com/news/world/40074815",
-        "title": "Japan issues seven-day advisory after 7.4 quake off Hokkaido"
-      },
-      {
-        "name": "newsbreak.com",
-        "url": "https://www.newsbreak.com/news/5078773705525-magnitude-7-1-earthquake-strikes-off-japan-triggering-major-quake-advisory",
-        "title": "Magnitude 7.1 earthquake strikes off Japan, triggering major quake advisory - NewsBreak"
-      }
-    ],
+    "sources": [],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-24T23:24:50.105Z",
-    "donationSearched": "2026-12-23T02:55:02.461Z",
-    "directSearched": "2026-12-23T02:55:02.461Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-25T06:45:06.067Z",
+    "directSearched": "2026-12-25T06:45:06.067Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-25T06:45:06.067Z"
   },
   "gdacs-earthquake-eq-1583419": {
     "at": "2026-12-24T09:20:12.602Z",
@@ -860,7 +820,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-24T09:20:12.602Z",
     "directSearched": "2026-12-24T09:20:12.602Z",
     "directSearchVersion": 2
@@ -1074,7 +1034,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -1110,97 +1070,75 @@
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104326": {
-    "at": "2026-12-19T01:45:56.986Z",
+    "at": "2026-12-25T06:45:06.067Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A landslide hit the Quinta Boliviana sector of Ascensión district, Huancavelica region, Peru, on the evening of 16 December 2026, coming down Cerro Aparinacu. Homes were buried or destroyed. As of 18 December, search and recovery continued with a Navy urban search-and-rescue team joining, though steep terrain hampers rescue. Reported deaths reached 21 and about 13 people were reported missing, though figures vary across sources. The government declared a 60-day state of…",
+    "summary": "A landslide and debris flow (huaico) struck the Interoceanic Highway near Chacaneque in San Gabán district, Puno region, Peru, on the night of 21 December 2026; some reports say 22 December. Reports give at least 64 deaths and 60 people missing. Search and rescue and debris clearing continued as of 24 December, and no reopening date has been given.",
     "ongoing": true,
     "places": [
       {
-        "name": "Ascensión",
-        "admin": "Huancavelica",
+        "name": "San Gabán",
+        "admin": "Puno",
         "country": "PE",
         "kind": "district",
-        "impact": "Landslide hit; state of emergency declared"
+        "impact": "Landslide hit near Chacaneque; highway blocked; residents isolated"
       },
       {
-        "name": "Quinta Boliviana",
-        "admin": "Huancavelica",
+        "name": "Interoceanic Highway",
+        "admin": "Puno",
         "country": "PE",
         "kind": "site",
-        "impact": "Homes buried or destroyed by landslide"
+        "impact": "2.39 km damaged and blocked by mud and debris"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "21",
-        "sourceName": "english.news.cn",
-        "sourceUrl": "https://english.news.cn/20261219/18bae893bc2247faacd74425b0f82c25/c.html"
+        "value": "at least 64",
+        "sourceName": "elcomercio.pe",
+        "sourceUrl": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/"
       },
       {
         "label": "Missing",
-        "value": "about 13",
-        "sourceName": "english.news.cn",
-        "sourceUrl": "https://english.news.cn/20261219/18bae893bc2247faacd74425b0f82c25/c.html"
+        "value": "60",
+        "sourceName": "biobiochile.cl",
+        "sourceUrl": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/sube-a-61-la-cifra-de-muertos-por-el-gran-alud-en-el-sur-de-peru-con-60-desaparecidos.shtml"
       },
       {
-        "label": "Injured",
-        "value": "10",
-        "sourceName": "apnoticias.pe",
-        "sourceUrl": "https://www.apnoticias.pe/deslizamiento-en-huancavelica-deja-13-muertos-10-heridos-y-cuatro-desaparecidos-segun-reporte-del-indeci-1528227"
-      },
-      {
-        "label": "Houses destroyed",
-        "value": "23",
-        "sourceName": "tudiariohuanuco.pe",
-        "sourceUrl": "https://tudiariohuanuco.pe/nacional/deslizamiento-huancavelica-deja-13-fallecidos-4-desaparecidos-23-viviendas-destruidas/"
-      },
-      {
-        "label": "Houses damaged",
-        "value": "54",
-        "sourceName": "apnoticias.pe",
-        "sourceUrl": "https://www.apnoticias.pe/deslizamiento-en-huancavelica-deja-13-muertos-10-heridos-y-cuatro-desaparecidos-segun-reporte-del-indeci-1528227"
+        "label": "Residents isolated",
+        "value": "more than 10,000",
+        "sourceName": "trtworld.com",
+        "sourceUrl": "https://www.trtworld.com/article/0b05537e7dd3"
       }
     ],
     "donation": [],
     "sources": [
       {
+        "name": "trtworld.com",
+        "url": "https://www.trtworld.com/article/0b05537e7dd3",
+        "title": "TRT World - Peru landslide death toll rises to 64 as over 10,000 remain isolated"
+      },
+      {
+        "name": "ukrmedia.news",
+        "url": "https://ukrmedia.news/en/world/peru-mudslide-interoceanic-highway-54-dead/",
+        "title": "Deadly mudslide in Peru kills 54 people as dozens remain missing"
+      },
+      {
         "name": "english.news.cn",
-        "url": "https://english.news.cn/20261219/18bae893bc2247faacd74425b0f82c25/c.html",
-        "title": "Death toll from Peru landslide rises to 21-Xinhua"
+        "url": "https://english.news.cn/20261225/1dffd6f173ff47a89c64e598e1803231/c.html",
+        "title": "Death toll from mudslide in southern Peru rises to 61-Xinhua"
       },
       {
-        "name": "canaln.pe",
-        "url": "https://canaln.pe/actualidad/gobernador-huancavelica-reconoce-que-deslizamiento-tomo-sorpresa-autoridades-n496946",
-        "title": "Gobernador de Huancavelica reconoce que deslizamiento tomó por sorpresa a las autoridades: \"Prácticamente nos ha sorprendido este efecto de la naturaleza\""
-      },
-      {
-        "name": "radionacional.gob.pe",
-        "url": "https://www.radionacional.gob.pe/noticias/politica/declaran-en-emergencia-al-distrito-de-ascension-en-huancavelica-por-deslizamiento-de-tierra",
-        "title": "Declaran en emergencia al distrito de Ascensión en Huancavelica por deslizamiento de tierra"
-      },
-      {
-        "name": "natureworldnews.com",
-        "url": "https://www.natureworldnews.com/articles/74596/20261217/least-13-dead-perus-huancavelica-region-after-rain-triggered-landslide.htm",
-        "title": "A rain-triggered landslide in Peru's Huancavelica region has killed at least 13 people, the civil defence agency INDECI says, as heavy Andean rains continue"
-      },
-      {
-        "name": "tudiariohuanuco.pe",
-        "url": "https://tudiariohuanuco.pe/nacional/deslizamiento-huancavelica-deja-13-fallecidos-4-desaparecidos-23-viviendas-destruidas/",
-        "title": "Deslizamiento en Huancavelica deja 13 fallecidos, 4 desaparecidos y 23 viviendas destruidas - Tu Diario Huánuco"
-      },
-      {
-        "name": "allatra.media",
-        "url": "https://allatra.media/news/natural-disasters-peru-huancavelica-ascension-landslide-toll19",
-        "title": "Search for Missing Continues After Landslide in Huancavelica, Peru"
+        "name": "time.news",
+        "url": "https://time.news/rescue-teams-search-60-missing-peru-landslide-toll-hits/",
+        "title": "Rescue Teams Search for 60 Missing as Peru Landslide Toll Hits 61 - Time News"
       }
     ],
-    "membersHash": "gdacs,news|PE#806d6b2a",
-    "seen": "2026-12-20T12:56:27.126Z",
-    "donationSearched": "2026-12-19T01:45:56.986Z",
-    "directSearched": "2026-12-19T01:45:56.986Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,news|PE#960712e8",
+    "donationSearched": "2026-12-25T06:45:06.067Z",
+    "directSearched": "2026-12-25T06:45:06.067Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-25T06:45:06.067Z"
   },
   "gdacs-flood-fl-1104329": {
     "at": "2026-12-24T23:24:50.105Z",
@@ -1299,8 +1237,8 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
-    "donationSearched": "2026-12-24T23:24:50.105Z",
-    "seen": "2026-12-24T23:24:50.105Z"
+    "seen": "2026-12-25T06:45:06.067Z",
+    "donationSearched": "2026-12-24T23:24:50.105Z"
   },
   "ifrc-earthquake-8060": {
     "at": "2026-12-11T06:20:16.708Z",
@@ -2605,7 +2543,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-24T23:24:50.105Z",
+    "seen": "2026-12-25T06:45:06.067Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2

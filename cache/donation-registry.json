@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T23:24:50.105Z",
+  "updated": "2026-12-25T06:45:06.067Z",
   "fetched": {
-    "societies": "2026-12-24T23:24:50.105Z",
-    "uncr": "2026-12-24T23:24:50.105Z"
+    "societies": "2026-12-25T06:45:06.067Z",
+    "uncr": "2026-12-25T06:45:06.067Z"
   },
   "societies": {
     "AF": {
@@ -2644,23 +2644,6 @@
         "https://redcrosseth.org/"
       ]
     },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-24T00:50:17.312Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ]
-    },
-    "ayodonor.pmi.or.id/index.php": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-24T00:50:17.312Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/index.php"
-      ],
-      "blocked": true
-    },
     "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
@@ -2716,18 +2699,35 @@
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-24T23:24:50.105Z",
       "chain": [
         "https://www.croixrouge-rdc.org/"
-      ],
-      "checked": "2026-12-24T23:24:50.105Z"
+      ]
     },
     "go.ifrc.org/countries/81": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-24T23:24:50.105Z",
       "chain": [
         "https://go.ifrc.org/countries/81"
+      ]
+    },
+    "go.ifrc.org/emergencies/7977/operation-strategy": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/7977/operation-strategy"
       ],
-      "checked": "2026-12-24T23:24:50.105Z"
+      "checked": "2026-12-25T06:45:06.067Z"
+    },
+    "ayodonor.pmi.or.id/index.php": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://ayodonor.pmi.or.id/index.php"
+      ],
+      "blocked": true,
+      "checked": "2026-12-25T06:45:06.067Z"
     }
   }
 }
