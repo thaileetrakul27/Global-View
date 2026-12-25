@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-25T06:45:06.067Z",
+  "updated": "2026-12-25T16:10:20.265Z",
   "fetched": {
-    "societies": "2026-12-25T06:45:06.067Z",
-    "uncr": "2026-12-25T06:45:06.067Z"
+    "societies": "2026-12-25T16:10:20.265Z",
+    "uncr": "2026-12-25T16:10:20.265Z"
   },
   "societies": {
     "AF": {
@@ -2459,22 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "cruzroja.org.pe": {
-      "ok": true,
-      "reason": "donation word \"donar\"",
-      "checked": "2026-12-18T08:48:36.168Z",
-      "chain": [
-        "https://www.cruzroja.org.pe/"
-      ]
-    },
-    "donations.redcross.or.ke/home": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-18T08:48:36.168Z",
-      "chain": [
-        "https://donations.redcross.or.ke/home"
-      ]
-    },
     "palestinercs.org/en": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2644,40 +2628,6 @@
         "https://redcrosseth.org/"
       ]
     },
-    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-24T09:20:12.602Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
-      ],
-      "blocked": true
-    },
-    "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
-      "ok": false,
-      "reason": "a news article",
-      "checked": "2026-12-24T09:20:12.602Z",
-      "chain": [
-        "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
-      ]
-    },
-    "ifrc.org/national-societies-directory/bolivian-red-cross": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-24T09:20:12.602Z",
-      "chain": [
-        "https://www.ifrc.org/national-societies-directory/bolivian-red-cross"
-      ],
-      "blocked": true
-    },
-    "bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi": {
-      "ok": false,
-      "reason": "HTTP 404",
-      "checked": "2026-12-24T09:20:12.602Z",
-      "chain": [
-        "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi"
-      ]
-    },
     "cruzrojaboliviana.org.bo": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
@@ -2715,19 +2665,45 @@
     "go.ifrc.org/emergencies/7977/operation-strategy": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-25T06:45:06.067Z",
       "chain": [
         "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ],
-      "checked": "2026-12-25T06:45:06.067Z"
+      ]
     },
     "ayodonor.pmi.or.id/index.php": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-25T06:45:06.067Z",
       "chain": [
         "https://ayodonor.pmi.or.id/index.php"
       ],
+      "blocked": true
+    },
+    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
+      ],
       "blocked": true,
-      "checked": "2026-12-25T06:45:06.067Z"
+      "checked": "2026-12-25T16:10:20.265Z"
+    },
+    "ifrc.org/national-societies-directory/bolivian-red-cross": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/national-societies-directory/bolivian-red-cross"
+      ],
+      "blocked": true,
+      "checked": "2026-12-25T16:10:20.265Z"
+    },
+    "bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi": {
+      "ok": false,
+      "reason": "HTTP 404",
+      "chain": [
+        "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi"
+      ],
+      "checked": "2026-12-25T16:10:20.265Z"
     }
   }
 }
