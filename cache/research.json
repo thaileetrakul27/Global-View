@@ -51,7 +51,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -95,7 +95,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -207,211 +207,286 @@
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1018545": {
-    "at": "2026-12-24T00:50:17.312Z",
+    "at": "2026-12-26T02:45:38.154Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Drought in Indonesia, the only country with reported impacts in the notes, started 21 March 2026 and is ongoing. By 12 October, BMKG said about 76 per cent of Indonesia was in the dry season. Reported impacts include low river water disrupting West Kalimantan palm oil mills, clean-water shortages in Java and other provinces, and an IFRC DREF response. No end date has been reported. The notes found no reports of impacts in other countries in the feed.",
+    "searches": 3,
+    "summary": "A drought in Indonesia began in March 2026. Sources found cover only Indonesia; none were found for the other listed countries. In October 2026, BMKG reported about 76% of Indonesia in the dry season, with alerts across many provinces. A December 2026 report said monsoon rains had ended the drought, but sources conflict and no end date is given. As of 21 December 2026, reports say the drought is easing.",
     "ongoing": true,
     "places": [
       {
-        "name": "West Kalimantan",
-        "country": "ID",
-        "kind": "region",
-        "impact": "13 of 50 palm oil mills disrupted by low river water"
-      },
-      {
-        "name": "Central Kalimantan",
-        "country": "ID",
-        "kind": "region",
-        "impact": "Parts of Barito River dried; residents buying water"
-      },
-      {
-        "name": "Boyolali",
-        "admin": "Central Java",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Emergency clean-water distribution; drought alert extended"
-      },
-      {
-        "name": "Banyumas",
-        "admin": "Central Java",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Emergency clean-water distribution"
-      },
-      {
-        "name": "Klaten",
-        "admin": "Central Java",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Emergency clean-water distribution"
-      },
-      {
-        "name": "Bekasi",
-        "admin": "West Java",
+        "name": "Yogyakarta",
+        "admin": "DI Yogyakarta",
         "country": "ID",
         "kind": "city",
-        "impact": "Reduced access to clean water for thousands of households"
-      },
-      {
-        "name": "Bima",
-        "admin": "West Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Reduced access to clean water for thousands of households"
+        "impact": "131 days without rain, longest in Indonesia"
       },
       {
         "name": "Bantul",
-        "admin": "Yogyakarta",
+        "admin": "DI Yogyakarta",
         "country": "ID",
         "kind": "district",
         "impact": "131 days without rain, longest in Indonesia"
       },
       {
-        "name": "Tangerang",
-        "admin": "Banten",
+        "name": "Central Kalimantan",
         "country": "ID",
-        "kind": "town",
-        "impact": "Water tankers in use since June"
+        "kind": "region",
+        "impact": "Barito River and wells dried; residents buy water"
+      },
+      {
+        "name": "West Java",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Emergency water trucking in drought-hit communities"
+      },
+      {
+        "name": "Nusa Tenggara",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Dry season began here first, April 2026"
+      },
+      {
+        "name": "Bali",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Jakarta",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Central Java",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "South Kalimantan",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Bangka Belitung",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Lampung",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Central Sulawesi",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Southeast Sulawesi",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "Maluku",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
+      },
+      {
+        "name": "South Papua",
+        "country": "ID",
+        "kind": "region",
+        "impact": "Placed on drought alert"
       }
     ],
     "figures": [
       {
-        "label": "Share of Indonesia in dry season",
-        "value": "around 76 per cent",
+        "label": "Seasonal zones in dry season",
+        "value": "562 of 699 zones (80.4%)",
+        "sourceName": "globalimpact.earth",
+        "sourceUrl": "https://globalimpact.earth/problem/indonesia-drought-and-water-stress-crisis"
+      },
+      {
+        "label": "Area of Indonesia in dry season",
+        "value": "around 76%",
         "sourceName": "jawawa.id",
         "sourceUrl": "https://jawawa.id/newsitem/severe-drought-threatens-indonesia-in-october-2026-bmkg-identifies-22-provinces-1791802233"
-      },
-      {
-        "label": "People targeted",
-        "value": "230K",
-        "sourceName": "go.ifrc.org",
-        "sourceUrl": "https://go.ifrc.org/countries/85"
-      },
-      {
-        "label": "Bore wells",
-        "value": "109 bore wells across seven provinces",
-        "sourceName": "tanahair.net",
-        "sourceUrl": "https://tanahair.net/government-ramps-up-el-nino-preparedness-as-fires-and-drought-intensify-across-indonesia/"
-      },
-      {
-        "label": "Indonesian Red Cross personnel",
-        "value": "680 personnel across 16 provinces",
-        "sourceName": "brusselsmorning.com",
-        "sourceUrl": "https://brusselsmorning.com/red-cross-launches-emergency-relief-fund-for-indonesia-drought-crisis/105669/"
       }
     ],
     "donation": [
+      {
+        "url": "https://go.ifrc.org/emergencies/7977/operation-strategy",
+        "org": "IFRC GO (Indonesian Red Cross, PMI)",
+        "kind": "society",
+        "note": "DREF operation page for Indonesia drought, MDRID030, with budget and timeline.",
+        "specific": true
+      },
       {
         "url": "https://www.ifrc.org/appeals?ac=&c=&co=&f=&r=&t=&ti=dref",
         "org": "IFRC",
         "kind": "society",
-        "note": "IFRC appeals listing showing Indonesia Drought DREF MDRID030, without a donate button.",
-        "specific": true
-      },
-      {
-        "url": "https://go.ifrc.org/emergencies/7977/operation-strategy",
-        "org": "IFRC GO",
-        "kind": "society",
-        "note": "IFRC GO operation strategy page for the Indonesia drought DREF, not a donation form.",
-        "specific": true
-      },
-      {
-        "url": "https://ayodonor.pmi.or.id/index.php",
-        "org": "Palang Merah Indonesia (PMI)",
-        "kind": "society",
-        "note": "PMI donation platform hosting general disaster campaigns across Indonesia, not specific to this drought.",
-        "specific": false
-      }
-    ],
-    "sources": [
-      {
-        "name": "eco-business.com",
-        "url": "https://www.eco-business.com/news/overheated-world-asias-worst-extreme-weather-events-of-2026/",
-        "title": "Overheated world: Asia’s worst extreme weather events of 2026"
-      },
-      {
-        "name": "clstr.news",
-        "url": "https://clstr.news/situations/indonesia-bmkg-weather-and-maritime-alerts",
-        "title": "Indonesia 2026 drought, fire & water aid response"
-      },
-      {
-        "name": "globalimpact.earth",
-        "url": "https://globalimpact.earth/problem/indonesia-drought-and-water-stress-crisis",
-        "title": "Indonesia Drought and Water Stress Crisis..."
-      },
-      {
-        "name": "jawawa.id",
-        "url": "https://jawawa.id/newsitem/severe-drought-threatens-indonesia-in-october-2026-bmkg-identifies-22-provinces-1791802233",
-        "title": "Severe Drought Threatens Indonesia in October 2026, BMKG Identifies 22 Provinces - jawawa"
-      },
-      {
-        "name": "climatecentre.org",
-        "url": "https://www.climatecentre.org/18047/study-climate-change-and-el-nino-combine-to-intensify-indonesian-fire-weather/",
-        "title": "Study: Climate change and El Niño combine to intensify Indonesian fire weather"
-      }
-    ],
-    "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-25T21:43:06.761Z",
-    "donationSearched": "2026-12-24T00:50:17.312Z",
-    "directSearched": "2026-12-25T06:45:06.067Z",
-    "directSearchVersion": 2
-  },
-  "gdacs-drought-dr-1023877": {
-    "at": "2026-12-21T23:27:07.774Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A drought affecting northern South America and the Panama Isthmus is ongoing, according to the latest sources. The JRC reports a severe drought in the Intertropical Americas since March 2026. In early December 2026, the Panama Canal Authority reported record-low November rainfall and said it will lower the maximum vessel draft on 27 December. The feed's start date of 2022-09-21 could not be confirmed.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Gatun Lake",
-        "country": "PA",
-        "kind": "site",
-        "impact": "Water level low; canal operations affected"
-      },
-      {
-        "name": "Alhajuela Lake",
-        "country": "PA",
-        "kind": "site",
-        "impact": "Water level low; canal operations affected"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Gatun Lake level",
-        "value": "86.29 feet",
-        "sourceName": "pancanal.com",
-        "sourceUrl": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
-      },
-      {
-        "label": "Rainfall",
-        "value": "driest November on record",
-        "sourceName": "icis.com",
-        "sourceUrl": "https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/"
-      },
-      {
-        "label": "Agricultural drought area",
-        "value": "1,295,448 km²",
-        "sourceName": "gdacs.org",
-        "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=DR&amp=&eventid=1023877"
-      }
-    ],
-    "donation": [
-      {
-        "url": "https://www.ifrc.org/national-societies-directory/bolivian-red-cross",
-        "org": "IFRC with the Bolivian Red Cross",
-        "kind": "society",
-        "note": "Directory page listing a DREF drought operation for Bolivia only, not a public appeal.",
+        "note": "Appeals listing showing MDRID030 Indonesia Drought entry; a listing, not a donation form.",
         "specific": false
       }
     ],
     "sources": [],
-    "membersHash": "gdacs,ifrc|BO,BR,CO,GY,PA,PE,SR,VE#76891202",
-    "seen": "2026-12-25T21:43:06.761Z",
-    "donationSearched": "2026-12-21T23:27:07.774Z",
-    "directSearched": "2026-12-21T23:27:07.774Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
+    "donationSearched": "2026-12-26T02:45:38.154Z",
+    "directSearched": "2026-12-26T02:45:38.154Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://alhilal.or.id/51357-2/",
+        "org": "LAZISWAF Al Hilal",
+        "kind": "local",
+        "note": "Water trucks delivering clean water to drought-affected areas.",
+        "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal",
+        "published": "2026-09-18T02:45:38.154Z"
+      },
+      {
+        "url": "https://peduli.rsiypdhi.com/2026/10/05/masih-dibutuhkan-1-000-tangki-air-bersih-untuk-gunungkidul-dan-sekitarnya-mari-bersama-hadirkan-setetes-harapan/",
+        "org": "Lazis RSIY PDHI Peduli",
+        "kind": "local",
+        "note": "Water tanks for Gunungkidul, Yogyakarta, at Rp200,000 per tank.",
+        "title": "Masih Dibutuhkan 1.000 Tangki Air Bersih untuk Gunungkidul dan Sekitarnya, Mari Bersama Hadirkan Setetes Harapan…",
+        "published": "2026-10-06T02:45:38.154Z"
+      },
+      {
+        "url": "https://peduli.rsiypdhi.com/2026/07/22/sedekah-air-bersih-untuk-warga-padukuhan-padem-gunungkidul-setetes-kebaikan-sejuta-manfaat/",
+        "org": "Lazis RSIY PDHI Peduli",
+        "kind": "local",
+        "note": "Clean water for drought-hit Padem hamlet residents in Gunungkidul.",
+        "title": "Sedekah Air Bersih untuk Warga Padukuhan Padem, Gunungkidul: Setetes Kebaikan, Sejuta Manfaat - Lazis RSIY PDHI Peduli",
+        "published": "2026-07-23T02:45:38.154Z"
+      }
+    ],
+    "seen": "2026-12-26T02:45:38.154Z"
+  },
+  "gdacs-drought-dr-1023877": {
+    "at": "2026-12-26T02:45:38.154Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Drought affecting northern South America and the Panama Isthmus, with start dates reported between February and April 2026, and still ongoing as of late December 2026. Panama's canal authority will cut Neopanamax draft limits from 50 to 49 feet on 27 December after November was its driest month on record. Bolivia reports 114,048 drought-affected families across seven departments. Brazil reports 1,399 drought emergencies.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Gatún Lake",
+        "country": "PA",
+        "kind": "site",
+        "impact": "Draft limit cut to 49 feet; low rainfall"
+      },
+      {
+        "name": "Cordillera",
+        "admin": "Santa Cruz",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Hardest hit drought province"
+      },
+      {
+        "name": "Santa Cruz",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Eight provinces affected by drought"
+      },
+      {
+        "name": "La Paz",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Named among affected departments"
+      },
+      {
+        "name": "Oruro",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Named among affected departments"
+      },
+      {
+        "name": "Potosí",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Named among affected departments"
+      },
+      {
+        "name": "Cochabamba",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Named among affected departments"
+      },
+      {
+        "name": "Chuquisaca",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Named among affected departments"
+      },
+      {
+        "name": "Tarija",
+        "country": "BO",
+        "kind": "region",
+        "impact": "Named among affected departments"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Families in drought impact categories",
+        "value": "114,048 families",
+        "sourceName": "econotimes.com",
+        "sourceUrl": "https://econotimes.com/Bolivia-Declares-National-Emergency-as-Drought-Hits-114-048-Families-1768682"
+      },
+      {
+        "label": "Families affected",
+        "value": "78,217",
+        "sourceName": "econotimes.com",
+        "sourceUrl": "https://econotimes.com/Bolivia-Declares-National-Emergency-as-Drought-Hits-114-048-Families-1768682"
+      },
+      {
+        "label": "Families with direct losses",
+        "value": "35,831",
+        "sourceName": "econotimes.com",
+        "sourceUrl": "https://econotimes.com/Bolivia-Declares-National-Emergency-as-Drought-Hits-114-048-Families-1768682"
+      },
+      {
+        "label": "Hectares affected",
+        "value": "167,511 ha",
+        "sourceName": "econotimes.com",
+        "sourceUrl": "https://econotimes.com/Bolivia-Declares-National-Emergency-as-Drought-Hits-114-048-Families-1768682"
+      },
+      {
+        "label": "Drought-related emergency situations…",
+        "value": "1,399",
+        "sourceName": "reliefweb.int",
+        "sourceUrl": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "eu-space.europa.eu",
+        "url": "https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-the-day/severe-drought-affecting-central-and-south-america-march-2026",
+        "title": "Severe drought is affecting Central and South America since March 2026"
+      },
+      {
+        "name": "intellinews.com",
+        "url": "https://www.intellinews.com/panama-canal-tightens-draught-after-driest-november-on-record/",
+        "title": "Panama Canal tightens draught after driest November on record - IntelliNews"
+      },
+      {
+        "name": "newzino.com",
+        "url": "https://newzino.com/story/bolivia-declares-state-of-emergency-over-el-nino-weather-pattern-c8c6ca",
+        "title": "Bolivia declares national emergency as El Niño drives drought and flood risk - Newzino"
+      }
+    ],
+    "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
+    "donationSearched": "2026-12-26T02:45:38.154Z",
+    "directSearched": "2026-12-26T02:45:38.154Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T02:45:38.154Z"
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-25T21:43:06.761Z",
@@ -473,6 +548,8 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
+    "seen": "2026-12-26T02:45:38.154Z",
+    "donationSearched": "2026-12-25T21:43:06.761Z",
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
@@ -481,9 +558,7 @@
         "note": "Wildlife, rural water and livelihood recovery in Nicaragua and El Salvador after drought.",
         "title": "Emergency appeal - effects of El Nino - GlobalGiving"
       }
-    ],
-    "donationSearched": "2026-12-25T21:43:06.761Z",
-    "seen": "2026-12-25T21:43:06.761Z"
+    ]
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-25T21:43:06.761Z",
@@ -562,10 +637,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-25T21:43:06.761Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-25T21:43:06.761Z"
+    "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-25T06:45:06.067Z",
@@ -634,7 +709,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-25T06:45:06.067Z",
     "directSearched": "2026-12-25T06:45:06.067Z",
     "directSearchVersion": 2
@@ -751,7 +826,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-24T09:20:12.602Z",
     "directSearched": "2026-12-24T09:20:12.602Z",
     "directSearchVersion": 2
@@ -965,7 +1040,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -999,6 +1074,86 @@
     "donationSearched": "2026-12-21T23:27:07.774Z",
     "directSearched": "2026-12-21T23:27:07.774Z",
     "directSearchVersion": 2
+  },
+  "gdacs-flood-fl-1104324": {
+    "at": "2026-12-26T02:45:38.154Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Floods and mudslides hit the north of La Paz department, Bolivia, from about 15 December 2026, damaging communities, roads and a bridge. Nine deaths were reported by 26 December, and preliminary reports cited about 60 missing. Rescue operations continue for miners trapped in a mine; the government reported 26 rescued alive and one dead. Four La Paz municipalities remained affected on 24 December.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Sorata",
+        "admin": "La Paz",
+        "country": "BO",
+        "kind": "town",
+        "impact": "Hardest hit; trapped miners; deaths reported"
+      },
+      {
+        "name": "Mapiri",
+        "admin": "La Paz",
+        "country": "BO",
+        "kind": "town",
+        "impact": "Flooded; bridge destroyed; communities damaged"
+      },
+      {
+        "name": "Tipuani",
+        "admin": "La Paz",
+        "country": "BO",
+        "kind": "town",
+        "impact": "Flooded; mudslides damaged communities and roads"
+      },
+      {
+        "name": "Guanay",
+        "admin": "La Paz",
+        "country": "BO",
+        "kind": "town",
+        "impact": "Named among the most affected areas"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "9",
+        "sourceName": "infobae.com",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/26/ascienden-a-nueve-los-muertos-por-las-intensas-riadas-en-el-norte-de-la-paz-bolivia/"
+      },
+      {
+        "label": "Missing",
+        "value": "about 60 (preliminary, unconfirmed)",
+        "sourceName": "english.news.cn",
+        "sourceUrl": "https://english.news.cn/20261223/3fa1109147904f2bb93f07e018bd5189/c.html"
+      },
+      {
+        "label": "Miners trapped",
+        "value": "35",
+        "sourceName": "english.news.cn",
+        "sourceUrl": "https://english.news.cn/20261223/3fa1109147904f2bb93f07e018bd5189/c.html"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "democrata.es",
+        "url": "https://www.democrata.es/en/international/bolivia-raises-to-nine-the-dead-from-the-floods-in-the-north-of-la-paz-and-searches-for-a-girl/",
+        "title": "Bolivia: nine dead from the floods in La Paz"
+      },
+      {
+        "name": "larazon.bo",
+        "url": "https://larazon.bo/sociedad/2026/12/24/defensa-alerta-que-cuatro-municipios-de-la-paz-siguen-afectados-y-anuncia-asistencia-a-familias/",
+        "title": "Defensa alerta que cuatro municipios de La Paz siguen afectados y anuncia asistencia a familias - La Razón"
+      },
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/agencias/2026/12/22/al-menos-seis-muertos-por-riadas-en-el-norte-de-la-paz-bolivia/",
+        "title": "Al menos seis muertos por riadas en el norte de La Paz (Bolivia) - Infobae"
+      }
+    ],
+    "membersHash": "gdacs,news|BO#ad44a1ce",
+    "donationSearched": "2026-12-26T02:45:38.154Z",
+    "directSearched": "2026-12-26T02:45:38.154Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T02:45:38.154Z"
   },
   "gdacs-flood-fl-1104326": {
     "at": "2026-12-25T06:45:06.067Z",
@@ -1072,69 +1227,69 @@
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104329": {
-    "at": "2026-12-24T23:24:50.105Z",
+    "at": "2026-12-26T02:45:38.154Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "Flooding and landslides in Kinshasa, Democratic Republic of Congo, began on the night of 19 to 20 December 2026. As of 24 December, at least 115 people had died, 12 were reported missing, and rains were expected to continue until at least February. Provincial authorities issued a provisional toll; figures are still being updated.",
+    "summary": "Flooding in Kinshasa, Democratic Republic of Congo, began around 20 December 2026 after heavy rain and affected 21 of the city's 24 communes. The government announced at least 115 deaths on 24 December, with 12 missing. The death toll is provisional and may rise as rescuers reach collapsed hillside homes. The event is ongoing, and officials have warned of a possible cholera outbreak.",
     "ongoing": true,
     "places": [
       {
         "name": "Kinshasa",
-        "admin": "Kinshasa city-province",
         "country": "CD",
         "kind": "city",
-        "impact": "21 of 24 municipalities and 123 neighbourhoods affected"
+        "impact": "21 of 24 communes and 123 neighbourhoods affected"
       },
       {
         "name": "Mont-Ngafula",
-        "admin": "Kinshasa city-province",
+        "admin": "Kinshasa",
         "country": "CD",
-        "kind": "district",
-        "impact": "Landslides killed at least 20 people"
+        "kind": "town",
+        "impact": "deaths from drowning, electrocution and collapsing walls"
       },
       {
-        "name": "Bandalungwa",
-        "admin": "Kinshasa city-province",
+        "name": "Mama Yemo",
+        "admin": "Kinshasa",
         "country": "CD",
         "kind": "district",
-        "impact": "One death"
+        "impact": "floodwaters reached rooftops, cars swept away, school and health centre walls collapsed"
+      },
+      {
+        "name": "Ngaliema",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "Mama Yemo neighbourhood flooded, walls collapsed"
       },
       {
         "name": "Ndjili River",
-        "admin": "Kinshasa city-province",
+        "admin": "Kinshasa",
         "country": "CD",
         "kind": "site",
-        "impact": "Flooded after heavy rains and poor drainage"
+        "impact": "river and tributary flooded"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
         "value": "at least 115",
-        "sourceName": "cp24.com",
-        "sourceUrl": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/"
+        "sourceName": "easternherald.com",
+        "sourceUrl": "https://easternherald.com/2026/12/25/kinshasa-floods-115-dead-12-missing-congo/"
       },
       {
         "label": "Missing",
         "value": "12",
-        "sourceName": "afreeque.com",
-        "sourceUrl": "https://afreeque.com/en/news/heavy-rains-kill-115-and-leave-12-missing-in-kinshasa"
+        "sourceName": "easternherald.com",
+        "sourceUrl": "https://easternherald.com/2026/12/25/kinshasa-floods-115-dead-12-missing-congo/"
       },
       {
         "label": "Households affected",
         "value": "more than 5,600",
-        "sourceName": "usnews.com",
-        "sourceUrl": "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa"
+        "sourceName": "abc.net.au",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
       },
       {
         "label": "People affected",
-        "value": "66,198 people",
-        "sourceName": "go.ifrc.org",
-        "sourceUrl": "https://go.ifrc.org/field-reports/18737"
-      },
-      {
-        "label": "Houses destroyed",
-        "value": "1,046 completely destroyed",
+        "value": "66,198 people (11,033 households)",
         "sourceName": "reliefweb.int",
         "sourceUrl": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22"
       }
@@ -1142,34 +1297,41 @@
     "donation": [],
     "sources": [
       {
-        "name": "cp24.com",
-        "url": "https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-2/",
-        "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+        "name": "easternherald.com",
+        "url": "https://easternherald.com/2026/12/25/kinshasa-floods-115-dead-12-missing-congo/",
+        "title": "Kinshasa Floods Kill at Least 115 as Rivers Burst and Hillside Homes Collapse"
       },
       {
-        "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/field-reports/18737",
-        "title": "IFRC GO - Field Report Details"
+        "name": "nst.com.my",
+        "url": "https://www.nst.com.my/world/world/2026/12/1606212/kinshasa-floods-leave-least-115-dead",
+        "title": "Kinshasa floods leave at least 115 dead"
       },
       {
-        "name": "afreeque.com",
-        "url": "https://afreeque.com/en/news/heavy-rains-kill-115-and-leave-12-missing-in-kinshasa",
-        "title": "Deadly rains devastate Kinshasa as authorities reveal the toll"
+        "name": "anews.com.tr",
+        "url": "https://www.anews.com.tr/world/2026/12/25/kinshasa-floods-leave-at-least-115-dead",
+        "title": "Kinshasa floods leave at least 115 dead - anews"
       },
       {
-        "name": "usnews.com",
-        "url": "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa",
-        "title": "At Least 115 People Killed in Congo During Days of Flooding in the Capital Kinshasa"
+        "name": "france24.com",
+        "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+        "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa - France 24"
       },
       {
-        "name": "political.org",
-        "url": "https://political.org/2026/12/24/floods-kill-at-least-115-in-congos-capital-kinshasa-health-ministry-report-shows/",
-        "title": "Floods Kill at Least 115 in Congo’s Capital Kinshasa, Health Ministry Report Shows"
+        "name": "reliefweb.int",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22",
+        "title": "COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en République Démocratique du Congo (2026-12-22) - Democratic Republic of the Congo"
+      },
+      {
+        "name": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+        "title": "Flooding in Congo capital Kinshasa kills at least 115 people - ABC News"
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
-    "seen": "2026-12-25T21:43:06.761Z",
-    "donationSearched": "2026-12-24T23:24:50.105Z"
+    "donationSearched": "2026-12-26T02:45:38.154Z",
+    "directSearched": "2026-12-26T02:45:38.154Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T02:45:38.154Z"
   },
   "ifrc-earthquake-8060": {
     "at": "2026-12-11T06:20:16.708Z",
@@ -1987,6 +2149,87 @@
     "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2
   },
+  "news-landslide-landslide-pe-7295100b02": {
+    "at": "2026-12-26T02:45:38.154Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A landslide struck near Chacaneque village in San Gabán district, Carabaya province, Puno region, southern Peru, on the night of 21 December 2026. It swept away vehicles and buried sections of the Interoceanic Highway (PE-34B). Search and rescue continued through 25 December, and the road was still blocked. The San Gabán mayor reported 73 deaths on 25 December.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "San Gabán",
+        "admin": "Puno",
+        "country": "PE",
+        "kind": "district",
+        "impact": "Landslide; deaths; homes destroyed"
+      },
+      {
+        "name": "Chacaneque",
+        "admin": "Puno",
+        "country": "PE",
+        "kind": "town",
+        "impact": "Struck by landslide; search and rescue"
+      },
+      {
+        "name": "Interoceanic Highway (PE-34B), Chacaneque sector",
+        "admin": "Puno",
+        "country": "PE",
+        "kind": "site",
+        "impact": "Vehicles swept away; road buried, blocked"
+      },
+      {
+        "name": "Carabaya",
+        "admin": "Puno",
+        "country": "PE",
+        "kind": "region",
+        "impact": "Province where landslide struck"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "73",
+        "sourceName": "english.news.cn",
+        "sourceUrl": "https://english.news.cn/20261226/3d5c7d3e62c84641bc8c230781da0f4b/c.html"
+      },
+      {
+        "label": "Injured",
+        "value": "57",
+        "sourceName": "rpp.pe",
+        "sourceUrl": "https://rpp.pe/peru/actualidad/tragedia-en-puno-huaico-en-san-gaban-deja-hasta-el-momento-72-fallecidos-57-heridos-y-31-desaparecidos-noticia-1724395"
+      },
+      {
+        "label": "Missing",
+        "value": "31",
+        "sourceName": "rpp.pe",
+        "sourceUrl": "https://rpp.pe/peru/actualidad/tragedia-en-puno-huaico-en-san-gaban-deja-hasta-el-momento-72-fallecidos-57-heridos-y-31-desaparecidos-noticia-1724395"
+      },
+      {
+        "label": "Homes destroyed",
+        "value": "19",
+        "sourceName": "gob.pe",
+        "sourceUrl": "https://www.gob.pe/institucion/regionpuno/noticias/1491983-acciones-concretas-ante-huaico-en-el-distrito-de-san-gaban"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "english.news.cn",
+        "url": "https://english.news.cn/20261226/3d5c7d3e62c84641bc8c230781da0f4b/c.html",
+        "title": "Death toll from mudslide in southern Peru rises to 73-Xinhua"
+      },
+      {
+        "name": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+        "title": "Peru landslide death toll climbs to 64 as rescue operations continue"
+      }
+    ],
+    "membersHash": "news|PE#91727aa3",
+    "donationSearched": "2026-12-26T02:45:38.154Z",
+    "directSearched": "2026-12-26T02:45:38.154Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T02:45:38.154Z"
+  },
   "news-landslide-landslide-pe-ae42ef1430": {
     "at": "2026-12-18T08:48:36.168Z",
     "model": "claude-haiku-5-5",
@@ -2369,61 +2612,6 @@
     "directSearched": "2026-12-14T00:16:37.164Z",
     "directSearchVersion": 2
   },
-  "usgs-earthquake-us6000ucly": {
-    "at": "2026-12-12T00:04:59.661Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A M5.9 earthquake struck at 10:45 UTC on 21 November 2026 near Delingha City, Haixi prefecture, Qinghai, China, according to USGS. China Earthquake Networks Center measured 5.6. Shaking was strong in Delingha. By 22 November, three rounds of screening in the city found no casualties, collapsed houses or major property losses. The largest aftershock was M2.8. The event is not ongoing.",
-    "ongoing": false,
-    "places": [
-      {
-        "name": "Delingha",
-        "admin": "Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai",
-        "country": "CN",
-        "kind": "city",
-        "impact": "Epicentre; strong shaking; no casualties or collapses"
-      },
-      {
-        "name": "Delingha Airport",
-        "country": "CN",
-        "kind": "site",
-        "impact": "Duty staff evacuated; equipment inspected"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "0",
-        "sourceName": "chinanews.com.cn",
-        "sourceUrl": "https://www.chinanews.com.cn/sh/2026/11-22/10736213.shtml"
-      },
-      {
-        "label": "Injured",
-        "value": "0",
-        "sourceName": "chinanews.com.cn",
-        "sourceUrl": "https://www.chinanews.com.cn/sh/2026/11-22/10736213.shtml"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "news.cn",
-        "url": "https://www.news.cn/politics/20261121/be95910a52504b7b82e27b22f6265a33/c.html",
-        "title": "青海德令哈发生5.6级地震 暂无人员伤亡报告-新华网"
-      },
-      {
-        "name": "chinanews.com.cn",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-22/10736213.shtml",
-        "title": "青海德令哈5.6级地震经三轮排查无人员伤亡-中新网"
-      },
-      {
-        "name": "chinanews.com.cn",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-21/10735845.shtml",
-        "title": "青海德令哈发生5.6级地震：当地震感强烈 初步排查无人员伤亡-中新网"
-      }
-    ],
-    "membersHash": "usgs|CN#f680cf42"
-  },
   "usgs-earthquake-us7000u61t": {
     "at": "2026-12-24T17:42:05.506Z",
     "model": "claude-haiku-5-5",
@@ -2474,7 +2662,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-25T21:43:06.761Z",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
