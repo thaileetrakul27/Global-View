@@ -1,92 +1,107 @@
 {
   "eonet-volcano-eonet-27010": {
-    "at": "2026-12-24T17:42:05.506Z",
+    "at": "2026-12-26T18:05:15.376Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Karangetang volcano on Siau Island, North Sulawesi, Indonesia, is in continuing eruption. Indonesia's volcanology agency reported activity at the North Crater during 10-16 December. A VAAC notice on 23 December estimated an ash plume at 14,000 ft (4,300 m). Sources differ on the start date: the alert feed gives 8 December, while the Global Volcanism Program lists 12 July 2026. No deaths or evacuation figures for the current eruption were found.",
+    "searches": 4,
+    "summary": "The Karangetang volcano on Siau Island, Sitaro Islands Regency, North Sulawesi, Indonesia, has been erupting. Sources describe activity from at least late October 2026, while the alert feed gives a start of 8 December 2026, which is unverified. On 16 December, PVMBG kept the alert at Level II (Waspada) and said the eruption was still in progress. The latest source found is dated 19 December 2026. Some residents were evacuated.",
     "ongoing": true,
     "places": [
       {
-        "name": "Karangetang",
+        "name": "Karangetang volcano",
         "admin": "North Sulawesi",
         "country": "ID",
         "kind": "site",
-        "impact": "North Crater eruption; ash plumes, rumbling"
+        "impact": "Ongoing eruptions; lava thrown 500–700 m"
       },
       {
-        "name": "Sitaro Regency",
+        "name": "Siau Timur",
         "admin": "North Sulawesi",
         "country": "ID",
         "kind": "district",
-        "impact": "Siau Island; ash drifting from eruption"
+        "impact": "Volcanic ash reported moving toward area"
+      },
+      {
+        "name": "Siau Barat",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Volcanic ash reported moving toward area"
+      },
+      {
+        "name": "Paseng",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "town",
+        "impact": "Shelter site for evacuees"
+      },
+      {
+        "name": "Siau Tengah",
+        "admin": "North Sulawesi",
+        "country": "ID",
+        "kind": "district",
+        "impact": "Residents left to church shelter"
       }
     ],
-    "figures": [],
+    "figures": [
+      {
+        "label": "Evacuated",
+        "value": "132 people (35 families)",
+        "sourceName": "kilasriau.com",
+        "sourceUrl": "https://www.kilasriau.com/news/detail/2555/gunung-karangetang-status-tanggap-darurat-132-warga-di-evakuasi-ke-desa-paseng"
+      }
+    ],
     "donation": [],
     "sources": [
-      {
-        "name": "volcanodiscovery.com",
-        "url": "https://www.volcanodiscovery.com/volcano-activity/news/455930/Volcanic-activity-worldwide-23-Dec-2026-Santiaguito-volcano-Fuego-Merapi-Semeru-Sheveluch-Kara.html",
-        "title": "Volcanic activity worldwide 23 Dec 2026: Santiaguito volcano, Fuego, Merapi, Semeru, Sheveluch, Kara..."
-      },
-      {
-        "name": "volcano.si.edu",
-        "url": "https://volcano.si.edu/reports_weekly.cfm",
-        "title": "Global Volcanism Program"
-      },
-      {
-        "name": "volcanodiscovery.com",
-        "url": "https://www.volcanodiscovery.com/karangetang.html",
-        "title": "Karangetang Volcano, Sulawesi & Sangihe Islands, Indonesia: Facts & Information"
-      },
       {
         "name": "volcanodiscovery.com",
         "url": "https://www.volcanodiscovery.com/volcano-activity/news/452546/Volcanic-activity-worldwide-19-Dec-2026-Santiaguito-volcano-Fuego-Popocatepetl-Merapi-Semeru-.html",
         "title": "Volcanic activity worldwide 19 Dec 2026: Santiaguito volcano, Fuego, Popocatépetl, Merapi, Semeru, ..."
-      },
-      {
-        "name": "geologyscience.com",
-        "url": "https://geologyscience.com/geology-news/karangetang-ongoing-eruption-december-2026/",
-        "title": "Karangetang Volcano Continues Eruptive Activity"
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-26T11:25:40.058Z",
-    "donationSearched": "2026-12-24T17:42:05.506Z",
-    "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2
+    "directSearched": "2026-12-26T18:05:15.376Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T18:05:15.376Z"
   },
   "eonet-volcano-eonet-27068": {
-    "at": "2026-12-24T17:42:05.506Z",
+    "at": "2026-12-26T18:05:15.376Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Yasur Volcano on Tanna Island, Vanuatu, is listed as currently erupting as of 23 December 2026, citing Smithsonian/USGS weekly reporting. The alert feed gives 30 November 2026 as the start date, but no source describes a new onset that day. Alert level 2 (major unrest) was recorded on 29 November 2026. No reports of deaths, displacement or damage were found.",
+    "searches": 3,
+    "summary": "Yasur volcano on Tanna Island, Vanuatu, has had continuing explosive activity. The Yasur page on yasur.com says activity was continuing as of 15 Nov 2026. A 23 Dec 2026 roundup lists Yasur as currently erupting, citing the Smithsonian/USGS weekly report. Alert Level 2 (Major Unrest) remains in place.",
     "ongoing": true,
     "places": [
       {
-        "name": "Yasur Volcano",
+        "name": "Yasur crater",
+        "admin": "Tanna province",
         "country": "VU",
         "kind": "site",
-        "impact": "Level 2 unrest; Danger Zone A hazard area"
+        "impact": "Active summit crater with explosive activity"
       }
     ],
-    "figures": [],
+    "figures": [
+      {
+        "label": "Ash plume height",
+        "value": "3,000 ft (900 m)",
+        "sourceName": "volcanodiscovery.com",
+        "sourceUrl": "https://www.volcanodiscovery.com/yasur.html"
+      }
+    ],
     "donation": [],
     "sources": [
-      {
-        "name": "volcanodiscovery.com",
-        "url": "https://www.volcanodiscovery.com/volcano-activity/news/455930/Volcanic-activity-worldwide-23-Dec-2026-Santiaguito-volcano-Fuego-Merapi-Semeru-Sheveluch-Kara.html",
-        "title": "Volcanic activity worldwide 23 Dec 2026: Santiaguito volcano, Fuego, Merapi, Semeru, Sheveluch, Kara..."
-      },
       {
         "name": "yasur.com",
         "url": "https://yasur.com/",
         "title": "Yasur volcano, Tanna Island"
       },
       {
-        "name": "yasur.com",
-        "url": "https://yasur.com/volcano.html",
-        "title": "Inside Yasur volcano"
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/volcano-activity/news/455930/Volcanic-activity-worldwide-23-Dec-2026-Santiaguito-volcano-Fuego-Merapi-Semeru-Sheveluch-Kara.html",
+        "title": "Volcanic activity worldwide 23 Dec 2026: Santiaguito volcano, Fuego, Merapi, Semeru, Sheveluch, Kara..."
+      },
+      {
+        "name": "volcanodiscovery.com",
+        "url": "https://www.volcanodiscovery.com/yasur.html",
+        "title": "Yasur Volcano, Tanna Island, Vanuatu: Facts & Information"
       },
       {
         "name": "volcanolive.com",
@@ -95,10 +110,9 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-26T11:25:40.058Z",
-    "donationSearched": "2026-12-24T17:42:05.506Z",
-    "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2
+    "directSearched": "2026-12-26T18:05:15.376Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T18:05:15.376Z"
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-24T17:42:05.506Z",
@@ -338,7 +352,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2,
@@ -483,7 +497,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
@@ -548,7 +562,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "direct": [
       {
@@ -637,7 +651,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-25T21:43:06.761Z",
     "directSearchVersion": 2
@@ -709,7 +723,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-25T06:45:06.067Z",
     "directSearched": "2026-12-25T06:45:06.067Z",
     "directSearchVersion": 2
@@ -725,10 +739,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T11:25:40.058Z"
+    "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1584449": {
     "at": "2026-12-26T11:25:40.058Z",
@@ -807,98 +821,119 @@
     ],
     "sources": [],
     "membersHash": "gdacs,news|EC#0198b9f0",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T11:25:40.058Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104311": {
-    "at": "2026-12-24T17:42:05.506Z",
+    "at": "2026-12-26T18:05:15.376Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "The Paraguay River flood, linked to El Niño, began on 27 November 2026. As of 24 December the river was still rising in Asunción, close to its 1983 record. The national government declared a 120-day, extendable \"catástrofe climática\" on 23 December. 24 deaths were reported as of 23 December, and more than 200,000 people were affected.",
+    "searches": 3,
+    "summary": "Flooding of the Paraguay River is ongoing as of 26 December 2026. The river reached a record 9.03 metres at the port of Asunción on 26 December, passing the May 1983 level. Authorities forecast it could exceed 9.5 metres. President Pedro Alliana declared a nationwide climate catastrophe in a 120-day decree. Thousands of families have been evacuated, including about 1,233 from Alberdi.",
     "ongoing": true,
     "places": [
       {
         "name": "Asunción",
-        "admin": "Central",
+        "admin": "Distrito Capital",
         "country": "PY",
         "kind": "city",
-        "impact": "River at highest level; riverside families most affected"
+        "impact": "Record river level, red alert"
       },
       {
-        "name": "San Pedro",
-        "admin": "San Pedro",
+        "name": "Alberdi",
         "country": "PY",
-        "kind": "city",
-        "impact": "Water treatment plant flooded; no safe drinking water"
-      },
-      {
-        "name": "Concepción",
-        "admin": "Concepción",
-        "country": "PY",
-        "kind": "city",
-        "impact": "River passed record; 9.65 metres Wednesday"
-      },
-      {
-        "name": "Presidente Hayes",
-        "country": "PY",
-        "kind": "region",
-        "impact": "Families sheltered"
+        "kind": "town",
+        "impact": "Voluntary evacuation, risk of being cut off"
       },
       {
         "name": "Nanawa",
         "country": "PY",
         "kind": "town",
-        "impact": "Almost all ~6,000 residents evacuated"
+        "impact": "Nearly all 6,000 inhabitants evacuated"
+      },
+      {
+        "name": "Concepción",
+        "country": "PY",
+        "kind": "city",
+        "impact": "Flooding, Red Cross responding"
+      },
+      {
+        "name": "San Pedro",
+        "country": "PY",
+        "kind": "region",
+        "impact": "Included in extended emergency"
+      },
+      {
+        "name": "Puerto Falcon",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Streets flooded, border crossing closed"
       }
     ],
     "figures": [
       {
-        "label": "Families sheltered",
-        "value": "11,788 families",
-        "sourceName": "paho.org",
-        "sourceUrl": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud"
+        "label": "Deaths",
+        "value": "28 since 8 December",
+        "sourceName": "archyde.com",
+        "sourceUrl": "https://www.archyde.com/paraguay-orders-evacuation-7-500-person-alberdi-rising-floodwaters/"
+      },
+      {
+        "label": "Families affected",
+        "value": "45,605 families",
+        "sourceName": "archyde.com",
+        "sourceUrl": "https://www.archyde.com/paraguay-orders-evacuation-7-500-person-alberdi-rising-floodwaters/"
+      },
+      {
+        "label": "Displaced",
+        "value": "More than 200,000 people displaced or needing to leave…",
+        "sourceName": "socialnews.xyz",
+        "sourceUrl": "https://www.socialnews.xyz/2026/12/23/paraguay-declares-nationwide-climate-catastrophe-as-floods-displace-more-than-200000"
+      },
+      {
+        "label": "Evacuated families in Alberdi",
+        "value": "1,233 families",
+        "sourceName": "report.az",
+        "sourceUrl": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "upi.com",
-        "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936",
-        "title": "Paraguay River nears 43-year flood record on Christmas Eve - UPI.com"
+        "name": "report.az",
+        "url": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high",
+        "title": "Paraguay and Argentina step up flood response as Paraguay River hits record high"
       },
       {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/america/america-latina/2026/12/24/paraguay-decreto-la-catastrofe-climatica-por-las-inundaciones-con-un-balance-de-24-muertos/",
-        "title": "Paraguay declara la \"catástrofe climática\" por inundaciones: 24 muertos - Infobae"
+        "name": "aljazeera.com",
+        "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+        "title": "Record El Nino unleashes deadly South American floods ahead of holidays"
       },
       {
-        "name": "perfil.com",
-        "url": "https://www.perfil.com/sociedad/paraguay-decreto-la-catastrofe-climatica-por-las-inundaciones-a4wzi0n2IAHG",
-        "title": "Paraguay decretó la “catástrofe climática” por inundaciones y en Corrientes también siguen en emergencia"
+        "name": "barlekhatoday.com",
+        "url": "https://barlekhatoday.com/en/news/bn-20261226-26928",
+        "title": "Paraguay river breaks four-decade record as 2,000 Alberdi families prepare to evacuate — Barlekha Today"
       },
       {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/paraguay/paraguay-severe-storms-and-flooding-asuncion-san-pedro-and-other-affected-areas-situational-report-no-2-december-14th-2026",
-        "title": "Paraguay: Severe Storms and Flooding in Asunción, San Pedro and Other Affected Areas - Situational Report No. 2 (December 14th, 2026) - Paraguay"
+        "name": "socialnews.xyz",
+        "url": "https://www.socialnews.xyz/2026/12/23/paraguay-declares-nationwide-climate-catastrophe-as-floods-displace-more-than-200000",
+        "title": "Paraguay declares nationwide climate catastrophe as floods displace more than 200,000 - Social News XYZ"
       },
       {
-        "name": "paho.org",
-        "url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud",
-        "title": "Paraguay: la emergencia por las inundaciones plantea importantes desafíos para la salud de las comunidades afectadas - OPS/OMS"
+        "name": "phys.org",
+        "url": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html",
+        "title": "El Niño flooding submerges Paraguayan village, displaces thousands nationwide"
       },
       {
-        "name": "meteo24news.gr",
-        "url": "https://meteo24news.gr/english-edition/paraguay-floods-december-2026-el-nino/",
-        "title": "Paraguay Floods: 160,000 People Affected as El Niño Fuels Historic River Flooding"
+        "name": "archyde.com",
+        "url": "https://www.archyde.com/paraguay-orders-evacuation-7-500-person-alberdi-rising-floodwaters/",
+        "title": "Paraguay Orders Evacuation of 7,500-Person Alberdi Amid Rising Floodwaters"
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-26T11:25:40.058Z",
-    "donationSearched": "2026-12-24T17:42:05.506Z",
-    "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2
+    "directSearched": "2026-12-26T18:05:15.376Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T18:05:15.376Z"
   },
   "gdacs-flood-fl-1104320": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -1183,229 +1218,10 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
-  },
-  "ifrc-earthquake-8060": {
-    "at": "2026-12-11T06:20:16.708Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A magnitude 7.7 earthquake struck East Nusa Tenggara, Indonesia, on 15 August 2026, with its epicentre about 30 km northeast of Mbay. Reported impacts include deaths, injuries, building damage, landslides cutting the Ende–Nagekeo road, and displacement. BNPB reported 20 dead and 21,952 displaced on 3 September, a figure that conflicts with an earlier report of 75 dead. The latest source found is dated 9 September 2026 and reports the emergency as ongoing.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Nagekeo",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Epicentre; minor structural damage; about 2,000 self-evacuated"
-      },
-      {
-        "name": "Mbay",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "town",
-        "impact": "Building collapse; strong shaking"
-      },
-      {
-        "name": "Sikka",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Two deaths at El Say Port"
-      },
-      {
-        "name": "Maumere Port",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "site",
-        "impact": "Affected by the quake"
-      },
-      {
-        "name": "Manggarai",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Affected regency; field hospital at Reok"
-      },
-      {
-        "name": "Ngada",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Strong shaking at Riung"
-      },
-      {
-        "name": "Ende",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Named as affected regency"
-      },
-      {
-        "name": "East Manggarai",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Named as affected regency"
-      },
-      {
-        "name": "West Manggarai",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Named as affected regency"
-      },
-      {
-        "name": "Bima",
-        "admin": "West Nusa Tenggara",
-        "country": "ID",
-        "kind": "city",
-        "impact": "Building damage, including wall cracks"
-      },
-      {
-        "name": "Bima Regency",
-        "admin": "West Nusa Tenggara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Building damage"
-      },
-      {
-        "name": "Ende–Nagekeo road",
-        "admin": "East Nusa Tenggara",
-        "country": "ID",
-        "kind": "site",
-        "impact": "Cut off by landslides"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "20",
-        "sourceName": "newsofaceh.com",
-        "sourceUrl": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/"
-      },
-      {
-        "label": "Injured",
-        "value": "34 seriously, 133 minor",
-        "sourceName": "newsofaceh.com",
-        "sourceUrl": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/"
-      },
-      {
-        "label": "Displaced",
-        "value": "21,952 people",
-        "sourceName": "newsofaceh.com",
-        "sourceUrl": "https://newsofaceh.com/gempa-m-77-nagekeo-bnpb-catat-20-orang-tewas-dan-21-952-warga-mengungsi/"
-      }
-    ],
-    "donation": [
-      {
-        "url": "https://www.pmi.or.id/",
-        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
-        "kind": "society",
-        "note": "PMI homepage with donation appeal for NTT earthquake, 'Donasi Anda, Harapan untuk NTT'.",
-        "specific": true
-      },
-      {
-        "url": "https://ayodonor.pmi.or.id/?pages=modal-138",
-        "org": "PMI (Ayodonor platform)",
-        "kind": "society",
-        "note": "Ayodonor campaign dated 18 August 2026 asking donations for NTT earthquake victims.",
-        "specific": true
-      },
-      {
-        "url": "https://go.ifrc.org/emergencies/8060/overview",
-        "org": "IFRC (IFRC GO)",
-        "kind": "society",
-        "note": "IFRC GO page for DREF operation MDRID029 on the NTT earthquake; operation page, not a payment page.",
-        "specific": true
-      }
-    ],
-    "sources": [
-      {
-        "name": "newscast.id",
-        "url": "https://www.newscast.id/peristiwa/read/16365/update-gempa-m-7-7-ntt-47-orang-tewas-5-000-warga-mengungsi",
-        "title": "Update Gempa M 7.7 NTT: 47 orang tewas, 5.000 warga mengungsi"
-      },
-      {
-        "name": "ahacentre.org",
-        "url": "https://ahacentre.org/flash-update/flash-update-no-1-m7-7-earthquake-in-east-nusa-tenggara-indonesia-15-august-2026/",
-        "title": "FLASH UPDATE: No. 1"
-      },
-      {
-        "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/field-reports/18533",
-        "title": "IFRC GO - Field Report Details"
-      }
-    ],
-    "membersHash": "ifrc|ID#d3af87fb",
-    "seen": "2026-12-12T15:16:59.207Z",
-    "donationSearched": "2026-12-11T06:20:16.708Z",
-    "directSearched": "2026-12-11T06:20:16.708Z",
-    "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.globalgiving.org/projects/nttemergencyrelief/donate/",
-        "org": "Human Initiative (via GlobalGiving)",
-        "kind": "globalgiving",
-        "note": "Shelter, food, water and hygiene kits for earthquake survivors.",
-        "title": "Donate to East Nusa Tenggara Earthquake Relief Fund - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/flores-earthquake/donate/",
-        "org": "IDEP Selaras Alam (via GlobalGiving)",
-        "kind": "globalgiving",
-        "note": "Food, water, shelter and medicines in Manggarai and East Manggarai.",
-        "title": "Donate to Help Families Affected by Flores Earthquake - GlobalGiving"
-      },
-      {
-        "url": "https://www.globalgiving.org/projects/indonesia-disaster/donate/",
-        "org": "BAZNAS (via GlobalGiving)",
-        "kind": "globalgiving",
-        "note": "Meals, temporary shelter and community kitchens.",
-        "title": "Donate to NTT Earthquake and Indonesia - Send Emergency Aid - GlobalGiving"
-      },
-      {
-        "url": "https://human-initiative.jp/campaign/nttearthquake/",
-        "org": "Human Initiative Japan",
-        "kind": "local",
-        "note": "Bedding, community kitchen and recovery support in Sikka and Nagekeo.",
-        "title": "M7.7 East Nusa Tenggara Earthquake and Tsunami Emergency Appeal - Human Initiative Japan",
-        "published": "2026-08-24T06:20:16.708Z"
-      },
-      {
-        "url": "https://lazismupeduli.id/campaign/indonesia-siaga-ntt",
-        "org": "LAZISMU",
-        "kind": "local",
-        "note": "Basic needs and family support in evacuation sites.",
-        "title": "Campaign - Indonesia Siaga: Respon Cepat Gempa Bumi NTT",
-        "published": "2026-08-20T06:20:16.708Z"
-      },
-      {
-        "url": "https://mncpeduli.org/campaigns/ulurkan-kepedulian-bersama-mnc-peduli-untuk-ntt",
-        "org": "MNC Peduli",
-        "kind": "local",
-        "note": "Relief for earthquake survivors in Flores.",
-        "title": "Donasi Gempa Nusa Tenggara Timur"
-      },
-      {
-        "url": "https://solusipeduli.org/campaign/rudaltimurpedulintt/",
-        "org": "Rudal Timur community group",
-        "kind": "local",
-        "note": "General relief for earthquake victims in East Nusa Tenggara.",
-        "title": "Bersama Rudal Timur Peduli Gempa NTT - SolusiPeduli.org",
-        "published": "2026-09-02T06:20:16.708Z"
-      },
-      {
-        "url": "https://www.alihsan.org.au/indonesia-earthquake",
-        "org": "Al-Ihsan Foundation (Australia)",
-        "kind": "local",
-        "note": "Food and hygiene packs for affected families.",
-        "title": "Indonesia Earthquake Emergency Appeal"
-      }
-    ]
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -2120,10 +1936,10 @@
       }
     ],
     "membersHash": "news|IN#1d27274b",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T11:25:40.058Z"
+    "directSearchVersion": 2
   },
   "news-landslide-landslide-pe-7295100b02": {
     "at": "2026-12-26T02:45:38.154Z",
@@ -2201,7 +2017,7 @@
       }
     ],
     "membersHash": "news|PE#91727aa3",
-    "seen": "2026-12-26T11:25:40.058Z",
+    "seen": "2026-12-26T18:05:15.376Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
@@ -2589,10 +2405,10 @@
     "directSearchVersion": 2
   },
   "usgs-earthquake-us7000u61t": {
-    "at": "2026-12-24T17:42:05.506Z",
+    "at": "2026-12-26T18:05:15.376Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 5.4 earthquake struck Gansu province, China, on 14 December 2026 at 05:13 Beijing time, according to the feed. Wikipedia places the epicentre in Huining County, and reports at least 64 deaths, at least 148 injured and at least 7,000 displaced. These figures are unofficial and undated. Official sources were not checked, and one headline gives the magnitude as 5.8. The current status could not be confirmed.",
+    "summary": "A magnitude 5.4 earthquake struck Huining County, Gansu Province, China, on 14 December 2026 at 05:13 local time. Reported tallies include 64 deaths and 154 injured. Direct effects were still ongoing at the latest report on 22 December, with relief supplies distributed from temporary warehouses and prefabricated housing sent to support resettlement.",
     "ongoing": true,
     "places": [
       {
@@ -2600,47 +2416,71 @@
         "admin": "Gansu",
         "country": "CN",
         "kind": "district",
-        "impact": "epicentre"
+        "impact": "Epicentre; homes destroyed or damaged"
+      },
+      {
+        "name": "Ningxia",
+        "country": "CN",
+        "kind": "region",
+        "impact": "Two deaths"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "at least 64",
+        "value": "64",
         "sourceName": "en.wikipedia.org",
         "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
       },
       {
         "label": "Injured",
-        "value": "at least 148",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-      },
-      {
-        "label": "Houses damaged or destroyed",
-        "value": "9,208",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-      },
-      {
-        "label": "People affected",
-        "value": "238,900",
+        "value": "154",
         "sourceName": "en.wikipedia.org",
         "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
       },
       {
         "label": "Displaced",
-        "value": "at least 7,000",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+        "value": "more than 7,000 people",
+        "sourceName": "weather.com",
+        "sourceUrl": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+      },
+      {
+        "label": "Houses damaged",
+        "value": "over 6,300",
+        "sourceName": "essentiallysports.com",
+        "sourceUrl": "https://www.essentiallysports.com/tennis-news-zheng-qinwen-makes-generous-donation-as-deadly-earthquake-hits-chinas-freezing-northwest/"
       }
     ],
     "donation": [],
-    "sources": [],
+    "sources": [
+      {
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
+        "title": "2026 Huining earthquake"
+      },
+      {
+        "name": "english.news.cn",
+        "url": "https://english.news.cn/20261222/3ed08766bffd4be78bfea7933323a287/c.html",
+        "title": "Relief supplies distributed in quake-hit Huining, NW China's Gansu-Xinhua"
+      },
+      {
+        "name": "bjreview.com.cn",
+        "url": "http://www.bjreview.com.cn/Latest_Headlines/202612/t20261217_800454137.html",
+        "title": "China steps up relief efforts for quake-hit areas in its northwest-- Beijing Review"
+      },
+      {
+        "name": "en.people.cn",
+        "url": "http://en.people.cn/n3/2026/1221/c90000-20531429.html",
+        "title": "China earmarks 3.66 bln yuan to help disaster-hit residents stay warm - People's Daily Online"
+      },
+      {
+        "name": "weather.com",
+        "url": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining",
+        "title": "China earthquake kills at least 62 in Gansu province"
+      }
+    ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-26T11:25:40.058Z",
-    "donationSearched": "2026-12-24T17:42:05.506Z",
-    "directSearched": "2026-12-24T17:42:05.506Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-26T18:05:15.376Z",
+    "seen": "2026-12-26T18:05:15.376Z"
   }
 }

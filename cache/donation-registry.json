@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26T11:25:40.058Z",
+  "updated": "2026-12-26T18:05:15.376Z",
   "fetched": {
-    "societies": "2026-12-26T11:25:40.058Z",
-    "uncr": "2026-12-26T11:25:40.058Z"
+    "societies": "2026-12-26T18:05:15.376Z",
+    "uncr": "2026-12-26T18:05:15.376Z"
   },
   "societies": {
     "AF": {
@@ -2596,32 +2596,6 @@
         "https://redcrosseth.org/"
       ]
     },
-    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-25T16:10:20.265Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
-      ],
-      "blocked": true
-    },
-    "ifrc.org/national-societies-directory/bolivian-red-cross": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-25T16:10:20.265Z",
-      "chain": [
-        "https://www.ifrc.org/national-societies-directory/bolivian-red-cross"
-      ],
-      "blocked": true
-    },
-    "bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi": {
-      "ok": false,
-      "reason": "HTTP 404",
-      "checked": "2026-12-25T16:10:20.265Z",
-      "chain": [
-        "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi"
-      ]
-    },
     "donations.redcross.or.ke/home": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2667,43 +2641,52 @@
     "cruzroja.org.ec": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-26T11:25:40.058Z",
       "chain": [
         "https://www.cruzroja.org.ec/"
       ],
-      "blocked": true,
-      "checked": "2026-12-26T11:25:40.058Z"
+      "blocked": true
     },
     "go.ifrc.org/emergencies/8104/overview": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-26T11:25:40.058Z",
       "chain": [
         "https://go.ifrc.org/emergencies/8104/overview"
-      ],
-      "checked": "2026-12-26T11:25:40.058Z"
+      ]
     },
     "indianredcross.org": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-26T11:25:40.058Z",
       "chain": [
         "https://www.indianredcross.org/"
-      ],
-      "checked": "2026-12-26T11:25:40.058Z"
+      ]
     },
     "indianredcross.org/jk-ircs": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-26T11:25:40.058Z",
       "chain": [
         "https://www.indianredcross.org/jk-ircs/"
-      ],
-      "checked": "2026-12-26T11:25:40.058Z"
+      ]
     },
     "go.ifrc.org/emergencies/7977/operation-strategy": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-26T11:25:40.058Z",
       "chain": [
         "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ]
+    },
+    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
       ],
-      "checked": "2026-12-26T11:25:40.058Z"
+      "blocked": true,
+      "checked": "2026-12-26T18:05:15.376Z"
     }
   }
 }
