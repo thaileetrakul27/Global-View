@@ -51,7 +51,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -95,7 +95,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -338,6 +338,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2,
@@ -366,8 +367,7 @@
         "title": "Sedekah Air Bersih untuk Warga Padukuhan Padem, Gunungkidul: Setetes Kebaikan, Sejuta Manfaat - Lazis RSIY PDHI Peduli",
         "published": "2026-07-23T02:45:38.154Z"
       }
-    ],
-    "seen": "2026-12-26T02:45:38.154Z"
+    ]
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-26T02:45:38.154Z",
@@ -483,10 +483,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T02:45:38.154Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-25T21:43:06.761Z",
@@ -548,7 +548,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "direct": [
       {
@@ -637,7 +637,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-25T21:43:06.761Z",
     "directSearchVersion": 2
@@ -709,253 +709,108 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-25T06:45:06.067Z",
     "directSearched": "2026-12-25T06:45:06.067Z",
     "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583419": {
-    "at": "2026-12-24T09:20:12.602Z",
+    "at": "2026-12-26T11:25:40.058Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A magnitude 5.7 to 5.8 earthquake struck near Muradiye and Erciş in Van Province, eastern Türkiye, on 19 December 2026 (local time 20 December, 00:36). Five people were injured and two were still receiving treatment. AFAD recorded 248 aftershocks and 558 people were given shelter support, while damage assessment continued. A further M5.4 shock hit Muradiye on 21 December.",
+    "searches": 4,
+    "summary": "",
+    "ongoing": true,
+    "places": [],
+    "figures": [],
+    "donation": [],
+    "sources": [],
+    "membersHash": "gdacs,usgs|TR#19ccaf56",
+    "donationSearched": "2026-12-26T11:25:40.058Z",
+    "directSearched": "2026-12-26T11:25:40.058Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T11:25:40.058Z"
+  },
+  "gdacs-earthquake-eq-1584449": {
+    "at": "2026-12-26T11:25:40.058Z",
+    "model": "claude-haiku-5-5",
+    "searches": 2,
+    "summary": "A magnitude 4.5 earthquake struck Luxian County, Luzhou, Sichuan, China, at 16:58 Beijing time on 2026-12-26, according to the China Earthquake Networks Center, with a focal depth of 10 km. The epicentre was about 10 km from the county seat. Sources report no damage, injuries or evacuations, and no later updates were found.",
+    "ongoing": false,
+    "places": [
+      {
+        "name": "Luxian County",
+        "admin": "Luzhou, Sichuan",
+        "country": "CN",
+        "kind": "district",
+        "impact": "epicentre; no damage reported"
+      }
+    ],
+    "figures": [],
+    "donation": [],
+    "sources": [
+      {
+        "name": "finance.sina.com.cn",
+        "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnesf6434984.shtml",
+        "title": "刚刚"
+      },
+      {
+        "name": "quakemap24.com",
+        "url": "https://quakemap24.com/en/event/ab67db2a488ae80e9922d34b9826a184a05a4f8b/earthquake-m5-1-shilong-wuji-sichuan-2026-12-26",
+        "title": "M5.1 Earthquake near Shilong Wuji, Sichuan (China)"
+      },
+      {
+        "name": "thepaper.cn",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34793153",
+        "title": "四川泸州发生4.5级地震，震源深度10千米；多名重庆网友称震感强烈_澎湃号·媒体_澎湃新闻-The Paper"
+      }
+    ],
+    "membersHash": "gdacs|CN#1916d2c1"
+  },
+  "gdacs-flood-fl-1104167": {
+    "at": "2026-12-26T11:25:40.058Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Flood and landslides in Esmeraldas province, Ecuador, have left at least 17 dead, according to a report dated 26 December 2026 that cites Reuters. Landslides and flooding hit Esmeraldas and Atacames cantons, and several roads were blocked. As of 26 December 2026, authorities were still running emergency response and relief work.",
     "ongoing": true,
     "places": [
       {
-        "name": "Muradiye",
-        "admin": "Van",
-        "country": "TR",
+        "name": "Esmeraldas",
+        "admin": "Esmeraldas",
+        "country": "EC",
         "kind": "district",
-        "impact": "Epicentre; five injured; schools closed two days"
+        "impact": "Landslides and flooding; deaths; homes damaged; roads blocked"
       },
       {
-        "name": "Erciş",
-        "admin": "Van",
-        "country": "TR",
+        "name": "Atacames",
+        "admin": "Esmeraldas",
+        "country": "EC",
         "kind": "district",
-        "impact": "Residents left homes overnight; felt shaking"
-      },
-      {
-        "name": "Ağrı",
-        "country": "TR",
-        "kind": "region",
-        "impact": "Earthquake felt"
-      },
-      {
-        "name": "Iğdır",
-        "country": "TR",
-        "kind": "region",
-        "impact": "Earthquake felt"
-      },
-      {
-        "name": "Hakkari",
-        "country": "TR",
-        "kind": "region",
-        "impact": "Earthquake felt"
-      },
-      {
-        "name": "Bitlis",
-        "country": "TR",
-        "kind": "region",
-        "impact": "Earthquake felt"
+        "impact": "Deaths from landslides"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "0",
-        "sourceName": "gazetevatan.com",
-        "sourceUrl": "https://www.gazetevatan.com/galeri/van-depreminde-son-durum-can-ve-mal-kaybi-var-mi-hangi-ilceler-etkilendi-5-7lik-depremin-bilancosu-2478656"
-      },
-      {
-        "label": "Injured",
-        "value": "5",
-        "sourceName": "tr.euronews.com",
-        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
-      },
-      {
-        "label": "Sheltered",
-        "value": "558 people",
-        "sourceName": "tr.euronews.com",
-        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
-      },
-      {
-        "label": "Houses partially damaged",
-        "value": "2 in Muradiye",
-        "sourceName": "gazetevatan.com",
-        "sourceUrl": "https://www.gazetevatan.com/galeri/van-depreminde-son-durum-can-ve-mal-kaybi-var-mi-hangi-ilceler-etkilendi-5-7lik-depremin-bilancosu-2478656"
-      },
-      {
-        "label": "Aftershocks",
-        "value": "248",
-        "sourceName": "tr.euronews.com",
-        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
+        "value": "at least 17",
+        "sourceName": "khaama.com",
+        "sourceUrl": "https://www.khaama.com/ecuador-landslides-heavy-rains-17-killed/"
       }
     ],
     "donation": [
-      {
-        "url": "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/215/afet-acil-durum-bagisi",
-        "org": "Türk Kızılay",
-        "kind": "society",
-        "note": "General emergency-relief fund for disaster victims, not specific to this earthquake.",
-        "specific": false
-      },
-      {
-        "url": "https://bagis.kizilay.org.tr/tr/bagis/bagisyap/277/afet-tefrisat-bagisi",
-        "org": "Türk Kızılay",
-        "kind": "society",
-        "note": "General household-goods fund for disaster victims, not specific to this earthquake.",
-        "specific": false
-      }
-    ],
-    "sources": [
-      {
-        "name": "tr.euronews.com",
-        "url": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi",
-        "title": "AFAD: Van'daki 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildi"
-      },
-      {
-        "name": "haberler.com",
-        "url": "https://www.haberler.com/haber/diri-fay-nedir-vandaki-depremler-hangi-fayda-oldu-20548529-haberi/",
-        "title": "Diri fay nedir, Van'daki depremler hangi fayda oldu? - Haberler"
-      },
-      {
-        "name": "geologypage.com",
-        "url": "https://www.geologypage.com/2026/12/muradiye-van-earthquake-december-20-2026.html",
-        "title": "Magnitude 5.7 Earthquake Strikes Muradiye, Van, in Eastern Türkiye"
-      }
-    ],
-    "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-26T02:45:38.154Z",
-    "donationSearched": "2026-12-24T09:20:12.602Z",
-    "directSearched": "2026-12-24T09:20:12.602Z",
-    "directSearchVersion": 2
-  },
-  "gdacs-flood-fl-1104167": {
-    "at": "2026-12-21T23:27:07.774Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Flash floods and mudslides linked to El Niño rains hit San Vicente and Manta in Manabí province, Ecuador, in December 2026. Flooding in San Vicente occurred on 5 and 18 December, burying homes, and a disaster zone was declared. As of 21 December, one person remains missing in San Vicente. Ecuador declared a 90-day national state of emergency on 13 December. Reported death toll figures conflict.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "San Vicente",
-        "admin": "Manabí",
-        "country": "EC",
-        "kind": "town",
-        "impact": "flash floods, mudslide buried dozens of homes"
-      },
-      {
-        "name": "Manta",
-        "admin": "Manabí",
-        "country": "EC",
-        "kind": "city",
-        "impact": "flood deaths reported"
-      },
-      {
-        "name": "Puerto López",
-        "admin": "Manabí",
-        "country": "EC",
-        "kind": "town",
-        "impact": "flooding reported, not confirmed"
-      },
-      {
-        "name": "El Tillal",
-        "admin": "Manabí",
-        "country": "EC",
-        "kind": "district",
-        "impact": "hard hit by flooding"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths, San Vicente",
-        "value": "19",
-        "sourceName": "france24.com",
-        "sourceUrl": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
-      },
-      {
-        "label": "Deaths, San Vicente (Manabí prefect)",
-        "value": "at least 27",
-        "sourceName": "koreatimes.co.kr",
-        "sourceUrl": "https://www.koreatimes.co.kr/world/20261221/death-toll-in-ecuador-coastal-town-battered-by-el-nino-rains-rises-to-19"
-      },
-      {
-        "label": "Deaths, nationwide",
-        "value": "at least 85",
-        "sourceName": "aljazeera.com",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
-      },
-      {
-        "label": "Missing, San Vicente",
-        "value": "1",
-        "sourceName": "latintimes.com",
-        "sourceUrl": "https://www.latintimes.com/ecuador-san-vicente-flood-mudslide-death-toll-603160"
-      },
-      {
-        "label": "Displaced, San Vicente",
-        "value": "at least 250 families",
-        "sourceName": "koreatimes.co.kr",
-        "sourceUrl": "https://www.koreatimes.co.kr/world/20261221/death-toll-in-ecuador-coastal-town-battered-by-el-nino-rains-rises-to-19"
-      }
-    ],
-    "donation": [
-      {
-        "url": "https://cruzroja.org.ec/donaciones/",
-        "org": "Cruz Roja Ecuatoriana",
-        "kind": "society",
-        "note": "General Red Cross donation fund listing purposes; does not mention this flood.",
-        "specific": false
-      },
       {
         "url": "https://go.ifrc.org/emergencies/8104/overview",
         "org": "IFRC",
         "kind": "society",
-        "note": "IFRC GO page for national El Niño floods emergency; not specific to San Vicente."
+        "note": "IFRC GO emergency status page for the 2026 Ecuador ENSO floods; not a donation appeal.",
+        "specific": false
       }
     ],
-    "sources": [
-      {
-        "name": "anews.com.tr",
-        "url": "https://www.anews.com.tr/world/2026/12/21/death-toll-from-el-nino-fueled-rains-mudslide-climbs-to-19-in-ecuador",
-        "title": "Death toll from El Nino-fueled rains, mudslide climbs to 19 in Ecuador"
-      },
-      {
-        "name": "sana.sy",
-        "url": "https://sana.sy/en/international/2370314/",
-        "title": "Death toll rises to 19 in Ecuador’s coastal town as El Niño rains trigger floods"
-      },
-      {
-        "name": "aljazeera.com",
-        "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
-        "title": "Death toll rises to 19 in Ecuador floods linked to El Nino"
-      },
-      {
-        "name": "eluniverso.com",
-        "url": "https://www.eluniverso.com/comunidad/ecuador/hasta-300-comidas-diarias-y-ayuda-desde-guayaquil-el-trabajo-de-voluntarios-por-las-familias-de-manabi-nota/",
-        "title": "Hasta 300 comidas diarias y ayuda desde Guayaquil: el trabajo de voluntarios por las familias de Manabí"
-      },
-      {
-        "name": "koreatimes.co.kr",
-        "url": "https://www.koreatimes.co.kr/world/20261221/death-toll-in-ecuador-coastal-town-battered-by-el-nino-rains-rises-to-19",
-        "title": "Death toll in Ecuador coastal town battered by El Niño rains rises to 19 - The Korea Times"
-      }
-    ],
-    "membersHash": "gdacs,news|EC#4720bb7a",
-    "seen": "2026-12-23T11:59:08.672Z",
-    "donationSearched": "2026-12-21T23:27:07.774Z",
-    "directSearched": "2026-12-21T23:27:07.774Z",
+    "sources": [],
+    "membersHash": "gdacs,news|EC#0198b9f0",
+    "donationSearched": "2026-12-26T11:25:40.058Z",
+    "directSearched": "2026-12-26T11:25:40.058Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://igcat.org/a-call-for-solidarity-supporting-manabi-world-region-of-gastronomy-2026/",
-        "org": "IGCAT (appeal launched by Alfredo Harmsen)",
-        "kind": "local",
-        "note": "Relief for families in Manabí after San Vicente floods, benefiting Fundación Sri Sathya Sai Baba.",
-        "title": "A Call for Solidarity: Supporting Manabí, World Region of Gastronomy 2026 - IGCAT",
-        "published": "2026-12-14T23:27:07.774Z"
-      }
-    ]
+    "seen": "2026-12-26T11:25:40.058Z"
   },
   "gdacs-flood-fl-1104311": {
     "at": "2026-12-24T17:42:05.506Z",
@@ -1040,7 +895,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2
@@ -1150,10 +1005,10 @@
       }
     ],
     "membersHash": "gdacs,news|BO#ad44a1ce",
+    "seen": "2026-12-26T02:45:38.154Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T02:45:38.154Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104326": {
     "at": "2026-12-25T06:45:06.067Z",
@@ -1328,10 +1183,10 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T02:45:38.154Z"
+    "directSearchVersion": 2
   },
   "ifrc-earthquake-8060": {
     "at": "2026-12-11T06:20:16.708Z",
@@ -2149,6 +2004,127 @@
     "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2
   },
+  "news-landslide-landslide-in-09245b4686": {
+    "at": "2026-12-26T11:25:40.058Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "Avalanches and heavy snowfall hit Jammu and Kashmir, India, from 26 December 2026. Reports give at least seven deaths in J&K, and one girl is missing. Eight houses were damaged in the Gurez area of Bandipora district. The Jammu-Srinagar highway (NH-44) and passes including Zojila were closed, and flights at Srinagar airport were suspended. Forecasts warn of more snow until 28 December.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Angaikot",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "town",
+        "impact": "Avalanche struck village; eight houses damaged"
+      },
+      {
+        "name": "Gurez",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "district",
+        "impact": "Multiple avalanches hit the sector"
+      },
+      {
+        "name": "Bandipora",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "district",
+        "impact": "Avalanche killed three; a girl missing"
+      },
+      {
+        "name": "Banihal",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "town",
+        "impact": "Boulder struck passenger vehicle; four injured"
+      },
+      {
+        "name": "Qazigund",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "town",
+        "impact": "Highway closed by snow and stones"
+      },
+      {
+        "name": "Srinagar",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "city",
+        "impact": "Airport flights suspended on 26 December"
+      },
+      {
+        "name": "Zojila",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "site",
+        "impact": "Pass closed"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "7",
+        "sourceName": "nationpress.com",
+        "sourceUrl": "https://www.nationpress.com/national/jandk-boulder-fall-avalanche-leave-7-dead"
+      },
+      {
+        "label": "Missing",
+        "value": "1 girl",
+        "sourceName": "siasat.com",
+        "sourceUrl": "https://www.siasat.com/avalanches-hit-j-ks-gurez-three-killed-1-girl-missing-3608392/"
+      },
+      {
+        "label": "Injured",
+        "value": "10 to 12",
+        "sourceName": "heraldgoa.in",
+        "sourceUrl": "https://www.heraldgoa.in/globe-nation/avalanche-and-boulder-kill-seven-in-jk-amid-severe-snowfall/500181/"
+      },
+      {
+        "label": "Houses damaged",
+        "value": "8",
+        "sourceName": "siasat.com",
+        "sourceUrl": "https://www.siasat.com/avalanches-hit-j-ks-gurez-three-killed-1-girl-missing-3608392/"
+      },
+      {
+        "label": "Flights cancelled",
+        "value": "40 flights",
+        "sourceName": "freepressjournal.in",
+        "sourceUrl": "https://www.freepressjournal.in/india/kashmir-snowfall-disrupts-srinagar-international-airport-for-second-consecutive-day-40-flights-cancelled-amid-adverse-weather"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://www.indianredcross.org/jk-ircs/",
+        "org": "Indian Red Cross Society, J&K Chapter",
+        "kind": "society",
+        "note": "General Indian Red Cross J&K donation page with Donate Now button, not avalanche-specific.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "businessupturn.com",
+        "url": "https://businessupturn.com/nation/heavy-snow-paralyses-kashmir-nine-dead-seven-missing-as-avalanches-hit-gurez-and-ladakh-flights-grounded/",
+        "title": "Heavy Snow Paralyses Kashmir: Nine Dead, Seven Missing as Avalanches Hit Gurez and Ladakh, Flights Grounded · Business Upturn"
+      },
+      {
+        "name": "particle.news",
+        "url": "https://particle.news/story/heavy-western-disturbance-halts-flights-and-shuts-highways-in-kashmir",
+        "title": "Particle: Heavy Western Disturbance Halts Flights and Shuts Highways in Kashmir"
+      },
+      {
+        "name": "siasat.com",
+        "url": "https://www.siasat.com/avalanches-hit-j-ks-gurez-three-killed-1-girl-missing-3608392/",
+        "title": "Avalanches hit J-K's Gurez: Three killed, 1 girl missing"
+      }
+    ],
+    "membersHash": "news|IN#1d27274b",
+    "donationSearched": "2026-12-26T11:25:40.058Z",
+    "directSearched": "2026-12-26T11:25:40.058Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-26T11:25:40.058Z"
+  },
   "news-landslide-landslide-pe-7295100b02": {
     "at": "2026-12-26T02:45:38.154Z",
     "model": "claude-haiku-5-5",
@@ -2225,10 +2201,10 @@
       }
     ],
     "membersHash": "news|PE#91727aa3",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-26T02:45:38.154Z"
+    "directSearchVersion": 2
   },
   "news-landslide-landslide-pe-ae42ef1430": {
     "at": "2026-12-18T08:48:36.168Z",
@@ -2662,7 +2638,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-26T11:25:40.058Z",
     "donationSearched": "2026-12-24T17:42:05.506Z",
     "directSearched": "2026-12-24T17:42:05.506Z",
     "directSearchVersion": 2

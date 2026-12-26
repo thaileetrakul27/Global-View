@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26T02:45:38.154Z",
+  "updated": "2026-12-26T11:25:40.058Z",
   "fetched": {
-    "societies": "2026-12-26T02:45:38.154Z",
-    "uncr": "2026-12-26T02:45:38.154Z"
+    "societies": "2026-12-26T11:25:40.058Z",
+    "uncr": "2026-12-26T11:25:40.058Z"
   },
   "societies": {
     "AF": {
@@ -2596,23 +2596,6 @@
         "https://redcrosseth.org/"
       ]
     },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-25T06:45:06.067Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ]
-    },
-    "ayodonor.pmi.or.id/index.php": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-25T06:45:06.067Z",
-      "chain": [
-        "https://ayodonor.pmi.or.id/index.php"
-      ],
-      "blocked": true
-    },
     "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
@@ -2668,18 +2651,59 @@
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-26T02:45:38.154Z",
       "chain": [
         "https://www.croixrouge-rdc.org/"
-      ],
-      "checked": "2026-12-26T02:45:38.154Z"
+      ]
     },
     "cruzroja.org.pe": {
       "ok": true,
       "reason": "donation word \"donar\"",
+      "checked": "2026-12-26T02:45:38.154Z",
       "chain": [
         "https://www.cruzroja.org.pe/"
+      ]
+    },
+    "cruzroja.org.ec": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.cruzroja.org.ec/"
       ],
-      "checked": "2026-12-26T02:45:38.154Z"
+      "blocked": true,
+      "checked": "2026-12-26T11:25:40.058Z"
+    },
+    "go.ifrc.org/emergencies/8104/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8104/overview"
+      ],
+      "checked": "2026-12-26T11:25:40.058Z"
+    },
+    "indianredcross.org": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.indianredcross.org/"
+      ],
+      "checked": "2026-12-26T11:25:40.058Z"
+    },
+    "indianredcross.org/jk-ircs": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.indianredcross.org/jk-ircs/"
+      ],
+      "checked": "2026-12-26T11:25:40.058Z"
+    },
+    "go.ifrc.org/emergencies/7977/operation-strategy": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ],
+      "checked": "2026-12-26T11:25:40.058Z"
     }
   }
 }
