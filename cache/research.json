@@ -59,7 +59,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
     "directSearchVersion": 2
   },
@@ -110,7 +110,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
     "directSearchVersion": 2
   },
@@ -352,7 +352,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2,
@@ -497,7 +497,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
@@ -562,7 +562,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-26T22:21:28.478Z",
     "directSearchVersion": 2,
@@ -661,82 +661,43 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-25T21:43:06.761Z",
     "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1583198": {
-    "at": "2026-12-25T06:45:06.067Z",
+    "at": "2026-12-27T09:19:45.353Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A magnitude 7.1 earthquake struck offshore east of Hokkaido, Japan, on 18 December 2026, about 180 km northeast of Nemuro. JMA revised the magnitude to 7.4. Strongest shaking reached upper 5 on the Japanese scale at Betsukai. Early reports listed no injuries and no residential damage. A JMA megaquake advisory covered Hokkaido and six other prefectures for about a week. No later damage reports were found.",
-    "ongoing": true,
+    "searches": 4,
+    "summary": "A magnitude 7.1 earthquake struck east of Hokkaido, Japan, on 18 Dec 2026 at 12:54 UTC, near the northern Kuril Trench. Japan's weather agency later revised the magnitude to 7.4. Strongest shaking, JMA intensity upper 5, was in Betsukai. Damage was described as minor, including an outer wall collapse in Nemuro. No tsunami was reported. A week-long advisory covered 182 municipalities until 25 Dec. The latest reports date from 19 Dec and give no deaths or injuries.",
+    "ongoing": false,
     "places": [
       {
         "name": "Betsukai",
-        "admin": "Hokkaido",
+        "admin": "Nemuro Subprefecture",
         "country": "JP",
         "kind": "town",
-        "impact": "upper 5 shaking, strongest in area"
+        "impact": "Strongest shaking, JMA intensity upper 5"
       },
       {
         "name": "Nemuro",
-        "admin": "Hokkaido",
+        "admin": "Nemuro Subprefecture",
         "country": "JP",
         "kind": "city",
-        "impact": "lower 5 shaking; building outer wall collapsed, no injuries"
+        "impact": "Outer wall of three-storey building collapsed"
       },
       {
         "name": "Nakashibetsu",
-        "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "lower 5 shaking; town hall ceiling collapsed"
-      },
-      {
-        "name": "Shibetsu",
-        "admin": "Hokkaido",
-        "country": "JP",
-        "kind": "city",
-        "impact": "lower 5 shaking"
-      },
-      {
-        "name": "Hamanaka",
-        "admin": "Hokkaido",
-        "country": "JP",
-        "kind": "town",
-        "impact": "lower 5 shaking"
-      },
-      {
-        "name": "Kiyosato",
-        "admin": "Hokkaido",
-        "country": "JP",
-        "kind": "town",
-        "impact": "lower 5 shaking"
+        "impact": "Ceiling panels fell at government office"
       }
     ],
-    "figures": [
-      {
-        "label": "Injured",
-        "value": "0",
-        "sourceName": "readyatlas.org",
-        "sourceUrl": "https://www.readyatlas.org/news/m7-1-earthquake-strikes-off-hokkaido-and-the-kuril-islands-today-shaking-tsunami-status-and-latest-updates"
-      },
-      {
-        "label": "People affected",
-        "value": "about 9,000 people felt strong shaking",
-        "sourceName": "earthquake.usgs.gov",
-        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
-      }
-    ],
+    "figures": [],
     "donation": [],
     "sources": [],
-    "membersHash": "gdacs,usgs|JP,RU#d9f728d1",
-    "seen": "2026-12-27T02:00:34.195Z",
-    "donationSearched": "2026-12-25T06:45:06.067Z",
-    "directSearched": "2026-12-25T06:45:06.067Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,usgs|JP,RU#d9f728d1"
   },
   "gdacs-earthquake-eq-1583419": {
     "at": "2026-12-26T11:25:40.058Z",
@@ -749,7 +710,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
     "directSearchVersion": 2
@@ -831,7 +792,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,news|EC#0198b9f0",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
     "directSearchVersion": 2
@@ -941,7 +902,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
     "directSearchVersion": 2
   },
@@ -1050,7 +1011,7 @@
       }
     ],
     "membersHash": "gdacs,news|BO#ad44a1ce",
-    "seen": "2026-12-26T02:45:38.154Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
@@ -1127,111 +1088,146 @@
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104329": {
-    "at": "2026-12-26T02:45:38.154Z",
+    "at": "2026-12-27T09:19:45.353Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Flooding in Kinshasa, Democratic Republic of Congo, began around 20 December 2026 after heavy rain and affected 21 of the city's 24 communes. The government announced at least 115 deaths on 24 December, with 12 missing. The death toll is provisional and may rise as rescuers reach collapsed hillside homes. The event is ongoing, and officials have warned of a possible cholera outbreak.",
+    "searches": 4,
+    "summary": "Torrential rains from 21 to 24 December 2026 caused flooding in Kinshasa, Democratic Republic of the Congo. Government figures reported on 25 December give at least 115 deaths and 12 people missing. Searches for victims were still underway, and the government warned of more storms while El Niño lasts.",
     "ongoing": true,
     "places": [
-      {
-        "name": "Kinshasa",
-        "country": "CD",
-        "kind": "city",
-        "impact": "21 of 24 communes and 123 neighbourhoods affected"
-      },
-      {
-        "name": "Mont-Ngafula",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "town",
-        "impact": "deaths from drowning, electrocution and collapsing walls"
-      },
-      {
-        "name": "Mama Yemo",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "floodwaters reached rooftops, cars swept away, school and health centre walls collapsed"
-      },
       {
         "name": "Ngaliema",
         "admin": "Kinshasa",
         "country": "CD",
         "kind": "district",
-        "impact": "Mama Yemo neighbourhood flooded, walls collapsed"
+        "impact": "Buildings destroyed or buried in sediment"
       },
       {
-        "name": "Ndjili River",
+        "name": "Limete",
         "admin": "Kinshasa",
         "country": "CD",
-        "kind": "site",
-        "impact": "river and tributary flooded"
+        "kind": "district",
+        "impact": "Flooding reported"
+      },
+      {
+        "name": "Matete",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "1,800+ households reached by floodwater"
+      },
+      {
+        "name": "Binza Météo",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "28 deaths"
+      },
+      {
+        "name": "Mont-Ngafula 2",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "21 deaths"
+      },
+      {
+        "name": "Binza Ozone",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "17 deaths, 12 still sought"
+      },
+      {
+        "name": "Selembao",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "13 deaths"
+      },
+      {
+        "name": "Mont-Ngafula 1",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "1 death"
+      },
+      {
+        "name": "Bandalungwa",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "1 death"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
         "value": "at least 115",
-        "sourceName": "easternherald.com",
-        "sourceUrl": "https://easternherald.com/2026/12/25/kinshasa-floods-115-dead-12-missing-congo/"
+        "sourceName": "citizen.digital",
+        "sourceUrl": "https://citizen.digital/article/kinshasa-floods-leave-at-least-115-dead-n396156"
       },
       {
         "label": "Missing",
         "value": "12",
-        "sourceName": "easternherald.com",
-        "sourceUrl": "https://easternherald.com/2026/12/25/kinshasa-floods-115-dead-12-missing-congo/"
+        "sourceName": "netic-news.net",
+        "sourceUrl": "https://www.netic-news.net/kinshasa-les-inondations-font-au-moins-115-morts-a-kinshasa-12-personnes-portees-disparues/"
       },
       {
         "label": "Households affected",
-        "value": "more than 5,600",
-        "sourceName": "abc.net.au",
-        "sourceUrl": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+        "value": "more than 5,600 households",
+        "sourceName": "topafrica.org",
+        "sourceUrl": "https://topafrica.org/rdc-kinshasa-inondations-115-morts-decembre-2026/"
       },
       {
         "label": "People affected",
-        "value": "66,198 people (11,033 households)",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22"
+        "value": "66,198 people",
+        "sourceName": "go.ifrc.org",
+        "sourceUrl": "https://go.ifrc.org/field-reports/18737"
+      },
+      {
+        "label": "Houses destroyed",
+        "value": "1,046",
+        "sourceName": "dawan.africa",
+        "sourceUrl": "https://www.dawan.africa/news/kinshasa-floods-leave-at-least-115-dead"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "easternherald.com",
-        "url": "https://easternherald.com/2026/12/25/kinshasa-floods-115-dead-12-missing-congo/",
-        "title": "Kinshasa Floods Kill at Least 115 as Rivers Burst and Hillside Homes Collapse"
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
+        "title": "2026 Kinshasa floods"
       },
       {
-        "name": "nst.com.my",
-        "url": "https://www.nst.com.my/world/world/2026/12/1606212/kinshasa-floods-leave-least-115-dead",
+        "name": "citizen.digital",
+        "url": "https://citizen.digital/article/kinshasa-floods-leave-at-least-115-dead-n396156",
         "title": "Kinshasa floods leave at least 115 dead"
       },
       {
-        "name": "anews.com.tr",
-        "url": "https://www.anews.com.tr/world/2026/12/25/kinshasa-floods-leave-at-least-115-dead",
-        "title": "Kinshasa floods leave at least 115 dead - anews"
+        "name": "taipeitimes.com",
+        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870173",
+        "title": "Kinshasa floods leave at least 115 dead - Taipei Times"
       },
       {
-        "name": "france24.com",
-        "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-        "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa - France 24"
+        "name": "cameroon-concord.com",
+        "url": "https://www.cameroon-concord.com/headlines/kinshasa-floods-115-dead-dr-congo-national-mourning",
+        "title": "Kinshasa Floods Kill 115, Mourning Declared"
       },
       {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22",
-        "title": "COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en République Démocratique du Congo (2026-12-22) - Democratic Republic of the Congo"
+        "name": "watchers.news",
+        "url": "https://watchers.news/2026/12/25/floods-and-landslides-kill-81-overnight-in-kinshasa-dr-congo/",
+        "title": "kinshasa-floods-landslides-dec-2026 - The Watchers"
       },
       {
-        "name": "abc.net.au",
-        "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-        "title": "Flooding in Congo capital Kinshasa kills at least 115 people - ABC News"
+        "name": "netic-news.net",
+        "url": "https://www.netic-news.net/kinshasa-les-inondations-font-au-moins-115-morts-a-kinshasa-12-personnes-portees-disparues/",
+        "title": "Kinshasa : Les inondations font au moins 115 morts à Kinshasa, 12 personnes portées disparues"
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
-    "seen": "2026-12-27T02:00:34.195Z",
-    "donationSearched": "2026-12-26T02:45:38.154Z",
-    "directSearched": "2026-12-26T02:45:38.154Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-27T09:19:45.353Z",
+    "directSearched": "2026-12-27T09:19:45.353Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-27T09:19:45.353Z"
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -2192,6 +2188,70 @@
     "directSearched": "2026-12-18T08:48:36.168Z",
     "directSearchVersion": 2
   },
+  "news-landslide-landslide-pe-bf2fa21891": {
+    "at": "2026-12-27T09:19:45.353Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A landslide (huaico) on 24 December 2026 blocked the Carretera Central at San Mateo, Huarochirí province, Lima region, between kilometres 95 and 96. Hundreds of vehicles and passengers were stranded, including buses and trucks. No deaths or injuries from this slide were reported. As of 25 December the road was still blocked; a report of traffic resuming was not confirmed with a date.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "San Mateo",
+        "admin": "Huarochirí",
+        "country": "PE",
+        "kind": "district",
+        "impact": "Carretera Central blocked by landslide, km 95-96"
+      },
+      {
+        "name": "Gratón Tunnel",
+        "admin": "Huarochirí",
+        "country": "PE",
+        "kind": "site",
+        "impact": "Landslide zone interrupting Central Highway"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Vehicles stranded",
+        "value": "hundreds",
+        "sourceName": "urgent.news",
+        "sourceUrl": "https://urgent.news/2026/12/25/huaico-blocks-the-carretera-central-in-san-mateo-de-huarochiri-more"
+      },
+      {
+        "label": "Passengers stranded",
+        "value": "hundreds",
+        "sourceName": "ahora.com.pe",
+        "sourceUrl": "https://ahora.com.pe/policiales/huaico-bloquea-carretera-central-san-mateo-2"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "larepublica.pe",
+        "url": "https://larepublica.pe/sociedad/2026/12/25/carretera-central-sigue-bloqueada-desde-nochebuena-huaico-en-san-mateo-mantiene-varados-a-cientos-de-vehiculos-y-viajeros-1431900",
+        "title": "Carretera Central sigue bloqueada desde Nochebuena: huaico en San Mateo mantiene varados a cientos de vehículos y viajeros"
+      },
+      {
+        "name": "ahora.com.pe",
+        "url": "https://ahora.com.pe/policiales/huaico-bloquea-carretera-central-san-mateo-2",
+        "title": "Huaico bloquea la Carretera Central en San Mateo y deja cientos de pasajeros varados"
+      },
+      {
+        "name": "ahora.com.pe",
+        "url": "https://ahora.com.pe/politica/mtc-trabaja-restablecer-transito-carretera-central-san-mateo",
+        "title": "MTC trabaja para restablecer el tránsito en la Carretera Central tras huaico en San Mateo"
+      },
+      {
+        "name": "urgent.news",
+        "url": "https://urgent.news/2026/12/25/huaico-blocks-the-carretera-central-in-san-mateo-de-huarochiri-more",
+        "title": "Huaico blocks the Carretera Central in San Mateo de Huarochirí: More than 5 kilometers of stranded vehicles and thousands of passengers spend Christmas on the…"
+      }
+    ],
+    "membersHash": "news|PE#074498a1",
+    "directSearched": "2026-12-27T09:19:45.353Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-27T09:19:45.353Z"
+  },
   "news-landslide-landslide-pe-fba6615a36": {
     "at": "2026-12-22T21:54:08.447Z",
     "model": "claude-haiku-5-5",
@@ -2568,7 +2628,7 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-27T02:00:34.195Z",
+    "seen": "2026-12-27T09:19:45.353Z",
     "donationSearched": "2026-12-26T18:05:15.376Z"
   }
 }
