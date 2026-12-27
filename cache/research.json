@@ -59,7 +59,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
     "directSearchVersion": 2
   },
@@ -110,7 +110,7 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
     "directSearchVersion": 2
   },
@@ -352,7 +352,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2,
@@ -497,7 +497,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
@@ -562,7 +562,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-26T22:21:28.478Z",
     "directSearchVersion": 2,
@@ -661,7 +661,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-25T21:43:06.761Z",
     "directSearched": "2026-12-25T21:43:06.761Z",
     "directSearchVersion": 2
@@ -710,7 +710,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
     "directSearchVersion": 2
@@ -752,50 +752,128 @@
     "membersHash": "gdacs|CN#1916d2c1"
   },
   "gdacs-flood-fl-1104167": {
-    "at": "2026-12-26T11:25:40.058Z",
+    "at": "2026-12-27T17:21:35.153Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Flood and landslides in Esmeraldas province, Ecuador, have left at least 17 dead, according to a report dated 26 December 2026 that cites Reuters. Landslides and flooding hit Esmeraldas and Atacames cantons, and several roads were blocked. As of 26 December 2026, authorities were still running emergency response and relief work.",
+    "searches": 3,
+    "summary": "Heavy rain from 24 December 2026 caused landslides and river overflows in Esmeraldas province, Ecuador. As of 26 December, at least 17 people had died, according to the Infrastructure Minister. The Tigre and Atacames rivers overflowed again, and search and debris clearing continued. Nine bodies had been recovered and one person was missing. The disaster is ongoing. The feed gives a 15 September 2026 start date, but the sources describe the landslides as starting 24–25…",
     "ongoing": true,
     "places": [
       {
         "name": "Esmeraldas",
         "admin": "Esmeraldas",
         "country": "EC",
-        "kind": "district",
-        "impact": "Landslides and flooding; deaths; homes damaged; roads blocked"
+        "kind": "city",
+        "impact": "Landslides and flooding; deaths reported in canton"
       },
       {
         "name": "Atacames",
         "admin": "Esmeraldas",
         "country": "EC",
+        "kind": "town",
+        "impact": "Landslide deaths; Atacames river overflowed"
+      },
+      {
+        "name": "Las Orquídeas sector, Tripa de Pollo",
+        "admin": "Esmeraldas",
+        "country": "EC",
         "kind": "district",
-        "impact": "Deaths from landslides"
+        "impact": "Landslide buried several homes; search continued"
+      },
+      {
+        "name": "Colinas del Sol",
+        "admin": "Esmeraldas",
+        "country": "EC",
+        "kind": "district",
+        "impact": "Affected, per one news report"
+      },
+      {
+        "name": "Esmeraldas refinery",
+        "admin": "Esmeraldas",
+        "country": "EC",
+        "kind": "site",
+        "impact": "Operations suspended to protect infrastructure"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
         "value": "at least 17",
-        "sourceName": "khaama.com",
-        "sourceUrl": "https://www.khaama.com/ecuador-landslides-heavy-rains-17-killed/"
+        "sourceName": "phys.org",
+        "sourceUrl": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html"
+      },
+      {
+        "label": "Bodies recovered",
+        "value": "9",
+        "sourceName": "extra.ec",
+        "sourceUrl": "https://www.extra.ec/noticia/ecuador/nueve-cuerpos-recuperados-desaparecido-continua-busqueda-deslave-esmeraldas-171975.html"
+      },
+      {
+        "label": "Missing",
+        "value": "1",
+        "sourceName": "extra.ec",
+        "sourceUrl": "https://www.extra.ec/noticia/ecuador/nueve-cuerpos-recuperados-desaparecido-continua-busqueda-deslave-esmeraldas-171975.html"
+      },
+      {
+        "label": "People affected",
+        "value": "25,864",
+        "sourceName": "minuto30.com",
+        "sourceUrl": "https://www.minuto30.com/tragedia-en-ecuador-un-deslizamiento-en-esmeraldas-deja-17-muertos-y-25-864-afectados/2466534/"
+      },
+      {
+        "label": "Personnel deployed",
+        "value": "2,381",
+        "sourceName": "mx.ibtimes.com",
+        "sourceUrl": "https://mx.ibtimes.com/esmeraldas-landslides-floods-emergency-9175"
       }
     ],
     "donation": [
       {
         "url": "https://go.ifrc.org/emergencies/8104/overview",
-        "org": "IFRC",
+        "org": "Ecuadorian Red Cross via IFRC GO",
         "kind": "society",
-        "note": "IFRC GO emergency status page for the 2026 Ecuador ENSO floods; not a donation appeal.",
+        "note": "IFRC GO page for a general ENSO floods operation covering nine provinces, not this event alone.",
+        "specific": false
+      },
+      {
+        "url": "https://go.ifrc.org/emergencies/8104/operation-strategy",
+        "org": "Ecuadorian Red Cross via IFRC GO",
+        "kind": "society",
+        "note": "Operation strategy for the general ENSO floods operation, with a revised budget of CHF 500,004.",
         "specific": false
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "name": "mx.ibtimes.com",
+        "url": "https://mx.ibtimes.com/esmeraldas-landslides-floods-emergency-9175",
+        "title": "Ecuador tragedy: Deadly landslides and floods keep Esmeraldas on alert"
+      },
+      {
+        "name": "phys.org",
+        "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+        "title": "El Niño–linked flooding, landslides kill 17 in Ecuador"
+      },
+      {
+        "name": "extra.ec",
+        "url": "https://www.extra.ec/noticia/ecuador/nueve-cuerpos-recuperados-desaparecido-continua-busqueda-deslave-esmeraldas-171975.html",
+        "title": "Nueve cuerpos recuperados y un desaparecido: continúa la búsqueda tras el deslave en Esmeraldas"
+      },
+      {
+        "name": "minuto30.com",
+        "url": "https://www.minuto30.com/tragedia-en-ecuador-un-deslizamiento-en-esmeraldas-deja-17-muertos-y-25-864-afectados/2466534/",
+        "title": "¡Tragedia en Ecuador! Un deslizamiento en Esmeraldas deja 17 muertos y 25.864 afectados"
+      },
+      {
+        "name": "cnbc.com",
+        "url": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
+        "title": "Ecuador landslides triggered by heavy rains kill 17"
+      }
+    ],
     "membersHash": "gdacs,news|EC#0198b9f0",
-    "seen": "2026-12-27T09:19:45.353Z",
-    "donationSearched": "2026-12-26T11:25:40.058Z",
-    "directSearched": "2026-12-26T11:25:40.058Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-27T17:21:35.153Z",
+    "directSearched": "2026-12-27T17:21:35.153Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-27T17:21:35.153Z"
   },
   "gdacs-flood-fl-1104311": {
     "at": "2026-12-26T18:05:15.376Z",
@@ -902,7 +980,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
     "directSearchVersion": 2
   },
@@ -1224,10 +1302,10 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-27T09:19:45.353Z",
     "directSearched": "2026-12-27T09:19:45.353Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-27T09:19:45.353Z"
+    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -1826,6 +1904,82 @@
     "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2
   },
+  "news-heatwave-heatwave-bo-4aa43a0051": {
+    "at": "2026-12-27T17:21:35.153Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "A heat wave in southern Bolivia, centred on Tarija department, started on 27 December 2026. Health authorities reported 13 heat-related deaths on 26 December: 8 in Bermejo and 5 in Villa Montes. Temperatures are expected to ease but still reach 30C on 30 December. The death figures are preliminary pending medical verification of heat as the cause.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Bermejo",
+        "admin": "Tarija",
+        "country": "BO",
+        "kind": "town",
+        "impact": "8 deaths from the heat"
+      },
+      {
+        "name": "Villa Montes",
+        "admin": "Tarija",
+        "country": "BO",
+        "kind": "town",
+        "impact": "5 deaths from the heat"
+      },
+      {
+        "name": "Tarija",
+        "admin": "Tarija",
+        "country": "BO",
+        "kind": "city",
+        "impact": "temperatures exceeded 40C in recent days"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "13",
+        "sourceName": "the-star.co.ke",
+        "sourceUrl": "https://www.the-star.co.ke/news/world/2026-12-27-el-nino-linked-heatwave-in-bolivia-kills-13-president-says"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "the-star.co.ke",
+        "url": "https://www.the-star.co.ke/news/world/2026-12-27-el-nino-linked-heatwave-in-bolivia-kills-13-president-says",
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says"
+      },
+      {
+        "name": "infobae.com",
+        "url": "https://www.infobae.com/america/agencias/2026/12/26/autoridades-reportan-al-menos-13-fallecidos-en-medio-de-ola-de-calor-en-el-sur-de-bolivia/",
+        "title": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia - Infobae"
+      },
+      {
+        "name": "time.news",
+        "url": "https://time.news/paz-13-died-southern-bolivia-heat/",
+        "title": "Paz Says 13 Died in Southern Bolivia Heat - Time News"
+      },
+      {
+        "name": "euronews.com",
+        "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+        "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods"
+      },
+      {
+        "name": "biobiochile.cl",
+        "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/27/autoridades-reportan-al-menos-13-fallecidos-en-medio-de-ola-de-calor-en-el-sur-de-bolivia.shtml",
+        "title": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor en el sur de Bolivia"
+      },
+      {
+        "name": "antigua.news",
+        "url": "https://antigua.news/2026/12/27/bolivia-tarija-heatwave-deaths-bermejo-villa-montes",
+        "title": "Bolivian health officials report 13 deaths amid severe heat in Tarija"
+      }
+    ],
+    "membersHash": "news|BO#fe0700bc",
+    "donationSearched": "2026-12-27T17:21:35.153Z",
+    "directSearched": "2026-12-27T17:21:35.153Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-27T17:21:35.153Z"
+  },
   "news-landslide-landslide-in-09245b4686": {
     "at": "2026-12-26T11:25:40.058Z",
     "model": "claude-haiku-5-5",
@@ -2248,9 +2402,9 @@
       }
     ],
     "membersHash": "news|PE#074498a1",
+    "seen": "2026-12-27T09:19:45.353Z",
     "directSearched": "2026-12-27T09:19:45.353Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-27T09:19:45.353Z"
+    "directSearchVersion": 2
   },
   "news-landslide-landslide-pe-fba6615a36": {
     "at": "2026-12-22T21:54:08.447Z",
@@ -2628,7 +2782,7 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-27T09:19:45.353Z",
+    "seen": "2026-12-27T17:21:35.153Z",
     "donationSearched": "2026-12-26T18:05:15.376Z"
   }
 }
