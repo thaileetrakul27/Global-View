@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27T17:21:35.153Z",
+  "updated": "2026-12-27T22:49:01.388Z",
   "fetched": {
-    "societies": "2026-12-27T17:21:35.153Z",
-    "uncr": "2026-12-27T17:21:35.153Z"
+    "societies": "2026-12-27T22:49:01.388Z",
+    "uncr": "2026-12-27T22:49:01.388Z"
   },
   "societies": {
     "AF": {
@@ -2568,15 +2568,6 @@
         "https://www.indianredcross.org/jk-ircs/"
       ]
     },
-    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-26T18:05:15.376Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
-      ],
-      "blocked": true
-    },
     "cruzroja.org.py": {
       "ok": true,
       "reason": "donation word \"donac*\"",
@@ -2597,32 +2588,6 @@
       "name": "LAZIS Al Hilal",
       "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal"
     },
-    "local4:gdacs-drought-dr-1027449:actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-26T22:21:28.478Z",
-      "chain": [
-        "https://actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse/"
-      ]
-    },
-    "cruzrojaboliviana.org.bo": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-26T22:21:28.478Z",
-      "chain": [
-        "https://cruzrojaboliviana.org.bo/"
-      ],
-      "blocked": true
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-26T22:21:28.478Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
@@ -2642,35 +2607,78 @@
     "cruzroja.org.ec": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-27T17:21:35.153Z",
       "chain": [
         "https://www.cruzroja.org.ec/"
       ],
-      "blocked": true,
-      "checked": "2026-12-27T17:21:35.153Z"
+      "blocked": true
     },
     "go.ifrc.org/emergencies/8104/overview": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-27T17:21:35.153Z",
       "chain": [
         "https://go.ifrc.org/emergencies/8104/overview"
-      ],
-      "checked": "2026-12-27T17:21:35.153Z"
+      ]
     },
     "go.ifrc.org/emergencies/8104/operation-strategy": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-27T17:21:35.153Z",
       "chain": [
         "https://go.ifrc.org/emergencies/8104/operation-strategy"
-      ],
-      "checked": "2026-12-27T17:21:35.153Z"
+      ]
     },
     "go.ifrc.org/emergencies/7977/operation-strategy": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-27T17:21:35.153Z",
       "chain": [
         "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ]
+    },
+    "help.unicef.org/lac/paraguay/emergencias": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://help.unicef.org/lac/paraguay/emergencias"
       ],
-      "checked": "2026-12-27T17:21:35.153Z"
+      "blocked": true,
+      "checked": "2026-12-27T22:49:01.388Z"
+    },
+    "cruzrojaboliviana.org.bo": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://cruzrojaboliviana.org.bo/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-27T22:49:01.388Z"
+    },
+    "local4:gdacs-drought-dr-1027450:adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis": {
+      "ok": false,
+      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "chain": [
+        "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/"
+      ],
+      "checked": "2026-12-27T22:49:01.388Z"
+    },
+    "honduras.un.org/es": {
+      "ok": true,
+      "reason": "donation word \"donac*\"",
+      "chain": [
+        "https://honduras.un.org/es"
+      ],
+      "checked": "2026-12-27T22:49:01.388Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
+      "blocked": true,
+      "checked": "2026-12-27T22:49:01.388Z"
     }
   }
 }

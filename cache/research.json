@@ -59,9 +59,10 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
-    "directSearchVersion": 2
+    "directSearchVersion": 2,
+    "donationSearched": "2026-12-27T22:49:01.388Z"
   },
   "eonet-volcano-eonet-27068": {
     "at": "2026-12-26T18:05:15.376Z",
@@ -110,9 +111,10 @@
       }
     ],
     "membersHash": "eonet|VU#f3ad8db5",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
-    "directSearchVersion": 2
+    "directSearchVersion": 2,
+    "donationSearched": "2026-12-27T22:49:01.388Z"
   },
   "eonet-volcano-eonet-27071": {
     "at": "2026-12-24T17:42:05.506Z",
@@ -352,7 +354,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2,
@@ -497,174 +499,223 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "donationSearched": "2026-12-26T02:45:38.154Z",
     "directSearched": "2026-12-26T02:45:38.154Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-25T21:43:06.761Z",
+    "at": "2026-12-27T22:49:01.388Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought affecting Central America began on 21 May 2026 according to the GDACS feed and is linked to El Niño. Reports focus on El Salvador, Honduras, Guatemala and Panama. Oxfam documented effects on more than 91,000 rural households (July to August 2026). WFP reports more than 470,000 people receiving food or cash aid. As of 19 December 2026, the drought is ongoing and El Niño is expected to persist into 2027.",
+    "searches": 4,
+    "summary": "Drought across Central America, linked to El Niño conditions, with emergency declarations in El Salvador, Honduras and Panama. Sources describe onset from March over Brazil and Bolivia, with Central America affected from May. A secondary source says the drought remains active as of its December 10 update, and a December 11 regional report describes continuing impacts. No source confirms the status on December 27.",
     "ongoing": true,
     "places": [
       {
-        "name": "Chiantla",
-        "admin": "Huehuetenango",
-        "country": "GT",
-        "kind": "town",
-        "impact": "highland farmers report lost crops"
+        "name": "La Unión",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Named in national drought red alert"
       },
       {
-        "name": "Lake Güija",
+        "name": "Usulután",
         "country": "SV",
-        "kind": "site",
-        "impact": "water levels dropped about 2 metres"
+        "kind": "region",
+        "impact": "Named in national drought red alert"
+      },
+      {
+        "name": "San Miguel",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Named in national drought red alert"
+      },
+      {
+        "name": "Morazán",
+        "country": "SV",
+        "kind": "region",
+        "impact": "Named in national drought red alert"
+      },
+      {
+        "name": "Valle",
+        "country": "HN",
+        "kind": "region",
+        "impact": "Municipalities under red alert"
+      },
+      {
+        "name": "Choluteca",
+        "country": "HN",
+        "kind": "region",
+        "impact": "Municipalities under red alert"
+      },
+      {
+        "name": "Francisco Morazán",
+        "country": "HN",
+        "kind": "region",
+        "impact": "Municipalities under red alert"
+      },
+      {
+        "name": "Huehuetenango",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Among departments hit hardest"
+      },
+      {
+        "name": "Chiquimula",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Red Cross plans to assist"
+      },
+      {
+        "name": "Jalapa",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Red Cross plans to assist"
+      },
+      {
+        "name": "Quetzaltenango",
+        "country": "GT",
+        "kind": "region",
+        "impact": "Red Cross plans to assist"
+      },
+      {
+        "name": "North Pacific",
+        "country": "CR",
+        "kind": "region",
+        "impact": "Projected about -50% rainfall in May"
       }
     ],
     "figures": [
       {
-        "label": "Households with lost corn crops",
-        "value": "more than 13,000 households",
-        "sourceName": "news.mongabay.com",
-        "sourceUrl": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
+        "label": "Food insecurity, Guatemala (Crisis or…",
+        "value": "3,247,000 people",
+        "sourceName": "heyday.news",
+        "sourceUrl": "https://heyday.news/articles/central-america-drought-food-insecurity-2027-73095695"
       },
       {
-        "label": "Rural households affected (assessment)",
-        "value": "more than 91,000 rural households",
-        "sourceName": "lac.oxfam.org",
-        "sourceUrl": "https://lac.oxfam.org/wp-content/uploads/2026/09/El_Nino_2026_-EN.pdf"
+        "label": "Food insecurity, Central America…",
+        "value": "about five million people",
+        "sourceName": "latinpost.com",
+        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
       },
       {
-        "label": "People receiving WFP food or cash aid",
+        "label": "Emergency food insecurity, Honduras",
+        "value": "about 95,000 people",
+        "sourceName": "actalliance.org",
+        "sourceUrl": "https://actalliance.org/appeals-rapid-response-funds/rrf-21-2026-humanitarian-response-for-the-population-affected-by-drought-in-hondurass-dry-corridor/"
+      },
+      {
+        "label": "Receiving WFP food and cash aid…",
         "value": "more than 470,000 people",
         "sourceName": "latinpost.com",
         "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "tldrdailynews.com",
-        "url": "https://tldrdailynews.com/news/world/climate-and-environment/record-el-nino-drives-severe-drought-and-hunger-in-central-america-clxk8q3cdn",
-        "title": "Record El Niño Drives Severe Drought and Hunger in Central America"
       },
       {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-19-december-2026",
-        "title": "Public Health Situation Analysis: El Niño in the Americas, 2026-2027 (Updated 19 December, 2026) - World"
+        "label": "Red Cross early action targeted (El…",
+        "value": "more than 22,000 people",
+        "sourceName": "ifrc.org",
+        "sourceUrl": "https://www.ifrc.org/press-release/red-cross-activates-early-action-protocols-first-signs-drought-el-salvador-guatemala"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://honduras.un.org/es",
+        "org": "UN Country Team in Honduras",
+        "kind": "un",
+        "note": "UN news and resources page on the Honduras drought flash appeal, not a donation form.",
+        "specific": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "alerts-weather.com",
+        "url": "https://www.alerts-weather.com/news/orange-drought-warning-central-america/",
+        "title": "Orange Drought Warning for Central America and Mexico - Weather Alerts"
+      },
+      {
+        "name": "publications.jrc.ec.europa.eu",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
+        "title": "Drought in the Intertropical Americas October 2026"
       },
       {
         "name": "global-agriculture.com",
         "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
         "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
+      },
+      {
+        "name": "ifrc.org",
+        "url": "https://www.ifrc.org/article/when-crops-cry-out-water-and-families-lose-their-livelihoods-face-drought-southern-honduras",
+        "title": "When crops cry out for water and families lose their livelihoods: The face of drought in southern Honduras"
+      },
+      {
+        "name": "heyday.news",
+        "url": "https://heyday.news/articles/central-america-drought-food-insecurity-2027-73095695",
+        "title": "Central America drought: 9.2 million could face food insecurity"
+      },
+      {
+        "name": "isciences.com",
+        "url": "https://www.isciences.com/blog/2026/12/11/isciences-worldwide-water-watch-list-december-2026",
+        "title": "ISciences Worldwide Water Watch List December 2026 — ISCIENCES"
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-27T17:21:35.153Z",
-    "donationSearched": "2026-12-25T21:43:06.761Z",
-    "directSearched": "2026-12-26T22:21:28.478Z",
+    "donationSearched": "2026-12-27T22:49:01.388Z",
+    "directSearched": "2026-12-27T22:49:01.388Z",
     "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
-        "org": "Paso Pacifico",
-        "kind": "globalgiving",
-        "note": "Rural communities and forest wildlife in Nicaragua and El Salvador recovering after drought.",
-        "title": "Emergency appeal - effects of El Nino - GlobalGiving"
-      },
-      {
-        "url": "https://actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse/",
-        "org": "CEDEPCA",
-        "kind": "local",
-        "note": "Four-month drought response for about 341 households in Guatemala communities.",
-        "title": "RRF 36/2026: Guatemala Drought and Water Scarcity Reponse - ACT Alliance",
-        "published": "2026-12-11T22:21:28.478Z"
-      }
-    ]
+    "seen": "2026-12-27T22:49:01.388Z"
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-25T21:43:06.761Z",
+    "at": "2026-12-27T22:49:01.388Z",
     "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought in East Africa and the Central Sahel, starting 21 May 2026, was linked to El Niño. Sources report that heat and drought degraded crop and pasture yields across East Africa from June to September 2026. The latest drought-specific report is dated 7 October 2026. No source found gives drought conditions for late December 2026. No deaths, displacement or house-damage figures were reported.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Southern South Sudan",
-        "country": "SS",
-        "kind": "region",
-        "impact": "drought upgraded"
-      },
-      {
-        "name": "Northern Ethiopia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "under drought"
-      },
-      {
-        "name": "Central Ethiopia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "under drought"
-      },
-      {
-        "name": "North-eastern Kenya",
-        "country": "KE",
-        "kind": "region",
-        "impact": "soil moisture below normal"
-      }
-    ],
+    "searches": 2,
+    "summary": "",
+    "ongoing": false,
+    "places": [],
     "figures": [],
-    "donation": [
-      {
-        "url": "https://donations.redcross.or.ke/home",
-        "org": "Kenya Red Cross Society",
-        "kind": "society",
-        "note": "General Kenya Red Cross donation page; lists drought and El Nino appeals, undated.",
-        "specific": false
-      },
-      {
-        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC fund for Ethiopian Red Cross complex emergency, covering drought among several shocks.",
-        "specific": false
-      }
-    ],
+    "donation": [],
     "sources": [
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/el-nino-weather-extremes-worsen-food-security-east-africa-and-central-america-and-threaten-next-2026-10-07_en",
-        "title": "El Niño weather extremes worsen food security in East Africa and Central America and threaten next season crops in Southern Africa and South America - Joint…"
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
+        "title": "2026 Kinshasa floods"
       },
       {
-        "name": "reliefweb.int",
-        "url": "https://reliefweb.int/report/world/global-weather-hazards-summary-august-27-2026-september-2-2026",
-        "title": "Global Weather Hazards Summary, August 27, 2026 - September 2, 2026 - World"
+        "name": "citizen.digital",
+        "url": "https://citizen.digital/article/kinshasa-floods-leave-at-least-115-dead-n396156",
+        "title": "Kinshasa floods leave at least 115 dead"
       },
       {
-        "name": "fscluster.org",
-        "url": "https://fscluster.org/sites/default/files/2026-07/Welthungerhilfe%20(WHH)%20El%20Ni%C3%B1o%20Potential%20Implications%20Briefing.pdf",
-        "title": "This briefing brings together recent climate outlooks and early warning"
+        "name": "ifrc.org",
+        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
+        "title": "Ethiopia: Complex Emergency 2026"
       },
       {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/east-africa-middle-east-and-central-asia-hit-repeated-droughts-2021-2026-05-20_en",
-        "title": "East Africa, the Middle East and Central Asia hit by repeated droughts since 2021 - Joint Research Centre"
-      },
-      {
-        "name": "joint-research-centre.ec.europa.eu",
-        "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/el-nino-drives-crop-failure-central-america-and-east-africa-and-threatens-next-season-southern-2026-09-03_en",
-        "title": "El Niño drives crop failure in Central America and East Africa and threatens the next season in Southern Africa, East Africa, Western South America, and…"
+        "name": "allafrica.com",
+        "url": "https://allafrica.com/stories/202612110081.html",
+        "title": "Ethiopia: Six Million Ethiopians Affected By Drought, More Than 9.1 Million Face Overlapping Humanitarian Risks - IFRC - allAfrica.com"
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-27T17:21:35.153Z",
-    "donationSearched": "2026-12-25T21:43:06.761Z",
-    "directSearched": "2026-12-25T21:43:06.761Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-27T22:49:01.388Z",
+    "directSearched": "2026-12-27T22:49:01.388Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/feed-families-facing-hunger-in-ugandas-karamoja/donate/",
+        "org": "The Girl Child Foundation Uganda (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Emergency food and nutrition for drought-hit households in Karamoja, Uganda.",
+        "title": "Donate to Help Feed Families Facing Hunger in Karamoja - GlobalGiving"
+      },
+      {
+        "url": "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/",
+        "org": "ADRA Uganda",
+        "kind": "local",
+        "note": "Buying and distributing life-saving food for vulnerable households in Karamoja.",
+        "title": "ADRA Uganda Team Deploys Across various camp-meeting venues of SDA church to Raise Support for Karamoja Crisis",
+        "published": "2026-08-26T22:49:01.388Z"
+      }
+    ],
+    "seen": "2026-12-27T22:49:01.388Z"
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-27T09:19:45.353Z",
@@ -710,7 +761,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "donationSearched": "2026-12-26T11:25:40.058Z",
     "directSearched": "2026-12-26T11:25:40.058Z",
     "directSearchVersion": 2
@@ -870,10 +921,10 @@
       }
     ],
     "membersHash": "gdacs,news|EC#0198b9f0",
+    "seen": "2026-12-27T22:49:01.388Z",
     "donationSearched": "2026-12-27T17:21:35.153Z",
     "directSearched": "2026-12-27T17:21:35.153Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-27T17:21:35.153Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104311": {
     "at": "2026-12-26T18:05:15.376Z",
@@ -946,7 +997,15 @@
         "sourceUrl": "https://report.az/en/other-countries/paraguay-and-argentina-step-up-flood-response-as-paraguay-river-hits-record-high"
       }
     ],
-    "donation": [],
+    "donation": [
+      {
+        "url": "https://help.unicef.org/lac/paraguay/emergencias",
+        "org": "UNICEF (UN Children's Fund), Paraguay",
+        "kind": "un",
+        "note": "Monthly-giving appeal for children affected by the current Paraguay floods.",
+        "specific": true
+      }
+    ],
     "sources": [
       {
         "name": "report.az",
@@ -980,9 +1039,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-26T18:05:15.376Z",
-    "directSearchVersion": 2
+    "directSearchVersion": 2,
+    "donationSearched": "2026-12-27T22:49:01.388Z"
   },
   "gdacs-flood-fl-1104320": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -1302,7 +1362,7 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
-    "seen": "2026-12-27T17:21:35.153Z",
+    "seen": "2026-12-27T22:49:01.388Z",
     "donationSearched": "2026-12-27T09:19:45.353Z",
     "directSearched": "2026-12-27T09:19:45.353Z",
     "directSearchVersion": 2
@@ -1975,10 +2035,10 @@
       }
     ],
     "membersHash": "news|BO#fe0700bc",
+    "seen": "2026-12-27T22:49:01.388Z",
     "donationSearched": "2026-12-27T17:21:35.153Z",
     "directSearched": "2026-12-27T17:21:35.153Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-27T17:21:35.153Z"
+    "directSearchVersion": 2
   },
   "news-landslide-landslide-in-09245b4686": {
     "at": "2026-12-26T11:25:40.058Z",
@@ -2782,7 +2842,9 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-27T17:21:35.153Z",
-    "donationSearched": "2026-12-26T18:05:15.376Z"
+    "seen": "2026-12-27T22:49:01.388Z",
+    "donationSearched": "2026-12-26T18:05:15.376Z",
+    "directSearched": "2026-12-27T22:49:01.388Z",
+    "directSearchVersion": 2
   }
 }
