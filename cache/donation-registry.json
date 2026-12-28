@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T07:16:48.239Z",
+  "updated": "2026-12-28T19:33:55.761Z",
   "fetched": {
-    "societies": "2026-12-28T07:16:48.239Z",
-    "uncr": "2026-12-28T07:16:48.239Z"
+    "societies": "2026-12-28T19:33:55.761Z",
+    "uncr": "2026-12-28T19:33:55.761Z"
   },
   "societies": {
     "AF": {
@@ -2579,53 +2579,12 @@
       "name": "LAZIS Al Hilal",
       "title": "Sedekah Air Bersih untuk Wilayah Kekeringan, Ini Cara LAZISWAF Al Hilal Membantu - LAZIS Al Hilal"
     },
-    "croixrouge-rdc.org": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-27T09:19:45.353Z",
-      "chain": [
-        "https://www.croixrouge-rdc.org/"
-      ]
-    },
     "kizilay.org.tr": {
       "ok": true,
       "reason": "donation word \"bağış*\"",
       "checked": "2026-12-27T09:19:45.353Z",
       "chain": [
         "https://www.kizilay.org.tr/"
-      ]
-    },
-    "cruzroja.org.ec": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-27T17:21:35.153Z",
-      "chain": [
-        "https://www.cruzroja.org.ec/"
-      ],
-      "blocked": true
-    },
-    "go.ifrc.org/emergencies/8104/overview": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-27T17:21:35.153Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/8104/overview"
-      ]
-    },
-    "go.ifrc.org/emergencies/8104/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-27T17:21:35.153Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/8104/operation-strategy"
-      ]
-    },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-27T17:21:35.153Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
       ]
     },
     "help.unicef.org/lac/paraguay/emergencias": {
@@ -2674,18 +2633,54 @@
     "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
       "ok": false,
       "reason": "a news article",
+      "checked": "2026-12-28T07:16:48.239Z",
       "chain": [
         "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
-      ],
-      "checked": "2026-12-28T07:16:48.239Z"
+      ]
     },
     "go.ifrc.org/countries/85/ongoing-activities/emergencies": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-28T07:16:48.239Z",
       "chain": [
         "https://go.ifrc.org/countries/85/ongoing-activities/emergencies"
+      ]
+    },
+    "croixrouge-rdc.org": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.croixrouge-rdc.org/"
       ],
-      "checked": "2026-12-28T07:16:48.239Z"
+      "checked": "2026-12-28T19:33:55.761Z"
+    },
+    "local4:gdacs-flood-fl-1104311:wck.org/relief/paraguay-floods": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Paraguay\"",
+      "chain": [
+        "https://wck.org/relief/paraguay-floods/"
+      ],
+      "place": "Paraguay",
+      "name": "WCK",
+      "title": "WCK Responds to El Niño Floods in Paraguay | WCK",
+      "checked": "2026-12-28T19:33:55.761Z"
+    },
+    "go.ifrc.org/emergencies/7977/operation-strategy": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ],
+      "checked": "2026-12-28T19:33:55.761Z"
+    },
+    "pmi.or.id/donation/monetary/donate-now": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/donation/monetary/donate-now"
+      ],
+      "blocked": true,
+      "checked": "2026-12-28T19:33:55.761Z"
     }
   }
 }
