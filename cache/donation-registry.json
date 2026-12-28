@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27T22:49:01.388Z",
+  "updated": "2026-12-28T07:16:48.239Z",
   "fetched": {
-    "societies": "2026-12-27T22:49:01.388Z",
-    "uncr": "2026-12-27T22:49:01.388Z"
+    "societies": "2026-12-28T07:16:48.239Z",
+    "uncr": "2026-12-28T07:16:48.239Z"
   },
   "societies": {
     "AF": {
@@ -2459,15 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la": {
-      "ok": true,
-      "reason": "donation word \"donac*\"",
-      "checked": "2026-12-21T00:01:26.309Z",
-      "chain": [
-        "https://unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la",
-        "https://www.unicef.org/paraguay/comunicados-prensa/diego-gomez-se-compromete-con-la-infancia-paraguaya-y-apoya-unicef-en-la"
-      ]
-    },
     "drk.de/en/home/international-aid/where-we-work/grc-international-relief-in-europe": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2640,45 +2631,61 @@
     "help.unicef.org/lac/paraguay/emergencias": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-27T22:49:01.388Z",
       "chain": [
         "https://help.unicef.org/lac/paraguay/emergencias"
       ],
-      "blocked": true,
-      "checked": "2026-12-27T22:49:01.388Z"
+      "blocked": true
     },
     "cruzrojaboliviana.org.bo": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-27T22:49:01.388Z",
       "chain": [
         "https://cruzrojaboliviana.org.bo/"
       ],
-      "blocked": true,
-      "checked": "2026-12-27T22:49:01.388Z"
+      "blocked": true
     },
     "local4:gdacs-drought-dr-1027450:adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis": {
       "ok": false,
       "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "checked": "2026-12-27T22:49:01.388Z",
       "chain": [
         "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/"
-      ],
-      "checked": "2026-12-27T22:49:01.388Z"
+      ]
     },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
+      "checked": "2026-12-27T22:49:01.388Z",
       "chain": [
         "https://honduras.un.org/es"
-      ],
-      "checked": "2026-12-27T22:49:01.388Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-27T22:49:01.388Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
-      "blocked": true,
-      "checked": "2026-12-27T22:49:01.388Z"
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
+      "ok": false,
+      "reason": "a news article",
+      "chain": [
+        "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
+      ],
+      "checked": "2026-12-28T07:16:48.239Z"
+    },
+    "go.ifrc.org/countries/85/ongoing-activities/emergencies": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/countries/85/ongoing-activities/emergencies"
+      ],
+      "checked": "2026-12-28T07:16:48.239Z"
     }
   }
 }
