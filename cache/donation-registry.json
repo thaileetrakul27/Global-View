@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T13:07:59.146Z",
+  "updated": "2026-12-29T21:39:51.965Z",
   "fetched": {
-    "societies": "2026-12-29T13:07:59.146Z",
-    "uncr": "2026-12-29T13:07:59.146Z"
+    "societies": "2026-12-29T21:39:51.965Z",
+    "uncr": "2026-12-29T21:39:51.965Z"
   },
   "societies": {
     "AF": {
@@ -2459,16 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "redcross.org.cn": {
-      "ok": true,
-      "reason": "donation word \"捐\"",
-      "checked": "2026-12-22T16:18:59.352Z",
-      "chain": [
-        "https://www.redcross.org.cn/",
-        "https://www.redcross.org.cn/login",
-        "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
-      ]
-    },
     "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Nepal\"",
@@ -2587,14 +2577,6 @@
         "https://honduras.un.org/es"
       ]
     },
-    "croixrouge-rdc.org": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-28T19:33:55.761Z",
-      "chain": [
-        "https://www.croixrouge-rdc.org/"
-      ]
-    },
     "local4:gdacs-flood-fl-1104311:wck.org/relief/paraguay-floods": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Paraguay\"",
@@ -2605,23 +2587,6 @@
       "place": "Paraguay",
       "name": "WCK",
       "title": "WCK Responds to El Niño Floods in Paraguay | WCK"
-    },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-28T19:33:55.761Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ]
-    },
-    "pmi.or.id/donation/monetary/donate-now": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-28T19:33:55.761Z",
-      "chain": [
-        "https://www.pmi.or.id/donation/monetary/donate-now"
-      ],
-      "blocked": true
     },
     "local4:gdacs-drought-dr-1027450:adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis": {
       "ok": false,
@@ -2643,18 +2608,61 @@
     "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
       "ok": false,
       "reason": "a news article",
+      "checked": "2026-12-29T13:07:59.146Z",
       "chain": [
         "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
-      ],
-      "checked": "2026-12-29T13:07:59.146Z"
+      ]
     },
     "go.ifrc.org/countries/85/ongoing-activities/emergencies": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-29T13:07:59.146Z",
       "chain": [
         "https://go.ifrc.org/countries/85/ongoing-activities/emergencies"
+      ]
+    },
+    "croixrouge-rdc.org": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.croixrouge-rdc.org/"
       ],
-      "checked": "2026-12-29T13:07:59.146Z"
+      "checked": "2026-12-29T21:39:51.965Z"
+    },
+    "indianredcross.org/ircs/donatenow": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://www.indianredcross.org/ircs/donatenow/"
+      ],
+      "checked": "2026-12-29T21:39:51.965Z"
+    },
+    "go.ifrc.org/emergencies/7977/operation-strategy": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/7977/operation-strategy"
+      ],
+      "checked": "2026-12-29T21:39:51.965Z"
+    },
+    "redcross.org.cn": {
+      "ok": true,
+      "reason": "donation word \"捐\"",
+      "chain": [
+        "https://www.redcross.org.cn/",
+        "https://www.redcross.org.cn/login",
+        "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
+      ],
+      "checked": "2026-12-29T21:39:51.965Z"
+    },
+    "pmi.or.id/donation/monetary/donate-now": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/donation/monetary/donate-now"
+      ],
+      "blocked": true,
+      "checked": "2026-12-29T21:39:51.965Z"
     }
   }
 }
