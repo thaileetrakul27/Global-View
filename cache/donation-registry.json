@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T19:33:55.761Z",
+  "updated": "2026-12-29T03:23:43.108Z",
   "fetched": {
-    "societies": "2026-12-28T19:33:55.761Z",
-    "uncr": "2026-12-28T19:33:55.761Z"
+    "societies": "2026-12-29T03:23:43.108Z",
+    "uncr": "2026-12-29T03:23:43.108Z"
   },
   "societies": {
     "AF": {
@@ -2459,14 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "drk.de/en/home/international-aid/where-we-work/grc-international-relief-in-europe": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-21T23:27:07.774Z",
-      "chain": [
-        "https://www.drk.de/en/home/international-aid/where-we-work/grc-international-relief-in-europe/"
-      ]
-    },
     "redcross.org.cn": {
       "ok": true,
       "reason": "donation word \"捐\"",
@@ -2587,32 +2579,6 @@
         "https://www.kizilay.org.tr/"
       ]
     },
-    "help.unicef.org/lac/paraguay/emergencias": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-27T22:49:01.388Z",
-      "chain": [
-        "https://help.unicef.org/lac/paraguay/emergencias"
-      ],
-      "blocked": true
-    },
-    "cruzrojaboliviana.org.bo": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-27T22:49:01.388Z",
-      "chain": [
-        "https://cruzrojaboliviana.org.bo/"
-      ],
-      "blocked": true
-    },
-    "local4:gdacs-drought-dr-1027450:adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis": {
-      "ok": false,
-      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
-      "checked": "2026-12-27T22:49:01.388Z",
-      "chain": [
-        "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/"
-      ]
-    },
     "honduras.un.org/es": {
       "ok": true,
       "reason": "donation word \"donac*\"",
@@ -2620,15 +2586,6 @@
       "chain": [
         "https://honduras.un.org/es"
       ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-27T22:49:01.388Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
     },
     "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
       "ok": false,
@@ -2649,38 +2606,55 @@
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-28T19:33:55.761Z",
       "chain": [
         "https://www.croixrouge-rdc.org/"
-      ],
-      "checked": "2026-12-28T19:33:55.761Z"
+      ]
     },
     "local4:gdacs-flood-fl-1104311:wck.org/relief/paraguay-floods": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Paraguay\"",
+      "checked": "2026-12-28T19:33:55.761Z",
       "chain": [
         "https://wck.org/relief/paraguay-floods/"
       ],
       "place": "Paraguay",
       "name": "WCK",
-      "title": "WCK Responds to El Niño Floods in Paraguay | WCK",
-      "checked": "2026-12-28T19:33:55.761Z"
+      "title": "WCK Responds to El Niño Floods in Paraguay | WCK"
     },
     "go.ifrc.org/emergencies/7977/operation-strategy": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-28T19:33:55.761Z",
       "chain": [
         "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ],
-      "checked": "2026-12-28T19:33:55.761Z"
+      ]
     },
     "pmi.or.id/donation/monetary/donate-now": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-28T19:33:55.761Z",
       "chain": [
         "https://www.pmi.or.id/donation/monetary/donate-now"
       ],
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1027450:adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis": {
+      "ok": false,
+      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
+      "chain": [
+        "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/"
+      ],
+      "checked": "2026-12-29T03:23:43.108Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
       "blocked": true,
-      "checked": "2026-12-28T19:33:55.761Z"
+      "checked": "2026-12-29T03:23:43.108Z"
     }
   }
 }
