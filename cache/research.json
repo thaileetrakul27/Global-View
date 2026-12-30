@@ -54,7 +54,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-30T03:08:37.281Z",
+    "seen": "2026-12-30T12:20:41.477Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
@@ -190,153 +190,116 @@
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1018545": {
-    "at": "2026-12-28T07:16:48.239Z",
-    "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A drought in South-East Asia began on 21 March 2026. The latest dated reports found are about Indonesia, where the drought is still ongoing. BMKG said in mid-October that about 76% of the country was still in the dry season. The notes do not give a full status for the other countries in the region.",
-    "ongoing": true,
-    "places": [],
-    "figures": [],
-    "donation": [
-      {
-        "url": "https://go.ifrc.org/emergencies/7977/operation-strategy",
-        "org": "IFRC (GO platform) with Indonesian Red Cross (PMI)",
-        "kind": "society",
-        "note": "Operation page for Indonesia drought DREF MDRID030; funding listed as fully covered.",
-        "specific": true
-      },
-      {
-        "url": "https://go.ifrc.org/countries/85/ongoing-activities/emergencies",
-        "org": "IFRC GO",
-        "kind": "society",
-        "note": "Indonesia active operations list showing MDRID030 funding status; reference, not a donation page.",
-        "specific": false
-      }
-    ],
-    "sources": [
-      {
-        "name": "jawawa.id",
-        "url": "https://jawawa.id/newsitem/severe-drought-threatens-indonesia-in-october-2026-bmkg-identifies-22-provinces-1791802233",
-        "title": "Severe Drought Threatens Indonesia in October 2026, BMKG Identifies 22 Provinces - jawawa"
-      }
-    ],
-    "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-30T03:08:37.281Z",
-    "donationSearched": "2026-12-28T07:16:48.239Z",
-    "directSearched": "2026-12-28T07:16:48.239Z",
-    "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P",
-        "org": "NU Peduli Pemalang (NU Care-LAZISNU)",
-        "kind": "local",
-        "note": "Clean-water deliveries to drought-hit villages in Pemalang, Central Java.",
-        "title": "NU Peduli Pemalang Galang Donasi Air Bersih untuk Warga Terdampak Kekeringan",
-        "published": "2026-08-02T07:16:48.239Z"
-      },
-      {
-        "url": "https://pcnucilacap.com/atasi-krisis-air-nu-care-cilacap-salurkan-air-bersih-bagi-warga-terdampak-kekeringan/",
-        "org": "NU Care-LAZISNU Kabupaten Cilacap",
-        "kind": "local",
-        "note": "Water tanker drops to drought-affected districts in Cilacap, Central Java.",
-        "title": "Atasi Krisis Air, NU Care Cilacap Salurkan Air Bersih Bagi Warga Terdampak Kekeringan",
-        "published": "2026-08-07T07:16:48.239Z"
-      }
-    ]
-  },
-  "gdacs-drought-dr-1023877": {
-    "at": "2026-12-28T07:16:48.239Z",
+    "at": "2026-12-30T12:20:41.477Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A drought in northern South America and the Panama Isthmus, linked to a strong El Niño, started on 21 April 2026 and is ongoing. In Bolivia, the president reported 13 deaths from heat over three days. PAHO reports 114,048 families affected in Bolivia. Panama recorded its driest November on record, Gatún Lake has fallen, and the canal draft limit is cut to 49 ft from 27 December. The sources give no end date.",
+    "summary": "A prolonged dry-season drought is affecting Indonesia, which began on 21 March 2026. An ANTARA report says 556 ZOM, or 61.91% of Indonesia's land area, remained under a prolonged dry season; its exact date is unconfirmed. Sources give no end date. Reported impacts include water shortages in Central Kalimantan and a 131-day rainless spell in Bantul. Other countries in the feed mostly have forecasts only.",
     "ongoing": true,
     "places": [
       {
-        "name": "Bermejo",
-        "admin": "Tarija",
-        "country": "BO",
-        "kind": "town",
-        "impact": "heat deaths"
-      },
-      {
-        "name": "Villa Montes",
-        "admin": "Tarija",
-        "country": "BO",
-        "kind": "town",
-        "impact": "heat deaths"
-      },
-      {
-        "name": "Gatún Lake",
-        "admin": "Canal Zone",
-        "country": "PA",
-        "kind": "site",
-        "impact": "water level fell 0.8 ft from peak"
-      },
-      {
-        "name": "La Guajira",
-        "country": "CO",
+        "name": "Banten",
+        "country": "ID",
         "kind": "region",
-        "impact": "most substantial El Niño food insecurity impact"
+        "impact": "PMI emergency water relief, water tankers"
       },
       {
-        "name": "Orinoco basin",
-        "country": "VE",
+        "name": "Central Kalimantan",
+        "country": "ID",
         "kind": "region",
-        "impact": "exceptional water deficits"
+        "impact": "Barito River dried; residents buy water"
+      },
+      {
+        "name": "Bantul",
+        "admin": "Yogyakarta",
+        "country": "ID",
+        "kind": "district",
+        "impact": "131 days without rain"
+      },
+      {
+        "name": "West Kalimantan",
+        "country": "ID",
+        "kind": "region",
+        "impact": "PMI plans 20,000 protective masks"
       }
     ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "13 people",
-        "sourceName": "freemalaysiatoday.com",
-        "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/27/13-dead-in-bolivia-in-el-nino-linked-heat-wave"
-      },
-      {
-        "label": "Families affected",
-        "value": "114,048 families",
-        "sourceName": "reliefweb.int",
-        "sourceUrl": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-19-december-2026"
-      }
-    ],
+    "figures": [],
     "donation": [],
     "sources": [
       {
-        "name": "freemalaysiatoday.com",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/13-dead-in-bolivia-in-el-nino-linked-heat-wave",
-        "title": "13 dead in Bolivia in El Nino-linked heat wave"
+        "name": "kupang.antaranews.com",
+        "url": "https://kupang.antaranews.com/berita/200268/bmkg-98-zona-iklim-basah-terkena-dampak-kekeringan-akibat-el-nino-kuat",
+        "title": "BMKG: 98 zona iklim basah terkena dampak kekeringan akibat El Nino kuat - ANTARA News Kupang, Nusa Tenggara Timur - ANTARA News Nusa Tenggara Timur - Berita…"
       },
       {
-        "name": "publications.jrc.ec.europa.eu",
-        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
-        "title": "Drought in the Intertropical Americas October 2026"
+        "name": "voi.id",
+        "url": "https://voi.id/en/news/562211",
+        "title": "BMKG: 2026 Dry Season Will Be Drier and Longer"
       },
       {
-        "name": "euronews.com",
-        "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-        "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods"
+        "name": "preparecenter.org",
+        "url": "https://preparecenter.org/wp-content/uploads/2026/08/El_Nino_Briefing_IFRC_AP.pdf",
+        "title": "1 IFRC network: saving and changing lives around the world #CountOnUs El Niño"
       },
       {
-        "name": "unocha.org",
-        "url": "https://www.unocha.org/publications/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
-        "title": "Latin America and the Caribbean: El Niño - Southern Oscillation (ENSO) Regional Analysis - As of November 2026"
+        "name": "climatecentre.org",
+        "url": "https://www.climatecentre.org/18047/study-climate-change-and-el-nino-combine-to-intensify-indonesian-fire-weather/",
+        "title": "Study: Climate change and El Niño combine to intensify Indonesian fire weather"
       },
       {
-        "name": "container-mag.com",
-        "url": "https://container-mag.com/article/panama-canal-cuts-neopanamax-draught-to-49-ft-from-27-decemb-dg96e20v",
-        "title": "Panama Canal cuts Neopanamax draught to 49 ft from 27 December after record-dry November"
+        "name": "globalimpact.earth",
+        "url": "https://globalimpact.earth/problem/indonesia-drought-and-water-stress-crisis",
+        "title": "Indonesia Drought and Water Stress Crisis..."
       },
       {
-        "name": "fews.net",
-        "url": "https://fews.net/global/special-report/october-2026",
-        "title": "2026-2027 El Niño food security impacts"
+        "name": "streamlinefeed.co.ke",
+        "url": "https://streamlinefeed.co.ke/news/strong-el-nino-triggers-extreme-drought-across-98-year-round-wet-zones-in-indonesia",
+        "title": "Strong El Nino Triggers Extreme Drought Across 98 Year-Round Wet Zones in Indonesia"
       }
     ],
+    "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
+    "direct": [
+      {
+        "url": "https://digital.dompetdhuafa.org/donasi/patunganairbersih",
+        "org": "Dompet Dhuafa",
+        "kind": "local",
+        "note": "Pooled donations to truck clean water into drought-hit areas of Indonesia.",
+        "title": "Air Bersih untuk Mereka yang Terdampak Kekeringan"
+      },
+      {
+        "url": "https://digital.dompetdhuafa.org/donasi/airbersih",
+        "org": "Dompet Dhuafa",
+        "kind": "local",
+        "note": "Funds delivering water to drought-affected points across Indonesia.",
+        "title": "Bantu Kirimkan Air untuk Wilayah Kekeringan 1000 Titik di Indonesia"
+      },
+      {
+        "url": "https://digital.dompetdhuafa.org/donasi/airuntukkehidupan",
+        "org": "Dompet Dhuafa",
+        "kind": "local",
+        "note": "Funds water deliveries and clean-water facilities in drought-prone Indonesian areas.",
+        "title": "Alirkan Air Untuk Wilayah Kekeringan di Indonesia"
+      }
+    ],
+    "donationSearched": "2026-12-30T12:20:41.477Z",
+    "directSearched": "2026-12-30T12:20:41.477Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T12:20:41.477Z"
+  },
+  "gdacs-drought-dr-1023877": {
+    "at": "2026-12-30T12:20:41.477Z",
+    "model": "claude-haiku-5-5",
+    "searches": 2,
+    "summary": "",
+    "ongoing": true,
+    "places": [],
+    "figures": [],
+    "donation": [],
+    "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-30T03:08:37.281Z",
-    "donationSearched": "2026-12-28T07:16:48.239Z",
-    "directSearched": "2026-12-28T07:16:48.239Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-30T12:20:41.477Z",
+    "directSearched": "2026-12-30T12:20:41.477Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T12:20:41.477Z"
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-27T22:49:01.388Z",
@@ -492,7 +455,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-30T03:08:37.281Z",
+    "seen": "2026-12-30T12:20:41.477Z",
     "donationSearched": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-27T22:49:01.388Z",
     "directSearchVersion": 2
@@ -667,6 +630,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
+    "seen": "2026-12-30T12:20:41.477Z",
+    "donationSearched": "2026-12-30T03:08:37.281Z",
+    "directSearched": "2026-12-30T03:08:37.281Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
@@ -676,11 +643,7 @@
         "title": "Donate to East Africa Emergency Appeal",
         "published": "2026-12-11T03:08:37.281Z"
       }
-    ],
-    "donationSearched": "2026-12-30T03:08:37.281Z",
-    "directSearched": "2026-12-30T03:08:37.281Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T03:08:37.281Z"
+    ]
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-27T09:19:45.353Z",
@@ -781,7 +744,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-30T03:08:37.281Z",
+    "seen": "2026-12-30T12:20:41.477Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
@@ -849,7 +812,7 @@
       }
     ],
     "membersHash": "gdacs|CN#1916d2c1",
-    "seen": "2026-12-30T03:08:37.281Z",
+    "seen": "2026-12-30T12:20:41.477Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
@@ -1057,7 +1020,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-29T13:07:59.146Z",
+    "seen": "2026-12-30T12:20:41.477Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2,
@@ -2955,7 +2918,7 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-30T03:08:37.281Z",
+    "seen": "2026-12-30T12:20:41.477Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2

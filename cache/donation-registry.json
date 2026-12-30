@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T03:08:37.281Z",
+  "updated": "2026-12-30T12:20:41.477Z",
   "fetched": {
-    "societies": "2026-12-30T03:08:37.281Z",
-    "uncr": "2026-12-30T03:08:37.281Z"
+    "societies": "2026-12-30T12:20:41.477Z",
+    "uncr": "2026-12-30T12:20:41.477Z"
   },
   "societies": {
     "AF": {
@@ -2459,39 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "local4:ifrc-flood-8073:oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-12-23T11:59:08.672Z",
-      "chain": [
-        "https://www.oxfam.org.uk/oxfam-in-action/current-emergencies/nepal-floods/"
-      ],
-      "place": "Nepal",
-      "name": "Oxfam GB",
-      "title": "Oxfam GB | Nepal Floods Appeal"
-    },
-    "local4:ifrc-flood-8073:childrenofadam.org/all-appeals/nepal-emergency": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-12-23T11:59:08.672Z",
-      "chain": [
-        "https://childrenofadam.org/all-appeals/nepal-emergency/"
-      ],
-      "place": "Nepal",
-      "name": "Children of Adam",
-      "title": "Nepal Flood Appeal 2026 | Donate Now | Children of Adam"
-    },
-    "local4:ifrc-flood-8073:arcfornepal.org/nepal-flood-relief": {
-      "ok": true,
-      "reason": "donation word \"donat*\", names \"Nepal\"",
-      "checked": "2026-12-23T11:59:08.672Z",
-      "chain": [
-        "https://arcfornepal.org/nepal-flood-relief"
-      ],
-      "place": "Nepal",
-      "name": "ARC for Nepal",
-      "title": "Emergency Flood Relief Fund for Nepal &mdash; ARC for Nepal"
-    },
     "member.redcrosseth.org/donate": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2588,23 +2555,6 @@
       "name": "WCK",
       "title": "WCK Responds to El Niño Floods in Paraguay | WCK"
     },
-    "local4:gdacs-drought-dr-1027450:adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis": {
-      "ok": false,
-      "reason": "its title, heading and address name neither the disaster's hazard nor a place of its title",
-      "checked": "2026-12-29T03:23:43.108Z",
-      "chain": [
-        "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/"
-      ]
-    },
-    "pmi.or.id": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-29T03:23:43.108Z",
-      "chain": [
-        "https://www.pmi.or.id/"
-      ],
-      "blocked": true
-    },
     "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
       "ok": false,
       "reason": "a news article",
@@ -2667,27 +2617,66 @@
     "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
       "ok": false,
       "reason": "HTTP 403",
+      "checked": "2026-12-30T03:08:37.281Z",
       "chain": [
         "https://islamic-relief.org/emergency-response/east-africa-emergency/"
-      ],
-      "checked": "2026-12-30T03:08:37.281Z"
+      ]
     },
     "redcross.or.ke/drought-emergency-2026": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-30T03:08:37.281Z",
       "chain": [
         "https://redcross.or.ke/drought-emergency-2026/"
-      ],
-      "checked": "2026-12-30T03:08:37.281Z"
+      ]
     },
     "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-30T03:08:37.281Z",
       "chain": [
         "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
       ],
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/patunganairbersih": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://digital.dompetdhuafa.org/donasi/patunganairbersih"
+      ],
+      "place": "Indonesia",
+      "name": "dompet-dhuafa",
+      "title": "Air Bersih untuk Mereka yang Terdampak Kekeringan",
+      "checked": "2026-12-30T12:20:41.477Z"
+    },
+    "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/airbersih": {
+      "ok": true,
+      "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "chain": [
+        "https://digital.dompetdhuafa.org/donasi/airbersih"
+      ],
+      "place": "Indonesia",
+      "name": "dompet-dhuafa",
+      "title": "Bantu Kirimkan Air untuk Wilayah Kekeringan 1000 Titik di Indonesia",
+      "checked": "2026-12-30T12:20:41.477Z"
+    },
+    "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/airuntukkehidupan": {
+      "ok": false,
+      "reason": "an earlier disaster's page (2023)",
+      "chain": [
+        "https://digital.dompetdhuafa.org/donasi/airuntukkehidupan"
+      ],
+      "checked": "2026-12-30T12:20:41.477Z"
+    },
+    "pmi.or.id": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.pmi.or.id/"
+      ],
       "blocked": true,
-      "checked": "2026-12-30T03:08:37.281Z"
+      "checked": "2026-12-30T12:20:41.477Z"
     }
   }
 }
