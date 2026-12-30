@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T21:39:51.965Z",
+  "updated": "2026-12-30T03:08:37.281Z",
   "fetched": {
-    "societies": "2026-12-29T21:39:51.965Z",
-    "uncr": "2026-12-29T21:39:51.965Z"
+    "societies": "2026-12-30T03:08:37.281Z",
+    "uncr": "2026-12-30T03:08:37.281Z"
   },
   "societies": {
     "AF": {
@@ -2624,45 +2624,70 @@
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-29T21:39:51.965Z",
       "chain": [
         "https://www.croixrouge-rdc.org/"
-      ],
-      "checked": "2026-12-29T21:39:51.965Z"
+      ]
     },
     "indianredcross.org/ircs/donatenow": {
       "ok": true,
       "reason": "donation word \"donat*\"",
+      "checked": "2026-12-29T21:39:51.965Z",
       "chain": [
         "https://www.indianredcross.org/ircs/donatenow/"
-      ],
-      "checked": "2026-12-29T21:39:51.965Z"
+      ]
     },
     "go.ifrc.org/emergencies/7977/operation-strategy": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2026-12-29T21:39:51.965Z",
       "chain": [
         "https://go.ifrc.org/emergencies/7977/operation-strategy"
-      ],
-      "checked": "2026-12-29T21:39:51.965Z"
+      ]
     },
     "redcross.org.cn": {
       "ok": true,
       "reason": "donation word \"捐\"",
+      "checked": "2026-12-29T21:39:51.965Z",
       "chain": [
         "https://www.redcross.org.cn/",
         "https://www.redcross.org.cn/login",
         "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
-      ],
-      "checked": "2026-12-29T21:39:51.965Z"
+      ]
     },
     "pmi.or.id/donation/monetary/donate-now": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-29T21:39:51.965Z",
       "chain": [
         "https://www.pmi.or.id/donation/monetary/donate-now"
       ],
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
+      "ok": false,
+      "reason": "HTTP 403",
+      "chain": [
+        "https://islamic-relief.org/emergency-response/east-africa-emergency/"
+      ],
+      "checked": "2026-12-30T03:08:37.281Z"
+    },
+    "redcross.or.ke/drought-emergency-2026": {
+      "ok": true,
+      "reason": "donation word \"donat*\"",
+      "chain": [
+        "https://redcross.or.ke/drought-emergency-2026/"
+      ],
+      "checked": "2026-12-30T03:08:37.281Z"
+    },
+    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
+      ],
       "blocked": true,
-      "checked": "2026-12-29T21:39:51.965Z"
+      "checked": "2026-12-30T03:08:37.281Z"
     }
   }
 }

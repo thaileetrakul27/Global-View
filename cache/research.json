@@ -54,7 +54,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
@@ -221,7 +221,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-28T07:16:48.239Z",
     "directSearched": "2026-12-28T07:16:48.239Z",
     "directSearchVersion": 2,
@@ -333,7 +333,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-28T07:16:48.239Z",
     "directSearched": "2026-12-28T07:16:48.239Z",
     "directSearchVersion": 2
@@ -492,64 +492,195 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-27T22:49:01.388Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-27T22:49:01.388Z",
+    "at": "2026-12-30T03:08:37.281Z",
     "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "",
-    "ongoing": false,
-    "places": [],
-    "figures": [],
-    "donation": [],
+    "searches": 3,
+    "summary": "Drought in East Africa and the Central Sahel began on 21 May 2026 and remains ongoing as of late December 2026. Ethiopia reports about 6 million people affected, with more than 90 woredas hit and over 250,000 hectares of cropland damaged. In Kenya, up to four million people may need emergency food aid by June 2027. Drought impacts in South Sudan persist after a poor 2026 season. The sources give no end date.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Amhara",
+        "country": "ET",
+        "kind": "region",
+        "impact": "Affected by drought"
+      },
+      {
+        "name": "Oromia",
+        "country": "ET",
+        "kind": "region",
+        "impact": "Affected by drought"
+      },
+      {
+        "name": "Tigray",
+        "country": "ET",
+        "kind": "region",
+        "impact": "Affected by drought"
+      },
+      {
+        "name": "South Ethiopia",
+        "country": "ET",
+        "kind": "region",
+        "impact": "Affected by drought"
+      },
+      {
+        "name": "Afar",
+        "country": "ET",
+        "kind": "region",
+        "impact": "Affected by drought"
+      },
+      {
+        "name": "Sidama",
+        "country": "ET",
+        "kind": "region",
+        "impact": "Affected by drought"
+      },
+      {
+        "name": "Turkana",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "Mandera",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "Samburu",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "Garissa",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "Isiolo",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "Marsabit",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "West Pokot",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      },
+      {
+        "name": "Baringo",
+        "country": "KE",
+        "kind": "district",
+        "impact": "Highest-severity drought county"
+      }
+    ],
+    "figures": [
+      {
+        "label": "People affected by drought (Ethiopia)",
+        "value": "approximately 6 million",
+        "sourceName": "allafrica.com",
+        "sourceUrl": "https://allafrica.com/stories/202612110081.html"
+      },
+      {
+        "label": "Cropland damaged (Ethiopia)",
+        "value": "more than 250,000 hectares",
+        "sourceName": "riotimesonline.com",
+        "sourceUrl": "https://www.riotimesonline.com/ethiopia-drought-250000-hectares-2026/"
+      },
+      {
+        "label": "High acute food insecurity (Kenya)",
+        "value": "3.3 million people",
+        "sourceName": "care.org",
+        "sourceUrl": "https://www.care.org/media-and-press/as-drought-tightens-its-grip-on-northern-kenya-a-new-ipc-report-confirms-the-crisis-is-getting-significantly-worse/"
+      },
+      {
+        "label": "Humanitarian assistance need (Kenya…",
+        "value": "1.76 million",
+        "sourceName": "care.org",
+        "sourceUrl": "https://www.care.org/media-and-press/as-drought-tightens-its-grip-on-northern-kenya-a-new-ipc-report-confirms-the-crisis-is-getting-significantly-worse/"
+      },
+      {
+        "label": "Projected food aid need by June 2027…",
+        "value": "3.5–3.99 million people",
+        "sourceName": "saccoreview.co.ke",
+        "sourceUrl": "https://saccoreview.co.ke/hunger-looms-for-nearly-four-million-kenyans-after-poor-rains/"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://donations.redcross.or.ke/home",
+        "org": "Kenya Red Cross Society",
+        "kind": "society",
+        "note": "Kenya Red Cross donation home page; drought emergency appeal listed under El-Nino 2026.",
+        "specific": true
+      },
+      {
+        "url": "https://redcross.or.ke/drought-emergency-2026/",
+        "org": "Kenya Red Cross Society",
+        "kind": "society",
+        "note": "Drought Crisis 2026 donation page for Kenyan families facing food, water and malnutrition needs.",
+        "specific": true
+      },
+      {
+        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "Ethiopia complex emergency appeal MDRET042 covering drought, floods, insecurity and disease; gifts go to Ethiopian Red Cross.",
+        "specific": false
+      }
+    ],
     "sources": [
       {
-        "name": "en.wikipedia.org",
-        "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
-        "title": "2026 Kinshasa floods"
-      },
-      {
-        "name": "citizen.digital",
-        "url": "https://citizen.digital/article/kinshasa-floods-leave-at-least-115-dead-n396156",
-        "title": "Kinshasa floods leave at least 115 dead"
-      },
-      {
-        "name": "ifrc.org",
-        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
-        "title": "Ethiopia: Complex Emergency 2026"
+        "name": "saccoreview.co.ke",
+        "url": "https://saccoreview.co.ke/hunger-looms-for-nearly-four-million-kenyans-after-poor-rains/",
+        "title": "Hunger looms for nearly four million Kenyans after poor rains"
       },
       {
         "name": "allafrica.com",
         "url": "https://allafrica.com/stories/202612110081.html",
         "title": "Ethiopia: Six Million Ethiopians Affected By Drought, More Than 9.1 Million Face Overlapping Humanitarian Risks - IFRC - allAfrica.com"
+      },
+      {
+        "name": "welthungerhilfe.org",
+        "url": "https://www.welthungerhilfe.org/fileadmin/pictures/publications/en/fact-sheets/topics/2026-november-el-nino-potential-implications-briefing-whh.pdf",
+        "title": "This briefing synthesizes the latest available seasonal, sub-seasonal and"
+      },
+      {
+        "name": "care.org",
+        "url": "https://www.care.org/media-and-press/as-drought-tightens-its-grip-on-northern-kenya-a-new-ipc-report-confirms-the-crisis-is-getting-significantly-worse/",
+        "title": "As drought tightens its grip on northern Kenya, a new IPC report confirms the crisis is getting significantly worse - CARE"
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-29T21:39:51.965Z",
-    "donationSearched": "2026-12-27T22:49:01.388Z",
-    "directSearched": "2026-12-27T22:49:01.388Z",
-    "directSearchVersion": 2,
     "direct": [
       {
-        "url": "https://www.globalgiving.org/projects/feed-families-facing-hunger-in-ugandas-karamoja/donate/",
-        "org": "The Girl Child Foundation Uganda (via GlobalGiving)",
-        "kind": "globalgiving",
-        "note": "Emergency food and nutrition for drought-hit households in Karamoja, Uganda.",
-        "title": "Donate to Help Feed Families Facing Hunger in Karamoja - GlobalGiving"
-      },
-      {
-        "url": "https://adrauganda.org/adra-uganda-team-deploys-across-various-camp-meeting-venues-of-sda-church-to-raise-support-for-karamoja-crisis/",
-        "org": "ADRA Uganda",
+        "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
+        "org": "Islamic Relief",
         "kind": "local",
-        "note": "Buying and distributing life-saving food for vulnerable households in Karamoja.",
-        "title": "ADRA Uganda Team Deploys Across various camp-meeting venues of SDA church to Raise Support for Karamoja Crisis",
-        "published": "2026-08-26T22:49:01.388Z"
+        "note": "Food, clean water and family support for East Africa drought, Ethiopia and Kenya.",
+        "title": "Donate to East Africa Emergency Appeal",
+        "published": "2026-12-11T03:08:37.281Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-30T03:08:37.281Z",
+    "directSearched": "2026-12-30T03:08:37.281Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T03:08:37.281Z"
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-27T09:19:45.353Z",
@@ -650,7 +781,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
@@ -718,7 +849,7 @@
       }
     ],
     "membersHash": "gdacs|CN#1916d2c1",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
@@ -1289,10 +1420,10 @@
       }
     ],
     "membersHash": "gdacs,news|CD#6d0dee2f",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-29T21:39:51.965Z",
     "directSearched": "2026-12-29T21:39:51.965Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-29T21:39:51.965Z"
+    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -2261,10 +2392,10 @@
       }
     ],
     "membersHash": "news|IN#0fe52ea4",
+    "seen": "2026-12-29T21:39:51.965Z",
     "donationSearched": "2026-12-29T21:39:51.965Z",
     "directSearched": "2026-12-29T21:39:51.965Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-29T21:39:51.965Z"
+    "directSearchVersion": 2
   },
   "news-landslide-landslide-pe-7295100b02": {
     "at": "2026-12-26T02:45:38.154Z",
@@ -2824,7 +2955,7 @@
       }
     ],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-29T21:39:51.965Z",
+    "seen": "2026-12-30T03:08:37.281Z",
     "donationSearched": "2026-12-28T19:33:55.761Z",
     "directSearched": "2026-12-28T19:33:55.761Z",
     "directSearchVersion": 2
