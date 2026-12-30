@@ -1,63 +1,38 @@
 {
   "eonet-volcano-eonet-27010": {
-    "at": "2026-12-28T19:33:55.761Z",
+    "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Karangetang Volcano on Siau Island, North Sulawesi, Indonesia, is erupting. The alert feed gives a start of 8 Dec 2026, while Smithsonian lists 12 Jul 2026. Reports dated 27 and 28 Dec 2026 describe new eruptions, lava ejected 300–400 m above the north crater, and an ash column about 1,000 m high. The alert level is 2 on a five-level scale. The notes found no 2026 evacuations, damage or casualties.",
+    "searches": 3,
+    "summary": "Karangetang volcano on Siau Island, North Sulawesi, Indonesia, is erupting. The alert feed gives a start date of 8 December 2026, but sources do not confirm it, and a weekly report dates this activity to 12 July 2026. Eruptions continued on 27 and 28 December, with ash columns of about 800 to 1,000 m and incandescent lava ejected 300 to 400 m. The alert level remains Level 2 (Alert). The sources found no casualty or evacuation figures for the current eruption.",
     "ongoing": true,
     "places": [
       {
-        "name": "Karangetang",
-        "admin": "Sulawesi Utara",
+        "name": "Karangetang North Crater",
+        "admin": "North Sulawesi",
         "country": "ID",
         "kind": "site",
-        "impact": "Lava ejected 300–400 m; ash column about 1,000 m"
-      },
-      {
-        "name": "Siau Island",
-        "admin": "Sulawesi Utara",
-        "country": "ID",
-        "kind": "district",
-        "impact": "Residents told to watch for lava avalanches and lahars"
+        "impact": "Active eruption; lava ejected, ash plumes"
       }
     ],
     "figures": [],
-    "donation": [
-      {
-        "url": "https://www.pmi.or.id/donation/monetary/donate-now",
-        "org": "Palang Merah Indonesia (Indonesian Red Cross)",
-        "kind": "society",
-        "note": "General monetary donation page for PMI humanitarian work, including disaster response.",
-        "specific": false
-      }
-    ],
+    "donation": [],
     "sources": [
       {
-        "name": "manado.antaranews.com",
-        "url": "https://manado.antaranews.com/berita/330704/gunung-karangetang-kembali-erupsi-dengan-kolom-abu-1000-meter",
-        "title": "Gunung Karangetang kembali erupsi dengan kolom abu 1.000 meter - ANTARA News Sulawesi Utara"
-      },
-      {
         "name": "volcano.si.edu",
-        "url": "https://volcano.si.edu/reports_weekly.cfm",
+        "url": "https://volcano.si.edu/reports_daily.cfm?activitydate=2026-12-28",
         "title": "Global Volcanism Program"
       },
       {
-        "name": "volcanodiscovery.com",
-        "url": "https://www.volcanodiscovery.com/volcano-activity/news/458683/Volcanic-activity-worldwide-27-Dec-2026-Santiaguito-volcano-Fuego-Popocatepetl-Semeru-Sheveluc.html",
-        "title": "Volcanic activity worldwide 27 Dec 2026: Santiaguito volcano, Fuego, Popocatépetl, Semeru, Sheveluc..."
-      },
-      {
-        "name": "antaranews.com",
-        "url": "https://www.antaranews.com/berita/5940467/karangetang-kembali-erupsi-kolom-abu-teramati-1000-meter",
-        "title": "Karangetang kembali erupsi, kolom abu teramati 1.000 meter - ANTARA News"
+        "name": "beritaprioritas.com",
+        "url": "https://beritaprioritas.com/gunung-karangetang-erupsi-kolom-abu-1000-meter-2/",
+        "title": "Gunung Karangetang Erupsi Lagi, Kolom Abu Capai 1.000 Meter — BERITA PRIORITAS"
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-30T12:20:41.477Z",
-    "donationSearched": "2026-12-28T19:33:55.761Z",
-    "directSearched": "2026-12-28T19:33:55.761Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-30T20:04:56.261Z",
+    "directSearched": "2026-12-30T20:04:56.261Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T20:04:56.261Z"
   },
   "eonet-volcano-eonet-27068": {
     "at": "2026-12-28T19:33:55.761Z",
@@ -257,6 +232,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
+    "seen": "2026-12-30T20:04:56.261Z",
+    "donationSearched": "2026-12-30T12:20:41.477Z",
+    "directSearched": "2026-12-30T12:20:41.477Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://digital.dompetdhuafa.org/donasi/patunganairbersih",
@@ -279,11 +258,7 @@
         "note": "Funds water deliveries and clean-water facilities in drought-prone Indonesian areas.",
         "title": "Alirkan Air Untuk Wilayah Kekeringan di Indonesia"
       }
-    ],
-    "donationSearched": "2026-12-30T12:20:41.477Z",
-    "directSearched": "2026-12-30T12:20:41.477Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T12:20:41.477Z"
+    ]
   },
   "gdacs-drought-dr-1023877": {
     "at": "2026-12-30T12:20:41.477Z",
@@ -296,10 +271,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
+    "seen": "2026-12-30T20:04:56.261Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T12:20:41.477Z"
+    "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
     "at": "2026-12-27T22:49:01.388Z",
@@ -455,7 +430,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-30T12:20:41.477Z",
+    "seen": "2026-12-30T20:04:56.261Z",
     "donationSearched": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-27T22:49:01.388Z",
     "directSearchVersion": 2
@@ -630,7 +605,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-30T12:20:41.477Z",
+    "seen": "2026-12-30T20:04:56.261Z",
     "donationSearched": "2026-12-30T03:08:37.281Z",
     "directSearched": "2026-12-30T03:08:37.281Z",
     "directSearchVersion": 2,
@@ -679,10 +654,10 @@
     "membersHash": "gdacs,usgs|JP,RU#d9f728d1"
   },
   "gdacs-earthquake-eq-1583419": {
-    "at": "2026-12-28T19:33:55.761Z",
+    "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "An M5.8 earthquake struck near Erciş in Van province, eastern Turkey, on 19 December 2026 UTC (20 December local time). AFAD placed the main shock in Muradiye district. As of 21 December, AFAD reported 5 people injured, 558 people sheltered and 248 aftershocks, and damage assessments were still under way. No reports dated after 21 December were found.",
+    "summary": "A magnitude 5.8 earthquake struck near Erciş in Van Province, eastern Turkey, on 19 December 2026 (USGS, 21:36 UTC). Officials describe damaging quakes on 20 and 21 December centred on Muradiye. As of 23 December, 732 people had been given shelter and AFAD had placed life containers. Aftershocks continued, with 517 recorded by 22 December. No update was found after 23 December.",
     "ongoing": true,
     "places": [
       {
@@ -690,47 +665,46 @@
         "admin": "Van",
         "country": "TR",
         "kind": "district",
-        "impact": "Epicentre; schools closed for two days"
+        "impact": "Centre of damaging quakes on 20 and 21 Dec"
       },
       {
         "name": "Erciş",
         "admin": "Van",
         "country": "TR",
         "kind": "district",
-        "impact": "Residents spent night outside; hot soup distributed"
+        "impact": "Residents spent night outdoors; hot soup distributed"
       }
     ],
     "figures": [
       {
-        "label": "Deaths",
-        "value": "no deaths",
-        "sourceName": "tr.euronews.com",
-        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
+        "label": "People given shelter",
+        "value": "732 people",
+        "sourceName": "sozcu.com.tr",
+        "sourceUrl": "https://www.sozcu.com.tr/afad-van-deprem-bolgesindeki-son-durumu-acikladi-p393110"
       },
       {
-        "label": "Injured",
-        "value": "5",
-        "sourceName": "tr.euronews.com",
-        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
-      },
-      {
-        "label": "Sheltered",
-        "value": "558 people",
-        "sourceName": "tr.euronews.com",
-        "sourceUrl": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi"
+        "label": "Houses damaged",
+        "value": "669 houses moderately or heavily damaged",
+        "sourceName": "gazetebirlik.com",
+        "sourceUrl": "https://www.gazetebirlik.com/gundem/bakan-ciftci-vandaki-depremler-icin-190-milyon-lira-aktarildi/1132789"
       }
     ],
     "donation": [],
     "sources": [
       {
-        "name": "tr.euronews.com",
-        "url": "https://tr.euronews.com/2026/12/21/afad-vandaki-57-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi",
-        "title": "AFAD: Van'daki 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildi"
+        "name": "guvengazetesi.com.tr",
+        "url": "https://guvengazetesi.com.tr/vandaki-depremler-sonrasi-10-milyon-liralik-acil-yardim-odenegi/1002241/",
+        "title": "Van’daki depremler sonrası 10 milyon liralık acil yardım ödeneği"
       },
       {
-        "name": "aydinlik.com.tr",
-        "url": "https://www.aydinlik.com.tr/haber/erciste-deprem-nedeniyle-egitime-bir-gun-ara-604672",
-        "title": "Erciş'te deprem nedeniyle eğitime bir gün ara"
+        "name": "nefes.com.tr",
+        "url": "https://www.nefes.com.tr/bakan-ciftci-vana-aktarilan-deprem-odenegini-acikladi-172906",
+        "title": "Bakan Çiftçi Van'a aktarılan deprem ödeneğini açıkladı"
+      },
+      {
+        "name": "cnnturk.com",
+        "url": "https://cnnturk.com/turkiye/icisleri-bakani-ciftciden-van-depremi-aciklamasi-190-milyon-tl-kaynak-aktardik-3516315",
+        "title": "İçişleri Bakanı Çiftçi'den Van depremi açıklaması: 190 milyon TL kaynak aktardık - CNN TÜRK En Son Haberler"
       },
       {
         "name": "habergo.com.tr",
@@ -738,84 +712,37 @@
         "title": "Van Depremi Sonrası Türk Kızılay'dan Erciş'te Çorba Desteği - HaberGo"
       },
       {
-        "name": "kronos42.news",
-        "url": "https://kronos42.news/vanda-yer-sarsilmaya-devam-ediyor-248-deprem/",
-        "title": "Van'da 248 artçı deprem oldu: Okullar tatil edildi - Kronos Haber"
+        "name": "newswav.com",
+        "url": "https://newswav.com/article/5-8-magnitude-earthquake-strikes-eastern-turkiye-A2612_YazyZa",
+        "title": "5.8-magnitude earthquake strikes eastern Turkiye - Newswav"
+      },
+      {
+        "name": "aroundprague.cz",
+        "url": "https://aroundprague.cz/en/news/world/earthquake-today-magnitude-5-8-quake-hits-near-ercis-turkey-felt-in-yerevan",
+        "title": "Earthquake Today: Magnitude 5.8 Quake Hits Near Erciş, Turkey, Felt in Yerevan, Armenia"
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-30T12:20:41.477Z",
-    "donationSearched": "2026-12-28T19:33:55.761Z",
-    "directSearched": "2026-12-28T19:33:55.761Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-30T20:04:56.261Z",
+    "directSearched": "2026-12-30T20:04:56.261Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T20:04:56.261Z"
   },
   "gdacs-earthquake-eq-1584449": {
-    "at": "2026-12-28T19:33:55.761Z",
+    "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A magnitude 4.5 earthquake (China Earthquake Networks Center; USGS gave 5.1) struck Luxian County, Luzhou, Sichuan, China, on 26 December 2026 at 16:58 Beijing time, at 10 km depth. Luzhou's emergency management bureau reported no casualties, and local authorities were still verifying damage. Sichuan started a Level IV emergency response and sent a work team to the epicentre. The latest report found is dated 26 December; no reports from 27 to 28 December were found.",
+    "searches": 1,
+    "summary": "An earthquake of magnitude 5.1 at a depth of 10 km struck China on 26 December 2026, according to the GDACS automated alert feed, which gives coordinates 29.08 N, 105.64 E. The feed was last updated on 26 December 2026 at 10:02 UTC. No second source has confirmed the details, and no effects or damage have been confirmed.",
     "ongoing": true,
-    "places": [
-      {
-        "name": "Luxian County",
-        "admin": "Luzhou",
-        "country": "CN",
-        "kind": "district",
-        "impact": "Epicentre; no casualties reported"
-      },
-      {
-        "name": "Yibin",
-        "admin": "Sichuan",
-        "country": "CN",
-        "kind": "city",
-        "impact": "Felt; no damage reported"
-      },
-      {
-        "name": "Zunyi",
-        "admin": "Guizhou",
-        "country": "CN",
-        "kind": "city",
-        "impact": "Felt; no damage reported"
-      },
-      {
-        "name": "Chongqing",
-        "country": "CN",
-        "kind": "region",
-        "impact": "Felt; no damage reported"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "0",
-        "sourceName": "chinanews.com.cn",
-        "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755385.shtml"
-      },
-      {
-        "label": "Injured",
-        "value": "0",
-        "sourceName": "chinanews.com.cn",
-        "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-26/10755385.shtml"
-      }
-    ],
+    "places": [],
+    "figures": [],
     "donation": [],
-    "sources": [
-      {
-        "name": "chinanews.com.cn",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755385.shtml",
-        "title": "四川泸县发生4.5级地震 暂无人员伤亡-中新网"
-      },
-      {
-        "name": "earthquakelive.org",
-        "url": "https://earthquakelive.org/zh/earthquakes/m4.5-luzhou-sichuan-china-2026-cenc_CC.20261226170800.0/",
-        "title": "🔴 LIVE: 泸州发生M4.5级地震（2026年12月26日）"
-      }
-    ],
+    "sources": [],
     "membersHash": "gdacs|CN#1916d2c1",
-    "seen": "2026-12-30T12:20:41.477Z",
-    "donationSearched": "2026-12-28T19:33:55.761Z",
-    "directSearched": "2026-12-28T19:33:55.761Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-30T20:04:56.261Z",
+    "directSearched": "2026-12-30T20:04:56.261Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T20:04:56.261Z"
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-27T17:21:35.153Z",
@@ -942,98 +869,127 @@
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104311": {
-    "at": "2026-12-28T19:33:55.761Z",
+    "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Flooding along the Paraguay River, which began on 27 November 2026, was still ongoing on 28 December. The river reached 9.23 m at Asunción, up six centimetres in 24 hours, and forecasts expect further rises, possibly above 9.5 m. The president declared a nationwide climate catastrophe for 120 days on 23 December. The military coordinator reports 28 deaths since 8 December.",
+    "searches": 3,
+    "summary": "Flooding in Paraguay, which began on 27 November 2026, is ongoing. The Paraguay River reached 9.29 m in Asunción on 29 December, above its 1983 level. Reports give 31 deaths, and government figures from 27 December show 249,475 people affected. A preventive evacuation of Alberdi began on 26 December, and further rain was forecast on 30 December.",
     "ongoing": true,
     "places": [
       {
+        "name": "Alberdi",
+        "admin": "Ñeembucú",
+        "country": "PY",
+        "kind": "town",
+        "impact": "Preventive evacuation; about 1,800 moved out"
+      },
+      {
         "name": "Asunción",
-        "admin": "Capital District",
         "country": "PY",
         "kind": "city",
-        "impact": "River broke 1983 record; port quays and streets flooded"
+        "impact": "Record river level; port and low-lying neighbourhoods swamped"
       },
       {
         "name": "Concepción",
-        "admin": "Concepción department",
         "country": "PY",
-        "kind": "region",
-        "impact": "River reached 9.70 m on 24 December"
+        "kind": "district",
+        "impact": "Shelters receiving SEN drinking water"
       },
       {
-        "name": "Presidente Hayes",
+        "name": "Villeta",
+        "admin": "Central",
         "country": "PY",
-        "kind": "region",
-        "impact": "Families sheltered"
+        "kind": "town",
+        "impact": "SEN setting up tents for temporary housing"
       },
       {
-        "name": "Central",
+        "name": "Villa Oliva",
+        "admin": "Ñeembucú",
         "country": "PY",
-        "kind": "region",
-        "impact": "Tents set up for temporary housing in Villeta"
+        "kind": "town",
+        "impact": "More than 600 families affected"
       },
       {
-        "name": "San Pedro",
+        "name": "Nanawa",
         "country": "PY",
-        "kind": "region",
-        "impact": "Isolated by rains"
+        "kind": "town",
+        "impact": "Most urban population evacuated to shelters"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "28",
-        "sourceName": "nglobenews.com",
-        "sourceUrl": "https://nglobenews.com/en/article/paraguay-river-record-floods-28-killed-brazil-firefighters-2026-12-26"
+        "value": "31",
+        "sourceName": "riotimesonline.com",
+        "sourceUrl": "https://www.riotimesonline.com/paraguay-flood-deaths-reach-31-river-record-asuncion/"
       },
       {
-        "label": "Families affected",
-        "value": "around 46,000",
-        "sourceName": "lanacion.com.py",
-        "sourceUrl": "https://www.lanacion.com.py/pais/2026/12/27/la-sen-intensifica-asistencia-ante-inundaciones-que-afectan-a-casi-46000-familias/"
+        "label": "People affected",
+        "value": "249,475 people",
+        "sourceName": "hoy.com.py",
+        "sourceUrl": "https://www.hoy.com.py/nacionales/2026/12/27/casi-250000-familias-afectadas-y-mas-de-51000-evacuados-por-la-crecida"
       },
       {
         "label": "Evacuated",
-        "value": "more than 50,000",
-        "sourceName": "lanacion.com.py",
-        "sourceUrl": "https://www.lanacion.com.py/pais/2026/12/27/la-sen-intensifica-asistencia-ante-inundaciones-que-afectan-a-casi-46000-familias/"
+        "value": "more than 51,000",
+        "sourceName": "hoy.com.py",
+        "sourceUrl": "https://www.hoy.com.py/nacionales/2026/12/27/casi-250000-familias-afectadas-y-mas-de-51000-evacuados-por-la-crecida"
+      },
+      {
+        "label": "Active shelters",
+        "value": "230",
+        "sourceName": "rdn.com.py",
+        "sourceUrl": "https://www.rdn.com.py/2026/12/27/inundaciones-en-paraguay-dejan-28-muertos-y-mas-de-50-000-evacuados"
+      },
+      {
+        "label": "Relocated from Alberdi",
+        "value": "about 1,050",
+        "sourceName": "asunciontimes.com",
+        "sourceUrl": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/"
       }
     ],
-    "donation": [],
+    "donation": [
+      {
+        "url": "https://help.unicef.org/lac/paraguay/emergencias",
+        "org": "UNICEF",
+        "kind": "un",
+        "note": "Monthly-giving appeal for children affected by the Paraguay floods.",
+        "specific": true
+      },
+      {
+        "url": "https://www.ifrc.org/appeals?p=170",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC appeals listing with a Paraguay Floods DREF; location conflicts, needs checking.",
+        "specific": false
+      }
+    ],
     "sources": [
       {
+        "name": "riotimesonline.com",
+        "url": "https://www.riotimesonline.com/paraguay-flood-deaths-reach-31-river-record-asuncion/",
+        "title": "Paraguay Flood Deaths Hit 31 as River Rises"
+      },
+      {
         "name": "asunciontimes.com",
-        "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-23-metres-as-flooding-disrupts-government-offices-2/",
-        "title": "Paraguay River Reaches 9.23 Metres As Flooding Disrupts Government Offices"
-      },
-      {
-        "name": "nglobenews.com",
-        "url": "https://nglobenews.com/en/article/paraguay-river-record-floods-28-killed-brazil-firefighters-2026-12-26",
-        "title": "Paraguay River breaks 1983 record as flood toll reaches 28; Brazil sends 38 firefighters｜N環球"
-      },
-      {
-        "name": "nexa.news",
-        "url": "https://nexa.news/paraguay-river-hits-record-level-as-floods-kill-28",
-        "title": "Paraguay River Hits Record Level as Floods Kill 28"
+        "url": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-29-metres-in-asuncion-as-alberdi-evacuations-continue/",
+        "title": "Paraguay River Reaches 9.29 Metres In Asunción As Military Assists Alberdi"
       }
     ],
-    "membersHash": "gdacs,ifrc,news|PY#bea05edc",
-    "seen": "2026-12-30T12:20:41.477Z",
-    "donationSearched": "2026-12-28T19:33:55.761Z",
-    "directSearched": "2026-12-28T19:33:55.761Z",
-    "directSearchVersion": 2,
+    "membersHash": "gdacs,ifrc,news|PY#e2f9ac11",
     "direct": [
       {
         "url": "https://wck.org/relief/paraguay-floods/",
         "org": "World Central Kitchen (WCK)",
         "kind": "local",
-        "note": "Fresh meals for flood-hit residents in Asunción, via local organizations and restaurants.",
+        "note": "Fresh meals for residents affected by Paraguay River flooding and storm damage.",
         "title": "WCK Responds to El Niño Floods in Paraguay",
-        "published": "2026-12-16T19:33:55.761Z"
+        "published": "2026-12-16T20:04:56.261Z"
       }
-    ]
+    ],
+    "donationSearched": "2026-12-30T20:04:56.261Z",
+    "directSearched": "2026-12-30T20:04:56.261Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T20:04:56.261Z"
   },
   "gdacs-flood-fl-1104320": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -2822,197 +2778,108 @@
     "donationSearched": "2026-12-18T16:43:32.872Z"
   },
   "usgs-earthquake-us7000u61t": {
-    "at": "2026-12-28T19:33:55.761Z",
+    "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "A magnitude 5.4 earthquake (USGS; China Earthquake Networks Center gave 5.8) struck Huining County, Baiyin City, Gansu, China on 14 December 2026, killing at least 62 people and injuring 121. Search and rescue was largely finished by 17 December. Relief work was continuing as of 21–22 December 2026.",
+    "summary": "A M5.4 earthquake struck near Dingxi, Gansu Province, China, on 13 December 2026 at 21:13 UTC, according to VolcanoDiscovery. Its epicentre was about 74 km northeast of Dingxi at a depth of 10 km, with an estimated light shaking intensity (IV) at Dingxi. None of the sources checked reported damage, casualties or response work. The status as of 30 December 2026 is not reported.",
     "ongoing": true,
     "places": [
       {
-        "name": "Huining County",
+        "name": "Dingxi",
         "admin": "Gansu",
         "country": "CN",
-        "kind": "district",
-        "impact": "Epicentre; worst-hit area"
-      },
-      {
-        "name": "Zhangjiazui",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Crews freed a trapped resident"
-      },
-      {
-        "name": "Pingtouchuan",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Relief work"
-      },
-      {
-        "name": "Laojunpo",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Relief work"
+        "kind": "city",
+        "impact": "Light shaking nearby; no damage reported"
       }
     ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "62 (60 Gansu, 2 Ningxia)",
-        "sourceName": "qncnews.com",
-        "sourceUrl": "https://qncnews.com/2026/12/17/gansu-earthquake-toll-stands-at-62-as-search-and-rescue-work-concludes/"
-      },
-      {
-        "label": "Injured",
-        "value": "121 (116 Gansu, 5 Ningxia)",
-        "sourceName": "cbsnews.com",
-        "sourceUrl": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
-      },
-      {
-        "label": "Rescued",
-        "value": "73",
-        "sourceName": "qncnews.com",
-        "sourceUrl": "https://qncnews.com/2026/12/17/gansu-earthquake-toll-stands-at-62-as-search-and-rescue-work-concludes/"
-      },
-      {
-        "label": "Evacuated",
-        "value": "455",
-        "sourceName": "qncnews.com",
-        "sourceUrl": "https://qncnews.com/2026/12/17/gansu-earthquake-toll-stands-at-62-as-search-and-rescue-work-concludes/"
-      },
-      {
-        "label": "Houses damaged or destroyed",
-        "value": "6,380",
-        "sourceName": "upi.com",
-        "sourceUrl": "https://www.upi.com/Top_News/World-News/2026/12/14/northwestern-Gansu-earthquake/7091797215903"
-      }
-    ],
+    "figures": [],
     "donation": [],
-    "sources": [
-      {
-        "name": "qncnews.com",
-        "url": "https://qncnews.com/2026/12/17/gansu-earthquake-toll-stands-at-62-as-search-and-rescue-work-concludes/",
-        "title": "Gansu Earthquake Toll Stands At 62 As Search And Rescue Work Concludes"
-      },
-      {
-        "name": "english.cctv.com",
-        "url": "https://english.cctv.com/2026/12/21/ARTI4NmZSRxjlwrc7ece5e3c261221.shtml",
-        "title": "Warmth restored in quake-hit Gansu as relief work advances_英语频道_央视网(cctv.com)"
-      },
-      {
-        "name": "scmp.com",
-        "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
-        "title": "Xi urges ‘every effort’ to save China’s earthquake victims as death toll rises to 62"
-      },
-      {
-        "name": "cbsnews.com",
-        "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
-        "title": "Major earthquake in northwestern China kills at least 62 people, injures 116 - CBS News"
-      },
-      {
-        "name": "chinadaily.com.cn",
-        "url": "https://www.chinadaily.com.cn/a/202612/14/WS6b1f9df5e4b03ebf851a21fc.html",
-        "title": "China escalates earthquake response to level II after Gansu quake kills 61 - Chinadaily.com.cn"
-      }
-    ],
+    "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-30T12:20:41.477Z",
-    "donationSearched": "2026-12-28T19:33:55.761Z",
-    "directSearched": "2026-12-28T19:33:55.761Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-30T20:04:56.261Z",
+    "directSearched": "2026-12-30T20:04:56.261Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-30T20:04:56.261Z"
   },
   "usgs-earthquake-us7000u727": {
-    "at": "2026-12-28T19:33:55.761Z",
+    "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A M7.1 (USGS) earthquake, rated M7.4 by Japan's JMA, struck east of Hokkaido, Japan, on 18 December 2026 at 12:54 UTC. Its focus was traced near Shikotan. The strongest shaking was upper 5 on the JMA scale in Betsukai. No tsunami damage was reported. An outer wall of a building collapsed in Nemuro, and a ceiling section fell at Nakashibetsu town hall, with no injuries reported. No M5.0 or larger aftershock was recorded as of 26 December. The JMA subsequent-earthquake…",
+    "searches": 3,
+    "summary": "A magnitude 7.1 earthquake (JMA revised to 7.4) struck east of Hokkaido, Japan, near the Kuril Islands, on 18 December 2026 at 21:54 JST. No deaths or injuries were reported. Japan issued a megaquake advisory covering 182 municipalities in seven prefectures until 25 December; no later extension or lifting was found. No aftershocks of M4.5+ were reported in the eight days after the quake.",
     "ongoing": false,
     "places": [
       {
         "name": "Betsukai",
-        "admin": "Hokkaido",
+        "admin": "Nemuro area",
         "country": "JP",
         "kind": "town",
-        "impact": "Strongest shaking, upper 5 on JMA scale"
+        "impact": "strongest shaking, JMA upper 5"
       },
       {
         "name": "Nemuro",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "Outer wall of building collapsed, no injuries"
+        "impact": "outer building wall collapsed; debris fell on street"
       },
       {
         "name": "Nakashibetsu",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Town hall ceiling section fell"
+        "impact": "town hall ceiling section fell"
       },
       {
         "name": "Kiyosato",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Lower 5 shaking, no damage reported"
+        "impact": "lower 5 shaking"
       },
       {
         "name": "Hamanaka",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "town",
-        "impact": "Lower 5 shaking, no damage reported"
+        "impact": "lower 5 shaking"
       },
       {
         "name": "Shibetsu",
         "admin": "Hokkaido",
         "country": "JP",
-        "kind": "city",
-        "impact": "Lower 5 shaking, no damage reported"
+        "kind": "town",
+        "impact": "lower 5 shaking"
       },
       {
         "name": "Kushiro",
         "admin": "Hokkaido",
         "country": "JP",
         "kind": "city",
-        "impact": "Level 4 shaking, no damage reported"
-      },
-      {
-        "name": "Shikotan",
-        "country": "RU",
-        "kind": "site",
-        "impact": "Epicentre area"
+        "impact": "level 4 shaking"
       }
     ],
     "figures": [],
     "donation": [],
     "sources": [
       {
-        "name": "earthquake.usgs.gov",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-        "title": "M 7.1 - East of Hokkaido, Japan"
-      },
-      {
-        "name": "thefactum.ai",
-        "url": "https://thefactum.ai/articles/164348d2-a57d-4b4a-acf6-873b1a1d995e",
-        "title": "Japan puts 182 Pacific municipalities on a week-long subsequent-quake advisory after a magnitude 7.4 off eastern Hokkaido — The Factum"
-      },
-      {
-        "name": "nippon.com",
-        "url": "https://www.nippon.com/en/articles/-/59225",
-        "title": "(Update 3) Strong Quake Jolts Hokkaido in Northern Japan"
-      },
-      {
         "name": "naturealerts.link",
         "url": "https://naturealerts.link/earthquakes/event/us7000u727/",
         "title": "M7.1 earthquake — East of Hokkaido, Japan, 18 December 2026"
       },
       {
-        "name": "nippon.com",
-        "url": "https://www.nippon.com/en/articles/-/59223",
-        "title": "(Update 2) Strong Quake Jolts Hokkaido in Northern Japan"
+        "name": "nationthailand.com",
+        "url": "https://www.nationthailand.com/news/world/40074815",
+        "title": "Japan issues seven-day advisory after 7.4 quake off Hokkaido"
+      },
+      {
+        "name": "jen.jiji.com",
+        "url": "https://jen.jiji.com/partners/nation/20261219NATION-40074815/",
+        "title": "Japan issues seven-day advisory after 7.4 quake off Hokkaido"
+      },
+      {
+        "name": "nacionale.com",
+        "url": "https://www.nacionale.com/en/articles/japan-earthquake-today-hokkaido-magnitude-7-2-tsunami-warning-nemuro",
+        "title": "Japan earthquake: Hokkaido quake revised to M7.4, and an advisory warns a larger quake could follow"
       },
       {
         "name": "readyatlas.org",

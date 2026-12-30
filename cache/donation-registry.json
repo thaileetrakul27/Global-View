@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T12:20:41.477Z",
+  "updated": "2026-12-30T20:04:56.261Z",
   "fetched": {
-    "societies": "2026-12-30T12:20:41.477Z",
-    "uncr": "2026-12-30T12:20:41.477Z"
+    "societies": "2026-12-30T20:04:56.261Z",
+    "uncr": "2026-12-30T20:04:56.261Z"
   },
   "societies": {
     "AF": {
@@ -2459,15 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "member.redcrosseth.org/donate": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-23T19:28:30.560Z",
-      "chain": [
-        "https://member.redcrosseth.org/donate",
-        "https://member.redcrosseth.org/en/donate"
-      ]
-    },
     "redcrosseth.org": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2555,22 +2546,6 @@
       "name": "WCK",
       "title": "WCK Responds to El Niño Floods in Paraguay | WCK"
     },
-    "local4:gdacs-drought-dr-1018545:jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P": {
-      "ok": false,
-      "reason": "a news article",
-      "checked": "2026-12-29T13:07:59.146Z",
-      "chain": [
-        "https://jateng.nu.or.id/sosial/nu-peduli-pemalang-galang-donasi-air-bersih-untuk-warga-terdampak-kekeringan-E3w3P"
-      ]
-    },
-    "go.ifrc.org/countries/85/ongoing-activities/emergencies": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-29T13:07:59.146Z",
-      "chain": [
-        "https://go.ifrc.org/countries/85/ongoing-activities/emergencies"
-      ]
-    },
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
@@ -2642,41 +2617,50 @@
     "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/patunganairbersih": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "checked": "2026-12-30T12:20:41.477Z",
       "chain": [
         "https://digital.dompetdhuafa.org/donasi/patunganairbersih"
       ],
       "place": "Indonesia",
       "name": "dompet-dhuafa",
-      "title": "Air Bersih untuk Mereka yang Terdampak Kekeringan",
-      "checked": "2026-12-30T12:20:41.477Z"
+      "title": "Air Bersih untuk Mereka yang Terdampak Kekeringan"
     },
     "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/airbersih": {
       "ok": true,
       "reason": "donation word \"donat*\", names \"Indonesia\"",
+      "checked": "2026-12-30T12:20:41.477Z",
       "chain": [
         "https://digital.dompetdhuafa.org/donasi/airbersih"
       ],
       "place": "Indonesia",
       "name": "dompet-dhuafa",
-      "title": "Bantu Kirimkan Air untuk Wilayah Kekeringan 1000 Titik di Indonesia",
-      "checked": "2026-12-30T12:20:41.477Z"
+      "title": "Bantu Kirimkan Air untuk Wilayah Kekeringan 1000 Titik di Indonesia"
     },
     "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/airuntukkehidupan": {
       "ok": false,
       "reason": "an earlier disaster's page (2023)",
+      "checked": "2026-12-30T12:20:41.477Z",
       "chain": [
         "https://digital.dompetdhuafa.org/donasi/airuntukkehidupan"
-      ],
-      "checked": "2026-12-30T12:20:41.477Z"
+      ]
     },
     "pmi.or.id": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-30T12:20:41.477Z",
       "chain": [
         "https://www.pmi.or.id/"
       ],
+      "blocked": true
+    },
+    "help.unicef.org/lac/paraguay/emergencias": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://help.unicef.org/lac/paraguay/emergencias"
+      ],
       "blocked": true,
-      "checked": "2026-12-30T12:20:41.477Z"
+      "checked": "2026-12-30T20:04:56.261Z"
     }
   }
 }

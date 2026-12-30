@@ -2,7 +2,7 @@
   "code": "BR",
   "name": "Brazil",
   "kind": "local",
-  "updated": "2026-12-30T12:20:41.477Z",
+  "updated": "2026-12-30T20:04:56.261Z",
   "source": {
     "name": "Google News and Bing News",
     "edition": "BR:pt-419",
@@ -10,130 +10,293 @@
   },
   "articles": [
     {
-      "title": "Goleiro do Santos FC e esposa publicaram fotos em lancha antes de acidente em Búzios",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcWZZZTA2bWxpSlJ5NUZzMGVBMzcwQ2F0bWVGZWIwWmhLQjQ4S0diTXZqMVptd3ItNHRIQy12WFBaRHN2V3RuREstVHI2aTg1ajNZMVdZV2M3Y0xGSV9lUXJIdTRjeWljSm5LRUtKRTdzMk9WOV9BeFFsQWR3X1BQU0VWWlVIQkFTZW9lR25oR3k1aGdIZ3VjcGpDVm9tcDBkdktLcVBKdjJqaXpRRlVnUkN0UVBwNTY1d19tYjEwY3JReTlhY2Zjcm1oc0taaGkycEg2WUFQajVNd3BYUWxrSNIB7wFBVV95cUxPMXRJV3p5d2t4bHpES0ZYeVpIN1FGQTItLXJUb1J4cWNJVktJREFCVW50MW41eEVpU1FGRVNFSUQydnEtNlp1YWg5N3lKLURjUFM2QTliNXlIV0h1cVEybFJiYy04Z2NKd2FpMXFCbFFnRzFRTW5HQjBYbk41MXg2LVRvT0JfSEg1SFdHQkJTSGFXYzBtT1JIWENKR2JCdnl1dXVwLTRoT3RWbFhULUY3VWV5aHo0dU9KREVOeVBYcUd5bTFTLVJ6eEdMQXJtR2hOd182SDdqUVFzZElibXF1OHk3djc1MWV2eWpOVzlrYw?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T08:21:10.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "Santos FC goalkeeper and wife posted photos on a speedboat before accident in Búzios",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Quem Ama Cuida inclui novo nome na lista dos suspeitos de matar Arthur",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGttRFItcGVTMzE0R05PY2RMWjVRMXNCVDNOX1NJQTJXQWhIYm9ZV0tTUEZ0MjNwSTFzZmVWSWxjQmdyVFFjTHBQU0pLLWJiWl9BbmRFWDQ5dU1JUXB0dkhRTGk4M0JHNkN3cGpIS2hEeTByZWVZWS1MejdaZ0psNEpFWkVaMGM0RTdhNGh4Z2xDVjZVT0JWSDZOSXMtTzZfdi1FbXVFbDYtNmNMek1la1JLUDBSVVhIQjhMRmJGYllISTDSAdIBQVVfeXFMT1BVcGNaR2FCY3hqUHpRTWR0MUt3Vy1hODcxSHFNRmxtUXpHUnlOalczbTlwUERldHJ3Q0ZLckozMHBGMi1ZWWpFYnNvTkplRHFLTlkwWGpYblJYSzBXOGVRbzJib0lwa1N4cVo0dkEtM19oemJfUHFOVURTU1dtS2RoYTZ0SUZJRGZGRjY4VHBDSXVaN0c5WDVpV19QbDBRSHBHSjhnR2JrMmJLbFUzVnBiTTdYdjhFVFJEaVFrem1IbHJoQ0FUUXgwV2ZXbm5CTXZB?oc=5",
-      "outlet": "Notícias da TV",
-      "outletUrl": "https://noticiasdatv.uol.com.br",
-      "published": "2026-12-30T10:06:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Quem Ama Cuida adds new name to list of suspects in killing of Arthur",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "EUA e aliados assinam declaração conjunta sobre Cuba",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3VDbGJNNDNBY0ItSzN0Z1paYmhlWEo1NzZFMEhyamc3cmRQemppU2FnbTJMeDNzZjZkQ1lHUzFQMEJ6cWVQS0FyU196MzdHMlpsYXd5eWZ1U1Zia3dLanBJQnZFTUxVTXJ2ZklOdV9POURFYS1jWmZIb0JMb18xNTNraW8xbmxLdHdDTVVaczh4VjE0eENMTEpsYXk?oc=5",
+      "title": "Moraes descarta aplicação de lei da dosimetria e mantém pena de Bolsonaro em 27 anos e 3 meses de prisão",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVVRZ1pUNGFqSUs3WXg5czRVUFF6ZU5na2dQVGdxcFkzRV9lMi1YM09XUVp5dDRtYlpzSVdIREtyMUVMV2ROUkQ5cEpSbFVnOExhQ0tXcjhaR3diRm0yX2xVY2NIRG51Xzd6eS1WcFpMTUk4QjY0WUVUNHNxNThXd1NxREt0U3c1bkQ1REUyNFVFc1hhSkkxQjdTR0s5ZF9NYlhFb0c2TTl5NVd6c0hRb0pzd1Y2NFFpdHhsaVhPZnZIa0F3LVloRGh1SGlXYzhRTDdjUTAyUV9MZUk?oc=5",
       "outlet": "CNN Brasil",
       "outletUrl": "https://www.cnnbrasil.com.br",
-      "published": "2026-12-30T08:55:14.000Z",
+      "published": "2026-12-30T18:04:14.000Z",
+      "outlets": 6,
+      "trending": true,
+      "en": "Moraes rules out applying the dosimetry law and keeps Bolsonaro's sentence at 27 years and 3 months in prison",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Quem é o condutor da lancha envolvida em acidente que matou mãe, babá e filho de goleiro Diógenes, do Santos, em Búzios",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM3RHZ2R2YV82Tm1ZRmIwSDNQdVBfT0lzRVFETDNjVnJkUUpYVTk2ejU2MnZNYkFGdGZ6TnFfazlPanRPeU5pUl9IZXlpMHZEQ0dRSkFUSkRIaVdncm5WX1BwV3BNVGFRTTh2VldQSEJyMTYxUnRrb1hJSmpyaUJZbnpDUDBNT0RoMUhISFVZQnNEbXJBakVqZ0RsUG93OGhkRFFvZk1iTnppSXBNLUE2ckZVaVNlZ1BEVlJtMFppdW11NFpFSEV0UldsZHc1blBhMkNjWUpVWV9HUko4RldWWktMcFhYd1gzSnhadW0wQ3kzNUlCUElMMS1hbjJ0dGvSAY4CQVVfeXFMTzVoUjl5ZzBVMnVITjdJNUtuaExOQXNYU0c2T1dXVGhlWGpmakt4OGhfdVh4SUdLM0ItOVViM25TSW8tYzJWYnlteEw0cm9XcU5XcGtoRDJ6S25TcXZGaWZtTndwRUxhWDllS01UNlFSTHpHbXozdWNJVHV5bFRoVzZxZ1lraTNKdmY1akVKVkRsdWtBR2hRMl95YkZlWHhlUnM5QmRZeU9iWFlIcFNEMW04VGRLSUY1VzFSRmFNMEtFay1pUzZSbWNpSDBFRFBGZGc0M1FRal9FQzF4cWRpUlByTE1lWGRPZG8yQlZvN2p5QlpxTy1uOG9vYmdZUlZEWVRHaS1QbzBaZ0QtaTRn?oc=5",
+      "outlet": "O GLOBO",
+      "outletUrl": "https://oglobo.globo.com",
+      "published": "2026-12-30T15:55:28.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "Who is the driver of the speedboat involved in the accident that killed the mother, nanny and son of goalkeeper Diógenes, of Santos, in Búzios",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "BOTAFOGO ANUNCIA JAIR, EX-VASCO, COMO PRIMEIRO REFORÇO PARA A TEMPORADA 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDVySmVVMWlfSFRfcGxDT2g2aEI3Wk4wT1RicHpzVUVvYm9vT004cDVwUUpvSjNSWEFndGVwTW5USzhYV041UE9GbEliWERWRnZWZ1FzTVUzeUFncmVXMzU4bjNQa1dITndnQzVKVG5zX3hadFBSQWVpc1NYRVVHVXRYV3h4TjhuSHNMbGRUdGNZTUtnR2tJRVR1Y2w4SG40cldya3R6NTc2aTdnWmc?oc=5",
+      "outlet": "FogãoNET",
+      "outletUrl": "https://www.fogaonet.com",
+      "published": "2026-12-30T19:12:44.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "US and allies sign joint statement on Cuba",
+      "en": "BOTAFOGO ANNOUNCES JAIR, EX-VASCO, AS FIRST SIGNING FOR THE 2027 SEASON",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Na véspera do réveillon, Ipanema e Copacabana seguem parcialmente sem energia; veja bairros afetados",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYTgyaWVvYU1CNlA4UnlTQkEtaHlvZFM5clB6bXpqdnBiLWxvUWhtcG12VkxVc3M2ODRlVzlIZDdrN3JGN3NOVmRtYWxET3o3RjF5TERpMEpfMjZ4Nzg2RzlzbFlsQzFFYldYRnhwVlJNcUJSUjNyU1VHUnFoR05pb05hVmpSc2lLNDFRcG1BVDl6Ym9OaExacEFFSklqWjNIS2d3cGtRTVJWTGxYd1A1WE1aZzRKXy0tVFdQYkp1MTlzemYwQlZvOFAwY1pRbVFEcFItWHNURGFJcmF2R3RadUZtaDJwMjQ4cGtMdXdpUmlJcTDSAYICQVVfeXFMUEhtdHU3UGppTFEzdUNmLTJsdVozcGF5aW1OUThPNUVsU0U1V2oyR1lxb2w4Q2gzQVJlQ05heFFlbldacDM1NjR4dGg5X3hCc1VjbmRaTzlPelJUX3B3cXJLUjdJLUxmYzZpWm8wcklVWVhLQkxlbTkySThiUHllTlB3Y2ZMVDJHWU8tMDBURDRYZjVTUUVrbDUyenI2VWtOR2hvMGJJOFRPU3J2clctcjcxVXgzdjYwUGdnWGxQNEc5czI5XzFIU1l3V2RfWV93OVZ5dmtLck5UR1oxSERZbzh6cENEa2xiaDdTdmg3OUdOUjMyUUNISi1wNzNyNFlOblBB?oc=5",
+      "outlet": "G1",
+      "outletUrl": "https://g1.globo.com",
+      "published": "2026-12-30T15:50:42.000Z",
+      "outlets": 5,
+      "trending": true,
+      "en": "On New Year's Eve, Ipanema and Copacabana remain partially without power; see affected neighborhoods",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Após ordem de Moraes, Silvinei tem aposentadoria de R$ 23 mil cassada",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ045ZnB6QllGSzY2X0tvTGhDQnpIblZ4bWVaYmVfa19OQnV4MUdTalk2RXVKX3ZqU3ladHQtQW9CR0RwdVlZWDVJSm5SSTJDN3cxWTZ2RE9UdzlnUkg4QlRQVlNDZ1YxdW5veksxd1E5T0NaZXIwUzdBelF6bnBzdG9HT2RZNE9Fc2Q1N0w5MERPWTM1V2FMMzg2S3RmZHdaWVRsTmVha09UTmJDdE4wVHJGUHVMbmRmMVU1OUlOa2V5Rk5OeTNzUzFOdTU?oc=5",
+      "outlet": "UOL Notícias",
+      "outletUrl": "https://noticias.uol.com.br",
+      "published": "2026-12-30T14:24:07.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "After Moraes's order, Silvinei has his R$ 23 thousand pension revoked",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Lula sanciona Lei do Streaming com restrições às plataformas",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb1Bra3dpbFhEY25Rcmw4U2VtQ3IteXl1WWVnek5seXlsLTdOQ041T2hEanRHZHpmY09aVjh4bDRGcXhhQ1NSY3FJdlRiWHFkSk1pT3lUS1BpYlFpbmRUR19aOEFWM242cTN1UGxCSF9wejl3X1Ytc3dZNV9BNUkzX3ZfanMxTWd0ZGU3Nk5rTkJhUlN4UVlOMEM2Ukk?oc=5",
+      "outlet": "O Antagonista",
+      "outletUrl": "https://oantagonista.com.br",
+      "published": "2026-12-30T16:20:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Lula sanctions Streaming Law with restrictions on platforms",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Grávida que aguarda resgate no Pico Paraná é mulher que abandonou Betinho quando ele desapareceu na mesma montanha há um ano",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1ZmRGc4dmt1TjFacDI0ZGNXa1NRZE5jTTF0amMzRlhwRDVKaW9vVjBqUG1Ec3lobHlsWTl1Nkk0b1paeFhlYVBfWnl1WTE5bUVQYUlkLUJaS2E0NEltNTIwRjhxTldJbEVFazBzS0c4Z3VWWGt4a2Z2dE80TkZQOFFjWE4tZ1dXbG5FT1ZZeUYtWE5Sb1RTNNIBpwFBVV95cUxPUlFzT296TkkwdFRQMzkyemQ0MVhtd0lHeDd0N21leGFlOXFia3lRT2tFU0h0azFsN1ExRnV5VmtISEJOM2g0VklqMndTNEpaRS1nNmlNUENxc05nTTljeXJkSlltVjQwM1JCNi1xcTdZenhTWEZ2T3VaSjljWTlSYW56QXJmVlJFQjU1bGhZc1VIbDA3UkJlVk9vYjZ2NDU0ZzBrVndXVQ?oc=5",
+      "outlet": "G1",
+      "outletUrl": "https://g1.globo.com",
+      "published": "2026-12-30T15:57:11.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Pregnant woman awaiting rescue at Pico Paraná is the woman who abandoned Betinho when he disappeared on the same mountain a year ago",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas formais",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHAybHJ3ZXdMYm83YnR3MDNsR0VHenRCOFFFOENNRmxsUUkwbGRlN2Q1WDE5ZWFwd292aWdSaDVVWlhtWHNvb2tma2g1LUUyOUc2VFJZa1RJRERMVDg4enlRWmtlb053azRUUnZRSk50Sk9jdlpUdm9jSUFFcDVwUGgwZ0NXT2ItamhQV1l4YUnSAZYBQVVfeXFMUF9TY1pBY2tMOWVabEsxdFNwYXdsZy1PcUotMU9mMGt3SmVjclFiRHE4UXUxQVVlR2hQZndpenB4cE1kWkFsQmM3blgxZDRvQnBnZ01EZG9tMFUxdjd6ekZHRGhlNGU4MTFwWUxHZ0RTVWVlR1pOUE5qVmgxV05xMUlheGJPbFZyLWN6ZV9iZm5MSWRseEJR?oc=5",
+      "outlet": "InfoMoney",
+      "outletUrl": "https://www.infomoney.com.br",
+      "published": "2026-12-30T16:27:43.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Treasury yields extend decline on the last trading day of the year after the country closes formal jobs",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Roger Waters desembarca em Brasília para show na posse de Lula.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGoyTnFyYkZvRUVLQ1QtMm9sMU9ieU5zNWFFUGhGZUprRFNKQzhzTHdfUVpQamQtUmF2bG1IaDZLODBlZnYxMG5uZ09ZU281Q092T3M1UXlsZnItWF9ZTVZtZkZqWlFCdHZXSE5pRFllcmduWXpWSjBGdEl3bFR6UG5VSGh4VXh5eEhPTXRicVlid0ZlYUpyVlNLSEtWUHNkZlVBQy1Kdi15Qm1oMV9pSC13?oc=5",
+      "outlet": "Metrópoles",
+      "outletUrl": "https://www.metropoles.com",
+      "published": "2026-12-30T13:49:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Roger Waters arrives in Brasília for show at Lula's inauguration.",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0JpQnBQVFROeWZfdHpRaGg5S2NjZGZUc0FWWC1MLVJYbVI3OUk3TTB0T09PTVFNR2ppemotWjBHM0xEQ1RCNHBUZDhmWFZ4RkZhWm03cUcwTU9tcUdGNVdmeWRqMUNLRU91YjlzeDdyRWRDMXM5YzE0bUZPWmhMcy1OR21mN21Yekswai1IdEhkTFJ3VmhZeTR4NmFRc04yN2JqdlREUUNiNmQ2QXBXdUw3MXp1bU5WOEZCYk1lalE4aS1mcXUxalZaMXh1RjZvYUE?oc=5",
+      "outlet": "CNN Brasil",
+      "outletUrl": "https://www.cnnbrasil.com.br",
+      "published": "2026-12-30T15:12:23.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Israel's new prime minister lives in a hotel while Netanyahu refuses to leave the official residence",
+      "about": [
+        "IL"
+      ]
+    },
+    {
+      "title": "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcUNTenJyRzdOcWk4VWRfLThubzZ4REg2WFJNWnh3aGxZWTRPdHhaMllieTZSY3huRWNwd3B2M0dOUV8tQkJaNWtJUXFsTXhLUDdFSEJ0QWNZQktrNU8zN2h1VmpEQzVMbjFOdGxJRkhMamRNSTI3a193aUpxTVFZSkliMGFLVDRkWGVCem5qX0x2c0F1QnFZTXNLb0tRVkxZdFV6QzZLYWI3YmZkT2hOWEZlNld0bmJHU2Y2c2VIR25zQ3prTktpb3JhSGRaZWZqYzM4aVAzR1o1Y3BWN0ItelRIYldPanVvTktkZE9jWkrSAf8BQVVfeXFMT2YxMERYYWtwc0hfSGswaUoybFpySzB3ZXktZTJySk94aHplZi1vaUhpRkd1VWtreWl1Z2IzV3dLTExYM0dTRng1TURwVnRPWDMzQ0lLV3pzT1ZCUU9wTWRmd1c5eHc2XzV1M0pVbGZqNThKVHlwaHE0Wkt6dXd5NHpTdFd1TS1ySWtQUTZjdXV6RkxmeDJiejMxdEpqcktfMlFoMUtISEwtdUhCc09VWWhzT3JMbnZWemFVTXFxNWJlMmgxTzIycmowNkhoV0FOYXRxUzRTNW4yV2JwY0hQLTQ5dlV0MmRyMGljNzlfMjhCZW1ONEY4dVZkX3hobEkw?oc=5",
+      "outlet": "G1",
+      "outletUrl": "https://g1.globo.com",
+      "published": "2026-12-30T18:24:15.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "US intelligence assesses that Cuba's regime remains firm and not at risk of collapsing, TV says",
       "about": [
         "US",
         "CU"
       ]
     },
     {
-      "title": "Calor faz São Silvestre colocar chuveiros no trajeto; veja novas medidas",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkcwMkoyRWc0bndZUGhvWE96MmNBcEZlelVBVGY4ZjJmRVBXcTFhUGdsT29WYnowWXB4UWhaZF9qZm1pZDc5ZHpndkxOME1mUnpRV2YwNWYxUXhYV3Vxc29Wbzc5a1NOYlRYQ3R5SnBGalFQcEhSOElsblE4MGIxTnl0VEJLVVkzUEtCd2gySmphT2NFQ1N5cUs2R3BjNHBETWJ0ZHRvbmYydw?oc=5",
-      "outlet": "UOL",
-      "outletUrl": "https://www.uol.com.br",
-      "published": "2026-12-30T08:30:00.000Z",
+      "title": "GDF define calendário de 2027 de feriados e pontos facultativos",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZE9SbS1xbUM5em4tX1NuT21ENUtjSklkRDc3aVhPUEQ0X1lkdmt1SXkzU0doMkZja1c5eGNwQk15SVJUSlVHOE1xSTJac3EwdXQ5UG5yZ3ZVdlYzZm11am1oUjlKSkJLTXd5ZnhLQnFYME5vcWNFcVpUU1FOWTNRVlpheC1ZSlNxRUF3VXBLMi1mLXVabFRuZGQ0VURRZUt4Vk1nMFpqMS13UHZIOWE0NDZDbnlWd3NYSmkwWUVCSmlSM093WnNXZnlHNUZ4UdIB0wFBVV95cUxQQUNlazRfQlNaanQtbWhjZDZjU3ZObTdhc2pTTXB6S3NXZmktRG1tNnN4dWFnenN3VUpFaVh2b0R0YVpVRTBQVEV0dHFEWFB5RUY1SFRONjRXb0VBZWZxRjdRN2w1b1ZsRTdGLUpLcC0xUVVUSTdYbFNYaWM3cFlJeTlISEF2cWo2X0o0QmlOaGotbkhRa2VoaWFCbGNibVMtanRsV0lZYWhGbXpKdGd0VVpfYTJHN010UGJScURaV3hxMG1zRXk4T09qS1MtcW8wNHZr?oc=5",
+      "outlet": "Correio Braziliense",
+      "outletUrl": "https://www.correiobraziliense.com.br",
+      "published": "2026-12-30T11:17:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Heat leads São Silvestre to install showers along the route; see new measures",
+      "en": "GDF defines 2027 calendar of holidays and optional workdays",
       "about": [
         "BR"
       ]
     },
     {
-      "title": "Coração festeiro: entenda os infartos típicos da última semana de dezembro",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWlTQy1BUHRLMVlhaElXb0ZQQzlMSlFIMlc0ci1fcUFoOThVVDZMdXlEZHlKemlyRUxIUjA5MHN2dFIzWFBfZFNuSDl6czZBTlg5ZXBqQ3gwcHZHbG81OWdLM2VCcVBNS1JpUGFXT1ExYThhUTgxZGhvcE5fZ2tNQlgwU2o5a1hWY0lOUDJUM0VTT2lBblFkT05MWUhLWnNMTkZCVWRvM1J4SUhMMTN3OXVhYkJFZGwzc2NKS3ZnMHJnODZYVmI2SUdMN1liQkZjelE?oc=5",
-      "outlet": "UOL",
-      "outletUrl": "https://www.uol.com.br",
-      "published": "2026-12-30T08:34:52.000Z",
+      "title": "Vorcaro passa por biópsia após exames identificarem gânglios abdominais aumentados",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWpMRTJENldFckpZSnlJcW1NUllrU0dLZUUtV3VEX3UzQkdSN0UtSkR2VkZhemt0ZHNCRDdCaVRvUjJfSFAxY1FiZjc5NXZrMDlBbzgwS1UwWkVzZXd6WERXT3U1OUpGNXB6dUVfR2ctN1F0dEVndkVic2lfRHgxcVhtTV9jd3JseWtqaUYxTHVOMHR6c0ptRGVmblA1a2RBTTRHQkVyc3BWb3o4SE96Y3VpZlRUYTBTS3lsZGR3?oc=5",
+      "outlet": "CNN Brasil",
+      "outletUrl": "https://www.cnnbrasil.com.br",
+      "published": "2026-12-30T17:18:28.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Festive heart: understand the typical heart attacks of the last week of December",
+      "en": "Vorcaro undergoes biopsy after exams identify enlarged abdominal lymph nodes",
       "about": []
     },
     {
-      "title": "Quem Ama Cuida: Pilar investiga morte de Francesca",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNG5sbHFCRzFFUjN4emFHTF9JbnFLRXNDb1dnaEpxdmFnaTFvNllWV3lBTkNCUWQyRFJvdnk4eThLaXllZk95QlJCUTM1dkdYMW9FWmVvbHpHS3pVZC1sZ1k3MDVUUzhwci1ZRG9lODZoYkpyX0ZwOXJBVURHcmZ0Yi04YWF5NFpLWkZlVUJtajV4YnZ3NFRzYjM1eE1hc09ub0JoQk1IdUNHQ0dBeWZ3X2piaHYxeW5SY0hYQlRR0gHMAUFVX3lxTE0zVkdxak1COFhZMTRhWWZ2d2NXVTBoOUx4eGJPWGFIczdVZHNFaDMwQTBhODc5VkQ4Sm45MnAwUVRxYTVWYndIN0wwOVVreG1PMkRLWHNCb3VOVmJ6Q0t0aFA5MDBYWWdQTU1RNUFLS2hOYVNTaUNETXVwMDFIYlRfN0dUUFdqdUhNcVY4V29seWg2SjNmYVh6c29KTThYaTJFVlk3TVJfYWE1UnFPNjlZdnFpWEl1V1hMMnNRZjFwZzdqNzdGT296akJHVA?oc=5",
-      "outlet": "Gshow",
-      "outletUrl": "https://gshow.globo.com",
-      "published": "2026-12-30T08:00:01.000Z",
+      "title": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEI0NmxVVlJCeTNwVUUxejhUSEp2Z21mX1cxdW1YRzFHaW00ODdXcHVEem82RzJlR1JqY0dQQk9xRUNhYmpsZDUwREZrMllWcnl4SEJiUXFmVENYR1dOOGwwR3ZFNFhRS0NueWlvWWdyZW1DelVOTkRJc0h6TFFmSTVzNkpxRkdkejlyMW5XSk5pX3NJNFNuSnZBZW9GQXY0bnlSelBoNF9pYkh3YzBhanpfaEV1dS1ydzE5dTc5QnQ?oc=5",
+      "outlet": "CNN Brasil",
+      "outletUrl": "https://www.cnnbrasil.com.br",
+      "published": "2026-12-30T13:16:02.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Quem Ama Cuida: Pilar investigates Francesca's death",
-      "about": []
+      "en": "Brazilian gross debt reaches 83.6% of GDP in November, according to the central bank",
+      "about": [
+        "BR"
+      ]
     },
     {
-      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYmhuaml6TXo3S1ZOY09xR2tTZnJCcnYtRHhCYkFZOTFZWHdHVGdSZU1RRDBObjczelNNeE9CRC0xRVMxUXAyZGQ2cllJV2VHSWtKR0szVlJDdXc4UTU3WWg3ZDdYbE90YXltMkRjZ2tBTG01eENCTXY4WFYtcFVnS3JDdXl0MHI0a3poRGhUZFVHcEZxd1o4c1RuOGd2WnRvcjlDSjFpUE5DRlVLOU5kTm1XYXhfQWlOZ1BTbGhpc1lCbXPSAdIBQVVfeXFMTTB5YWhhX1R5Q3lMbkVUblFwQ3paQWFHRDNKR0NYU1d5Z01MSUg0YXNrQXVLdF9nSmdBNXl6eG5VUDFRd0tIeEpXbEhsRDE0MWVjSDhDLVNyQlM5T0pMRnBqNWotY1lpNnVCSEh5WHpXblRzaGVYZEowRXpkNks0cDMwQ3VqOGNnR3UwZWVET3VubVc1QUU3RGlrV3hTQ0FDU3NxaEttWEZ4aU1ZM1c1VHhJa3pfRFFYRXZtc1pISzFfQTRTcEpTTjduNndSZHlXOFVR?oc=5",
+      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3lLZ0VXRjNuV2s3MHVvUVFGc2xpTWJsNHZYeG5nOUxoSnd1aERwN3NKVHhOYmlUeWtSeTF1UFgtR2tVVDFFRUxlV1dyR1V3LTNiYUZVSFkwclhKbWw4a09NaXRTZEtGQ0g2Q0ZfRWROWU9rYWRPRUhURHh4aDFNRHFSMktoVkZTd2hIYzlWakE1UlY1ZFBpVTN3NVQwRUhBTjk4U3d6Z0NWYlJEcWxfa2lXQjV3d2RJWGVxcGJ6dFo4V1Y5Q1pMWXhSRnd2WllGVEdrTUx5SnrSAecBQVVfeXFMT0F0TGFoYzlHbkdRVzJORWpsWFZHNmVWanlXcHF1VlZpV1BxbnVfMjhBV215VjN0eU41ODB6N3ptYUJ4TWVxN0xiVVhHajgwSjNCYk9NYmd4WjY5U1doVTNiY0N1eWxKMnM4dDMzOC1IcG44M3VvcmdlYVNfbE5DOXFUZmYzenZvek1lR3BlRWx0Y1BEblNzS2lzR1RWSllqM2tNZEVrM3RVdnlqSUVNdmNJYW9SeEZycU9DMUgyTDlLMXRpZkV6Q2p6TUowR3hNSC1vOURzUVVqTXl6eWtTYjY0ZHoxaTk4?oc=5",
       "outlet": "G1",
       "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T10:01:58.000Z",
+      "published": "2026-12-30T13:37:23.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Cubans report anxiety and fear about the island's future after US attack",
-      "about": [
-        "CU",
-        "US"
-      ]
-    },
-    {
-      "title": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3NaNkZwa0ZXVndOdktPTUV6NXN6SEdIR1NmeTNyWjFVcHlOZWFrVmJqb0tkbmw5QzRvLXBfNU9LeGhqbmFWSHliWHhfVWRxWWZ6enRIdG93bVc3UWFTNXVqNS13OWpIOURSLTVwdHIxRzdKUTBnb0dlVndPWFNKbUJzczZ3OUtnaWYzSlFrOW1ZMjhZRG5CTUMxUTh4NU5USVpKQVdSZlJYNVV2Ni1XZkhwYU1zSk5pVGVBQmtac2sxQ2UxZlRhR04xaDd3MkxZVVk3YzNjOC1UUVN0dm40d0FFRkNuTG1nTlEtdEl0aDlqanFYYUHSAYQCQVVfeXFMT2JHaWVCZHZZWXA3UXFJRlAxTWY0NWFNNUFLUDE5WkRaWWpWaWFzLXpLakpyVXRzcUM1VDVydjF1Qk9TWUdFelQwYzBxQ19zYW1kOURhYmgzMjdSNlc0S1dYVnIzQ2R5ZFB6YVBIMktYdXVxQVNuMVJGcFl6UDluRDNwc2lNOWpJektGY0VVeVhyeEtLSThIcXVlXzA1bG8wQm9LTTZSa05RSUN2aDFqblYtV2JBVTR5VFd6UFYxVmtDSkgxemU5LWlGQVNoOHluZXg1TDZoalFkYTdTWDNGd3JldkQ2TEZlclkzblZfOU5wekdMTm5qTFVfVjBrVzVlRjZXclQ?oc=5",
-      "outlet": "O GLOBO",
-      "outletUrl": "https://oglobo.globo.com",
-      "published": "2026-12-30T07:30:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Health in 2027: experts see new prospects against the four diseases that most affect Brazilians",
+      "en": "Brazil loses 12.7 thousand formal jobs in November, worst result for the month since 2020, says Labor Ministry",
       "about": [
         "BR"
       ]
     },
     {
-      "title": "Kassab anuncia nomes para equipe do Ministério das Cidades",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckdNaVZxT2pyZDBySXFnOEp5dkJSN0hudEg5czA5eW9HOHBKQ0pWUWFORXV5TF9PNVp2TUYtUGFpUmVyS2lpaDdXWjBNYkpfeGFJOTZERHB5cnlqSmNaR0Y2MkMwclpNYm9YOEN1U01DRzVfajdPbFM5ZTlrX2FZOEFjVHE4dkx6ZU5FbHhRcDBjR184ZDE3NUVDb3Y2b2o1Vk13?oc=5",
-      "outlet": "Poder360",
-      "outletUrl": "https://www.poder360.com.br",
-      "published": "2026-12-29T21:22:56.000Z",
-      "outlets": 5,
+      "title": "Prioridade do 2º mandato será combate a facções que ameaçam e expulsam moradores de casa, diz Elmano",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUU9FeEFhX04zZVROMjl6UjB2MzJzTWJrN0ttdXM5enNMdDZ3TjY4WjZyOHVxYnp0WW9qYm9MSW5mVWVPSjF0Y3RQTWd1WVJEZDVjbXFqZlhSNVpFanhaNDZ0Ql9Ga0NLM0xVS3NMZXZYWW5pZ21UQ0pxdjNfTUl1cVRmb25mSFZwWEF5SEp6aWNEbElRa2VVbXZaMGhDWU9XbjBtU1pnWnVTTmk4XzQ1SC0wUy1qNHlYcDlweTZpdW5nZXUzUHRuWXZWOWFuRUZaYTFNeG1BaVczWkxzTmZ6d0xKMDYwZWRDekHSAfgBQVVfeXFMTnlnT0J1c05DU191QW5EeVlfenkxQ3g0eHQxcmZDMFYzb2p6UllRUVlIalZQUXd1bmV4dTMxdFZfT0lMejhNeVBoVTVIRXo4bFZTWWh5YkQ1WEY2OVlOcXVTSnFqZTZDbmprb2xCeEg4eU8wMGJDUFlXRlZTY0EzbVktY2tmZXRVNUJRWUpqUHNWVVhVRHlCczhIWkZCR20zS3V5VWhYMktuWHBEMDJmWm1TSlhoNFBndXNweWRNRklYMUkxVlZBYjhqNjZLT045X0dEcXU1LVEyTTUzUjlhMWxSRGpMYnl5eHVYeGM4NXB1aWpJLU8zcWo?oc=5",
+      "outlet": "G1",
+      "outletUrl": "https://g1.globo.com",
+      "published": "2026-12-30T11:42:53.000Z",
+      "outlets": 4,
       "trending": false,
-      "en": "Kassab announces names for the Ministry of Cities team",
+      "en": "Priority of 2nd term will be fighting factions that threaten and expel residents from their homes, says Elmano",
       "about": [
         "BR"
       ]
     },
     {
-      "title": "Kane, Mbappé, Haaland... Quem fez mais gols em 2026? Veja ranking de artilheiros",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRHp2SDJSWEVaV3o3M1FaSmlNaTVYRDNfZGc5aDN4OXRpa3dwYmZuZkZiNVQ2Slc2WlEybmt6Mm5UQzVyTGd5bGtPUGFDZ2ROMXNOVlRoNGNBclpSenBvMEM0YW5PS2NKSjlhZTduNi1KZV9qMFdNRjJMM0Jjd0cyVmFtMVo2bWxkTkRmN1BGQTJERmljTkw5Wk5JY3ZEQlg2aUVWZ3ZreDVINFd5Z1J2ZGZqaGgxS3l0QldmTkg4a0xnY29lblpwcWZaT2F0LUJaUFVsVHNKdXE5QWtSUUFhTEFvVU1xQmF5Wndv0gH6AUFVX3lxTE9OR3RhZF9TSlp0VlZNYmNMVHpEcUtYTjRFX09IYjFBeG1ycWg3VThvcWszUmZFV3J6dWpKMDFoYTM0d3FfN0hNNkI3YnVRNDJvU0NzZ1RTNWJ5MFFnQWd5QzBkLXgzSTlUSUlaLUF2Tkxadkg4N25jOHNOZXZvbVpQbElJdDNTN1Fxd3lMUWdyQTRjazdDa085bEg4X1hpbkRTc1I3dlRrOHVUUjkzbGF0Q0pDb3VWZUV4emxqNTMwcmdtcFhGQXBxWnZLMUlkSHNuZGp2UTVNMXJNRHpPZDhuSFNuZ2p0U0MzckplOXpEeWNna05FRUZrV3c?oc=5",
-      "outlet": "O GLOBO",
-      "outletUrl": "https://oglobo.globo.com",
-      "published": "2026-12-30T07:00:00.000Z",
+      "title": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeUR1X2lfd19JU1BMRGl3TmRRQ2pybHFtd01LR21OTUdlVU93U19fN1UybEtWQnZEelk1Y3p6YXBUcjZKdjhTYjZFNVpDRkF1am1yZDJLMHlrc3VqSUN4R1pYNk1VSDBoa0ROOTRUc1BJbnFiUkF3RDlFSFYzaEtzc3B4M0dFd0JnOHIwZUJXQXBhZGx3NFoxc3doR1o5ekRHc2NJNjJ5QVBqaVh3dThpYUtJZVJGM1o5MFU3UEdpOGtsbWpoaGRIRE9MMDUxN09VQ0NR?oc=5",
+      "outlet": "CNN Brasil",
+      "outletUrl": "https://www.cnnbrasil.com.br",
+      "published": "2026-12-30T11:22:10.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Kane, Mbappé, Haaland... Who scored the most goals in 2026? See top scorers ranking",
-      "about": []
+      "en": "Kim Jong-un promises to expand long-range missile capacity after US attack on Cuba",
+      "about": [
+        "KP",
+        "US",
+        "CU"
+      ]
+    },
+    {
+      "title": "Chanceler de Cuba critica reunião do Escudo das Américas: “A história cobrará o preço da traição”",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkZENlNOeTZSaU5RY0F5UU1FVXFPUFZxRG52eVA5aEZxTVZaeEMzTUhmWlZhTGljNnNOclRhOFlWQ3YzZXRpRXRFbm5pMWR0aXBkeHpsZ2ViQTRsYVI5aHNaVW1aeFFTOVJQazFSZHMxNXZDUWpDY2ljNlRRMmlfTnhuWmw2bGxwRnVPRVU1OFMybHVwaVZkcE12ZEdFbGs1dDF2eFZseGh0Qk9aV2llT2xRbFFOZF90U011UzVjb3FUckozY2tkRjNVOHU3U0xMZC03dw?oc=5",
+      "outlet": "CNN Brasil",
+      "outletUrl": "https://www.cnnbrasil.com.br",
+      "published": "2026-12-30T16:49:55.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Cuban foreign minister criticizes Shield of the Americas meeting: \"History will charge the price of betrayal\"",
+      "about": [
+        "CU"
+      ]
+    },
+    {
+      "title": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDRsdGtBQmRnU09VTU9XeGhtN2lSZ1FOc2NicXR3ZVFUd0w4bmhSUlhQTGZCVDdEbFBPYzlQQTduWF9pSGRueTFXZGZ4ZzViSE0zai1OM3kyVnZzaWFJa3h4M1Jmdkt2N1ZmelRjWnBXZFNlUjNpQ1dTOEwzemRNWFBFUWlpbndpQmxGNEw2RdIBngFBVV95cUxQa3dGS3YtRml5SkQ3c2hYZmpDdlFXaWV5RnlYR09PblpWZjZuWU04ZmlfczRqSFRKUFdyejF2bmJCbjhWd3hydVdUenB4MDJTRFAtaWFORUVRQzQ3VERtT216aFd3TUVXbTF5Xy1rLTVjYlhTVFJNM182NTVxSlM2TDBNa3Y5WUhLZzJsYlFTc1l4QjIyM25SRGVuXzYyUQ?oc=5",
+      "outlet": "G1",
+      "outletUrl": "https://g1.globo.com",
+      "published": "2026-12-30T11:57:44.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "VIDEO: in the middle of summer, hailstorm turns streets into 'rivers of ice' in Argentina",
+      "about": [
+        "AR"
+      ]
+    },
+    {
+      "title": "‘Teremos Cuba livre’, afirma Trump a 18 presidentes no Escudo das Américas",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0hKWjlrWGxyWVZYNUpsVTNCU2wyNjRFdUQwY3V6cjRjZHVXN1R6ZVVES09uWlc1c1lSRm8yQWxSd1JqaElvU19ZRl9SeU1lUm4zVXJkNWlCRkx2VDVDOTdQQkliTVRaYWJNeWF4YzAwSWlRSUtfVTNVWHlkeF9kd1lMc05qajdMLWRJTE4ydVJBLXk4ajJIVFdGRXN1dTRpVkNiVERIYXAyUW15YnlmdnRTRkc2LUtFN3JhUTVFbmZlVVlUVXp3OUpWeEt1d0txaHRv0gHYAUFVX3lxTE1waEZvVWdSUDhjNjB0aHpZS0VDREpQSTl4MHctNVR1VUV0VW0zV3VsSlFJM0x4QUtNOTR4a2x1V04tVUxob08yTzhlZnNRTmJtYjFUdVdxOHR3UnpZRGZ2Q1JYbWJOVTIzaTRzOVdoNnd2NG5wUzJackp4QXg0Tktnb2lJYU96MWI3QWxTa05NRDlkTlU1MUxpMmI4R2w4dmVyMkZ6QXg2SDBOR2JNTUZvSy1PTHBHRHRRN0ZSYnhPZEFIZ09jdnVZcEVudWlIeDNUQ0VVbk9WYg?oc=5",
+      "outlet": "Diário do Poder",
+      "outletUrl": "https://diariodopoder.com.br",
+      "published": "2026-12-30T10:13:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "'We will have a free Cuba', says Trump to 18 presidents at the Shield of the Americas",
+      "about": [
+        "US",
+        "CU"
+      ]
+    },
+    {
+      "title": "Braço direito de Trump, Rubio ligou para neto de ditador de Cuba após ataque a Havana",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnJ6d0dwQmZOZ2RXT1NzMlhiUXBzVWdoYXVkSXc5SUljY3dRSU5BNzlWdXY4TUdSOEF3VWxyZVU1UUNZcTFYOWRYUHdLSjNaWXhidUdEUzV6eEsxVlNQR0c0cG93V2xvajhOWXpqZDliWjJubVBOTjFoaVp0M3VMemROVG9rZ1ZfOUw5RmZtaVRtekZka0dZVWE2bDBmMHMzNWJIMGYxZWNnYlNtU3FpNmp1QW1uOUVBLW9wSU01VkVJQTB2amE1VGxmZDFiVzQwcHhWQmVQYktodw?oc=5",
+      "outlet": "R7",
+      "outletUrl": "https://noticias.r7.com",
+      "published": "2026-12-30T15:10:47.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Trump's right-hand man, Rubio, called the grandson of Cuba's dictator after attack on Havana",
+      "about": [
+        "US",
+        "CU"
+      ]
+    },
+    {
+      "title": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbkd3UmlmUExWNnB3cFpIS1hQZWtwb0ViU1VqLXE4a3FhZDI3V2E1WW5SeElxdWtGLWNVbjZSS2h1ZzQ0bzQweTFUNTkxQUVqOVJVRVNSMUx6RVdRUmtNQlNEY0gxZmxWYlNnRzd6UTFGSjFuZlhaYm9RYzZiLWFQNVB6cnc0ZWxuNkl2WGl6U19fZGdiV2t6dTg0UlQ3by1uaUJIek1hTTIyVlNhVmo4YkVkcUc1Z21jN0JwOV9kVDdCMndKQm9TTlBnU3FHUUdrUGZZ0gHYAUFVX3lxTE10c1g1YzVWMzVZaFgxbnRuX3EydWJSRkx4OTZzYzREVUxTblhMa1FvMzhmLXJ6U211X0lQZHpsWUZ5MkdjekQ4djk4RVZVVnhmbTZac0h2M2NLd2h6ZVJWZzM0YkNmREZHbUlrZzUzOF9hZldXMjJxdDNzU0hhRURRbkxmQ2JMNjRDOEZfalI3UDhNQVFkRVBtZ29pWXEzRVBWSk1FSUxIN01XOGtJai1pY0hzV2FVNTc0VTRKM1ZNOTg1WE41ZWtxNEFqVVNvVHI2QTJzS0ZZdQ?oc=5",
+      "outlet": "Estadão",
+      "outletUrl": "https://www.estadao.com.br",
+      "published": "2026-12-30T15:03:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Cuba's armed forces, once feared, now struggle even to get fuel",
+      "about": [
+        "CU"
+      ]
     },
     {
       "title": "Em reunião da ONU, EUA citam 4 condições para suspender embargo a Cuba",
@@ -150,261 +313,91 @@
       ]
     },
     {
-      "title": "Governo Trump emite alerta de segurança para Réveillon no Rio de Janeiro",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tYlhFcHFDWFpoNmtocU9uME96bktFUWQ4WWVaaE1HMWRFSWJUbUlmbEMtS1cxQnRTX3NYYk1QNkF0T09CcXloMllnX2pyVVFxc1kyelQ1R1dLSFVOMGpIVlhBNTJWRVFDRnFqN2pWc284VWxRSFRvb2NCcw?oc=5",
-      "outlet": "Revista Fórum",
-      "outletUrl": "https://revistaforum.com.br",
-      "published": "2026-12-29T23:36:15.000Z",
+      "title": "Governo cassa aposentadoria de ex-diretor-geral da PRF condenado pelo 8/1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTg0YjVFSzF4NVNjSkd3UkgxVmZkZmVfWldoYllvY1lNaUtOM2FIaElKTXk5dHFsYXJiRVJPTF93WVBVWG8yaUh1NlZ5UWlGYzdNcjktZ2FCRWR5RnJnbXpNMUFDV2VFTHVKWllLZlcwSzdpZ09YQVFNSDg5WEV1MkYtQk5mTzRlZlQyYk1KcDJ4VmZ3Y3Nqem5CSWRIaHZ2UEl4WkYyTm1rQnRkc1Y5UFBqcVRDQQ?oc=5",
+      "outlet": "R7",
+      "outletUrl": "https://noticias.r7.com",
+      "published": "2026-12-30T14:12:52.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Trump government issues security alert for New Year's Eve in Rio de Janeiro",
+      "en": "Government revokes pension of former director-general of the PRF convicted for January 8",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHhTendlTTBQTE44V05CZGRJRHNJdlplVklSdkV5M2p2ZnZ1dUR6RzRjZi1ENVBET193czVkZ1ZTeHE4QWlHdEY5dy1vdHNpd3ptbk8wckhJQUhfaWVrS2NKdXhBQ0s2SmZEX1VmdENEbmFaaW04WkZmaU92RjJRbWVaUmxxY2JOWWZfbG1GNGt6STVVSFBNV2NEaFlHNW5tS0V0U3lrOGlWTDFMa0dLZko0WTlJYjdKT0ljaWplWnJDQUZOX2hqRGNB?oc=5",
+      "outlet": "Agência Brasil",
+      "outletUrl": "https://agenciabrasil.ebc.com.br",
+      "published": "2026-12-30T11:02:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Sun exposure requires care to avoid complications; see tips",
+      "about": []
+    },
+    {
+      "title": "Trump envia representante especial e embaixador para a posse de Lula",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1dVd0lzRFpUYkdJNW5PX3ZBWnNsTDlTVTNyV19OOG0tMjRxVlk4UDE2bHo1dFJJelhDZmFZSk0tWm1xYi1saGR2YVZJeE1PV0FCdHl3NzczTVAtWG5mV2lIcUJkalRSN0xJc3YzMV85dVFYd3l6VFgzYzd5OTMyelBwM2xkaUs3UHJVVmt5bzlTbkc5QS00SEJrRUk2VkFsd0EzNUxVbk1xenhuQzJ4NU9SZlMzSTFXZVE?oc=5",
+      "outlet": "Folha de S.Paulo",
+      "outletUrl": "https://www1.folha.uol.com.br",
+      "published": "2026-12-30T13:56:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Trump sends special representative and ambassador to Lula's inauguration",
       "about": [
         "US",
         "BR"
       ]
     },
     {
-      "title": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEVtRWlwT0NTNExnN2dIYi1wYURSUXMyX3NOX0p5Y0tGdnc3bU5fNGQ0QjlNNGJSNjFkbGp0N3hsU0lvQkVuVWxRSkxyNUdqZHlHdTF0dHFYZG5tX2xHSHhQUVVhSVZPNTB6Uzk2UEp1bFFUUldwb1VtZDR6a29xV2ZfYVMtVVo2N3U3M0VXdDhHUC1ZMmVDOFU1cUpVQms2WTRacGwyOWtFdw?oc=5",
-      "outlet": "Poder360",
-      "outletUrl": "https://www.poder360.com.br",
-      "published": "2026-12-29T20:27:41.000Z",
+      "title": "São Silvestre 2026: veja valores das premiações aos primeiros colocados",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHp0LUpVSVpmbDY2Mm1fRm02R3pxUFpTU09HSzhFZk5KOGp6XzRpcnl1N2VyZC1WcEU4VV84SFVSZGc3dXhSdXdUSklVZTYwbHdYNXBjWE5lV3VIM0VycHRRYXFaejhsanFYbTdwdWxDWkZRaThQMTljbFktNnZiZUxQcXRzRzBSaWtGZ0NWSXd2Q240dnByd2VXVmdFZmJKSEpyeWJHOVc2TFBBd0Uxa3luLUhFZ3ZPU0lwM0ZuOWNNTHM?oc=5",
+      "outlet": "CNN Brasil",
+      "outletUrl": "https://www.cnnbrasil.com.br",
+      "published": "2026-12-30T10:00:08.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Lula chooses Marco Aurélio to take over the Ministry of Justice",
+      "en": "São Silvestre 2026: see prize amounts for the first-place finishers",
       "about": [
         "BR"
       ]
     },
     {
-      "title": "Canadá, Brasil e México se uniram em defesa de Cuba contra Trump. Entenda o porquê dessa estratégia",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONmx0LTk1RXdKNDB6dm5xQkw2R2o5WWgzenZXNUdLcDBwRng3YXotUkVrMFJPXzlhdGp4MnhENlJVbEpaZXpDd01jbE9MUTFHcV9HVm53VUxubF9zeE9sSUZqbWVyLXFzWmVmOVQ5NDhnT2ZaYVdqXzNQRVJGNzRkOVhTcl9LVVhRM2M1cVBPRFNKY2p2dTN4SXhQYUcwdzFDdWNGLWk5d2UxaFVjQ3ozeldTVWM4YkE5NWgzNHcxSl9xdzRtdlJNOXY5ZWpfNFZnOFh3SEFB?oc=5",
-      "outlet": "Estadão",
-      "outletUrl": "https://www.estadao.com.br",
+      "title": "Prazo de pagamento da equipe de aplicação do Enem venceu; Cebraspe se manifestou sobre o atraso de pagamento",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOejlEaW9jMGxsOWdGSWlyRHg4c2ZIcHkyak5ONGwyWXVoVmdlY29VUlpRTVhldU1vby1naTRDLV9aejJ4MmJyNzByamM5NVlBTnJIR0lGZmhFV0tmM3IwRmRWRzJocmZKVHZlSHF1R0hYTkh3TmdJMUE1WDVuMnkxZkhfNl9mU3FkN2VWNnh3YUx3TGxzWVdkem1oUU5TMUNhN19FMjdGM3J3NjZiVWR4NXBHUEJTTHI5TC1XY2RXUmJlWm4ybXhQWnhn?oc=5",
+      "outlet": "Portal PNE",
+      "outletUrl": "https://portalpne.com",
+      "published": "2026-12-30T13:27:19.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Payment deadline for Enem application team has passed; Cebraspe comments on payment delay",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "PT contesta Pedro Rousseff por falas sobre maioridade penal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFfNWJBcUduaF9ENDRaLVV6S0pNZHdESC1RQ2d2WlNQR1NPaEVvUVR5Z2VZVnFsQUlOSXROZXFmSzliXzFqaGpDMEhuZlBFV2VjSm9ydEtuWmhxQVB6YmhId0ZnekVlcF96aC15RFNYdkVkTEZwcnJyWnVXbHRqOVpGOFJjU201QmVGR21NVlNFNTlFbmU4eHdqSUVpSXo0dVNpT2tERm5SMThUVUFpQmhzVQ?oc=5",
+      "outlet": "Poder360",
+      "outletUrl": "https://www.poder360.com.br",
+      "published": "2026-12-30T13:15:28.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "PT contests Pedro Rousseff over remarks about criminal age of majority",
+      "about": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Como Duda Sampaio se tornou a maior venda do futebol feminino no Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVJta2JIcmIzUXhTemFKLTBwbTVGUTVHTE9BbGlyVVkwRXEwYjYwLVZMMVZ5YktEWWg0VGZWTnY2cE9XMHNfWHRiWm1RcXZPcTlSQVRwaE1zUmRoRWxIOXRha255aGNTMDNxOGFhQ3RSekhVcGNkamZ3c0ZTV2Y5dzJrdXotMkRJVnBQb3RDV1lPUGUtSE1YZjNzd1ZrRWhvdDZPdVluLVVmZEpjcHFlTWxqZWVDUUhrTnhXcGIwZUxFSVBxNTZkOTg1WnB4eVdmRjF0M1pyUUZQSUE?oc=5",
+      "outlet": "UOL",
+      "outletUrl": "https://www.uol.com.br",
       "published": "2026-12-30T08:30:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Canada, Brazil and Mexico unite in defense of Cuba against Trump. Understand why this strategy",
-      "about": [
-        "CA",
-        "BR",
-        "MX",
-        "CU",
-        "US"
-      ]
-    },
-    {
-      "title": "“Paraíso” e “referência”: como a esquerda vendeu Cuba aos brasileiros",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFNlWmdxWEtjQVZOenhOR1NjaWtzQ3VXcHp1ZTU4bVJhTWxEbF9LQ1kza0s5cERCTTVtaDd2djd1YmZNUWV3d1ZQdkpRSmNJdEtiZmxmZnp6bm9hZ1d5Umo1SlFUT3ZaVnNfVzV3MmJyeVdIV095aGtDLUl3Y1NWQVZ6MzJrOUFMX0pSVUVLQzJ4ZmpWZy1aMjk3b1JkZWhsaTdibWNwZEd2MUdGMS14aU96dEE?oc=5",
-      "outlet": "Gazeta do Povo",
-      "outletUrl": "https://www.gazetadopovo.com.br",
-      "published": "2026-12-29T23:46:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "\"Paradise\" and \"reference\": how the left sold Cuba to Brazilians",
-      "about": [
-        "BR",
-        "CU"
-      ]
-    },
-    {
-      "title": "Raro 'buraco' se abre no gelo marinho da Antártica; veja imagem",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemJ5OTBXM2RibTJNMnZmLU02SFp6endwNUJERWduSTZNSjRmQVhaVEZSOXY3ZVdIQzNSMi1DOXNlM2N3cEZGd1hZN1k1VksybGN6c1hEd3B4em16TDJORDg2ZXlUU2NxUmJUdHFFdGJ0RjZFS0RWYjlVWTBUVVRHQWhBY0o1cklOdWxYMUZWU2xmUlBJ0gGjAUFVX3lxTE1TQVp2ejhiZ01COE1VU0hYeENMMUZ1V2hOczhLVjd5Z0VFb21WUW1sRHBGajdPZ0RoemJhQXZFdmZCUHBYWnZtZUlYdUU4T0V6RTUzeUhONEVpVzZEVXZNckJxZmtzaVQ5c1Y2VmUtNTM5dXczVkl5dDFaV2UybGVFd0JKaTlTa0pKbWpDWXdCN0MtU2VxTHlIMDdhbVBpXzFWa0E?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T08:00:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Rare 'hole' opens in Antarctic sea ice; see image",
-      "about": [
-        "AQ"
-      ]
-    },
-    {
-      "title": "Afinal, quem manda na ditadura de Cuba?",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWpxSlFrUTl6V3hUUDhyMUJnV3FPNXNWUFN4STJzUjlYQzVrU0ZFNFNsMzk2QzUzSGRESl9NMDExcm5Ec25qbHppMGNwQ2pnTmF6eEx6bktZQXMxMG5mYi00Tl9kVkxxWWgtc2h1WGhNQzlZLWVBMEpqQy10X3VFazI4SQ?oc=5",
-      "outlet": "Gazeta do Povo",
-      "outletUrl": "https://www.gazetadopovo.com.br",
-      "published": "2026-12-29T23:57:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Who really runs Cuba's dictatorship?",
-      "about": [
-        "CU"
-      ]
-    },
-    {
-      "title": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZjE2ZENTSjBuQlVoREs4LW15ZnNPQUlEWUpCRUZKVFR1Y3VtTHBaWVNvLWVJUHZtZGtCMUd4ZU4wWmlES0FlTUVrYl9vR1dQR2JSbFdWSUJyN0xwZWN4ZkhKNHhxSktwNzJiVEdRN2tPNUdYNTlFU0p5Yjg1MlJhZnBzb0JBTGxKNUU5REpPbFdOYXFkMTFibGdjLU40MTZZdG9hWHZ3b1B0VXk4WTFIVVA1QUw1cThGcTBtMld3UEIzUFFIc1M4Y0JuMGtrYTNTSWlEdEQ0YU12WkdJVUU3ONIB7wFBVV95cUxQWURubW1pbEFwM2FZWUJ2T2ZISFkwTzIyMXNMeFFpR0lHNWhyUEZNenMzTHA1NHVCOE9QVTRWajVBYzlicTc5NEFIc0VIbzREcUlnUk9hclFLeUF5SmhCTVlVMW1lWWhJTGVZSzRkYkJ1Q1g5U3dNNUNLdU1mckZjckczY2s4aHV0NVRUTk1TRFk1blNKRDg1R3lzNXBpakRJTG5VdXZlWjhBRDdfVzdoVWZGS3BjRzN0dk8zZ0hZVUxYbkREZ0pBbE9vM1hoeVM5THJRQXBvUS0tbExGLVJvMzh0Mjh4Zkd4NFJtYWJ1OA?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T08:00:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Did the US violate international law by attacking Cuba? And what could be the consequences for Trump",
-      "about": [
-        "US",
-        "CU"
-      ]
-    },
-    {
-      "title": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1hIaUotWXRGWGw0WFdUWGJ3Q3VIMmtDQ3VKdS01MThTMnI5Mzd5b1NjUDNZcjUwd0RKMVA3QjYzanJmVURhTW5IOEs0VDY1NHlNdmEwcXprMzc1NW5sYWF4YzBBWWFKZ1I2dl9FMVZnekQ0bHVhd3RHWlZtcTFZOW5oN05rMTNiTTVlcGN4ZDg2SF9Kcm5yTm4yaHVoUnJNbVBqZlpTSWtSd2cwLVZxUzhoLUszNGM0SDJoQg?oc=5",
-      "outlet": "Poder360",
-      "outletUrl": "https://www.poder360.com.br",
-      "published": "2026-12-29T15:33:32.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "More than 90% of Cuba's economic loss came from the regime itself, study says",
-      "about": [
-        "CU"
-      ]
-    },
-    {
-      "title": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObU1LVXFNQm5OeEV2RF9scGFwN05SN09TcHlvRVlObGVaNFE0dElDWUZVX2hIcmlzajRPT0NGN1RoRjR1NHFhSGlDbDY0OWtyVWxiUGpxYTItNTRYdEVQZmZwQmJGM3pwbjRyQUFtMXRjRlJQeTJzckxmTTFweVRCV1pybHFWSVpIZks1YTNrcDhIOHFid3M1ZXpfTEtkdF9EOXUxS1ZvV1JsWVlkREHSAbwBQVVfeXFMT01GcDZaajlubTBZcVI3WHM5Z2VUZ3k0Y0VaRWZ1MHdjak8yZkNMRWowYTZqczhqMVFPZ1RQQm9DMU0wV19lYkZSUEtjUG9IenAyNEhldk0yNnpXZk84aEl0UHdnM0xFR29LbTVYclNIT3JBNC1ndGREaXl6SHlTbTJyQnF6SWVXbl9SQjA1Z2J6T3p3WEZ3SE9tRGNyOG9aVEpLei1MZWxqX216V0EzQVlGbXItRFpxaFA5cFU?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T03:00:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Mega da Virada 2026 pays R$ 1 billion: until when can I play?",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Lotofácil hoje, concurso 3866: confira o resultado sorteado nesta 3ª feira (29)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONms0TGthU2tweEJxbDJLQUpRQ3BMajRCYkt5aVYwbG9xWi1DamZGdVZYNndZb0QyTC1QcGVIOFZyVjVuZHBPOGs4ZGUxYVJfWnVhTE9RcjUxVExhRHhRLS1oNE1zSXhQdHJ3cmVVV0lmY0Z3aFI4TkJ4a1plVDAycDROd0JUVERNMVlfb0hDNWd1UDJiSWNEYnpHbEJCeHN2LWFmaU5BOW9TWk9NQzFwcDRKONIBuAFBVV95cUxQUkxjSFc4Y1lrSzN3Tkg0Y2tGekJ1NE4weGVOek5fdEJJZ0o3d2VHNGp4WmxjY3JXN3hIRk10bFY4NEpmTGlNLXRPX0NmWVQzMEViWGRZd0J2RFh0XzE5R1lzeXh6S1JHbERRRm45V0ZBS3l6ZE5aVGVRY29NbUdfZ2Y5U1ROU29QMUYwMmR0RndhMFFLd0NIUWU3OG9VRXgwQ0x2UmNLOWtiX1ZXM3k1R1lTYlFrNXlu?oc=5",
-      "outlet": "InfoMoney",
-      "outletUrl": "https://www.infomoney.com.br",
-      "published": "2026-12-30T00:05:50.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Lotofácil today, contest 3866: check the result drawn this Tuesday (29)",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZDlRSGRqQnNFWC0tNlpZd0stbVdoU2xlTGp2NE0xWWFrWWhRaVNWM1RvaW9vcS1QS3dlSmpWOWh3OHJScV9na1dDelQxQUpBWmdOc0lzOEtHdHF1SjFtS2RYZ1dEczNsbVZObHZhamZtQmQxa3NZN0JkMTAxOXNOQ1NxSzNlQnpTNlRNdWsxQTYwSnpLdGs2d0pGQkxBRXl0ZlhTSWxqenN1OUlvOUR1YnZzZ1Bzd1JCckh6dnllOWhmcFg0aHNlT0IyOXlkNk5CSTlkR0xuWTVCV0s3eGxQU3NsVXhQTHpyUE5WVjh0QjZmaWZwVGVzYk1hc3VxWkMzUHfSAZACQVVfeXFMUFI4c01qbmFjZ2dHYzdnYzlCVDctV1BLY2VOdTkxbUg5WmpaNG45SWRwRW5JeU1XanFlVmsyc29STUxLMVk1TVlabzZzSy1aMENBM1lPenBqYldTTXZic2wzM0ZuUEZJR1ZPNUNNLXRyanlFaDNUb1ZPMGdnb0pWcnlackxmMGdqSk93VGVhTTM4aWV5ZUlQdkMxSmxQa0k3RXlfTl9PNGo3RGJKYkxVUUxPSUUtSlVFVS05NXBkWEFiSWdzNUlHdjhqc01LWFNKTkZvd013MjIzcXlyUjdOYzhzOXdxLVpXUjFwYjIxRTZJeklxLWh1UGJwbHowbWM4MldZcXpPU2l1LXN1c1VfSFY?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T06:00:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "More than 60 newly created accounts on platform bet on US attack on Cuba hours before military action, company says",
-      "about": [
-        "US",
-        "CU"
-      ]
-    },
-    {
-      "title": "'Mais difícil que loteria': medula doada em SC viajou 10 mil km para salvar paciente na Escócia",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONjdhNnprQnN1T3A2ZFZYQnp1VkIySWkxS0Njc1NJN0hHNS1TbzRCQXJsc0ZkZTF1MERBZWFIczRwdTE4R3ZvdGFFTnc4UUpOb2RXaDNnUzhNMnRzS2ZxMlhhUnJKQTR3RUk3bmtpVUNhZXpTVjg4NnlKNVhTSU5iWnBQcDhLeElIX0lBczRyMWY0ZUZ0dk5TR0VRQTYzM3RtLWNrTEVmZU5DYkJMWlM5X2ZzZkJObnppTjcxR0I0LTM2OTR3S3lN0gHWAUFVX3lxTFBFaF9VOGNDeEZGNlRzaElHRWhGaE1ZMVlRYnpBSk9nSWtISlp1MmVhLXNfbXBuUE9VamM4TjAxSDEzYjI3UzZ2RXZDbVRacWhpMFhNX25jdmVXemg5NHlSMkg5VnhWbk1ZTzNPOU5LT2lLTVRNaHQwOE9mcllCalQ3R0c4cV9ETFkzTV9NZ3lNNHNleVYxcV9hWE56VkZHaWt4bDRMejBnU3g3eUs3UW1QVUlQNlNSeHBDTnRua21lZlY0NWd1SVB2aXNGVGJmazg4WnpVR3c?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T06:00:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "'More difficult than the lottery': marrow donated in SC traveled 10,000 km to save patient in Scotland",
-      "about": [
-        "BR",
-        "GB"
-      ]
-    },
-    {
-      "title": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVNTcjkzbFFmSTBKaFlQWk1jVVRwRkQ2Zi1UUnpzTzNjT0RfOGpoc2VYemJOc21RZkN5bG1qNXFJOE9YMUI0SEpSZ1dVUHhtX2I0VzAxM25lUXZycVY3U2toRVBPRUxla0JvZHZFWTBzdkUzWFRBS3NheU9PSEpkZTM5aXdJdUxmQTV1b2tOV3ozQmhRdENBZW5STXhaSW1jNHdxU3pqWGFzVVF5ODNSTg?oc=5",
-      "outlet": "UOL Notícias",
-      "outletUrl": "https://noticias.uol.com.br",
-      "published": "2026-12-30T06:50:04.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Police investigate whether explosion of building that killed 8 in Germany was intentional",
-      "about": [
-        "DE"
-      ]
-    },
-    {
-      "title": "Diretor da Light diz, em reunião com comunidades, que companhia não fez investimentos para preparar o sistema para onda de calor",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWU5TmtmN19PakhWZ1d6MktYTmtobW1NVXJwbFZ0ZjlSMEhVX0FKR3YyelZsRVJsUFgzXzI0c21wbDlvQ21vLVpPUWxGZ2ZvWlcwM2ZLMmdBaG5VOFJaM19jeW45RW55YjBvb1BVZHN2U1B5V0VURjB3RkUxQm5BSkszMkpSQTVvUEkzcTAyWVJHZlhEcDRDcmFXMjk2b1BjdkNYOVpvQUJvU0pmcnR6aU5xdnUxOHd3UUhXM2dWc2hwRVhSMXk3MXE1VWVRWk5SdUHSAeABQVVfeXFMUEh1bldUbEpGb0lOeVFzanliNnFVMnNDdkliQ2RWNmNrM1MyckhEYUszQkxWWW5iZWpaRHBFWXNoTkQ2anpFUmdPaWdpSndVSzNSLXJMdjRnV2VKT09CaTBJWFJWWFl1ZUhCejJ6c1EwbUl3QlEweWp3OGxxVFlDSkxLTlFOenFnTEJPTVdGNHNSS0twU1U3RmFaMjN0T2pYWFY1c0pzLWpGUGJqeGFwUmVQWWI0Qm42TExPbFRGWnVYc2xzQ3lBM19xS29VV1B1eE5HcGJMQmF2UEN6WVlTZHE?oc=5",
-      "outlet": "O GLOBO",
-      "outletUrl": "https://oglobo.globo.com",
-      "published": "2026-12-29T19:00:20.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Light director says, in meeting with communities, that the company did not make investments to prepare the system for heat wave",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Onda de calor extremo coloca 92% das cidades de MG em alerta; veja lista completa",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR3Z6RFgzSFJqcWdrdWpBUFAwbmYxMWZ2dGdRNzhMNmhZSnUydmM3c01pYkhzUXhqSE9sanlVRDFmWjdWdTNnSUpwM240RmJudVVYTnQzRVQ4UnlsTXRIdVpySGZueGY2czdRcVFnb0dENFMwZnk1QmhJZXBvQjk4bWNWVGJmU0ZvNnhiTVdfWVgzb2tpVXRKZmJRQ0doTnJSZ0g0SHMxem1SSkc0QWNOUFpHcGN4cjlxR0Vzd2M0Y2tvWEIy?oc=5",
-      "outlet": "Rádio Itatiaia",
-      "outletUrl": "https://www.itatiaia.com.br",
-      "published": "2026-12-29T15:30:05.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Extreme heat wave puts 92% of Minas Gerais cities on alert; see full list",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Com transparência e renda, Virginia Fonseca aposta em look ousado para quarta noite de festa em Alagoas",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnhsQ0JvcGhiUk1Wd0lZZFVZczg2cERhdGZSWlJoVVFLZ1JYeHJCaDhRYko5OERDWHU4akJrRlUwRmEzdnJDZU9ZMDFWSlVSSTZudmw3SlRHT3dzVEhBR0xKMTl4cENoRkdoQUFkYUxVVUNoRVZHSW10b3F5cGZBQnVWSERzb3lhLUlRTUJ1d1g4N3MyRnFGSTBqamRVS01LNVU0QzdoLXpqblZwV2tiUEpzRUpXR1oyTUJwQlUxMXlXd9IB0AFBVV95cUxQTzN1RjBQNm40WEJ4bHp0SHhYdXlhR1QtYnoyNkR6M1ZoMkx0bENhRTVNWFlFU1JCTFhVenhsOHNPc2NfWXVaWTl6RUJOSkN6bWxNeTJYNjJrZURMZFZod29KVVVUQ2YwUlpmcEZKN0NHNmtReGoyVjRNbktGWlE3SFAyd1dFSXZxQXdCVFBodTFfTEJ4cGFTVUlnTXBOQXNweGY5dkhaT0g3cTBPSm1rekltazJZOWZ1YkdJSmFJanBIWFJHX2FzX3RLRnBXUDJY?oc=5",
-      "outlet": "Gshow",
-      "outletUrl": "https://gshow.globo.com",
-      "published": "2026-12-30T02:34:17.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "With transparency and income, Virginia Fonseca bets on bold look for Wednesday night party in Alagoas",
-      "about": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Kim Jong Un critica ataque dos EUA contra Cuba, mas diz ter 'bons sentimentos' em relação a Trump",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX295TlZvNmNVRFI3Smt6cTNMMU9fLWNCVURvWkdzU0VGSG12SzdwNEZua2tVVzkzZ0JUQVM0enN5RlpyZ0NjSTFfa25PU2lOOHMtMU5vcWhQVjBuV2pjdGtKcG5IU0hZLXBaMUlTUEg1Q2lwWFJ0cjczZWswRzVpRWlzRHRHNmJmRkRNd09iZzZvdXIwZXVDR19MM1RoWFNmTndIUEFoOHU1TW8xT3JDdVlLMXA0TzU3OFhwSlZtWXhYbkttSUE3cDMxZUNmZVBZOFFxRkE5WldmLW9tTWVR0gHuAUFVX3lxTE9TcEZOelZOUEtGR3VnbkpCaUFUTXhpZTJvRWxBa3BaZ05DWGpmQUFsTk9va2xOUlEwZXlqaGppNGg3VjZLY1QxUkVJclNpMVNhSDF5S0Y3S0Y4SGJEUUd3RTlXaDIyaGhoZnBPd2VyVzhEaDViN0o1TjJibURNcTNodGRqR09NYndhdjd3MEJ2ekZJel9PSjhDclZpZ3BrYmU0clNkRjgwR25jbUdmaDBia3htQkVOd2FHZzFHZVd5NVVFRGVZcXF3ZDJ3eGpWRmQ3SU0wOE1jb3laaVlwSGFTcTh2MFBBWVBXbjZVaVE?oc=5",
-      "outlet": "G1",
-      "outletUrl": "https://g1.globo.com",
-      "published": "2026-12-30T05:20:42.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Kim Jong Un criticizes US attack on Cuba, but says he has 'good feelings' toward Trump",
-      "about": [
-        "KP",
-        "US",
-        "CU"
-      ]
-    },
-    {
-      "title": "Fontes afirmam que Trump recebeu informações da inteligência israelense sobre uma ameaça de drones por parte de Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSm1ueFA5bERxUXdzeDdGQkJ5T1VqdktNbEUtNjJ0ZWtLVnF2dENWSnBidWdhWkF3Vmg1ckFLb0RaTDBsWkRudUVzdDhQN3prcGctbXlwWDZHWk5scVRZRjFGUHltQ3lGaWhCU0o2dWFaZTJRRUpmR19YWVA0MnN6NXVTVmhOcWdkS1I0c1ZfVWM2OXg1d05fZEFPeGhwU1ZCalZWa0tIN0NWbmlSbFNocE1UYVJrR0RWTGloMzRXNTJqMkM2YTFpblNFVEtMV0VZVi0yOTRFRExtLWdaUnAyald6TjJIbkIyRHkySFJpbF8wdw?oc=5",
-      "outlet": "CNN Brasil",
-      "outletUrl": "https://www.cnnbrasil.com.br",
-      "published": "2026-12-29T23:08:50.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Sources say Trump received information from Israeli intelligence about a drone threat from Cuba",
-      "about": [
-        "US",
-        "CU",
-        "IL"
-      ]
-    },
-    {
-      "title": "Lula escolhe Rossano Maranhão como presidente do BB e comunica decisão a Tarciana Medeiros",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUjV6ei16RFU2ZlpkcUp1RVFnZC1fWTlJampTWjF0ZDVnYXJCUFJhVDg0Qk91OXJlSTJkLWdfNFM4cE4xUklBdjNkQ0RiMkE5UUVLcFZMZWk3N3FidVRRYTFLUlctcFhVU25fN2s5dXRTU0c3ZV9LcVBvUXM2MjNQZkp0T3VVNkZfRGR0Q3lZdWhVcUVVLU5HMmhmTnIzZVd5dmxHY2tRNFJsRnZEc0ZZVEFkX2xSRHlzZEtaSF94LXQ0cE1pVlHSAcsBQVVfeXFMTmtaRWtzTVh2TG01cmh0aEo0dXAtaGN0M0p0T196NEUzb3RyLTg0ajI5T3B6djhSRnl4YkxBMFlyMzJIT2VDUmdJUHhSN2JVb0o4Vm1MQ3QtTTNVWHhVZ0pYVUtUNk8wY2ZXQWpvT29PNzBtQ2pucFluUHZpSlU3Nk1YV2J4NDczVzU3bmZkb1NSemFoN1BMSFk1YngtYVZkbU4tSXB3N2VLalA3cDNmTFJVLW1lUFFKOEhhOGp5X1l6MkVoWkt2UzNqTnc?oc=5",
-      "outlet": "Estadão",
-      "outletUrl": "https://www.estadao.com.br",
-      "published": "2026-12-29T18:59:00.000Z",
-      "outlets": 6,
-      "trending": false,
-      "en": "Lula chooses Rossano Maranhão as president of BB and informs Tarciana Medeiros of the decision",
+      "en": "How Duda Sampaio became the biggest sale in Brazilian women's football",
       "about": [
         "BR"
       ]
