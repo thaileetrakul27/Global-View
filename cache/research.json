@@ -29,7 +29,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -232,7 +232,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2,
@@ -271,169 +271,51 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2
   },
   "gdacs-drought-dr-1027449": {
-    "at": "2026-12-27T22:49:01.388Z",
+    "at": "2026-12-31T09:57:56.519Z",
     "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "Drought across Central America, linked to El Niño conditions, with emergency declarations in El Salvador, Honduras and Panama. Sources describe onset from March over Brazil and Bolivia, with Central America affected from May. A secondary source says the drought remains active as of its December 10 update, and a December 11 regional report describes continuing impacts. No source confirms the status on December 27.",
+    "searches": 1,
+    "summary": "",
     "ongoing": true,
-    "places": [
-      {
-        "name": "La Unión",
-        "country": "SV",
-        "kind": "region",
-        "impact": "Named in national drought red alert"
-      },
-      {
-        "name": "Usulután",
-        "country": "SV",
-        "kind": "region",
-        "impact": "Named in national drought red alert"
-      },
-      {
-        "name": "San Miguel",
-        "country": "SV",
-        "kind": "region",
-        "impact": "Named in national drought red alert"
-      },
-      {
-        "name": "Morazán",
-        "country": "SV",
-        "kind": "region",
-        "impact": "Named in national drought red alert"
-      },
-      {
-        "name": "Valle",
-        "country": "HN",
-        "kind": "region",
-        "impact": "Municipalities under red alert"
-      },
-      {
-        "name": "Choluteca",
-        "country": "HN",
-        "kind": "region",
-        "impact": "Municipalities under red alert"
-      },
-      {
-        "name": "Francisco Morazán",
-        "country": "HN",
-        "kind": "region",
-        "impact": "Municipalities under red alert"
-      },
-      {
-        "name": "Huehuetenango",
-        "country": "GT",
-        "kind": "region",
-        "impact": "Among departments hit hardest"
-      },
-      {
-        "name": "Chiquimula",
-        "country": "GT",
-        "kind": "region",
-        "impact": "Red Cross plans to assist"
-      },
-      {
-        "name": "Jalapa",
-        "country": "GT",
-        "kind": "region",
-        "impact": "Red Cross plans to assist"
-      },
-      {
-        "name": "Quetzaltenango",
-        "country": "GT",
-        "kind": "region",
-        "impact": "Red Cross plans to assist"
-      },
-      {
-        "name": "North Pacific",
-        "country": "CR",
-        "kind": "region",
-        "impact": "Projected about -50% rainfall in May"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Food insecurity, Guatemala (Crisis or…",
-        "value": "3,247,000 people",
-        "sourceName": "heyday.news",
-        "sourceUrl": "https://heyday.news/articles/central-america-drought-food-insecurity-2027-73095695"
-      },
-      {
-        "label": "Food insecurity, Central America…",
-        "value": "about five million people",
-        "sourceName": "latinpost.com",
-        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
-      },
-      {
-        "label": "Emergency food insecurity, Honduras",
-        "value": "about 95,000 people",
-        "sourceName": "actalliance.org",
-        "sourceUrl": "https://actalliance.org/appeals-rapid-response-funds/rrf-21-2026-humanitarian-response-for-the-population-affected-by-drought-in-hondurass-dry-corridor/"
-      },
-      {
-        "label": "Receiving WFP food and cash aid…",
-        "value": "more than 470,000 people",
-        "sourceName": "latinpost.com",
-        "sourceUrl": "https://www.latinpost.com/articles/167797/20261201/5-million-92-million-how-el-nino-drought-reshaping-central-americas-food-outlook.htm"
-      },
-      {
-        "label": "Red Cross early action targeted (El…",
-        "value": "more than 22,000 people",
-        "sourceName": "ifrc.org",
-        "sourceUrl": "https://www.ifrc.org/press-release/red-cross-activates-early-action-protocols-first-signs-drought-el-salvador-guatemala"
-      }
-    ],
+    "places": [],
+    "figures": [],
     "donation": [
       {
-        "url": "https://honduras.un.org/es",
-        "org": "UN Country Team in Honduras",
-        "kind": "un",
-        "note": "UN news and resources page on the Honduras drought flash appeal, not a donation form.",
-        "specific": true
+        "url": "https://ifrc.org/appeals?amp=&amp=&amp=&amp=&appeal_code=&date_from=&date_to=&page=7&text=",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC appeals listing showing a Honduras drought appeal; not confirmed for this regional event.",
+        "specific": false
       }
     ],
-    "sources": [
-      {
-        "name": "alerts-weather.com",
-        "url": "https://www.alerts-weather.com/news/orange-drought-warning-central-america/",
-        "title": "Orange Drought Warning for Central America and Mexico - Weather Alerts"
-      },
-      {
-        "name": "publications.jrc.ec.europa.eu",
-        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149184",
-        "title": "Drought in the Intertropical Americas October 2026"
-      },
-      {
-        "name": "global-agriculture.com",
-        "url": "https://www.global-agriculture.com/global-agriculture/el-nino-drought-triggers-emergency-declarations-across-central-america/",
-        "title": "El Niño Drought Triggers Emergency Declarations Across Central America"
-      },
-      {
-        "name": "ifrc.org",
-        "url": "https://www.ifrc.org/article/when-crops-cry-out-water-and-families-lose-their-livelihoods-face-drought-southern-honduras",
-        "title": "When crops cry out for water and families lose their livelihoods: The face of drought in southern Honduras"
-      },
-      {
-        "name": "heyday.news",
-        "url": "https://heyday.news/articles/central-america-drought-food-insecurity-2027-73095695",
-        "title": "Central America drought: 9.2 million could face food insecurity"
-      },
-      {
-        "name": "isciences.com",
-        "url": "https://www.isciences.com/blog/2026/12/11/isciences-worldwide-water-watch-list-december-2026",
-        "title": "ISciences Worldwide Water Watch List December 2026 — ISCIENCES"
-      }
-    ],
+    "sources": [],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-31T01:29:31.625Z",
-    "donationSearched": "2026-12-27T22:49:01.388Z",
-    "directSearched": "2026-12-27T22:49:01.388Z",
-    "directSearchVersion": 2
+    "donationSearched": "2026-12-31T09:57:56.519Z",
+    "directSearched": "2026-12-31T09:57:56.519Z",
+    "directSearchVersion": 2,
+    "direct": [
+      {
+        "url": "https://www.globalgiving.org/projects/emergency-appeal-effects-of-el-nino/",
+        "org": "Paso Pacifico (via GlobalGiving)",
+        "kind": "globalgiving",
+        "note": "Drought response for rural communities and forest wildlife in Nicaragua and El Salvador.",
+        "title": "Emergency appeal - effects of El Nino - GlobalGiving"
+      },
+      {
+        "url": "https://actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse/",
+        "org": "ACT Alliance (response by CEDEPCA)",
+        "kind": "local",
+        "note": "Four-month water and food response for about 1,705 people in three Guatemalan communities.",
+        "title": "RRF 36/2026: Guatemala Drought and Water Scarcity Reponse - ACT Alliance",
+        "published": "2026-12-12T09:57:56.519Z"
+      }
+    ],
+    "seen": "2026-12-31T09:57:56.519Z"
   },
   "gdacs-drought-dr-1027450": {
     "at": "2026-12-30T03:08:37.281Z",
@@ -605,7 +487,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T03:08:37.281Z",
     "directSearched": "2026-12-30T03:08:37.281Z",
     "directSearchVersion": 2,
@@ -723,7 +605,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -739,7 +621,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|CN#1916d2c1",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -976,7 +858,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#e2f9ac11",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2,
@@ -1376,10 +1258,10 @@
       }
     ],
     "membersHash": "gdacs,news|CD#3a2e2bd7",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-31T01:29:31.625Z",
     "directSearched": "2026-12-31T01:29:31.625Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-31T01:29:31.625Z"
+    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -1470,227 +1352,6 @@
         "kind": "local",
         "note": "Supplies, shelter and recovery in Rasuwa",
         "title": "Nepal Flood Emergency Relief Fund"
-      }
-    ]
-  },
-  "news-earthquake-earthquake-cn-8bfff91650": {
-    "at": "2026-12-17T08:56:06.033Z",
-    "model": "claude-haiku-5-5",
-    "searches": 4,
-    "summary": "A magnitude 5.8 earthquake (China's network; USGS gave 5.4) struck Huining County, Gansu, China, at 05:13 local time on 14 December 2026. Reports cite at least 62 deaths and more than 6,300 houses damaged or destroyed. Rescue was largely complete by the evening of 14 December. Relief and resettlement of affected residents continue, and snow and freezing temperatures affect the area.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Huining",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "district",
-        "impact": "Epicentre; 60 dead, 142 injured"
-      },
-      {
-        "name": "Laojunpo",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Near the epicentre, about 6 km from town seat"
-      },
-      {
-        "name": "Xiji",
-        "admin": "Ningxia",
-        "country": "CN",
-        "kind": "district",
-        "impact": "2 deaths, 5 injuries"
-      },
-      {
-        "name": "Liujiacha",
-        "admin": "Gansu",
-        "country": "CN",
-        "kind": "town",
-        "impact": "Temporary shelter set up for displaced residents"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "at least 62",
-        "sourceName": "npr.org",
-        "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-      },
-      {
-        "label": "Injured",
-        "value": "142",
-        "sourceName": "gansu.gansudaily.com.cn",
-        "sourceUrl": "https://gansu.gansudaily.com.cn/system/2026/12/14/031472971.shtml"
-      },
-      {
-        "label": "Trapped",
-        "value": "41",
-        "sourceName": "news.qq.com",
-        "sourceUrl": "https://news.qq.com/rain/a/20261214A03N2J00"
-      },
-      {
-        "label": "Evacuated",
-        "value": "455 people",
-        "sourceName": "npr.org",
-        "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-      },
-      {
-        "label": "Houses damaged or destroyed",
-        "value": "more than 6,300",
-        "sourceName": "aljazeera.com",
-        "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "npr.org",
-        "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-        "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
-      },
-      {
-        "name": "en.ce.cn",
-        "url": "http://en.ce.cn/main/latest/202612/t20261217_3333268.shtml",
-        "title": "China steps up relief efforts for quake-hit areas in its northwest--China Economic Net"
-      },
-      {
-        "name": "aljazeera.com",
-        "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
-        "title": "Thousands displaced by earthquake in northwest China face extreme cold"
-      },
-      {
-        "name": "china.caixin.com",
-        "url": "https://china.caixin.com/2026-12-14/102515083.html",
-        "title": "甘肃会宁发生5.8级地震 已致62人遇难（更新）_政经频道_财新网"
-      }
-    ],
-    "membersHash": "news|CN#84600ee5",
-    "seen": "2026-12-17T08:56:06.033Z",
-    "donationSearched": "2026-12-17T08:56:06.033Z",
-    "directSearched": "2026-12-17T08:56:06.033Z",
-    "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://www.cswef.org/index.php/cswef/news/detail/id/1779.html",
-        "org": "China Social Welfare Foundation (中国社会福利基金会)",
-        "kind": "local",
-        "note": "Huining quake appeal: winter shelter, living support, victim compensation, medical aid, rebuilding.",
-        "title": "驰援甘肃会宁5.8级地震募捐倡议书-中国社会福利基金会"
-      }
-    ]
-  },
-  "news-flood-flood-py-87023bb2cc": {
-    "at": "2026-12-17T01:49:51.465Z",
-    "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Floods in Paraguay linked to El Niño began with storms on 8 December 2026. On 15 December the Paraguay River reached 7.1 m in Asunción, above its 5.50 m critical level, and was still rising. Reports give 20 deaths and over 121,000 people affected. The Chamber of Deputies declared a 30-day national emergency, extendable.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Asunción",
-        "admin": "Distrito Capital",
-        "country": "PY",
-        "kind": "city",
-        "impact": "First homes flooded; 7,175 families displaced"
-      },
-      {
-        "name": "Ayolas",
-        "admin": "Misiones",
-        "country": "PY",
-        "kind": "town",
-        "impact": "Red alert; riverside areas evacuated"
-      },
-      {
-        "name": "Central Department",
-        "country": "PY",
-        "kind": "region",
-        "impact": "14 killed by storm"
-      },
-      {
-        "name": "Amambay",
-        "country": "PY",
-        "kind": "region",
-        "impact": "Landslide death; two girls missing"
-      },
-      {
-        "name": "San Pedro",
-        "country": "PY",
-        "kind": "region",
-        "impact": "Isolated after bridge damage"
-      },
-      {
-        "name": "Caaguazú",
-        "country": "PY",
-        "kind": "region",
-        "impact": "One man killed"
-      },
-      {
-        "name": "Concepción",
-        "country": "PY",
-        "kind": "city",
-        "impact": "River overflowed"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "20",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/16/estragos-por-temporal-y-lluvias-asociadas-a-el-nino-dejan-ya-20-fallecidos-en-paraguay/"
-      },
-      {
-        "label": "People affected",
-        "value": "over 121,000 people",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/15/paraguay-en-emergencia-por-el-nino-17-muertos-121000-desplazados-y-un-rio-en-crecida/"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/america/agencias/2026/12/15/paraguay-en-emergencia-por-el-nino-17-muertos-121000-desplazados-y-un-rio-en-crecida/",
-        "title": "Paraguay, en emergencia por El Niño: 17 muertos, 121.000 desplazados y un río en crecida - Infobae"
-      },
-      {
-        "name": "telesurenglish.net",
-        "url": "https://www.telesurenglish.net/paraguay-floods-leave-17-dead/",
-        "title": "Paraguay Floods Leave 17 Dead and Thousands Displaced"
-      },
-      {
-        "name": "riotimesonline.com",
-        "url": "https://www.riotimesonline.com/paraguay-river-el-nino-banado-sur-flood-asuncion/",
-        "title": "El Niño Floods First Homes in Asunción"
-      },
-      {
-        "name": "elfinanciero.com.mx",
-        "url": "https://www.elfinanciero.com.mx/mundo/2026/12/15/rio-amenaza-con-desbordarse-en-paraguay-hay-17-muertos-y-121-mil-desplazados-por-el-fenomeno-de-el-nino/",
-        "title": "Río amenaza con desbordarse en Paraguay: Hay 17 muertos y 121 mil desplazados por el fenómeno de El Niño"
-      },
-      {
-        "name": "infobae.com",
-        "url": "https://www.infobae.com/america/agencias/2026/12/16/estragos-por-temporal-y-lluvias-asociadas-a-el-nino-dejan-ya-20-fallecidos-en-paraguay/",
-        "title": "Estragos por temporal y lluvias asociadas a El Niño dejan ya 20 fallecidos en Paraguay - Infobae"
-      },
-      {
-        "name": "newsminimalist.com",
-        "url": "https://www.newsminimalist.com/articles/paraguays-el-nino-rains-kill-18-displace-over-121000-8ee91665",
-        "title": "Paraguay's El Niño rains kill 18, displace over 121,000"
-      }
-    ],
-    "membersHash": "news|PY#895d2783",
-    "seen": "2026-12-17T01:49:51.465Z",
-    "donationSearched": "2026-12-17T01:49:51.465Z",
-    "directSearched": "2026-12-17T01:49:51.465Z",
-    "directSearchVersion": 2,
-    "direct": [
-      {
-        "url": "https://wck.org/news/paraguay-el-nino-floods/",
-        "org": "World Central Kitchen",
-        "kind": "local",
-        "note": "Fresh meals for residents affected by El Niño floods, via local partners and restaurants.",
-        "title": "First Alert: WCK Responds to El Niño Floods in Paraguay",
-        "published": "2026-12-14T01:49:51.465Z"
       }
     ]
   },
@@ -1978,6 +1639,119 @@
     "directSearched": "2026-12-18T22:30:24.168Z",
     "directSearchVersion": 2
   },
+  "news-heatwave-heatwave-ar-b53138af6e": {
+    "at": "2026-12-31T09:57:56.519Z",
+    "model": "claude-haiku-5-5",
+    "searches": 3,
+    "summary": "A heat wave hit northern Argentina during Christmas week, with its most critical phase on 23 to 26 December and deaths recorded from 24 to 27 December. Reports dated 30 December put the total at least 37 dead, including 34 in Jujuy province. Salta reported three deaths. Chaco and Tucumán have cases under investigation that are not confirmed. The highest heat index, 55°C, was recorded in El Talar, Jujuy.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "El Talar",
+        "admin": "Jujuy",
+        "country": "AR",
+        "kind": "town",
+        "impact": "Highest heat index, 55°C; most deaths occurred"
+      },
+      {
+        "name": "Jujuy",
+        "country": "AR",
+        "kind": "region",
+        "impact": "Worst-hit province; 34 deaths reported"
+      },
+      {
+        "name": "Orán",
+        "admin": "Salta",
+        "country": "AR",
+        "kind": "district",
+        "impact": "Three deaths; admitted to intensive care"
+      },
+      {
+        "name": "Salta",
+        "country": "AR",
+        "kind": "region",
+        "impact": "Three heat-related deaths reported"
+      },
+      {
+        "name": "Chaco",
+        "country": "AR",
+        "kind": "region",
+        "impact": "Eleven deaths under review, not added to toll"
+      },
+      {
+        "name": "Tucumán",
+        "country": "AR",
+        "kind": "region",
+        "impact": "Power and water failures; autopsies pending"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "at least 37",
+        "sourceName": "diariolasamericas.com",
+        "sourceUrl": "https://www.diariolasamericas.com/america-latina/argentina-registra-37-muertes-una-ola-calor-extremo-navidad-n5407575"
+      },
+      {
+        "label": "Deaths in Jujuy",
+        "value": "34",
+        "sourceName": "archynewsy.com",
+        "sourceUrl": "https://www.archynewsy.com/jujuy-health-minister-records-34-deaths-heat-wave-hits/"
+      },
+      {
+        "label": "Deaths in Salta",
+        "value": "3",
+        "sourceName": "diariolibre.com",
+        "sourceUrl": "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://www.cruzroja.org.ar/dona",
+        "org": "Cruz Roja Argentina",
+        "kind": "society",
+        "note": "General Red Cross Argentina donation fund, not tied to this heat wave.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "diariolasamericas.com",
+        "url": "https://www.diariolasamericas.com/america-latina/argentina-registra-37-muertes-una-ola-calor-extremo-navidad-n5407575",
+        "title": "Argentina registra 37 muertes durante una ola de calor extremo en Navidad"
+      },
+      {
+        "name": "elciudadano.com",
+        "url": "https://www.elciudadano.com/actualidad/extreme-heat-wave-causes-at-least-50-deaths-in-northern-argentina-with-temperatures-reaching-55c/12/30/",
+        "title": "Extreme Heat Wave Causes At Least 50 Deaths in Northern Argentina with Temperatures Reaching 55°C El Ciudadano"
+      },
+      {
+        "name": "pagina12.com.ar",
+        "url": "https://www.pagina12.com.ar/2026/12/30/murieron-treinta-y-siete-personas-por-la-ola-de-calor-en-el-norte-argentino/",
+        "title": "Murieron treinta y siete personas por la ola de calor en el norte argentino"
+      },
+      {
+        "name": "swissinfo.ch",
+        "url": "https://www.swissinfo.ch/spa/una-ola-de-calor-al-norte-de-argentina-dej%C3%B3-al-menos-37-muertos-en-la-semana-de-navidad/92616163",
+        "title": "Una ola de calor al norte de Argentina dejó al menos 37 muertos en la semana de Navidad - SWI swissinfo.ch"
+      },
+      {
+        "name": "archynewsy.com",
+        "url": "https://www.archynewsy.com/jujuy-health-minister-records-34-deaths-heat-wave-hits/",
+        "title": "Jujuy Health Minister Records 34 Deaths as Heat Wave Hits Northern Argentina - Archynewsy"
+      },
+      {
+        "name": "diariolibre.com",
+        "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/30/ola-de-calor-argentina-causa-muertes-en-jujuy-y-salta/3762455",
+        "title": "Ola de calor Argentina causa muertes en Jujuy y Salta - Diario Libre"
+      }
+    ],
+    "membersHash": "news|AR#a882dfd0",
+    "donationSearched": "2026-12-31T09:57:56.519Z",
+    "directSearched": "2026-12-31T09:57:56.519Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-31T09:57:56.519Z"
+  },
   "news-heatwave-heatwave-bo-4aa43a0051": {
     "at": "2026-12-27T17:21:35.153Z",
     "model": "claude-haiku-5-5",
@@ -2167,6 +1941,22 @@
     "donationSearched": "2026-12-29T03:23:43.108Z",
     "directSearched": "2026-12-29T03:23:43.108Z",
     "directSearchVersion": 2
+  },
+  "news-landslide-landslide-in-0e3c5f3a02": {
+    "at": "2026-12-31T09:57:56.519Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "",
+    "ongoing": true,
+    "places": [],
+    "figures": [],
+    "donation": [],
+    "sources": [],
+    "membersHash": "news|IN#6a337479",
+    "donationSearched": "2026-12-31T09:57:56.519Z",
+    "directSearched": "2026-12-31T09:57:56.519Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-31T09:57:56.519Z"
   },
   "news-landslide-landslide-in-7db0cf7557": {
     "at": "2026-12-26T22:21:28.478Z",
@@ -2818,10 +2608,10 @@
       }
     ],
     "membersHash": "news|IN#50df5ca1",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-31T01:29:31.625Z",
     "directSearched": "2026-12-31T01:29:31.625Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-31T01:29:31.625Z"
+    "directSearchVersion": 2
   },
   "news-storm-storm-ps-0604d311e1": {
     "at": "2026-12-18T16:43:32.872Z",
@@ -2935,7 +2725,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2026-12-31T01:29:31.625Z",
+    "seen": "2026-12-31T09:57:56.519Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
