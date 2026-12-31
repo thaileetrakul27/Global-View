@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T20:04:56.261Z",
+  "updated": "2026-12-31T01:29:31.625Z",
   "fetched": {
-    "societies": "2026-12-30T20:04:56.261Z",
-    "uncr": "2026-12-30T20:04:56.261Z"
+    "societies": "2026-12-31T01:29:31.625Z",
+    "uncr": "2026-12-31T01:29:31.625Z"
   },
   "societies": {
     "AF": {
@@ -2459,14 +2459,6 @@
   },
   "uncrGeneral": "https://crisisrelief.un.org/donate-global-emergency-fund",
   "verdicts": {
-    "redcrosseth.org": {
-      "ok": true,
-      "reason": "donation word \"donat*\"",
-      "checked": "2026-12-24T00:50:17.312Z",
-      "chain": [
-        "https://redcrosseth.org/"
-      ]
-    },
     "donations.redcross.or.ke/home": {
       "ok": true,
       "reason": "donation word \"donat*\"",
@@ -2546,28 +2538,12 @@
       "name": "WCK",
       "title": "WCK Responds to El Niño Floods in Paraguay | WCK"
     },
-    "croixrouge-rdc.org": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-29T21:39:51.965Z",
-      "chain": [
-        "https://www.croixrouge-rdc.org/"
-      ]
-    },
     "indianredcross.org/ircs/donatenow": {
       "ok": true,
       "reason": "donation word \"donat*\"",
       "checked": "2026-12-29T21:39:51.965Z",
       "chain": [
         "https://www.indianredcross.org/ircs/donatenow/"
-      ]
-    },
-    "go.ifrc.org/emergencies/7977/operation-strategy": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-29T21:39:51.965Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/7977/operation-strategy"
       ]
     },
     "redcross.org.cn": {
@@ -2579,15 +2555,6 @@
         "https://www.redcross.org.cn/login",
         "https://www.redcross.org.cn/autoweb/hlwmh/index.html"
       ]
-    },
-    "pmi.or.id/donation/monetary/donate-now": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-29T21:39:51.965Z",
-      "chain": [
-        "https://www.pmi.or.id/donation/monetary/donate-now"
-      ],
-      "blocked": true
     },
     "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
       "ok": false,
@@ -2656,11 +2623,27 @@
     "help.unicef.org/lac/paraguay/emergencias": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2026-12-30T20:04:56.261Z",
       "chain": [
         "https://help.unicef.org/lac/paraguay/emergencias"
       ],
-      "blocked": true,
-      "checked": "2026-12-30T20:04:56.261Z"
+      "blocked": true
+    },
+    "croixrouge-rdc.org": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.croixrouge-rdc.org/"
+      ],
+      "checked": "2026-12-31T01:29:31.625Z"
+    },
+    "go.ifrc.org/emergencies/8217/overview": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://go.ifrc.org/emergencies/8217/overview"
+      ],
+      "checked": "2026-12-31T01:29:31.625Z"
     }
   }
 }

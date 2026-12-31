@@ -29,10 +29,10 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T20:04:56.261Z"
+    "directSearchVersion": 2
   },
   "eonet-volcano-eonet-27068": {
     "at": "2026-12-28T19:33:55.761Z",
@@ -232,7 +232,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2026-12-30T20:04:56.261Z",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2,
@@ -271,7 +271,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2026-12-30T20:04:56.261Z",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2
@@ -430,7 +430,7 @@
       }
     ],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2026-12-30T20:04:56.261Z",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-27T22:49:01.388Z",
     "directSearched": "2026-12-27T22:49:01.388Z",
     "directSearchVersion": 2
@@ -605,7 +605,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2026-12-30T20:04:56.261Z",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T03:08:37.281Z",
     "directSearched": "2026-12-30T03:08:37.281Z",
     "directSearchVersion": 2,
@@ -723,10 +723,10 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T20:04:56.261Z"
+    "directSearchVersion": 2
   },
   "gdacs-earthquake-eq-1584449": {
     "at": "2026-12-30T20:04:56.261Z",
@@ -739,10 +739,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|CN#1916d2c1",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T20:04:56.261Z"
+    "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104167": {
     "at": "2026-12-27T17:21:35.153Z",
@@ -976,6 +976,10 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#e2f9ac11",
+    "seen": "2026-12-31T01:29:31.625Z",
+    "donationSearched": "2026-12-30T20:04:56.261Z",
+    "directSearched": "2026-12-30T20:04:56.261Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://wck.org/relief/paraguay-floods/",
@@ -985,11 +989,7 @@
         "title": "WCK Responds to El Niño Floods in Paraguay",
         "published": "2026-12-16T20:04:56.261Z"
       }
-    ],
-    "donationSearched": "2026-12-30T20:04:56.261Z",
-    "directSearched": "2026-12-30T20:04:56.261Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T20:04:56.261Z"
+    ]
   },
   "gdacs-flood-fl-1104320": {
     "at": "2026-12-21T23:27:07.774Z",
@@ -1218,104 +1218,141 @@
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104329": {
-    "at": "2026-12-29T21:39:51.965Z",
+    "at": "2026-12-31T01:29:31.625Z",
     "model": "claude-haiku-5-5",
-    "searches": 2,
-    "summary": "Heavy rain from 21 to 24 December 2026 caused flooding and landslides in Kinshasa, Democratic Republic of the Congo. Officials reported at least 115 deaths and 12 missing. Search and recovery were ongoing as of 26 December; the sources do not confirm the situation on 29 December. Officials warned of continued heavy rain until February 2027.",
+    "searches": 4,
+    "summary": "Flooding struck Kinshasa, the capital of the Democratic Republic of the Congo, on 21 to 24 December 2026, after rain across the city. The Red Cross dates the first episode to the night of 19 to 20 December. The latest report, from 30 December, gives 123 dead and 8 missing. Search for the missing and the death toll were still moving at that date. Health officials have warned of a possible cholera outbreak.",
     "ongoing": true,
     "places": [
       {
-        "name": "Kinshasa",
-        "country": "CD",
-        "kind": "region",
-        "impact": "Most deaths; hilly western part worst hit"
-      },
-      {
-        "name": "Ngaliema",
-        "country": "CD",
-        "kind": "district",
-        "impact": "Buildings destroyed or buried in sediment"
-      },
-      {
-        "name": "Limete",
-        "country": "CD",
-        "kind": "district",
-        "impact": "Flooding reported"
-      },
-      {
-        "name": "Matete",
-        "country": "CD",
-        "kind": "district",
-        "impact": "Health centre out of service; seven facilities inundated"
-      },
-      {
-        "name": "Mont-Ngafula",
-        "country": "CD",
-        "kind": "district",
-        "impact": "Among most deaths in second wave"
-      },
-      {
         "name": "Binza Météo",
+        "admin": "Kinshasa",
         "country": "CD",
         "kind": "district",
-        "impact": "Among most deaths in second wave"
+        "impact": "28 deaths in 23-24 Dec flooding"
+      },
+      {
+        "name": "Mont-Ngafula 2",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "21 deaths in 23-24 Dec flooding"
       },
       {
         "name": "Binza Ozone",
+        "admin": "Kinshasa",
         "country": "CD",
         "kind": "district",
-        "impact": "Among most deaths in second wave"
+        "impact": "17 deaths"
       },
       {
         "name": "Selembao",
+        "admin": "Kinshasa",
         "country": "CD",
         "kind": "district",
-        "impact": "Among most deaths in second wave"
+        "impact": "13 deaths; among hardest hit sectors"
       },
       {
-        "name": "Ngaba",
+        "name": "Mont-Ngafula",
+        "admin": "Kinshasa",
         "country": "CD",
         "kind": "district",
-        "impact": "Mayor called situation catastrophic"
+        "impact": "among hardest hit sectors"
+      },
+      {
+        "name": "Ngaliema",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "among hardest hit sectors"
+      },
+      {
+        "name": "Makala",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "among hardest hit sectors"
+      },
+      {
+        "name": "Bandalungwa",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "1 death; among hardest hit sectors"
+      },
+      {
+        "name": "Mont-Ngafula 1",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "1 death"
+      },
+      {
+        "name": "Ndjili",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "district",
+        "impact": "72 households affected, no deaths reported"
+      },
+      {
+        "name": "Tata Rafael Sports Stadium",
+        "admin": "Kinshasa",
+        "country": "CD",
+        "kind": "site",
+        "impact": "displaced families sheltering"
       }
     ],
     "figures": [
       {
         "label": "Deaths",
-        "value": "at least 115",
-        "sourceName": "taipeitimes.com",
-        "sourceUrl": "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870173"
+        "value": "123",
+        "sourceName": "afreeque.com",
+        "sourceUrl": "https://afreeque.com/fr/news/inondations-a-kinshasa-123-morts-suminwa-reunit-le-gouvernement-d-urgence"
       },
       {
         "label": "Missing",
-        "value": "12",
-        "sourceName": "panafricanvisions.com",
-        "sourceUrl": "https://panafricanvisions.com/2026/12/dr-congo-kinshasa-floods-leave-115-dead-12-missing-and-thousands-of-households-affected/"
-      },
-      {
-        "label": "Households affected",
-        "value": "at least 5,600 households",
-        "sourceName": "france24.com",
-        "sourceUrl": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+        "value": "8",
+        "sourceName": "afreeque.com",
+        "sourceUrl": "https://afreeque.com/fr/news/inondations-a-kinshasa-123-morts-suminwa-reunit-le-gouvernement-d-urgence"
       },
       {
         "label": "People affected",
-        "value": "66,198 people",
-        "sourceName": "go.ifrc.org",
-        "sourceUrl": "https://go.ifrc.org/emergencies/8217/overview"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "taipeitimes.com",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870173",
-        "title": "Kinshasa floods leave at least 115 dead - Taipei Times"
+        "value": "129,414 people",
+        "sourceName": "afreeque.com",
+        "sourceUrl": "https://afreeque.com/en/news/torrential-rain-in-kinshasa-affects-129-414-people-and-injures-293"
       },
       {
-        "name": "theintelligent.co.uk",
-        "url": "https://theintelligent.co.uk/international/2026/rains-overwhelm-kinshasa-leaving-115-dead-floods-and-landslides",
-        "title": "Rains overwhelm Kinshasa, leaving 115 dead in floods and landslides"
+        "label": "Injured",
+        "value": "293 people",
+        "sourceName": "afreeque.com",
+        "sourceUrl": "https://afreeque.com/en/news/torrential-rain-in-kinshasa-affects-129-414-people-and-injures-293"
+      },
+      {
+        "label": "Houses destroyed",
+        "value": "1,404",
+        "sourceName": "en.wikipedia.org",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+      }
+    ],
+    "donation": [
+      {
+        "url": "https://go.ifrc.org/emergencies/8217/overview",
+        "org": "IFRC",
+        "kind": "society",
+        "note": "IFRC GO situation page for December 2026 Kinshasa floods; no appeal listed.",
+        "specific": false
+      }
+    ],
+    "sources": [
+      {
+        "name": "mx.ibtimes.com",
+        "url": "https://mx.ibtimes.com/kinshasa-floods-death-toll-8971",
+        "title": "Kinshasa Floods Leave 115 Dead as Torrential Rains Overwhelm Congo’s Capital"
+      },
+      {
+        "name": "afreeque.com",
+        "url": "https://afreeque.com/fr/news/inondations-a-kinshasa-123-morts-suminwa-reunit-le-gouvernement-d-urgence",
+        "title": "Inondations à Kinshasa : 123 morts, Suminwa réunit le gouvernement d’urgence"
       },
       {
         "name": "en.wikipedia.org",
@@ -1323,26 +1360,26 @@
         "title": "2026 Kinshasa floods"
       },
       {
-        "name": "watchers.news",
-        "url": "https://watchers.news/2026/12/25/floods-and-landslides-kill-81-overnight-in-kinshasa-dr-congo/",
-        "title": "kinshasa-floods-landslides-dec-2026 - The Watchers"
-      },
-      {
-        "name": "africa.dailynewsegypt.com",
-        "url": "https://africa.dailynewsegypt.com/kinshasa-floods-115-dead/",
-        "title": "Kinshasa floods kill 115 as DR Congo warns of cholera"
-      },
-      {
         "name": "go.ifrc.org",
         "url": "https://go.ifrc.org/field-reports/18737",
         "title": "IFRC GO - Field Report Details"
+      },
+      {
+        "name": "ouragan.cd",
+        "url": "https://ouragan.cd/2026/12/kinshasa-115-morts-et-plus-de-12-disparus-apres-les-crues-de-trois-rivieres",
+        "title": "Kinshasa : 115 morts et plus de 12 disparus après les crues de trois rivières"
+      },
+      {
+        "name": "exclusif.net",
+        "url": "https://www.exclusif.net/RDC-les-inondations-a-Kinshasa-font-au-moins-115-morts_a67671.html",
+        "title": "RDC : les inondations à Kinshasa font au moins 115 morts"
       }
     ],
-    "membersHash": "gdacs,news|CD#6d0dee2f",
-    "seen": "2026-12-30T03:08:37.281Z",
-    "donationSearched": "2026-12-29T21:39:51.965Z",
-    "directSearched": "2026-12-29T21:39:51.965Z",
-    "directSearchVersion": 2
+    "membersHash": "gdacs,news|CD#3a2e2bd7",
+    "donationSearched": "2026-12-31T01:29:31.625Z",
+    "directSearched": "2026-12-31T01:29:31.625Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-31T01:29:31.625Z"
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -2684,6 +2721,108 @@
     "directSearched": "2026-12-22T21:54:08.447Z",
     "directSearchVersion": 2
   },
+  "news-storm-storm-in-87d2308b1d": {
+    "at": "2026-12-31T01:29:31.625Z",
+    "model": "claude-haiku-5-5",
+    "searches": 4,
+    "summary": "Heavy snowfall and avalanches have hit Indian Kashmir since late December 2026. Local authorities reported at least 25 deaths as of 30 December. More than 1,000 stranded tourists and locals were rescued and taken to Srinagar. Officials expect the cold wave to persist across most of the region for four more days, and rescue operations are continuing.",
+    "ongoing": true,
+    "places": [
+      {
+        "name": "Gurez",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "town",
+        "impact": "Avalanches; 11 deaths reported"
+      },
+      {
+        "name": "Tulail",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "town",
+        "impact": "12 bodies recovered; supplies airlifted"
+      },
+      {
+        "name": "Sonamarg",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "town",
+        "impact": "Tourists stranded and evacuated"
+      },
+      {
+        "name": "Kulgam",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "district",
+        "impact": "65 families evacuated; 22 rescued"
+      },
+      {
+        "name": "Jammu-Srinagar National Highway",
+        "admin": "Jammu and Kashmir",
+        "country": "IN",
+        "kind": "site",
+        "impact": "Boulder crushed taxi; four killed"
+      }
+    ],
+    "figures": [
+      {
+        "label": "Deaths",
+        "value": "at least 25",
+        "sourceName": "wtvbam.com",
+        "sourceUrl": "https://wtvbam.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
+      },
+      {
+        "label": "Rescued",
+        "value": "more than 1,000 in 24 hours",
+        "sourceName": "nationpress.com",
+        "sourceUrl": "https://www.nationpress.com/national/kashmir-snow-fury-24-dead-1000-rescued"
+      },
+      {
+        "label": "Families evacuated",
+        "value": "65 families",
+        "sourceName": "deccanherald.com",
+        "sourceUrl": "https://www.deccanherald.com/india/jammu-and-kashmir/jk-police-ld-rescue-4268587"
+      }
+    ],
+    "donation": [],
+    "sources": [
+      {
+        "name": "wtvbam.com",
+        "url": "https://wtvbam.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/",
+        "title": "Heaviest snowfall in decades kills 25 in Indian Kashmir, authorities say"
+      },
+      {
+        "name": "english.dainikjagranmpcg.com",
+        "url": "https://english.dainikjagranmpcg.com/top-stories/kashmir-snowfall-28-dead-in-jk-ladakh-and-himachal/article-55343",
+        "title": "28 Dead as Heavy Snowfall Ravages Kashmir, Ladakh and Himachal; Driver Rescued Alive After Four Days - Dainik Jagran English"
+      },
+      {
+        "name": "nationpress.com",
+        "url": "https://www.nationpress.com/national/kashmir-snow-fury-24-dead-1000-rescued",
+        "title": "Kashmir snowfall death toll rises to 24, over 1,000 rescued"
+      },
+      {
+        "name": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/india/jammu-kashmir-snowfall-army-helicopters-airlift-essential-supplies-to-10-snowbound-tulail-villages-over-300-tourists-evacuated",
+        "title": "Jammu & Kashmir Snowfall: Army Helicopters Airlift Essential Supplies To 10 Snowbound Tulail Villages, Over 300 Tourists Evacuated"
+      },
+      {
+        "name": "deccanherald.com",
+        "url": "https://www.deccanherald.com/india/jammu-and-kashmir/jk-police-ld-rescue-4268587",
+        "title": "Police in Jammu & Kashmir's Kulgam rescue 22 people after house damaged by snowfall"
+      },
+      {
+        "name": "bordermail.com.au",
+        "url": "https://www.bordermail.com.au/story/9415513/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir/",
+        "title": "Heaviest snowfall in decades kills 25 in Indian Kashmir"
+      }
+    ],
+    "membersHash": "news|IN#50df5ca1",
+    "donationSearched": "2026-12-31T01:29:31.625Z",
+    "directSearched": "2026-12-31T01:29:31.625Z",
+    "directSearchVersion": 2,
+    "seen": "2026-12-31T01:29:31.625Z"
+  },
   "news-storm-storm-ps-0604d311e1": {
     "at": "2026-12-18T16:43:32.872Z",
     "model": "claude-haiku-5-5",
@@ -2796,10 +2935,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
+    "seen": "2026-12-31T01:29:31.625Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
-    "directSearchVersion": 2,
-    "seen": "2026-12-30T20:04:56.261Z"
+    "directSearchVersion": 2
   },
   "usgs-earthquake-us7000u727": {
     "at": "2026-12-30T20:04:56.261Z",
