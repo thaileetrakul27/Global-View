@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T07:34:01.624Z",
+  "updated": "2027-01-01T17:10:04.239Z",
   "fetched": {
-    "societies": "2027-01-01T07:34:01.624Z",
-    "uncr": "2027-01-01T07:34:01.624Z"
+    "societies": "2027-01-01T17:10:04.239Z",
+    "uncr": "2027-01-01T17:10:04.239Z"
   },
   "societies": {
     "AF": {
@@ -2602,31 +2602,6 @@
         "https://www.cruzroja.org.ar/dona"
       ]
     },
-    "local4:gdacs-drought-dr-1027450:islamic-relief.org/emergency-response/east-africa-emergency": {
-      "ok": false,
-      "reason": "HTTP 403",
-      "checked": "2026-12-31T09:57:56.519Z",
-      "chain": [
-        "https://islamic-relief.org/emergency-response/east-africa-emergency/"
-      ]
-    },
-    "ifrc.org/emergency/ethiopia-complex-emergency-2026": {
-      "ok": false,
-      "reason": "blocked to scripts (HTTP 403)",
-      "checked": "2026-12-31T09:57:56.519Z",
-      "chain": [
-        "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026"
-      ],
-      "blocked": true
-    },
-    "local4:gdacs-drought-dr-1027449:actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-31T09:57:56.519Z",
-      "chain": [
-        "https://actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse/"
-      ]
-    },
     "local4:gdacs-drought-dr-1018545:digital.dompetdhuafa.org/donasi/airuntukkehidupan": {
       "ok": false,
       "reason": "an earlier disaster's page (2023)",
@@ -2656,19 +2631,27 @@
     "croixrouge-rdc.org": {
       "ok": false,
       "reason": "no donation word on the page",
+      "checked": "2027-01-01T07:34:01.624Z",
       "chain": [
         "https://www.croixrouge-rdc.org/"
-      ],
-      "checked": "2027-01-01T07:34:01.624Z"
+      ]
     },
     "ifrc.org/emergency/kenya-complex-emergency": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2027-01-01T07:34:01.624Z",
       "chain": [
         "https://www.ifrc.org/emergency/kenya-complex-emergency"
       ],
-      "blocked": true,
-      "checked": "2027-01-01T07:34:01.624Z"
+      "blocked": true
+    },
+    "local4:gdacs-drought-dr-1027449:actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://actalliance.org/appeals-rapid-response-funds/rrf-36-2026-guatemala-drought-and-water-scarcity-reponse/"
+      ],
+      "checked": "2027-01-01T17:10:04.239Z"
     }
   }
 }

@@ -29,7 +29,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -232,7 +232,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2,
@@ -271,7 +271,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2
@@ -295,7 +295,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-31T09:57:56.519Z",
     "directSearched": "2026-12-31T09:57:56.519Z",
     "directSearchVersion": 2,
@@ -361,6 +361,10 @@
       }
     ],
     "membersHash": "gdacs|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#7e6d9b4f",
+    "seen": "2027-01-01T17:10:04.239Z",
+    "donationSearched": "2027-01-01T07:34:01.624Z",
+    "directSearched": "2027-01-01T07:34:01.624Z",
+    "directSearchVersion": 2,
     "direct": [
       {
         "url": "https://www.globalgiving.org/projects/east-africa-hunger-relief-fund/projects/",
@@ -369,11 +373,7 @@
         "note": "Pooled food, water and medicine grants in Ethiopia, Kenya, South Sudan, Sudan",
         "title": "East Africa Hunger Relief Fund - GlobalGiving"
       }
-    ],
-    "donationSearched": "2027-01-01T07:34:01.624Z",
-    "directSearched": "2027-01-01T07:34:01.624Z",
-    "directSearchVersion": 2,
-    "seen": "2027-01-01T07:34:01.624Z"
+    ]
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-27T09:19:45.353Z",
@@ -478,7 +478,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -494,7 +494,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|CN#1916d2c1",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -731,7 +731,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#e2f9ac11",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2,
@@ -983,10 +983,10 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,news|CD#3a2e2bd7",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2027-01-01T07:34:01.624Z",
     "directSearched": "2027-01-01T07:34:01.624Z",
-    "directSearchVersion": 2,
-    "seen": "2027-01-01T07:34:01.624Z"
+    "directSearchVersion": 2
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -1678,7 +1678,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "news|IN#6a337479",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-31T09:57:56.519Z",
     "directSearched": "2026-12-31T09:57:56.519Z",
     "directSearchVersion": 2
@@ -1996,88 +1996,6 @@
     "directSearched": "2026-12-28T07:16:48.239Z",
     "directSearchVersion": 2
   },
-  "news-landslide-landslide-pe-ae42ef1430": {
-    "at": "2026-12-18T08:48:36.168Z",
-    "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "A landslide (mudslide) struck the Quinta Boliviana sector in Ascensión district, Huancavelica, Peru, on the evening of 16 December 2026. At the end of the 17 December search, officials reported at least 19 dead and 13 missing. Search and rescue is continuing, and officials say the ground remains unstable. Homes were buried or destroyed and a 500-metre road segment was affected.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Ascensión",
-        "admin": "Huancavelica",
-        "country": "PE",
-        "kind": "district",
-        "impact": "Landslide killed and missing; homes destroyed"
-      },
-      {
-        "name": "Quinta Boliviana sector",
-        "admin": "Huancavelica",
-        "country": "PE",
-        "kind": "site",
-        "impact": "Ground gave way; homes buried or destroyed"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "at least 19",
-        "sourceName": "freemalaysiatoday.com",
-        "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes"
-      },
-      {
-        "label": "Missing",
-        "value": "13 people",
-        "sourceName": "freemalaysiatoday.com",
-        "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes"
-      },
-      {
-        "label": "Homes destroyed",
-        "value": "40 homes",
-        "sourceName": "freemalaysiatoday.com",
-        "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes"
-      },
-      {
-        "label": "Displaced or affected",
-        "value": "250 people",
-        "sourceName": "infobae.com",
-        "sourceUrl": "https://infobae.com/peru/2026/12/17/tragedia-en-huancavelica-deslizamiento-de-lodo-y-piedras-sepulta-mas-de-50-viviendas-y-deja-muertos"
-      }
-    ],
-    "donation": [],
-    "sources": [
-      {
-        "name": "freemalaysiatoday.com",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes",
-        "title": "Mudslide kills at least 19 in Peruvian Andes"
-      },
-      {
-        "name": "gestion.pe",
-        "url": "https://gestion.pe/peru/huancavelica-deslizamiento-de-cerro-deja-fallecidos-y-sepulta-mas-de-20-viviendas-noticia/",
-        "title": "Huancavelica: deslizamiento de cerro deja fallecidos y sepulta más de 20 viviendas"
-      },
-      {
-        "name": "cronicaviva.com.pe",
-        "url": "https://www.cronicaviva.com.pe/deslizamiento-huancavelica-ministerio-defensa-grupo-rescate/",
-        "title": "Despliegan rescatistas por huaico que deja al menos 13 muertos » Crónica Viva"
-      },
-      {
-        "name": "informador.mx",
-        "url": "https://www.informador.mx/internacional/por-deslizamiento-en-peru-suben-a-13-los-fallecidos-y-12-los-heridos-20261217-0067.html",
-        "title": "Por deslizamiento en Perú suben a 13 los fallecidos y 12 los heridos"
-      },
-      {
-        "name": "altavoz.pe",
-        "url": "https://altavoz.pe/locales/sube-a-13-los-fallecidos-tras-el-huaico-en-huancavelica-indeci-confirma-victimas-en-el-distrito-de-ascension/",
-        "title": "Todo lo que debes saber del huaico en Huancavelica mientras continúa las labores de rescate - Altavoz"
-      }
-    ],
-    "membersHash": "news|PE#d93cb340",
-    "seen": "2026-12-18T08:48:36.168Z",
-    "donationSearched": "2026-12-18T08:48:36.168Z",
-    "directSearched": "2026-12-18T08:48:36.168Z",
-    "directSearchVersion": 2
-  },
   "news-landslide-landslide-pe-bf2fa21891": {
     "at": "2026-12-27T09:19:45.353Z",
     "model": "claude-haiku-5-5",
@@ -2338,99 +2256,6 @@
     "directSearched": "2026-12-31T01:29:31.625Z",
     "directSearchVersion": 2
   },
-  "news-storm-storm-ps-0604d311e1": {
-    "at": "2026-12-18T16:43:32.872Z",
-    "model": "claude-haiku-5-5",
-    "searches": 3,
-    "summary": "Heavy rain and flash floods have inundated dozens of tent camps housing displaced people across the Gaza Strip, with new flooding reported on 17 and 18 December 2026. Field hospitals were flooded and shops damaged. The Government Media Office reported over 120,000 tents damaged as of 8 December. The Ministry of Health reported 13 weather-related deaths since the winter season began.",
-    "ongoing": true,
-    "places": [
-      {
-        "name": "Al-Mawasi",
-        "admin": "Khan Younis Governorate",
-        "country": "PS",
-        "kind": "district",
-        "impact": "dozens of shelter camps flooded"
-      },
-      {
-        "name": "Deir al-Balah",
-        "country": "PS",
-        "kind": "town",
-        "impact": "shelter camps flooded"
-      },
-      {
-        "name": "Gaza City",
-        "admin": "Gaza Governorate",
-        "country": "PS",
-        "kind": "city",
-        "impact": "camps inundated, rainwater pools formed"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Tents flooded or damaged",
-        "value": "more than 120,000 tents",
-        "sourceName": "countercurrents.org",
-        "sourceUrl": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/"
-      },
-      {
-        "label": "People affected",
-        "value": "over 500,000 displaced people",
-        "sourceName": "countercurrents.org",
-        "sourceUrl": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/"
-      },
-      {
-        "label": "Deaths since winter season began",
-        "value": "13",
-        "sourceName": "countercurrents.org",
-        "sourceUrl": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/"
-      },
-      {
-        "label": "Displacement sites affected in latest…",
-        "value": "1,569",
-        "sourceName": "watchers.news",
-        "sourceUrl": "https://watchers.news/2026/12/08/over-103-000-tents-damaged-after-3-successive-storms-flood-gaza/"
-      }
-    ],
-    "donation": [
-      {
-        "url": "https://donate.redcrossredcrescent.org/ifrc/gaza-humanitarian-crisis-zakat-2026/~my-donation",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "Red Cross platform fund for Gaza humanitarian crisis, supporting Palestine Red Crescent Society.",
-        "specific": false
-      },
-      {
-        "url": "https://www.palestinercs.org/en",
-        "org": "Palestine Red Crescent Society",
-        "kind": "society",
-        "note": "Society homepage with general Donate for PRCS section, not tied to this storm.",
-        "specific": false
-      },
-      {
-        "url": "https://www.unocha.org/occupied-palestinian-territory",
-        "org": "UN OCHA",
-        "kind": "un",
-        "note": "2026 occupied Palestinian territory flash appeal, multi-sector, not issued for this storm.",
-        "specific": false
-      }
-    ],
-    "sources": [
-      {
-        "name": "imemc.org",
-        "url": "https://imemc.org/article/heavy-rain-swamps-dozens-of-displacement-camps-across-gaza/",
-        "title": "Heavy Rain Swamps Dozens of Displacement Camps Across Gaza"
-      },
-      {
-        "name": "countercurrents.org",
-        "url": "https://countercurrents.org/2026/12/gaza-winter-storms-kill-13-palestinians-damage-120000-tents-and-affect-half-a-million-displaced-people/",
-        "title": "Gaza Winter Storms Kill 13 Palestinians, Damage 120,000 Tents and Affect Half a Million Displaced People"
-      }
-    ],
-    "membersHash": "news|PS#7b0cd3f3",
-    "seen": "2026-12-18T16:43:32.872Z",
-    "donationSearched": "2026-12-18T16:43:32.872Z"
-  },
   "usgs-earthquake-us7000u61t": {
     "at": "2026-12-30T20:04:56.261Z",
     "model": "claude-haiku-5-5",
@@ -2450,7 +2275,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2027-01-01T07:34:01.624Z",
+    "seen": "2027-01-01T17:10:04.239Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
