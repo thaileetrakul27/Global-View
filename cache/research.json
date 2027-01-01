@@ -29,7 +29,7 @@
       }
     ],
     "membersHash": "eonet|ID#69a5f8b2",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -232,7 +232,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc|BN,ID,KH,LA,MY,PG,PH,VN#1a885e02",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2,
@@ -271,7 +271,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs,ifrc|BO,BR,CO,EC,GY,PA,PE,SR,TT,VE#76891202",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T12:20:41.477Z",
     "directSearched": "2026-12-30T12:20:41.477Z",
     "directSearchVersion": 2
@@ -295,7 +295,7 @@
     ],
     "sources": [],
     "membersHash": "gdacs|BZ,CR,DO,GT,HN,MX,NI,PA,SV#816b6171",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-31T09:57:56.519Z",
     "directSearched": "2026-12-31T09:57:56.519Z",
     "directSearchVersion": 2,
@@ -318,189 +318,62 @@
     ]
   },
   "gdacs-drought-dr-1027450": {
-    "at": "2026-12-30T03:08:37.281Z",
+    "at": "2027-01-01T07:34:01.624Z",
     "model": "claude-haiku-5-5",
     "searches": 3,
-    "summary": "Drought in East Africa and the Central Sahel began on 21 May 2026 and remains ongoing as of late December 2026. Ethiopia reports about 6 million people affected, with more than 90 woredas hit and over 250,000 hectares of cropland damaged. In Kenya, up to four million people may need emergency food aid by June 2027. Drought impacts in South Sudan persist after a poor 2026 season. The sources give no end date.",
+    "summary": "",
     "ongoing": true,
-    "places": [
-      {
-        "name": "Amhara",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Affected by drought"
-      },
-      {
-        "name": "Oromia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Affected by drought"
-      },
-      {
-        "name": "Tigray",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Affected by drought"
-      },
-      {
-        "name": "South Ethiopia",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Affected by drought"
-      },
-      {
-        "name": "Afar",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Affected by drought"
-      },
-      {
-        "name": "Sidama",
-        "country": "ET",
-        "kind": "region",
-        "impact": "Affected by drought"
-      },
-      {
-        "name": "Turkana",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "Mandera",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "Samburu",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "Garissa",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "Isiolo",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "Marsabit",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "West Pokot",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      },
-      {
-        "name": "Baringo",
-        "country": "KE",
-        "kind": "district",
-        "impact": "Highest-severity drought county"
-      }
-    ],
-    "figures": [
-      {
-        "label": "People affected by drought (Ethiopia)",
-        "value": "approximately 6 million",
-        "sourceName": "allafrica.com",
-        "sourceUrl": "https://allafrica.com/stories/202612110081.html"
-      },
-      {
-        "label": "Cropland damaged (Ethiopia)",
-        "value": "more than 250,000 hectares",
-        "sourceName": "riotimesonline.com",
-        "sourceUrl": "https://www.riotimesonline.com/ethiopia-drought-250000-hectares-2026/"
-      },
-      {
-        "label": "High acute food insecurity (Kenya)",
-        "value": "3.3 million people",
-        "sourceName": "care.org",
-        "sourceUrl": "https://www.care.org/media-and-press/as-drought-tightens-its-grip-on-northern-kenya-a-new-ipc-report-confirms-the-crisis-is-getting-significantly-worse/"
-      },
-      {
-        "label": "Humanitarian assistance need (Kenya…",
-        "value": "1.76 million",
-        "sourceName": "care.org",
-        "sourceUrl": "https://www.care.org/media-and-press/as-drought-tightens-its-grip-on-northern-kenya-a-new-ipc-report-confirms-the-crisis-is-getting-significantly-worse/"
-      },
-      {
-        "label": "Projected food aid need by June 2027…",
-        "value": "3.5–3.99 million people",
-        "sourceName": "saccoreview.co.ke",
-        "sourceUrl": "https://saccoreview.co.ke/hunger-looms-for-nearly-four-million-kenyans-after-poor-rains/"
-      }
-    ],
+    "places": [],
+    "figures": [],
     "donation": [
-      {
-        "url": "https://donations.redcross.or.ke/home",
-        "org": "Kenya Red Cross Society",
-        "kind": "society",
-        "note": "Kenya Red Cross donation home page; drought emergency appeal listed under El-Nino 2026.",
-        "specific": true
-      },
       {
         "url": "https://redcross.or.ke/drought-emergency-2026/",
         "org": "Kenya Red Cross Society",
         "kind": "society",
-        "note": "Drought Crisis 2026 donation page for Kenyan families facing food, water and malnutrition needs.",
-        "specific": true
+        "note": "National Kenya drought fund with donate button; not for this event.",
+        "specific": false
       },
       {
-        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
+        "url": "https://donations.redcross.or.ke/home",
+        "org": "Kenya Red Cross Society",
+        "kind": "society",
+        "note": "Donation portal listing general Kenya drought emergency appeal; not this event.",
+        "specific": false
+      },
+      {
+        "url": "https://www.ifrc.org/emergency/kenya-complex-emergency",
         "org": "IFRC",
         "kind": "society",
-        "note": "Ethiopia complex emergency appeal MDRET042 covering drought, floods, insecurity and disease; gifts go to Ethiopian Red Cross.",
+        "note": "Kenya drought and floods appeal MDRKE068, dated before this event started.",
         "specific": false
       }
     ],
     "sources": [
       {
-        "name": "saccoreview.co.ke",
-        "url": "https://saccoreview.co.ke/hunger-looms-for-nearly-four-million-kenyans-after-poor-rains/",
-        "title": "Hunger looms for nearly four million Kenyans after poor rains"
+        "name": "peopledaily.digital",
+        "url": "https://peopledaily.digital/news/east-africa-drought-hit-crops-now-face-el-nino-flood-threat-report",
+        "title": "East Africa drought-hit crops now face El Niño flood threat"
       },
       {
-        "name": "allafrica.com",
-        "url": "https://allafrica.com/stories/202612110081.html",
-        "title": "Ethiopia: Six Million Ethiopians Affected By Drought, More Than 9.1 Million Face Overlapping Humanitarian Risks - IFRC - allAfrica.com"
-      },
-      {
-        "name": "welthungerhilfe.org",
-        "url": "https://www.welthungerhilfe.org/fileadmin/pictures/publications/en/fact-sheets/topics/2026-november-el-nino-potential-implications-briefing-whh.pdf",
-        "title": "This briefing synthesizes the latest available seasonal, sub-seasonal and"
-      },
-      {
-        "name": "care.org",
-        "url": "https://www.care.org/media-and-press/as-drought-tightens-its-grip-on-northern-kenya-a-new-ipc-report-confirms-the-crisis-is-getting-significantly-worse/",
-        "title": "As drought tightens its grip on northern Kenya, a new IPC report confirms the crisis is getting significantly worse - CARE"
+        "name": "ifrc.org",
+        "url": "https://www.ifrc.org/emergency/ethiopia-complex-emergency-2026",
+        "title": "Ethiopia: Complex Emergency 2026"
       }
     ],
-    "membersHash": "gdacs,ifrc|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#de1f68a2",
-    "seen": "2027-01-01T00:04:06.159Z",
-    "donationSearched": "2026-12-30T03:08:37.281Z",
-    "directSearched": "2026-12-30T03:08:37.281Z",
-    "directSearchVersion": 2,
+    "membersHash": "gdacs|CD,CM,ET,KE,NG,RW,SD,SS,TD,TZ,UG#7e6d9b4f",
     "direct": [
       {
-        "url": "https://islamic-relief.org/emergency-response/east-africa-emergency/",
-        "org": "Islamic Relief",
-        "kind": "local",
-        "note": "Food, clean water and family support for East Africa drought, Ethiopia and Kenya.",
-        "title": "Donate to East Africa Emergency Appeal",
-        "published": "2026-12-11T03:08:37.281Z"
+        "url": "https://www.globalgiving.org/projects/east-africa-hunger-relief-fund/projects/",
+        "org": "GlobalGiving (East Africa Hunger Relief Fund)",
+        "kind": "globalgiving",
+        "note": "Pooled food, water and medicine grants in Ethiopia, Kenya, South Sudan, Sudan",
+        "title": "East Africa Hunger Relief Fund - GlobalGiving"
       }
-    ]
+    ],
+    "donationSearched": "2027-01-01T07:34:01.624Z",
+    "directSearched": "2027-01-01T07:34:01.624Z",
+    "directSearchVersion": 2,
+    "seen": "2027-01-01T07:34:01.624Z"
   },
   "gdacs-earthquake-eq-1583198": {
     "at": "2026-12-27T09:19:45.353Z",
@@ -605,7 +478,7 @@
       }
     ],
     "membersHash": "gdacs,usgs|TR#19ccaf56",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -621,7 +494,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "gdacs|CN#1916d2c1",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2
@@ -858,7 +731,7 @@
       }
     ],
     "membersHash": "gdacs,ifrc,news|PY#e2f9ac11",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2,
@@ -1100,168 +973,20 @@
     "directSearchVersion": 2
   },
   "gdacs-flood-fl-1104329": {
-    "at": "2026-12-31T01:29:31.625Z",
+    "at": "2027-01-01T07:34:01.624Z",
     "model": "claude-haiku-5-5",
     "searches": 4,
-    "summary": "Flooding struck Kinshasa, the capital of the Democratic Republic of the Congo, on 21 to 24 December 2026, after rain across the city. The Red Cross dates the first episode to the night of 19 to 20 December. The latest report, from 30 December, gives 123 dead and 8 missing. Search for the missing and the death toll were still moving at that date. Health officials have warned of a possible cholera outbreak.",
+    "summary": "",
     "ongoing": true,
-    "places": [
-      {
-        "name": "Binza Météo",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "28 deaths in 23-24 Dec flooding"
-      },
-      {
-        "name": "Mont-Ngafula 2",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "21 deaths in 23-24 Dec flooding"
-      },
-      {
-        "name": "Binza Ozone",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "17 deaths"
-      },
-      {
-        "name": "Selembao",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "13 deaths; among hardest hit sectors"
-      },
-      {
-        "name": "Mont-Ngafula",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "among hardest hit sectors"
-      },
-      {
-        "name": "Ngaliema",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "among hardest hit sectors"
-      },
-      {
-        "name": "Makala",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "among hardest hit sectors"
-      },
-      {
-        "name": "Bandalungwa",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "1 death; among hardest hit sectors"
-      },
-      {
-        "name": "Mont-Ngafula 1",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "1 death"
-      },
-      {
-        "name": "Ndjili",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "district",
-        "impact": "72 households affected, no deaths reported"
-      },
-      {
-        "name": "Tata Rafael Sports Stadium",
-        "admin": "Kinshasa",
-        "country": "CD",
-        "kind": "site",
-        "impact": "displaced families sheltering"
-      }
-    ],
-    "figures": [
-      {
-        "label": "Deaths",
-        "value": "123",
-        "sourceName": "afreeque.com",
-        "sourceUrl": "https://afreeque.com/fr/news/inondations-a-kinshasa-123-morts-suminwa-reunit-le-gouvernement-d-urgence"
-      },
-      {
-        "label": "Missing",
-        "value": "8",
-        "sourceName": "afreeque.com",
-        "sourceUrl": "https://afreeque.com/fr/news/inondations-a-kinshasa-123-morts-suminwa-reunit-le-gouvernement-d-urgence"
-      },
-      {
-        "label": "People affected",
-        "value": "129,414 people",
-        "sourceName": "afreeque.com",
-        "sourceUrl": "https://afreeque.com/en/news/torrential-rain-in-kinshasa-affects-129-414-people-and-injures-293"
-      },
-      {
-        "label": "Injured",
-        "value": "293 people",
-        "sourceName": "afreeque.com",
-        "sourceUrl": "https://afreeque.com/en/news/torrential-rain-in-kinshasa-affects-129-414-people-and-injures-293"
-      },
-      {
-        "label": "Houses destroyed",
-        "value": "1,404",
-        "sourceName": "en.wikipedia.org",
-        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
-      }
-    ],
-    "donation": [
-      {
-        "url": "https://go.ifrc.org/emergencies/8217/overview",
-        "org": "IFRC",
-        "kind": "society",
-        "note": "IFRC GO situation page for December 2026 Kinshasa floods; no appeal listed.",
-        "specific": false
-      }
-    ],
-    "sources": [
-      {
-        "name": "mx.ibtimes.com",
-        "url": "https://mx.ibtimes.com/kinshasa-floods-death-toll-8971",
-        "title": "Kinshasa Floods Leave 115 Dead as Torrential Rains Overwhelm Congo’s Capital"
-      },
-      {
-        "name": "afreeque.com",
-        "url": "https://afreeque.com/fr/news/inondations-a-kinshasa-123-morts-suminwa-reunit-le-gouvernement-d-urgence",
-        "title": "Inondations à Kinshasa : 123 morts, Suminwa réunit le gouvernement d’urgence"
-      },
-      {
-        "name": "en.wikipedia.org",
-        "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
-        "title": "2026 Kinshasa floods"
-      },
-      {
-        "name": "go.ifrc.org",
-        "url": "https://go.ifrc.org/field-reports/18737",
-        "title": "IFRC GO - Field Report Details"
-      },
-      {
-        "name": "ouragan.cd",
-        "url": "https://ouragan.cd/2026/12/kinshasa-115-morts-et-plus-de-12-disparus-apres-les-crues-de-trois-rivieres",
-        "title": "Kinshasa : 115 morts et plus de 12 disparus après les crues de trois rivières"
-      },
-      {
-        "name": "exclusif.net",
-        "url": "https://www.exclusif.net/RDC-les-inondations-a-Kinshasa-font-au-moins-115-morts_a67671.html",
-        "title": "RDC : les inondations à Kinshasa font au moins 115 morts"
-      }
-    ],
+    "places": [],
+    "figures": [],
+    "donation": [],
+    "sources": [],
     "membersHash": "gdacs,news|CD#3a2e2bd7",
-    "seen": "2027-01-01T00:04:06.159Z",
-    "donationSearched": "2026-12-31T01:29:31.625Z",
-    "directSearched": "2026-12-31T01:29:31.625Z",
-    "directSearchVersion": 2
+    "donationSearched": "2027-01-01T07:34:01.624Z",
+    "directSearched": "2027-01-01T07:34:01.624Z",
+    "directSearchVersion": 2,
+    "seen": "2027-01-01T07:34:01.624Z"
   },
   "ifrc-flood-8073": {
     "at": "2026-12-23T11:59:08.672Z",
@@ -1953,7 +1678,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "news|IN#6a337479",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-31T09:57:56.519Z",
     "directSearched": "2026-12-31T09:57:56.519Z",
     "directSearchVersion": 2
@@ -2725,7 +2450,7 @@
     "donation": [],
     "sources": [],
     "membersHash": "usgs|CN#2b0588ea",
-    "seen": "2027-01-01T00:04:06.159Z",
+    "seen": "2027-01-01T07:34:01.624Z",
     "donationSearched": "2026-12-30T20:04:56.261Z",
     "directSearched": "2026-12-30T20:04:56.261Z",
     "directSearchVersion": 2

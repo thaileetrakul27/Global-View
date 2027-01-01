@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T00:04:06.159Z",
+  "updated": "2027-01-01T07:34:01.624Z",
   "fetched": {
-    "societies": "2027-01-01T00:04:06.159Z",
-    "uncr": "2027-01-01T00:04:06.159Z"
+    "societies": "2027-01-01T07:34:01.624Z",
+    "uncr": "2027-01-01T07:34:01.624Z"
   },
   "societies": {
     "AF": {
@@ -2586,22 +2586,6 @@
       "name": "dompet-dhuafa",
       "title": "Bantu Kirimkan Air untuk Wilayah Kekeringan 1000 Titik di Indonesia"
     },
-    "croixrouge-rdc.org": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-31T01:29:31.625Z",
-      "chain": [
-        "https://www.croixrouge-rdc.org/"
-      ]
-    },
-    "go.ifrc.org/emergencies/8217/overview": {
-      "ok": false,
-      "reason": "no donation word on the page",
-      "checked": "2026-12-31T01:29:31.625Z",
-      "chain": [
-        "https://go.ifrc.org/emergencies/8217/overview"
-      ]
-    },
     "cruzroja.org.ar": {
       "ok": true,
       "reason": "donation word \"donar\"",
@@ -2663,11 +2647,28 @@
     "help.unicef.org/lac/paraguay/emergencias": {
       "ok": false,
       "reason": "blocked to scripts (HTTP 403)",
+      "checked": "2027-01-01T00:04:06.159Z",
       "chain": [
         "https://help.unicef.org/lac/paraguay/emergencias"
       ],
+      "blocked": true
+    },
+    "croixrouge-rdc.org": {
+      "ok": false,
+      "reason": "no donation word on the page",
+      "chain": [
+        "https://www.croixrouge-rdc.org/"
+      ],
+      "checked": "2027-01-01T07:34:01.624Z"
+    },
+    "ifrc.org/emergency/kenya-complex-emergency": {
+      "ok": false,
+      "reason": "blocked to scripts (HTTP 403)",
+      "chain": [
+        "https://www.ifrc.org/emergency/kenya-complex-emergency"
+      ],
       "blocked": true,
-      "checked": "2027-01-01T00:04:06.159Z"
+      "checked": "2027-01-01T07:34:01.624Z"
     }
   }
 }

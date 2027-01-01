@@ -2,13 +2,41 @@
   "code": "IT",
   "name": "Italy",
   "kind": "local",
-  "updated": "2027-01-01T00:04:06.159Z",
+  "updated": "2027-01-01T07:34:01.624Z",
   "source": {
-    "name": "Google News",
+    "name": "Google News and Bing News",
     "edition": "IT:it",
     "url": "https://news.google.com/rss?hl=it&gl=IT&ceid=IT%3Ait"
   },
   "articles": [
+    {
+      "title": "Trump: 'Nuovi attacchi all'Iran? Nulla di imminente'",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNnhUYm1GUjA3XzZWV1RNNWdld0RWSmxtTjZqSWN5S3hGZGpZNzVXX1p0S1VpM2dlS3Q1d2lZQ1JRbG1MOTRYMVpzcGtVNVhFSS1OQmxqdnJNSDZucnhmMUJfb1pFZWI1OEVXM3NLN1k0VEIyZDUyVHJPeU1zWlQ1X2dCS2JQRGo1ZzhJSTdVZ0NVaWpiSDJpOXFQel9FSFlJZTY1czZKVGh0SExlb2YtY2dVaVFETk0zN1FoOUNsRnJGUnpweEI0OGUzR3N6Unk4bDNDQklmb3pNSUVKdTNhQXk4aGNkcnBUSk5HZkRMNA?oc=5",
+      "outlet": "ANSA",
+      "outletUrl": "https://www.ansa.it",
+      "published": "2027-01-01T03:36:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Trump: 'New attacks on Iran? Nothing imminent'",
+      "about": [
+        "US",
+        "IR"
+      ]
+    },
+    {
+      "title": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVHgtSXF3TV80LXo0eHlLRGJCa3NaS005TU81aDdIdHYxX1JpUzZqc3cwSmdiaEJ0d1BldVFLaHJWTllOdUlNTjlQUlJDLWFsaWpfd1JPc2ZVMHVabFJ5dm5CSjB2WlRzdVpIeElJekxRZmxQdXBidGkzbV9BeElNZlgweVlZMXVtb3VSWjktRWZVdFFMTnpmay1KZzZmZndQUzZyMUw1XzlldGpVSERPSUg1Mzl4M2lfczZhQkZ1S1hXb0syb3ZuVk5kNzBVQVdLeWFaSlppajFhWHdi?oc=5",
+      "outlet": "ANSA",
+      "outletUrl": "https://www.ansa.it",
+      "published": "2027-01-01T02:54:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Trump, 'The Castro family? I imagine they will leave Cuba'",
+      "about": [
+        "US",
+        "CU"
+      ]
+    },
     {
       "title": "Cuba, Trump: 'Lavoriamo a evacuazione'. Soldati cubani a L'Avana",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oYWpxc0JhVl90aDAwNlUtVXVzckVEMHB6SzktOHhmM2prMnFYZk5pc01qN0NhTFgwYkxtdS1YUjEwSjFPbk1GZHhnbE9CczJkYml0QWlIeVJpdmtnSTlEeE5TMFpqbE1uRUFyaVZIUzBTZw?oc=5",
@@ -16,7 +44,7 @@
       "outletUrl": "https://tg24.sky.it",
       "published": "2026-12-31T22:58:58.000Z",
       "outlets": 5,
-      "trending": true,
+      "trending": false,
       "en": "Cuba: \"At the moment there is no negotiation or dialogue with the US\". LIVE",
       "about": [
         "CU",
@@ -24,197 +52,107 @@
       ]
     },
     {
-      "title": "Guerra Ucraina, Kiev: \"Tregua violata, 3 morti a Kharkiv\". Putin: \"Vinceremo\"",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaTVMb3JjSG5XUWpVOGlNcGJsUjBPdHZhWVl3MXFRUnpRNzJqNzZpOTlrWkVWVGk2M2ZvOXdJMTB6cEQ3UEFRTWRuektmS0FVaFk1WWVNTUxTSkVHQ0pLTF9OVU42UUE3clc5LV9HRFhpUGt2eXJ4aXNPbjN6XzVtTl9teVFVSFd4?oc=5",
-      "outlet": "Sky TG24",
-      "outletUrl": "https://tg24.sky.it",
-      "published": "2026-12-31T22:05:51.000Z",
-      "outlets": 9,
-      "trending": false,
-      "en": "Ukraine war, truce comes into force. Kremlin announces new three-way negotiations. LIVE",
-      "about": [
-        "UA",
-        "RU"
-      ]
-    },
-    {
-      "title": "Mattarella, l'elogio dell'umanità e l'accusa a chi scatena guerre: “No alle cannoniere”",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUpZMS1xY2JOV2dwWUE3S1BEbkhNX01sQkdwd3lsZHZmbkVpV3VTSFZBTmpYT3Y1all4Z29TMDZnRmxCTF9uS3hPdEJremhmLUpWaVRZLXJHZ3dSdHpJYnFZRFZsT1pXaHg0YldnUzdZVTZBRWdRdmhBaTk2b3IwUGRNVzRmS1dzOGtVZHQ2NzIybTdtQnZlaFVzN2ZocWZOQ1FYVnlnOUNrVXhXQk9mNjBfeURfNnVTdUlSRHh0MFVsNjl5eFp2MWRJOWZWNnlvd3d6VnNMMGN4QQ?oc=5",
-      "outlet": "La Stampa",
-      "outletUrl": "https://www.lastampa.it",
-      "published": "2026-12-31T19:41:00.000Z",
+      "title": "Mattarella, discorso nel nome dell’umanità: “No alle cannoniere”. Ai giovani: paura diventi coraggio",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVkN1aGNEOVNQaTR1VWF6UmNwaUc3RGdQY3dBXzMyRkc2MkVTM2EzR1pkR2swZnc1UWo4VFRPaDdWT1RRZVpPTkEzdUVXemQ5YVphT3pRYW5LcTNFM3BWMHhQMDBjazhBT0RWQnZKQmkwUldCY3NaOXVMbEw3SjFQb3VBMmNRX0NGbk9OQlR1bmtVbHRFWngwOURSQzVBb0xWZTlqYXkzams0QWw2eDhiUDlid29WVzAyd0xoUlNuU2lUZzNZd0N2dEdjQlRmUXBicXZLRkh2dG9uTjFzVjZXNFdaaExTWlFLc1lWYzNSODJ1ZzZJUmlzMzd3?oc=5",
+      "outlet": "la Repubblica",
+      "outletUrl": "https://www.repubblica.it",
+      "published": "2026-12-31T19:33:15.000Z",
       "outlets": 5,
-      "trending": true,
-      "en": "Mattarella, praise for humanity and accusation against those who unleash wars: \"No to gunboats\"",
+      "trending": false,
+      "en": "Mattarella, speech in the name of humanity: \"No to gunboats\". To young people: fear must become courage",
       "about": [
         "IT"
       ]
     },
     {
-      "title": "Crans, il comandante dei vigili del fuoco: “Dopo la strage lascio questo lavoro, troppo dolore”",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU02UlFjT2d2OE9sYll1dmtkcTladEpzSnhOM1FYSUtieUxmd2phQXFXX1RvSXBWc2tNcER1QW5mUHM0am5NR3AxNU9scFd2S1pSYzlUWl9IVHMzelhBWmQzLXpsV0RkbzhYTEp3VVMtZkh3S0ZkZTFjMGdNcjJ0Zlg3enYtaTJvakJzZU1GeW1CV0JGdmo1eTJDbWtVbVZMUHQ0MzdkS0VWdGNBMW5KX3gyTkFldmc?oc=5",
-      "outlet": "la Repubblica",
-      "outletUrl": "https://milano.repubblica.it",
-      "published": "2026-12-31T17:04:19.000Z",
-      "outlets": 5,
+      "title": "Crans-Montana, a un anno dalla strage si dimette il capo dei pompieri David Vocat",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjVBeWhrb3JfYXlGd2RlLVJPb21TY2xCc2hBdWIxVFNkY1hrM3RPSmR0Y2ROQnhGbUFuR1prQ0RZSC1uSlUwOWlQaXh4aDdxTzZURXdrYXBqMW80SHhnWHlUS3ZzV0hwNTZSRVA0aHR6UkJ0X0VNdi1MM3NqcTFTZw?oc=5",
+      "outlet": "Sky TG24",
+      "outletUrl": "https://tg24.sky.it",
+      "published": "2026-12-31T19:14:55.000Z",
+      "outlets": 4,
       "trending": false,
-      "en": "Crans, the fire brigade commander: \"After the massacre I am leaving this job, too much pain\"",
+      "en": "Crans-Montana, a year after the massacre the fire chief David Vocat resigns",
       "about": [
         "CH"
       ]
     },
     {
-      "title": "Wall Street chiude l’ultima seduta 2026 in calo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcjBpY3pvOEJlSjhRYmZubk1TdTBLTi02ekRxbDdWQ3poTDdJQWtscDk1MHdxNUNKeFNHemYxazl1NGlnc0FaME1aSjdyRzRaWXkwa0F4djBqdkttcXJsU2NSd1BmdWd4MTVmSWhJbmpiZDlvUXJFVzdkencwQjBDMUlVTnB1YjRneXFsN0hWMzZSbTE5WXBreUZKQl9iZw?oc=5",
-      "outlet": "Il Sole 24 ORE",
-      "outletUrl": "https://www.ilsole24ore.com",
-      "published": "2026-12-31T21:57:05.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "European stocks weak, Milan and Frankfurt closed. Oil sharply higher",
-      "about": [
-        "IT",
-        "DE"
-      ]
-    },
-    {
-      "title": "Trump e un possibile nuovo attacco sull'Iran: «Non ho ancora deciso». Ma tra prochi giorni si insedia il nuovo Congresso",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjUzNkNoTXM3UWV6SVpDNG1QTmp1UUJFSzhBU2pjT1VOSEFSOUdET09tOGlvYm1oMGFBYUhyY3lYWHBXVHA0WG5kWG9FX1hMbHBQMWVrT18tYlh6WkpqNUdPZzNhSDE0UXV4dHI5TGZBMVhQTGxvSnEtcHFmZ0l0OUVxX1Y2cm0yeGhWV3RMNTZxSzByaDVZczdDYU1NVEF2N2VkSG1pQnljZk9LSnhad3BIbmRYTHJyUXBNOEJCMkVXMkxPTlHSAcsBQVVfeXFMUHBSWHpUbWlnYnVfM3VpdFVNRkMzYVY2X0FiMUEzcWxLYVpHSnhReDVEWFZJNHJIOHgyaVVWQTB2d1VHUE9SdzlkY2Ywcjg5dm5INXktWFc0ekUzYkdYN1pRc2l1Z2U1QnpNVllFWUVmbF81LVpoa1F6T1JWX25qb2wxak1NakRQeGkyUUFuemVNMTB0bmJoTXlMcUZ3V000dXJyc1AzOVhVbXNvZ0ozNHZlQ3p2ckd4V0ZDZHlYR1U3bFJxZkRqODYyTWs?oc=5",
-      "outlet": "Corriere della Sera",
-      "outletUrl": "https://www.corriere.it",
-      "published": "2026-12-31T20:49:18.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Trump and a possible new attack on Iran: \"I have not decided yet\". But in a few days the new Congress takes office",
-      "about": [
-        "US",
-        "IR"
-      ]
-    },
-    {
-      "title": "Uomo accoltellato a Treviso: sul posto polizia scientifica e squadra mobile",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEx3TzJvRFZmRHBLS2tUVURITEpNTDNuSERRQ3k1c3VseVYxUkFGZkxKTEpDTzlvNlNYdGxVem83Zm9Kb2duMjBhRGJXN2FnelB1VHdkRnJBbG10alpqSktIaXRPRG5pRTRNcXQ1QXBnbnE3bExNWGRJQXc4SDRHcllWMmpUbVhjN2V2VVk2LTU3YVQ5TGEwLS15SE5kZEVyTDMzTEMxVmVlRk5pakZr?oc=5",
-      "outlet": "TrevisoToday",
-      "outletUrl": "https://www.trevisotoday.it",
-      "published": "2026-12-31T17:42:37.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "Man stabbed in Treviso: scientific police and mobile squad on the scene",
-      "about": [
-        "IT"
-      ]
-    },
-    {
-      "title": "Capodanno 2027 nel mondo, da Auckland a Sydney le immagini dei primi festeggiamenti",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOLUU4eEJNT3Q2NHZ1N0xreDlnaXNLbjZDZDQ4bHNyTDBEbFNsekx1NkhmQnNBaE5HTC1MRDVEYVVNa1VDQzluNXYwcTA4ZGRjdTAzSFNHTWdlN19XSV9VeVdneXcyYVEzVFRhdnRTSDhFOWNFbnM3QzcyVmFya0R4MGhVRkphWk9vMG1LMFFtRXhFeWIyRjY4TTVZVnFxRDh5SmFjYzRfWWYweEJHM3BRZTdDcnVtbGNGbm1NX0ZiWWd4cjhoS1I1NjY5UXpsbjR0bHZ3MTJ1RVlzMnJEVXhOcXJDQjVuWm5sZEU2VVg3QVM4d3NPbThOUmVDWXR5QWZv0gGGAkFVX3lxTE1Gby1lYy1XbUROLWo2NzNCR2dtOW5KaTdoLTd6YkkxZXVSbUJzemV2VExKSWI0OHRNTHo1ckp2WVRwYUpQTmtIa1B0NHREa0cyZS16VEVJc0x4LWpCTmoyTWl4ZGtMOTJyZkp2c3VrYlUyVlFMeDNJdDlzLUdvT0JkVnhMbDg3WHlXZnBSZnBvVDk3QkU1TlZnRU9rbEpMY3llZF9URHNFRktXU1RDT2lwVmQ4c0VuMl9JVTQ2bFNTTFZlN0NZem1oYWZ3MzU4YnZSU3QyWnNld0VCYkx2Q1FiR0xVbnJNQXgyc19DUk1rUVRraVZRbmtUbkllR3JqRW1MNFBPeWc?oc=5",
-      "outlet": "Corriere della Sera",
-      "outletUrl": "https://www.corriere.it",
-      "published": "2026-12-31T21:29:02.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "New Year 2027 around the world, from Auckland to Sydney, images of the first celebrations",
-      "about": [
-        "NZ",
-        "AU"
-      ]
-    },
-    {
-      "title": "“C’è un attacco informatico contro la Regione Toscana, attenzione a email e sms sospetti”. Disservizi in sanità",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTDhNY3VPd0s2Ql8xR0NQbzAxd3A0ZXBNazFrRXVFeWwtTE56LURqbGloVW9qRFVJZEstVmZBUGhQUWZLVDV3X1RtOVBBVExUeFZnVFNmbWtFVkdTNmFJNlh6eW1NbVg3ZWxpeFM0ZEpnemxRT2RZM1kxUERDd3VDVjJURQ?oc=5",
-      "outlet": "La Nazione",
-      "outletUrl": "https://www.lanazione.it",
-      "published": "2026-12-31T18:23:06.000Z",
-      "outlets": 5,
-      "trending": true,
-      "en": "\"There is a cyberattack against the Tuscany Region, beware of suspicious emails and texts\". Service disruptions in healthcare",
-      "about": [
-        "IT"
-      ]
-    },
-    {
-      "title": "Calciomercato, le notizie di oggi in diretta: Endrick choc, brutto infortunio: rischia sei mesi di stop. Sfuma il grande obiettivo del Milan, che vira su Diallo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQXZnVUE1MDFvYnJRalhBbWthMURuMXlnODN1RFY1eFA3WFktVWp1V2cwS19CSmZoQzJ1aHl4WnlCalpHcjhZQ1lzZGZsZFZuWmFDZG9QVTRIYkMxbERtR3R1QzJlaVFtZWVCdDRJSTZ2RThrcEVqNjBua3BiTmZnQktLT1Z5Z01WZGUwZERUUzcycGNtSlZlVk94emNFSEVTUWVhY2xNWHFYSzh2VXVQUy1R0gG3AUFVX3lxTE9ad2xDRTZ4Vm9oMzZFbGo0aC1BUlFxbGJLRjNOM0JoQUNIY0xJN0RPSlJRN01wOFNSOUJ4T29VSmNwM1dRNHlZazJWS1d0RlNIdEFMLWJ4NmN1dTNfbnVvSXA3QXY5WmUwQ2N5T0RGUkFkTTZuZFM5ZmVvVXFjV1Yya3JyTlBuTWhPSDlIRmo0R1hUWWliUFFTSkZJel9lNVg0VXkyb2xBdEhNaXBRdVNpZm96TUV3UQ?oc=5",
-      "outlet": "Corriere della Sera",
-      "outletUrl": "https://www.corriere.it",
-      "published": "2026-12-31T19:21:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Transfer market, today's news live: Endrick shock, bad injury: he risks six months out. Milan's big target slips away",
-      "about": []
-    },
-    {
-      "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbTZvUU5UMmNIbDdsWmg5NzNXTjNuN2R5M1VNUEhHWXUyTWgwNDhzNkl6UGhERjFBd2lYZzIwMXU4cWNvUGdpcy1LbFl4RVBwRWxNYlFfaUR3eE9uSGhSMHZFR3kwRHFENHdvRmlHXzhkQ3VJU1NtLUZXZkVmQzUyRTZTYnR1RGowNFI5M2tsM0U1Um9MR3hGY0tLSzFGN3RzNDRNUWtSRFJsZFJPRmhWeHJ4UlJJbFlWWE9IamM2d0dCemV5U3lBc2Z1bDBVMHVyZ092cWFjMHFjbS1wWmp4WF8zOF94T2RwTFHSAe8BQVVfeXFMT0xSU1dlTXhDbC1uOUU1OC1jVTFnNm1PX1JFcGxta3dwRUNJTVM3X3hORmRXdW1kLUZIVU9xek13a3ZHVUtIRWp6aEhhXzUxNzZrVXBDLXN2SGlXaEFvUkd0RE1vekFxcXRHcTA2QjlkODVmSm9MbUs4Wll0NkNaSGlPRmdVSzY3alhVTGtpbHZna3d4MDNGaDlvSkR0VkRwOGRFczBqajgxTkktU3dEOVlhXzhUR19pQ0RmRTloek1QQS1rRXdCaUJVckRXOEdjdzlEMzZqVk5paWU2WHgtWV9Vc2pMeE15UlVQSmx4NVk?oc=5",
-      "outlet": "ANSA",
-      "outletUrl": "https://www.ansa.it",
-      "published": "2026-12-31T16:41:00.000Z",
-      "outlets": 4,
-      "trending": false,
-      "en": "The Pope: 'We look at the world from below, with the eyes of those who suffer'",
-      "about": []
-    },
-    {
-      "title": "Trump, Capodanno con i dazi: 35% sull'import di auto dal Canada dopo lo stop ai veicoli «made in China»",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONkpyMVpkd29aQTUtYXUybkRHTmVEa3UwVEtROWFKcEFwbzFldFQyN1lURC13aGZ1SmMzd0x5d2lWclU4ZjFPc1lnZnNVdG1HRDlGWWRWeURjd2hmcEVIQV9GUzRIbHhHeE5MZDlIby00RnhwaE05UFNVV0ZXMTlHc0ZBTkNXTnhGckxTN3BsTkZOcFZCczJsaEVDUXpRVzFuWHNGeENPdVpZQm9lN29zZjVVN05ZSHVOTG5UVXAwd0l4ZHB5aXdxcFJsU3RpT2hYRGh4cTdjNHp1eWFQR2hQUFF4V0pVSVdlZGRyc3hXT1hVcWVINzVXdUNiSmk5RnBtRjlaV0RNNkplYk5Wc1N3ZjFHMXh1Z9IBmwJBVV95cUxPWE5sSzBHZjhzZk5ac2FIWV92c3lXeURTR2VNLUl4bFZTQUJqSklnWFNFTkVvYVRfQ1dNa1c1dTFjWWVUTzBkZ09Kb3ZIcG9oREU0MV9hTm1ucGw3dmR5dGJxMlM3ejNYT2ZjU0ZMOHprLWZqYjRmVk1YeUVwMlN2YTVVWEhJNWNFYnRKRjlkV05ZQnhYcXhaYkZ6YzUtRGNkcTRHSENrZ3VMV3J6dFI4QURYZk9EY0tUVm9yb3B4NmE3VC0wZzlycDQ4ckRFMnV5S3RuazVQVmNVdzRYWDVOdTBDMVhaQlJjcjQwV3hCdk9iSlNOTWF1TklHX3BGdkFKc3ZYQnhzay1oZ2l5M3dwZDJiVTZrZ1Q5ekow?oc=5",
-      "outlet": "Corriere della Sera",
-      "outletUrl": "https://www.corriere.it",
-      "published": "2026-12-31T22:18:39.000Z",
-      "outlets": 1,
-      "trending": false,
-      "en": "Trump, New Year with tariffs: 35% on car imports from Canada after the stop to \"made in China\" vehicles",
-      "about": [
-        "US",
-        "CA",
-        "CN"
-      ]
-    },
-    {
-      "title": "Capodanno, i rischi per la salute tra cenone, alcol e botti: i consigli degli esperti",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzJKVExsQVl4VjRSZGxNNDFuMXh1Tkt2SmJtdTMwdGhlTDlWU08zVGVHdUUxdXNIc2d6WVVub3R3anYwR2JYaFNRajJoREJUYnZmMGtMNmZMMHJlSEFwR0s1ZkNMOUMydjdCZS1UYS1HWUZKVkhoUW1qUHdEdXZPMGNHUDVNeGkxRlE?oc=5",
-      "outlet": "Sky TG24",
-      "outletUrl": "https://tg24.sky.it",
-      "published": "2026-12-31T12:27:11.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "New Year's Eve, health risks between dinner, alcohol and fireworks: experts' advice",
-      "about": []
-    },
-    {
-      "title": "Pistoia, crolla il controsoffitto in un ristorante: tre feriti",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2plLWdsSlZhODdHWFNWVGNqYklFNXp4cDBaUkxtSTZSLUNhdHBOMjl5RzJrNWZlWHJTU2tMdlI0dXMzb3FlU3hMYllqQUdEdFJ6NHEyTlA2ZHlKS0dSamt3bTkwdDhGa1pMYWNFQzh5SGRyejg4Q2l0QWQybXdTNE5pUzh1OGNvLUpNSzhNb2ItamR2c2IybDVPMGNST0tFMUlmMGRZaTNyWWNFOXBvbnpybzF4UdIBaEFVX3lxTFBvbTRrUDVWTzMzY0R0cHlUVGhwWkJjLVlnUFVkMUJNcTJPcVBkQTBaWl9aTl9pMzZmWGxsVUhrZjZ2U25IVWIwdi0wRjBjSlZ5ZGRRM3FCLS1RclZOSWhxV2VEempIaV96?oc=5",
-      "outlet": "Tgcom24",
-      "outletUrl": "https://www.tgcom24.mediaset.it",
-      "published": "2026-12-31T14:52:20.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Pistoia, ceiling collapses in a restaurant: three injured",
-      "about": [
-        "IT"
-      ]
-    },
-    {
-      "title": "Alta velocità Roma-Napoli, circolazione rallentata: ritardi fino a 70 minuti",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGlhUWI3TlZfYWNraGVvMWlKZmNta1RxSkJHQ09iZi1lVXJpT0lSNzJXYS1laWpaM3NOa2tVNG1CSjVVNGtQV1VjU3I5RUtsQk95eWVkcHFwVmZzSHgzX2o1Unp5dnNtTmV6elRLcU1QVkxFcGVaODRmYzM4QXFNSldPMmlpcWJLOWpZSDIxQ3g5dE1OWi1yNUsyanM3MHdMbXBrSDEtemZzZ0hxX2RyN1Fza0RQTDFNSmJzS0x1eUlIcmU5cGZ4eWdGWWp2Y3JKWUdjNy1IRdIB3AFBVV95cUxPcDM3a3AzdGxNWXZQM05nMnpjVmNSWnF1WnI5VDhMbWx3a0JoMEwxRUwtNlhIbnlIajNacG1qcFNmcEdyMGZNclZxdGZMMkd1MHNabmg3UWlBV0dYZ1hZNDkwTWJSTFVhckFSc3RpTF9FbFRUM2pYR2NUaVRSd2FrVTRPWHE0RkNVTWdXSzNKbThqbmVlNkU1NG4zUHFxdDJmalpaMFo5N2k5STVtMkFmS2RucDVCN2VuVDVjaHNSLWJkdU9wUGJsZ2M2QXc3RXBrNk03Ny1KOGxMLTVX?oc=5",
+      "title": "Zelensky: \"Ucraina leonessa ferita, ma continua a combattere e ce la farà\" - Aggiornamento del 01 Gennaio delle ore 02:56",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObjF5RXdYaEROdmVFdXNubEh6MGFKS19NeEZnX1ljNDJtOHNiNjVyY3BYd1NSSlVGajdQaXBNRUMtQ2czSTl0UWJOSGNQMmIxYVozZmt2cXYtZm5KMnp6eFdkVWhzVUhIdDdadms4NzhFbGxOa0RsTmRLeHVTREtMSVpsU21TWkZlNTBNV2FlcW5MbmdrNlRJLWFZajVKUkVmS3JvRHIwdVZNYXdkSENKZk1SZVNoT2RVcEI4SUJMci1XZGZxajhsUGRLdm1OOXBEVFpOajAxc3hsYm5JN1VmUmxDZVNVUmPSAewBQVVfeXFMTVdSRVE1aVZDMVpuY29DNFBYY21aWjJQRGNYS3VEOVEtSGYzNFNQODJELXU2dy1oLWtmalA1aU81QWFMUU10MVRHdm9tTzRrckJzdW9mUXZEbGJSTURVNm9VUFFORC1WdmVZS055RVgzTGxsTFQxVmRuOWZBbnlKSzhDS2N4MnY2c3BNUlhnWk4xaVFPTC1QZTFPaXJiek1jeE9feHM1M0Jic2M5UTBoNWdrQldfMlBFajFQUzVlbXhyVkJwWVNlYndQNFZBSGpycnM5WXRWU0FwM19DNHJoMWE3b1dObF9aTlNhcVA?oc=5",
       "outlet": "RaiNews",
       "outletUrl": "https://www.rainews.it",
-      "published": "2026-12-31T13:01:00.000Z",
+      "published": "2027-01-01T01:56:09.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "High-speed Rome-Naples line, slowed traffic: delays up to 70 minutes",
+      "en": "Zelensky: \"Ukraine is a wounded lioness, but it keeps fighting and will make it\" - Update of 1 January at 02:56",
+      "about": [
+        "UA"
+      ]
+    },
+    {
+      "title": "Feriti per i botti di Capodanno a Napoli, persone ricoverate in ospedale per lesioni a occhi e arti: il bollettino",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1pHNHN2UE12WWtlMjZCMlpPclNDR25EbVBmbDFqVk00ME1Sd2hCRElmM1FqOWtCQmRFQ2JSYm5xN2o3d0hBQWJsdU1lN1dRRkJhQkpaOWoyaDhYSzVDSjZIZHFyWnNCOEpNSXVWUVllYnJEblNtZHpSNGFxUjNzUUJVTWhLRXFncHh2NzJ2WUtEeVY2YjNKeEI3RDBNa2xjOGtpQkRR?oc=5",
+      "outlet": "Il Mattino",
+      "outletUrl": "https://www.ilmattino.it",
+      "published": "2027-01-01T00:07:20.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Injured by New Year's firecrackers in Naples, people hospitalized for eye and limb injuries: the bulletin",
       "about": [
         "IT"
       ]
     },
     {
-      "title": "Lo sport nel 2027: dall'attesa per Sinner a Kimi per il bis, dall'America's Cup ai colori azzurri nelle rassegne iridate",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUjhQQllyWmVWanNTREs0Y21lcTNQcklDMzVwZWl2a0NKRk0zZTJlNTdSLUF5Z1k5Z19BLUdiZVlRbV81SU9pdXFVaUpmSDVTRGZhT0JNS2E3dy1zUXh6aDNlN0pwSXpiTXZfV0ZSMVR3a095YTBEakVwVjhwalYtTkNSQ3JPQ2tQVWdneFZ6dndTTGkwd2dudG9nZ1lXc0lMQ01GLWRSTnZ6QTJwTUJNQTVxRWFsZUFscWpGV21KVTRVTnAzMFMtcFA4TTNiV0dZcGI2RUNKakxjYmRRZ1UwS3BqXzlLMXdHemVYM1pCZHJvNUhkcXZvdTh3ZUZYUkY4Z25yTjlOTGJ6dGZKeVVOMElhMjk3cTVYX2FEcDd0VdIBeEFVX3lxTE5SOE8wTElRVERYX0d6Z3Bndi1QMkNTN0hzckZzaDhNcFNRUzI2QkpwenZPZkRRbmVXeS1nb1hMaEJWcjItRVlFbV9OdDZVd1EwblVJc2FrZERBTFhidFFJVVJsdVlkcnBxMlE0d1JrSkZjTVhEMm5mMA?oc=5",
-      "outlet": "Sportmediaset",
-      "outletUrl": "https://www.sportmediaset.mediaset.it",
-      "published": "2026-12-31T17:50:08.000Z",
+      "title": "Uccisa a Bologna, 90 giorni per l'esito dell'autopsia di Lethicia",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMUZ3MGJsR1RsblBqWW1KamdDSjRBcWRqXzFCd1E3M296cEp6OFFnb3UzWGVTMHpQNFJSaDduS3Y3dXZlNm1LTlAyVlBHUFRPUEJTNUxDSjZkOVgwbnhrWWtKcUdIZEswbzBJbWl5MXFNRFBxMDNac2hEcUN2eDJUVUxqTFN4LWo3SC0wY19OeXVVU2FBV2VPRndZSENvTmRJMGF0OS1nN21BNVFuVDFqVmJEaEh4a1lIQi1mZVY2R3VGRFhyTXpobmZWV3RqUUNvb0kyUTlScTFjM29K0gHiAUFVX3lxTFA1M2dubW1ZYTBuUjU5elIwSld5ZjA4MGpDNE0ybjh1aEZUbzViUVR1bWFQLXIyX2cycUZTWlE4V3B3YVc0d24zemxVM0F2NXRUekNBd0FQX0lDa29yYloxREotLVB4VU9Eem5NREFyclZGdWhXREpxdjkwa2tXSnBJUXplZ0YtN2poNE83OEdfQWpNY0lFM2VHZ1J2aDJmOUlBcFNZQm52dlJFdnljdWwzU2owV1BFUTlvX08zUkNHUDYzNVRPek81SWQ5NmxmWFkzVjh3bEwxTjZVNVFUX1ZGSHc?oc=5",
+      "outlet": "RaiNews",
+      "outletUrl": "https://www.rainews.it",
+      "published": "2026-12-31T23:54:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Sport in 2027: from the wait for Sinner to Kimi for the repeat, from the America's Cup to Italian colours in the world championships",
+      "en": "Killed in Bologna, 90 days for the autopsy result on Lethicia",
       "about": [
+        "IT"
+      ]
+    },
+    {
+      "title": "In Francia esplosione durante un falò di Capodanno, venti i feriti",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ0pZYy1pNEVVYVhyVEl4bG9IU3pZZHNJOVljZWhSZDhrd1ljTWg5SlJMaWs4ZllZc0xONzZZQjVkaWFVQUlfR1M0ZmRramZnV2tYZVlITXpnRzVwTElVb2ptN1pIY3BUWnZmdlhtcDZ4NEYzQnFnZnBmcnk5OHNRdG1vX2F0dVNDV3NwUUxuVnAyUDJhOFZvSFhiNDJsSzZRY1JURlVwTFV4V2NLUWdqbXl0NllMR0cwaUhUbTUyWlZfdkQ5U3hoVWp5MzBaVzNFTk1RRGNCYUV4cU1BS0tRSlVmaFJXbUx5eURVTA?oc=5",
+      "outlet": "ANSA",
+      "outletUrl": "https://www.ansa.it",
+      "published": "2027-01-01T03:00:00.000Z",
+      "outlets": 1,
+      "trending": false,
+      "en": "In France, explosion during a New Year's bonfire, twenty injured",
+      "about": [
+        "FR"
+      ]
+    },
+    {
+      "title": "Botti di Capodanno, gli errori da non fare con cani e gatti: «Perché i tranquillanti fai da te sono un rischio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV01SdU42NjV0Qmw1Nlc2LVVESFQtMU85dWtEamxDTEYxSTYzU0JxUlJ5MEZwXzVtbVUybnhZVndBNlZyYzdYeldGUmZCS1l0R2FLd2J0alJQLTU4Vk5PeWtTcnRnMGZ2OXhLUDFkWGoyMThkR3pXZHljSElUX0p3c3kzUTFVc29wQ1h6bUZfX3l4aHY0S3pzcmxFSE9PUVV4TG44UGd4SkQ?oc=5",
+      "outlet": "Open",
+      "outletUrl": "https://www.open.online",
+      "published": "2026-12-31T20:59:26.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "New Year's firecrackers, the mistakes to avoid with dogs and cats: \"Because homemade tranquilizers are a risk",
+      "about": [
+        "IT"
+      ]
+    },
+    {
+      "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Nella notte la veglia, familiari in lacrime",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYnp2NFNUX0xZaGh5ejBZMDZ6ZnhvUFRsZGhFQXJhMG1OckZEOWpjM0ZwaklfX3hEVFFlRUpHZEFlX1UtMHhJWkwyWWVWREZoYmd5U0w0UFVTelE2aDRMRF92ZmwxanlOV0d0NmtTOU5vUURZckJwRzJfRWtQR2RlaFMxY1RqNmd2anlqNDlJQ3hPdXNMdVo0dTAzVDhwQ19CV2c0Q010ekJjREVGRXpLMEJuVHZfaU51UHR1amY5MFFsZXhUbzhYdjlLYVFNOEhlUHdrY1dUYXJSZ0dsV0ItSVowWjBrdm1NMkVEbEdyblNfOGxrV2JKQm1GNGgyTU1ZMGpfMWxyV2s1Z9IBjwJBVV95cUxQN3BBVnFicE1MdWt6Vk1KTDNNbGZlY0xtLXlDZVhLNHZOYU5zRmJ4R0dRdXp5ZXRqamJnSFJYbVRlVENtYW1HSjRORDdnMnZCTUgwVXdkcURKM0N6Y1U5dHdLdUxyNFlISnVJYnZvd1RxQlBBZ1VydDVtVS12RUFHNzFienlkS28xdVFwbjdhTWZzNmlXZGprQmtQYmxWNkM2VTZ3R1dDMlMyMWFabGNWNmlndGhmNVdXVHBka2tpcVdDZDNfeTNqRkpHU0dsWWw3VjljZTNabkpOOHEzV3RPRFNpZkZjcEdSSmtZdDlQNjJYR1ZRdHdwazU4Z2ZoQUVJeXEtMHFnMXBFbEFHXzNB?oc=5",
+      "outlet": "ANSA",
+      "outletUrl": "https://www.ansa.it",
+      "published": "2027-01-01T03:09:31.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Crans-Montana, white sheets covering the memorial removed. Meloni to the families: 'Italy is close to you, you are not alone'",
+      "about": [
+        "CH",
         "IT"
       ]
     },
@@ -224,7 +162,7 @@
       "outlet": "Tgcom24",
       "outletUrl": "https://www.tgcom24.mediaset.it",
       "published": "2026-12-31T21:34:18.000Z",
-      "outlets": 1,
+      "outlets": 4,
       "trending": false,
       "en": "Serbia, no New Year celebrations in Belgrade and other Serbian cities: \"Funds earmarked for Baric\"",
       "about": [
@@ -232,14 +170,76 @@
       ]
     },
     {
-      "title": "Omicidio di Lethicia a Bologna, l’autopsia conferma la dinamica: massacrata e bruciata. Esami sui polmoni per capire se fosse ancora viva tra le fiamme",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVV91NklJZUFYSldQWWd4Rmw3dXlVUnZPc3pZLTlGS3JoTmxCMmpWWXAtVTJuTlAwMkRacVVOblZEZndXSFBXTDhaU1NhR1lKUm10NENFWmdoRFZmSHBmeVdCYTVORFBYX0hHbjlMMjhUTVRmaktWTmx5Q0c2NTlIdFhKQUlyUC12ODJLVg?oc=5",
-      "outlet": "Il Resto del Carlino",
-      "outletUrl": "https://www.ilrestodelcarlino.it",
-      "published": "2026-12-31T20:29:23.000Z",
-      "outlets": 4,
+      "title": "Le quattro capitali che ci dicono come sarà l’anno che verrà",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPendlaC0wRDNnSDVXUWhlMlZhZ1pRZ2R6Rkg2Y0hvNFNxV3ZQVGt2S3JBX2ZvUUpzb3Q3MWlsNHdCYWxaTE53M3JHa3ZaNmZQaWZvM0hsSHYwSWxfRjc5OFFOcUMySWV6aXRzSnBGTDZINnM0UDdjck8xUnJFUERseUlkZkxjZjNaZk9Obk12NFVjT1BaRHdGQ2puc0VaN2Y2RHJn?oc=5",
+      "outlet": "Il Sole 24 ORE",
+      "outletUrl": "https://www.ilsole24ore.com",
+      "published": "2026-12-31T10:00:10.000Z",
+      "outlets": 5,
       "trending": false,
-      "en": "Murder of Lethicia in Bologna, autopsy confirms the dynamics: beaten and burned. Lung tests to establish whether she was still alive in the flames",
+      "en": "The four capitals that show us what the coming year will be like",
+      "about": []
+    },
+    {
+      "title": "Due anni per mettersi in regola e salvare il bonus prima casa",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3o0c1ByZ1pZZ2FtbENhMnBmX29EUC1acjZTcnFYUl9jeWdtc2lfZEE3cFRCa21ISDBFZ25YLUdJc1pBc08tYlAyMlJ5aFlzZWFEVHd2X0NtLXdOa3lEc3d0ZGdhMDFUbTRaaXp4QkNrdmRqUmJLcVhGTUNxeU5nbjAzc2N1STNjdFF4RHVkanI3ZmJ5bjhv?oc=5",
+      "outlet": "Il Sole 24 ORE",
+      "outletUrl": "https://www.ilsole24ore.com",
+      "published": "2026-12-31T04:09:35.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Two years to comply and save the first-home bonus",
+      "about": [
+        "IT"
+      ]
+    },
+    {
+      "title": "Stop Usa alle auto cinesi fino al 2042. “Sono un rischio per la sicurezza”",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQME1HdlVrckI1WHZCdmN3eXRQTlFGWjFhdGZ6eE1XVnJCM2JnMXdKTDk1ZEc5VnpjTGZGV01BSjcxRDNWUjVzazJwb2tMcWhPeW9kUTBxcjdaR2ZtSEdEZzNJOFlLcHE4U241WVB1T3pGMW9lZ3dvcmJYbUZ3RXhIc21zdU8yZHhOZDg4MnY4ZDVaREVoQVNrNFRWb3Bhb2xuNlA2VXpJcGwtSGRvMVVJMjdXdTh0VGZ3NzV6d1FHdk03d0xuVE5NeXdzQUM0UQ?oc=5",
+      "outlet": "la Repubblica",
+      "outletUrl": "https://www.repubblica.it",
+      "published": "2026-12-31T13:41:59.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "US stops Chinese cars until 2042. \"They are a security risk\"",
+      "about": [
+        "US",
+        "CN"
+      ]
+    },
+    {
+      "title": "Kimi a caccia del bis, il ritorno di Sinner e la Coppa America a Napoli: tutto lo sport del 2027",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYmh5NUJnSFEwSEF6Z2EtZTIwc1R3N2VuYXhXVnZCUjZYcVZkY0lJYU1aQ1Q3NFRZT0JfajNkT1JXWDd0d0w0Q29jZ2kxMmxyRWlOV1VFblJDSEZtbDFacGxfUFo2ZU5ueXVQRlVhQzk5QTd5cDlSRll5Z0ZBNlhyVEI2MzZtVFVNZ3dwdG96emhPSDNEajlVZUplS2FtY2xJazg5b29Mb3F1aFlDSndINnFQT3BkWnBMaGxHR2FpczVpWGdqT3NZMjRiUXdxUXVZ0gGkAUFVX3lxTFA4U0pLSTYxVU5sOVJkNWZmVzN4eGJZVjZEZmstY0ZzaDVGVEpZVUNISlU3VDVOeDZIbmtPQzdHV3ZuLTdTaVNfYW5haENtUHFWZ29HUG9aZ21mMGRjNHNUcF91aTZxNzh0dE1FYmt6RzE2MnBVREJHWFdEWERVN2M1OThrZGRIcDA0TUtjbG9MOGY2MHRZUXphUm1qMkR0cGIyWjNG?oc=5",
+      "outlet": "La Gazzetta dello Sport",
+      "outletUrl": "https://www.gazzetta.it",
+      "published": "2026-12-31T18:15:36.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Kimi going for a repeat, Sinner's return and the America's Cup in Naples: all the sport of 2027",
+      "about": [
+        "IT"
+      ]
+    },
+    {
+      "title": "Endrick, addio calciomercato: frattura al piede e lungo stop",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcElEVDlpRkhrZS1ielBNQVAtcjJjTUQ2RUI2NktiUmZmb0ZSSktqT1dFWjNkbElpWG85WXpuR0FHWHoxeDJQel9jZEtvUklRVDNXRUdGUm50czJUU2FDOEJzMUlYUXY4M215Wk5sdDR6Vm1CeDUwRWtFWVJMR0t6d0RhUWhIMnVXLUh0bmdYWURHNTZFOUszZWxKa2p3cEJsTU9J?oc=5",
+      "outlet": "Sky Sport",
+      "outletUrl": "https://sport.sky.it",
+      "published": "2026-12-31T17:36:57.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Endrick, goodbye transfer market: foot fracture and long stop",
+      "about": []
+    },
+    {
+      "title": "Cyberattacchi, banche senza app fino al 4 gennaio. L’esperto: “Siamo dentro una tempesta perfetta”",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWFiZVRSMHB1SEFYR09DaDhDb01IU3Y5WHdXdVl4aVhRRThrMFFzMGxFcXNqcVV4Y1JBYXRtalR1QlVHendPaU5xanpZZ3dFVjRySDdJS25ERG9RbGF0eXNwVGJHSTJJYl9nRWxjQUprWXpRXzBWVl9YVkhlMlJJZk5McVdLakdPcU5iZXVCMF9SRDRkRmdEN0wwOXVmR3FYdFlDYWtwSGU?oc=5",
+      "outlet": "La Stampa",
+      "outletUrl": "https://www.lastampa.it",
+      "published": "2026-12-31T11:43:00.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Cyberattacks, banks without app until 4 January. The expert: \"We are inside a perfect storm\"",
       "about": [
         "IT"
       ]
@@ -256,72 +256,78 @@
       "about": []
     },
     {
-      "title": "Sciatore di 14 anni morto dopo una caduta a Fiss-Ladis, in Tirolo",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjRib2FDOFh4NXk2eVZYSmlsOEM1ckRocjBIOV9jdThjanZsU0dhQmdvQjJzMkZtaEJyaVgwUTQtRHRZUTdQXzNGNFladG8yTHBRLWtnWW92cy1rV052SEgxazRuVExLd0o2MElFT2dxQzRwWG5iVnFzemFibEI0Q0FfSTZRc0RyYnc5dFNpdF9ETW4zaHFxcE5WQdIBoAFBVV95cUxQeXV4YU1sMVB4YnRUSm42QlVyc040Z1ZKbkI0UHJPMnNUZGlJWVN1eFdDallLcFBocl9JWV9TNkxfNUhVSXdqbWl4dUVEVVhIRHNyd1R2MlJON3hILVJHblRmaDNoRjhoa09KWTZBWE9SZWtZQ19kSTFlbFBTMklPUVJwM1lRLVFGRko4aDZIQ0dJNkVaV0FGN3hDbDRMS3Va?oc=5",
-      "outlet": "Il Messaggero",
-      "outletUrl": "https://www.ilmessaggero.it",
-      "published": "2026-12-31T19:18:02.000Z",
-      "outlets": 5,
+      "title": "Il petrolio chiude in rialzo a New York, nel 2026 ha guadagnato più del 40%",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXpzZ2F6dlR2WHk2RnE4emlSMnctLVdxQ25wVS02M2RBcndWSHRtV1JteHU3VDJoaHNtWkVOMUNQT29qSTJPMUJLLXcwOWpqanhQUUhWYmd3ZTZhQnl6RlJTYTMwdVVqZkpNcXpNSE1wZWhiRTBCN0trQ1JUZ2tBRVMydlVvME9tZU5WV2Roc3R2d1HSAWhBVV95cUxNajNLTG8zZUNGaFNjdE5sT3ZSc1dJaXhTN2wzclNCR1JmOEdXZEQ1bU9Ta19fZklsTmowSURCV2ZtOTBEaWJzY0o0dll2ZEpPMHREanJiN3N0WVNrY0hHYkhiUUV0WlhaWg?oc=5",
+      "outlet": "Tgcom24",
+      "outletUrl": "https://www.tgcom24.mediaset.it",
+      "published": "2026-12-31T21:20:27.000Z",
+      "outlets": 2,
       "trending": false,
-      "en": "14-year-old skier dies after a fall at Fiss-Ladis, in Tyrol",
+      "en": "Oil closes higher in New York, in 2026 it gained more than 40%",
       "about": [
-        "AT"
+        "US"
       ]
     },
     {
-      "title": "Cuba: CIA esclude rischio droni per gli Usa, Tajani invoca \"transizione democratica come in Venezuela\"",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUWlIWFBWS0RvRnBiVGlwMXVrOXoyazdsLXpPQUMybnpCdDhWSmZtb001MmJVVGZnLTlGdWxJSUIyUlBYWUFpWlNZYnJ4cHFPdUlBTjFTYlozdEx0Smc3TDF3d2pBcnVYQ2dPVS1WVkE5UTJQMlJoY2dyanpkNTQ4OGN3VVZkUl9IVTBtZUo4UFNpOW0zWlVMd010SjlFTUE?oc=5",
-      "outlet": "Il Fatto Quotidiano",
-      "outletUrl": "https://www.ilfattoquotidiano.it",
-      "published": "2026-12-31T19:05:33.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Cuba: CIA rules out drone risk for the US, Tajani calls for a \"democratic transition as in Venezuela\"",
-      "about": [
-        "CU",
-        "US",
-        "IT",
-        "VE"
-      ]
-    },
-    {
-      "title": "Cyberattacchi, banche senza app fino al 4 gennaio. L’esperto: “Siamo dentro una tempesta perfetta”",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWFiZVRSMHB1SEFYR09DaDhDb01IU3Y5WHdXdVl4aVhRRThrMFFzMGxFcXNqcVV4Y1JBYXRtalR1QlVHendPaU5xanpZZ3dFVjRySDdJS25ERG9RbGF0eXNwVGJHSTJJYl9nRWxjQUprWXpRXzBWVl9YVkhlMlJJZk5McVdLakdPcU5iZXVCMF9SRDRkRmdEN0wwOXVmR3FYdFlDYWtwSGU?oc=5",
-      "outlet": "La Stampa",
-      "outletUrl": "https://www.lastampa.it",
-      "published": "2026-12-31T11:43:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Cyberattacks, banks without app until 4 January. The expert: \"We are inside a perfect storm\"",
-      "about": [
-        "IT"
-      ]
-    },
-    {
-      "title": "L'appello del virologo Pregliasco per Capodanno: «Anche con due linee di febbre, restate a casa»",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdHIwdllOLW1HWURXbXIzWmZCSE40aTR0YnJxTXpkcnpRX2dqQ1dKTVdSbFhpdEJKeUFwWDBrNnhIM3VkOHQ1RmNjdUlGWFRuU3ZLX2p1czRsSTN1N0p3ekZDZGl3TW9mMlJYbThaSkN4dFhGMUV0UzVhby1peGtmZjFXQ29ibFNRLVp5VVZCR2NmRDN4SVhSQ01sdWhHblA3cllwWVlRSlVtdENqeXNxdUFOWmRSLW53RVQwOU1YRzE2NU14d3RueXF4LUtsdVh3ZkNuMEZDVU5xeUNRbDlJam4tOGZzazlrSUI4ZGpPTU1neS1hSkZyWWF2SHNLeS02RWtOZ1FwcFFWcEXSAZACQVVfeXFMTlFmRHdvdGRMdjB2VjcxYzhOd2RsTWRqWTVsek5SUURTNTdSRVZ5b1lQbTJMSFRJRENBam1mcHY1NXJvRGZMUGpBR3IxdFY4QXd5WlZiVEw3OWI1TDJrdzViVllUZUVsQllvQkQtdFJwLUdFYTBFbzZFenRPZ2FMLUk0bHpoQ3BJbDJHNFNwTjhNb20wVmFUeEtpbmxWN2dPLVdEMmxYN29qUGlzTno4MnllV2d5aDNpb1ljeHlvQ2VNd3pEdGxsa0czd0tZYk01a1ZpSlFpS1RnZ09TUHYtZXRmZnE4S3ZHSnM4a25uaFI4dGprMTlFRWRCRHhILW1wZ0RnVzgzNzJVYm5HcFlhZEc?oc=5",
+      "title": "Le pagelle della tv del 2026: Ilary Blasi non è credibile a «Ok il prezzo è giusto» (Voto 4); Luisa Ranieri splendida preside (9 1/2)",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORkFqRmZPdFA2c0RTVFp0ZkUxLW1lZU9sZ2pVNXg1emdCcXoyRVVVLTZIeWhEbXJ5TmNfN0hEYURsTVV5Y2NOei1HVzcwYjhXeXFSM2hKdkFuRFhOVWt6WWFUNjFwdmhqbEctQlJNbkh3TXczUzd1RmdEaDhMYmxFMHc0YzNOZ045NEJXQlZvcnJyMjNoSEZrdTlNc2xFcjZFQ19xUkYxSFBBVTJHeFNtOHFyVE5BREMxaDJGZzkza2dYTUhzNGlNOTc4cEJQNDJhczRXRjNpNlMyOUNPZldQcmxOU2tZWE9SZWVRS3pxV2FHUzNGRV96TFEtZHJWRUhtUHhHUHdIWm11ZEt3QkxDdWJUS2d0Xy15dzFyWDU0RmgzU2NXVHEtUzM3WVdRaW5wTnl3T1R3NVdOaTcwaGM0bWJHZnRnRWllR0lhSW05MmFEbknSAdgCQVVfeXFMTUFZcm1Da2VHTW1mYXB3clE0T1g3TWtGYnBPRF9INlE1SXJYS1lGbENnRDcyVWNvcU0wSm1KeDZlUG5rTmZ1UnpOYXllQ0Q5X2l2aTVCTmVFcy0tZmNSckg1X19aemFGV0NXS3k3WXlRTnJkdVVZMXNHMmd5SWIySnZxQjJuY3dTaW94clJ2OWM5MDJ5REctTXFyQklsREN0MnJPVkFTZGxjeldtbU1fXzNyZW9LczVhbnBhR1pZSzdoUzNsOUs3VWVJbFlGQXhKaHdIYjkyUVJPbTVZeTdLLURKMGhQaF96c29jYlF0OVNBOXFCVENjREYySGduUVhiYUFNUy1tZUZrTll3MFdMZFV1N3NaQWVTWWZ3VHdrb1lOVkw0UFFJQkRVRGlMQnJ4MXNGcElIaE1tNktmS1hkU1BSZGp2OUJia1F3bzU3TU4zdjVfQ0s0d1M?oc=5",
       "outlet": "Corriere della Sera",
       "outletUrl": "https://www.corriere.it",
-      "published": "2026-12-31T14:37:17.000Z",
+      "published": "2027-01-01T06:38:23.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "New Year's Eve, appeal from virologist Pregliasco: \"Even with two lines of fever, stay at home\"",
+      "en": "TV report cards of 2026: Ilary Blasi is not credible at \"Ok il prezzo è giusto\" (Grade 4); Luisa Ranieri splendid headmistress (9 1/2)",
       "about": [
         "IT"
       ]
     },
     {
-      "title": "La tempesta Eric investe la Svizzera, raffiche fino a 160 km/h",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm5nVTV3bGh3N3VEVTZmeHM1YmFwOWpiR1lPMlRTMERmMlhzY05FREQwNXhNd2U1VUt1YVk5UFRiRU5oQlRUeldieUNIZzd2c0QweWwxUjEzaDB0NC1UN2U3U09KVlVXWEZIQUVic1NKNjk5eEt5U2V3LTVTVWJrTFliRVlIRllyQkVkdzFJOVR5M3pCSVhOOEZXYktVUXFiWWN6TmVteko2VVE?oc=5",
-      "outlet": "RSI",
-      "outletUrl": "https://www.rsi.ch",
-      "published": "2026-12-31T17:18:53.000Z",
+      "title": "Intelligenza artificiale, il 2027 sarà l'anno degli agenti AI e dei robot: come cambieranno la nostra vita e il lavoro",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPdVVWR0t3UmQ4Y2tqRXBON3c0aUhXeVpnd0pTdjlnMkx0azljam1MXzZFek5MbEFuRTh6YmVCVXZKOW5SdjQyT1VjVEFCVU8xYmNMeDdUcnEzcFE3SzU4YVVDbUpYWGdXZV9sVXVHUHU1cy1zYlVjLW9YdWNkUmpNZzhOUEk4cGNMODhtZkJqcDRVX0VPZldmWmNsS1UyMkFpRWh6ODNmSGc5U1I1XzRVbzhMNGFRUXp1YlRtYzZYWlpRWU1DN2EwSjBWMjZueHNDYk9Fb3lqeHdfZkthZEN4Wmc5ZlEtZm52R3lqYXhzWXlQaTZPOG5VOGRMQnVQV2lKUlZna01WMmMzTDZBRk1GRHdDN3pPNmZrWHl1c19vdHgyZEQ0S2N1Zkc4eFNiUGtlSkdhRVBLdmJ6ekHSAcACQVVfeXFMUDBTQ0Vpb2d0Q0FQRkEtSFpwTmtST1MxOGJ1bWtUOHlnTXRULVVHejh1eDhqSHdBbWlWYVNuOFRrdHA2Z1VkN0VXZ05rQ0lZVFZSaV9vaFp6dFIzMi14elBndUtmN2RsbncyQkRYOWZ1MWNFcGxJTkcydllMbHRaVTdoZmZHaUlFTGk5UHhtT2dCMXprRXdxMEdiQ3VpMFBKa2U5T0dEaDBsbDQ4UzZfMGR5ak4yeXh4aDFRc2Q4TWN5VG9hMjdOMktKSGhVOFl2R3NZa1Y2TjdMSkhQM2VEeXQ3cHMyWm94azZYeG5FOVFYejh2cTlvYUc4b1pqR09teTJ6dE1xbEV5UmZIdFhJZzktZW82aVhmN3RFLVlLd1pZdmJKTmhJTVVtV1Nybmc3QkJZY191bDJmUGtUcmRubXY?oc=5",
+      "outlet": "Corriere della Sera",
+      "outletUrl": "https://www.corriere.it",
+      "published": "2026-12-31T06:05:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Storm Eric hits Switzerland, gusts up to 160 km/h",
+      "en": "Artificial intelligence, 2027 will be the year of AI agents and robots: how they will change our lives and work",
+      "about": []
+    },
+    {
+      "title": "Discorso Mattarella, da Meloni a Schlein: le reazioni della politica",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDF1WXJUa3ZIak5KY1pNVXBXWGdGSEcyTDY3cFRIYXRUZ1lEQjF6SDBsYVJJRV9Hb3FaTkNndmo5TUFHOFJKUlo3VmJpdWhfZEo1VjBGVzd4QjlJY1lvRXRnODlaMkpiSS1heC11T1RKcjJtbG5WNFBoWDc5dlhaRm9ScTA?oc=5",
+      "outlet": "Sky TG24",
+      "outletUrl": "https://tg24.sky.it",
+      "published": "2026-12-31T20:20:47.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Mattarella speech, from Meloni to Schlein: political reactions",
       "about": [
-        "CH"
+        "IT"
       ]
+    },
+    {
+      "title": "Tumore del pancreas, la Sardegna ordina il nuovo farmaco daraxonrasib",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzJhRHVJNXpXamVsMnhldUlmdG1QbmhYcUxaVW5NSkljWU05Rm13U3NodHltU0lTSW1HQmExOTlfUGJjd3RMV2lvT3A2Y1lEOFNJY1o2MlFRM3ZFRGhSdzMzVVl0bnluT1lGUGdyMFRMdkFtRGlyZjJ1WW9LeG1OX0FNdFJBbmo3RkFyb1NpNkNuUnRTM2thNTVFWUs2SGl5REtUdGZvcVhKZndBLVBSZdIBuAFBVV95cUxPaWJBa3lfY1UtOGo2TVBVZDRzSkYxMXV3dV9sWFpVUDdfNWxIczl3Yl9sT3JTSDJDR0NQSnFfM2FYNEdaVGRGYXg5YUxtbWxya09XLXRmQVI2NXRNcFh3ZUluWW1za2FmcW9YY1lUbFlkWW9ZR0F2dkhTcno1RS1BcXd6NDZEOC1sQndJeVJScm9CQ09PX0lJSTU0RDhJSXFGMEdYaEJYc0RLdVF3X0JtQUExb2FuT1pF?oc=5",
+      "outlet": "L'Unione Sarda",
+      "outletUrl": "https://www.unionesarda.it",
+      "published": "2026-12-31T10:36:13.000Z",
+      "outlets": 5,
+      "trending": false,
+      "en": "Pancreatic cancer, Sardinia orders the new drug daraxonrasib",
+      "about": [
+        "IT"
+      ]
+    },
+    {
+      "title": "Juve, su Yildiz non c'è solo il Psg: ora anche l'Arsenal fa sul serio per Kenan",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUppZ3dkTzFyQmZjLUtLaFhQM25BUnVUQU5DYUI1WW9hLVVzRFpOd0JyNW92SWNVMDM4UG9sdTJUbnp0WnJZeDR5MjRhSy1RaUk0ejJMNEx4UHRKcmdrVUhaZzRMLUNXOF9VUHd5Y2Vkak9vVnBHSnlvMF9CZGQ1Y3RoNFlGbDQyS1BNMERpeEFsNVJ2VGRVamQtVUtjYnlU0gGmAUFVX3lxTE5yczFQQjBBVmNlRlFBT1hsbk1lR3h1M2dmbDEzQ0pfN1UyRUZSNnZxSE9MaTRJR0JENFk3X2Y2cU1vS0hFeUtiT0o5X1YtNUFJbFBQYklYRzdvbUpPNndETDRsSU16TVpjeTRXTUFtS2NhQWpabHZjeFRFWkhXNWUyc0pTYTJnbTctc3k3Rnhhbzk3VkFkdkNJTXI1NGlXN1o4c1k2Y2c?oc=5",
+      "outlet": "La Gazzetta dello Sport",
+      "outletUrl": "https://www.gazzetta.it",
+      "published": "2026-12-31T11:41:50.000Z",
+      "outlets": 4,
+      "trending": false,
+      "en": "Juve, it's not just PSG after Yildiz: now Arsenal is also seriously interested in Kenan",
+      "about": []
     },
     {
       "title": "Avvocato americano cita in giudizio Bocelli dopo un furto subito nella sua villa in affitto",
@@ -337,32 +343,15 @@
       ]
     },
     {
-      "title": "Auto cinesi vietate negli USA fino al 2042: la legge di Trump | Quattroruote.it",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWNPVDRDM3pfd2x5YXhicENJeHRkWVZON05kcVpzNTZhYUU1TzIyN3lTNkxnd2tGT3FTNDRKVGt1NXE2dEM4LTkwZjZBRDlscTJVaWZ1dWRQQnRJNTVWZXNpV2FiVGNXbGE2NjgtQ2RLQXhZaXdoRVhUNFVBaF9vNTNTdE9BME1CbkpZdUNBSlBTdlpCWGVrN0ZDUzY0eUlyTEhQd0hUS01PSUHSAbABQVVfeXFMT2Uyak9ERzVHRC1YTENHR29pZVlLdjdpWU1aMG9IUl90QXpUT0VGUVNzckt1NUVIcU00M2dPZld4RFV6STMyZmkzbEJjUTFZOElyVFRwMVBzZy1LS3N5N3VJVldWcWtXWXBOWTNzMkg0eFNrTW9CZEhLS3ZjdEstc0Q5MXZWNVpDbF9BVjdxczAwZVFRbUhnTFJTcF9DeVBYVDhvNlJqTzc0MXZVZWxFQjM?oc=5",
-      "outlet": "Quattroruote",
-      "outletUrl": "https://www.quattroruote.it",
-      "published": "2026-12-31T10:32:01.000Z",
+      "title": "Crolla il controsoffitto al ristorante, tre feriti",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFdPMDBEbFE4YWpxdWd6WjlONEFpVDBMd2RDMTlocl9xb1I0LXlTUDZldUFqWjFKY19YY2g2WXpEZVZiMXB1dmc1MVNaelNoajNrMzdVT2ZuZWdvZTJkSm5RSWdqajZ3dFI4NS1FX0FqTkExSGxzQWtYUDgtVDNDNzJSaVJ0R0NDbkZWamx6dGhPM0R5RzJlctIBngFBVV95cUxPbEZUV1B5QXllMkp6aDBoLU9BSjlaZmZEM3dHeHQwd3MwMzBhZk51M1kxekJaVnAxb05RVExMR1BkbnZEQWVOLWxTYjM4WlgtRFhUcjRPUl84bldoaXcwYnRqMVlzajBRc3hSVkpxdUhNMjZDNXNuZzU3bXhHRmRKQkV1YngtZUU4Nkt2b3NVczhpTk9RQ3FPZmc1MWM3QQ?oc=5",
+      "outlet": "ToscanaMediaNews.it",
+      "outletUrl": "https://www.toscanamedianews.it",
+      "published": "2026-12-31T17:15:00.000Z",
       "outlets": 5,
       "trending": false,
-      "en": "Chinese cars banned in the USA until 2042: Trump's law | Quattroruote.it",
-      "about": [
-        "US",
-        "CN"
-      ]
-    },
-    {
-      "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYnp2NFNUX0xZaGh5ejBZMDZ6ZnhvUFRsZGhFQXJhMG1OckZEOWpjM0ZwaklfX3hEVFFlRUpHZEFlX1UtMHhJWkwyWWVWREZoYmd5U0w0UFVTelE2aDRMRF92ZmwxanlOV0d0NmtTOU5vUURZckJwRzJfRWtQR2RlaFMxY1RqNmd2anlqNDlJQ3hPdXNMdVo0dTAzVDhwQ19CV2c0Q010ekJjREVGRXpLMEJuVHZfaU51UHR1amY5MFFsZXhUbzhYdjlLYVFNOEhlUHdrY1dUYXJSZ0dsV0ItSVowWjBrdm1NMkVEbEdyblNfOGxrV2JKQm1GNGgyTU1ZMGpfMWxyV2s1Z9IBjwJBVV95cUxQN3BBVnFicE1MdWt6Vk1KTDNNbGZlY0xtLXlDZVhLNHZOYU5zRmJ4R0dRdXp5ZXRqamJnSFJYbVRlVENtYW1HSjRORDdnMnZCTUgwVXdkcURKM0N6Y1U5dHdLdUxyNFlISnVJYnZvd1RxQlBBZ1VydDVtVS12RUFHNzFienlkS28xdVFwbjdhTWZzNmlXZGprQmtQYmxWNkM2VTZ3R1dDMlMyMWFabGNWNmlndGhmNVdXVHBka2tpcVdDZDNfeTNqRkpHU0dsWWw3VjljZTNabkpOOHEzV3RPRFNpZkZjcEdSSmtZdDlQNjJYR1ZRdHdwazU4Z2ZoQUVJeXEtMHFnMXBFbEFHXzNB?oc=5",
-      "outlet": "ANSA",
-      "outletUrl": "https://www.ansa.it",
-      "published": "2026-12-31T16:41:00.000Z",
-      "outlets": 5,
-      "trending": false,
-      "en": "Crans-Montana, white sheets covering the memorial removed. Meloni to the families: 'Italy is close to you, you are not alone'",
-      "about": [
-        "CH",
-        "IT"
-      ]
+      "en": "Suspended ceiling collapses at restaurant, three injured",
+      "about": []
     },
     {
       "title": "Cadavere in strada a Firenze, l'ipotesi della morte per botte e strangolamento",
@@ -378,28 +367,28 @@
       ]
     },
     {
-      "title": "Battocletti, 4° trionfo consecutivo alla BoClassic",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTm5vSzJmLXR0ODZHZmd5REpDYnF1VlgzNHZLbEZ6YV9NQjNQQk96WkRnZ09iWXFLcHc4ZmdOdVFMUjQxaDM2b3JxR2pkVkN1RUNXN1FBLXdVMXViX0E0Ti1SNndHUHh0ajQ4XzM0R1BORzR0U2xXSlhrRlp0NkVXcFpreEFLRHV2WG0tczFkb2JRaC1QLWQ2b3p1alhiaGhBbUdj?oc=5",
-      "outlet": "Sky Sport",
-      "outletUrl": "https://sport.sky.it",
-      "published": "2026-12-31T12:52:32.000Z",
-      "outlets": 4,
+      "title": "Bimbo di 3 anni vaga da solo in strada in pigiama in Valsugana, salvato dagli agenti a Levico Terme",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcHFGLTFZN3ExaTdIU3pnT2NkT3Z5UnNMMFBIQ2ZRN1EtNm5JZENNaEp6dUxsYmoyZF9jaVF2elVuTDFuUENxaUwtb2xBZkxLM1V6akQxdmxVcWtraTM3TnlXMHFrNnFfYXpRMXFPZ3hORVEwd2ZUYmJyWHRWWW42WWJVLTR4RGVFU1BXcFFoSHZNRG1SNEMzNE45TE5hUmZDYmEyaEFCa3cyUjNYb01iOVpMQ0w5bDNfU1EtN2NqOExwVlZ3enVHeXFOektZWHlYck5vVdIB2gFBVV95cUxQZGZ2RXcwdFBwa0JLWnV2UU5tdnB5OTdVWDllVVdaT2VIZlExTEFycTRGTzkyRzFoZHAwSkhVdWZCamt5dnJYNXp2ZUo3czljcHNRVGF2WmpfYzlldWE5N1NuOEtuZFgwVGlvSFY1WlR6dUtnVXlaalRUNUs3U1FiVkJnRjFYZ2RNR0FXUHlodjJxS2RjSWhPN19fMkRROXhqMm56YXRYdUdHaUxQS2RNQ2duTVZVcHhkbU45d3NfUlhNclJEbFE2Ql8yTWNHMC1kXzhoSUpBV1o4Zw?oc=5",
+      "outlet": "Virgilio",
+      "outletUrl": "https://www.virgilio.it",
+      "published": "2026-12-31T16:22:00.000Z",
+      "outlets": 5,
       "trending": false,
-      "en": "Battocletti, fourth consecutive triumph at the BoClassic",
-      "about": []
+      "en": "3-year-old boy wanders alone in the street in pyjamas in Valsugana, rescued by police in Levico Terme",
+      "about": [
+        "IT"
+      ]
     },
     {
-      "title": "Altro che tradizione italiana: le lenticchie del cenone arrivano soprattutto dal Canada",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZUVjLTg0bU9ibXRDaTBBV05PNXVmdVNFTDBxQVFaNDBqbGt3NDB1dGNCMjJ1QkQ0Z1QzeUM5YVkxZE91MWJhRmtBS3U2ejlfQnZ0ZzlZVTR4N0VqbXc0TGZpUnItRHVUdEQzOVNzdzdTcDVOQ3NJSTA0Wmw5X0VJUG9uTm5FMnNRaDBZVi1TODJsUQ?oc=5",
-      "outlet": "Open",
-      "outletUrl": "https://www.open.online",
-      "published": "2026-12-31T16:33:09.000Z",
-      "outlets": 4,
+      "title": "Muore travolto dalla sua auto, il corpo trovato dalla moglie: la vittima è Alessandro Leoni",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLU85bFRMUGJmNUZzOUVCdXhkUGpmWHotZG9DQ0NHWUZRVF9vR2lneUdLbjNMT2VXXzU5SDVPWk1lLXp0Z3RXU3FPV3NHamU5bVNzZjNEX0QwY0I4VGpwNXpjbGwxWC1pV3JxdGJoMGhtLW9rcGNMZW51ejg4T2hYWEpZWlliazNnYWxJRUI1WW1zTXB4c2ZMSWdfM0tJaHpsNXM5Q1JrYkR5M1BsVEtTczIweEVUcmxTWHNYTg?oc=5",
+      "outlet": "Fanpage",
+      "outletUrl": "https://www.fanpage.it",
+      "published": "2026-12-31T15:52:09.000Z",
+      "outlets": 5,
       "trending": false,
-      "en": "Forget Italian tradition: the lentils for the New Year's dinner mainly come from Canada",
-      "about": [
-        "CA"
-      ]
+      "en": "Man dies run over by his own car, body found by his wife: the victim is Alessandro Leoni",
+      "about": []
     }
   ]
 }
